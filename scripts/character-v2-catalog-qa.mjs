@@ -57,14 +57,14 @@ function position(mesh, index) {
     .getVertexPosition(index, new Vector3())
     .applyMatrix4(mesh.matrixWorld);
 }
-function timeline(gltf) {
+function timeline(gltf, clipName = 'rep') {
   assert.equal(
     gltf.animations.length,
     1,
     'Expected only the actual exercise clip',
   );
   const clip = gltf.animations[0];
-  assert.equal(clip.name, 'rep', 'Expected actual exercise rep');
+  assert.equal(clip.name, clipName, 'Expected declared exercise clip');
   assert(Math.abs(clip.duration - 4) < 1e-6, 'Expected four-second rep');
   const mixer = new AnimationMixer(gltf.scene);
   const action = mixer.clipAction(clip).setLoop(LoopOnce, 1);
@@ -387,6 +387,15 @@ async function assertLegacyCopy(id, bytes) {
 /** Bytes may be deliberately corrupted in regression tests; manifest binding is a separate check. */
 export async function validateCatalogExercise(id, bytes) {
   assert(ids.includes(id), 'Unsupported first catalog exercise');
+  return validateRetargetExercise(id, bytes);
+}
+
+/** Shared independent checks; later batches supply frozen source profiles. */
+export async function validateRetargetExercise(
+  id,
+  bytes,
+  { clip = 'rep', kind = 'repetition', profile = null } = {},
+) {
   if (existing.includes(id)) await assertLegacyCopy(id, bytes);
   const catalog = JSON.parse(
     await readFile('packages/data/src/exercises.json', 'utf8'),
@@ -478,8 +487,8 @@ export async function validateCatalogExercise(id, bytes) {
     ]),
   );
   const edges = edgesOf(mesh),
-    playback = timeline(actual),
-    original = timeline(source);
+    playback = timeline(actual, clip),
+    original = timeline(source, clip);
   const report = {
     id,
     sha256: sha(bytes),
@@ -508,6 +517,24 @@ export async function validateCatalogExercise(id, bytes) {
     anatomicalValidation: false,
     humanApproval: false,
   };
+  const supports = new Map();
+  const contactRules = profile
+    ? [
+        ...(profile.contacts ?? []).map((bone) => ({ bone, from: 0, to: 1 })),
+        ...(profile.contactPhases ?? []).flatMap((phase) =>
+          phase.bones.map((bone) => ({ bone, from: phase.from, to: phase.to })),
+        ),
+      ]
+    : [];
+  for (const rule of contactRules) {
+    if (!supports.has(rule.bone))
+      supports.set(rule.bone, {
+        indices: Array.from({ length: 26939 }, (_, i) => i).filter(
+          (i) => (weights(neutral, i)[rule.bone] ?? 0) > 0.5,
+        ),
+        samples: [],
+      });
+  }
   const contactSamples = { left: [], right: [], leftPalm: [], rightPalm: [] },
     heelSamples = [],
     first = new Map();
@@ -601,6 +628,19 @@ export async function validateCatalogExercise(id, bytes) {
           };
         }
       }
+      for (const rule of contactRules) {
+        const phase = time / 4;
+        if (phase >= rule.from && phase <= rule.to) {
+          const support = supports.get(rule.bone);
+          assert(
+            support.indices.length > 0,
+            'Missing native semantic support domain: ' + rule.bone,
+          );
+          support.samples.push(
+            Math.min(...support.indices.map((i) => points[i].y)),
+          );
+        }
+      }
       for (const side of ['left', 'right'])
         contactSamples[side].push(
           Math.min(...feet[side].map((i) => points[i].y)),
@@ -645,8 +685,9 @@ export async function validateCatalogExercise(id, bytes) {
     playback.close();
     original.close();
   }
-  const planted =
-    id === 'reverse-lunge'
+  const planted = profile
+    ? []
+    : id === 'reverse-lunge'
       ? ['left']
       : id === 'push-up'
         ? ['left', 'right', 'leftPalm', 'rightPalm']
@@ -659,6 +700,13 @@ export async function validateCatalogExercise(id, bytes) {
       driftMeters: Math.max(...values) - Math.min(...values),
     };
   }
+  for (const [name, support] of supports) {
+    report.contacts[name] = {
+      minimumY: Math.min(...support.samples),
+      maximumY: Math.max(...support.samples),
+      driftMeters: Math.max(...support.samples) - Math.min(...support.samples),
+    };
+  }
   if (heelSamples.length)
     report.heelRiseMeters = Math.max(...heelSamples) - heelSamples[0];
   // Include complete measured diagnostics in failures; do not relax bounds or alter source to hide them.
@@ -666,7 +714,10 @@ export async function validateCatalogExercise(id, bytes) {
   if (!(report.jointErrorMeters < 2e-5 && report.rotationError < 2e-5))
     failures.push('canonical trajectory/rest basis');
   if (!(report.morphError < 2e-5)) failures.push('pose-derived morph envelope');
-  if (!(report.loopErrorMeters < 2e-5 && report.movementMeters > 0.01))
+  if (!(
+    report.loopErrorMeters < 2e-5 &&
+    (kind === 'hold' || report.movementMeters > 0.01)
+  ))
     failures.push('loop or frozen movement');
   if (!(report.edgeRatio <= 6))
     failures.push('whole-mesh 6x deformation bound');

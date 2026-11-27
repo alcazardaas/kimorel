@@ -1,0 +1,1613 @@
+{
+  "schema": "kimorel.basic-catalog/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "batch": "CV2-09ALL-02",
+  "derivedBody": {
+    "source.blend": "53463aaaad1d13b997fa59eb1e4c847f824e86a754e8db70fb76c84fc24c671b",
+    "character.glb": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+    "native-weight-proof.json": "d56a83fe5879cad8c0995c9bbeb55c888dcd87f3ba826a104e699a96839d28b4"
+  },
+  "sourceSha256": "fdef5500161b42492cb56a5d485f334029bac9b4875864b4c480ba29c5c4d5cd",
+  "helperSha256": "f1b2011a6f085dbe637179fddd647abb8a11378104d9f92072a400da02799676",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "rootOffsetMeters": [
+    0.0,
+    -0.008360867388546467,
+    0.0
+  ],
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "inventory": [
+    {
+      "id": "bicycle-crunch",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "9bb67d2fd45ace1cfbfa7bbadb1ff0cb5b1131f57b741cf29e248fa45b47f5d5",
+      "v1File": "assets/exercises/bicycle-crunch.glb",
+      "v1Sha256": "b7a7f0a33b976c9f3f893f901baa5512a2c9ac58dc51e1399d7115d26aa4c2b6",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "bird-dog",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "0f1a58e1eeb185ad536c19ef384f9455a3201866d629f5853fc31b97e8b02ca2",
+      "v1File": "assets/exercises/bird-dog.glb",
+      "v1Sha256": "1be835a6ac79a6992fcc188276f236d7b7f192e6c8203bf7eb1c1c1eccf3d1bf",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "cat-cow",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_quadruped.py",
+      "sourceSha256": "3756eb383b24ee0a3471bfd6faa47e43045140deb3474fbb8b011a49f117eff9",
+      "profileSha256": "ec311574bf0a8029ac5c8cc25962c82fd20e9e9f9309d07de7e1a8d8ca69a0b5",
+      "v1File": "assets/exercises/cat-cow.glb",
+      "v1Sha256": "bf2e74db53d8873f846024f718c786c3fa75b74c0f30665fa9b253135d4a078e",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "curl-up",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "b8b23ef16903281d1463f20619155dac8878e1138af49a9a2907766d87c6055e",
+      "v1File": "assets/exercises/curl-up.glb",
+      "v1Sha256": "86ac35a00d83aed746bbdc7ee28064488adcbfb47735789ebc91720abc1d68f7",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dead-bug",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "a6f827d0500e9abc6e0cc48a41059750201fc4d74d6bca0e8381eeb367c57a73",
+      "v1File": "assets/exercises/dead-bug.glb",
+      "v1Sha256": "1d2834871515e4f481a397f75c613c4b84f434eac1855008d51eabf5687b5fb1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "fire-hydrant",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_quadruped.py",
+      "sourceSha256": "3756eb383b24ee0a3471bfd6faa47e43045140deb3474fbb8b011a49f117eff9",
+      "profileSha256": "ec371d7c9a50088a3a7db1df08dce859395d37e3f76027b4530f9c1c92bab5d1",
+      "v1File": "assets/exercises/fire-hydrant.glb",
+      "v1Sha256": "a25e488ee30a3ca8ff785d4ae756fe76035ab9c19050b081d574d3062e115435",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "forearm-plank",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_holds.py",
+      "sourceSha256": "1ea7c1d316a879aca98c3a7a934fe972e557edb085756180fc1bbe044ab6cd12",
+      "profileSha256": "a8e900e154d3791330bf34029cab7bb96c97d383bb22e393a3e5d2e15d2f846b",
+      "v1File": "assets/exercises/forearm-plank.glb",
+      "v1Sha256": "53a62fcf59f0bbb8a416f329d22c3b00e26c55be5374e77e73b7bad055c67e84",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "glute-bridge",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "1d69ccb9309072bd92c06160066dd559557d094988e3531c865cbc52ec874a06",
+      "v1File": "assets/exercises/glute-bridge.glb",
+      "v1Sha256": "cfe5b79282955a8bd49aa9233890986435cc5ca04745ab1dd3bddc56c581d208",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "hollow-body-hold",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "00375578bb595b2b26eb1d5e9f48c3b57b058c8461e031df10f5bb5dd5e91dd1",
+      "v1File": "assets/exercises/hollow-body-hold.glb",
+      "v1Sha256": "088dd9c4c24a8190646853c80380aa8d17a2e840a2781b6cbec4420cebff0746",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "38f0a97f400db72829099a9b8645979055b9bd80ac44d2a7a061f71f1470a277",
+      "v1File": "assets/exercises/prone-hamstring-curl.glb",
+      "v1Sha256": "c7b71b630974134a0770196536380e6e74ee285157687fd3cc4dc4f2cedd4529",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "prone-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "38f0a97f400db72829099a9b8645979055b9bd80ac44d2a7a061f71f1470a277",
+      "v1File": "assets/exercises/prone-hip-extension.glb",
+      "v1Sha256": "0cc528caa0eb8bc33ba718b24a95fa3208cb5cdc98f4457d2524fe4fab1483b2",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_quadruped.py",
+      "sourceSha256": "3756eb383b24ee0a3471bfd6faa47e43045140deb3474fbb8b011a49f117eff9",
+      "profileSha256": "ec371d7c9a50088a3a7db1df08dce859395d37e3f76027b4530f9c1c92bab5d1",
+      "v1File": "assets/exercises/quadruped-hip-extension.glb",
+      "v1Sha256": "222be17bc03c4742a99cca68aef059dc999106747ca72b639a56a478f3b9f6fa",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "6bea18a095d31ea3fba229713c4ba3505b2764db1e100d6ab8bd3df58493a901",
+      "v1File": "assets/exercises/quadruped-thoracic-rotation.glb",
+      "v1Sha256": "117a18c877a1641ddc94de4b5ee4d7fc1870e67bc653e70d0dc4e98380ddfb0a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "reverse-crunch",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "27741d46f9b1522b44ab8a0ff17df596bc9e35de5596e77d9c6226bb85adf313",
+      "v1File": "assets/exercises/reverse-crunch.glb",
+      "v1Sha256": "f0d6146cdf94849f176221e8c86acd657c5273e2471f6fccee51706713a87183",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "side-lying-clamshell",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "162411292c85542c445b6e4222001d93c8d49490104932167c09ef1be8036d4b",
+      "v1File": "assets/exercises/side-lying-clamshell.glb",
+      "v1Sha256": "72d3e6fc0c214a101825e8f4c6acd15f8aca9ac3945fbcd14cd04bdc4231b0df",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "side-lying-hip-abduction",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "f9bd3098e9e053db5babfb9901f1fcb269bc63ed04cd6ac6838abb57747c4cdf",
+      "v1File": "assets/exercises/side-lying-hip-abduction.glb",
+      "v1Sha256": "908b1ae11f4b446558d604cfd77c43b481964155ceed900962a32b59c2d50b3a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "side-plank",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_holds.py",
+      "sourceSha256": "1ea7c1d316a879aca98c3a7a934fe972e557edb085756180fc1bbe044ab6cd12",
+      "profileSha256": "0fef26a60165f3fca19247dfe735bcd8e8740291e7c3470b79237fda639e5429",
+      "v1File": "assets/exercises/side-plank.glb",
+      "v1Sha256": "4dfc03975511ba96a188dd152c3d9b50a7608ec4d57d18c9d891fdd48dd80dd9",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "fc37f4d14663779492738d00416d629f8c274ef69901fddf014cf1e92dfdc1a1",
+      "v1File": "assets/exercises/single-leg-glute-bridge.glb",
+      "v1Sha256": "f4e4fde2f92e2d381a9069109e46ff7e051783e1ad4da51011802f1b75716184",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/single-leg-romanian-deadlift.glb",
+      "v1Sha256": "5fe943c02749f4e48eac15e2e266dd9a31f01b7d084accddcbc35087b8a5b12a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "split-squat",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_standing.py",
+      "sourceSha256": "c2af70ad13e8a3d28cfea5188b0c30b8acf6994d1267566bbb9f6a97b3a6e1e5",
+      "profileSha256": "0abff16916f4b09df63dbc30b281e4064132ed55a32862cae69ed1ff9830dd85",
+      "v1File": "assets/exercises/split-squat.glb",
+      "v1Sha256": "e12ca471b6eefcfa054295e3f41213ac8c5565c4427ba0943cc03419de535952",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "ceb72a2b0f6c8e438412ddf54eefef816b67d656f1f7b4472dffba3534fb98a2",
+      "v1File": "assets/exercises/standing-hamstring-stretch.glb",
+      "v1Sha256": "487bd8fdeb7e10c5a8f728ab7092a2d1f03f3ad8eedf4e5814f5c10d29e67870",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "standing-hip-abduction",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-abduction.glb",
+      "v1Sha256": "8ae035a5fe51505dd5f019fe04dba4187c0a78f1cb8d6fcd2e241f3f94eabc5e",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "standing-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_standing.py",
+      "sourceSha256": "c2af70ad13e8a3d28cfea5188b0c30b8acf6994d1267566bbb9f6a97b3a6e1e5",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-extension.glb",
+      "v1Sha256": "5a7df38d047a4f30d8b55fc454e6e80668899f24a83ca0829d8b4350c779873d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "standing-hip-flexion",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-flexion.glb",
+      "v1Sha256": "37e3a1eb7e4f531b1598ea3e11d488b6977b619138b2e7404e974ad05707c9c1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "straight-leg-raise",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "3a320bec82de64b22716c97cd402ac8d1b2eb08aec27b115fbcfad09388d9073",
+      "v1File": "assets/exercises/straight-leg-raise.glb",
+      "v1Sha256": "0c224fcf3e754f48e35800d2772ce891c1c6cbb89c015dffc1a597fe6b23715d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "superman",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "9e44465f9d290c762e5bf42e592b37cfc5519173a468a390fc993f69d3d6610d",
+      "v1File": "assets/exercises/superman.glb",
+      "v1Sha256": "11b0b6b94e4f99a5bf19118eeab54ddb25759fcffb145fb23cf683f4311e951b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "supine-heel-slide",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "b19f97af8d016631f4bf22e46d895f400c9022e6b0ad01cd1512638eea391f54",
+      "v1File": "assets/exercises/supine-heel-slide.glb",
+      "v1Sha256": "933f07e9af352873f4b89944b9608c5deafbfaf58758c551a8b58a69ad0a0360",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "supine-pelvic-tilt",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "dd7eebea3da341d06313fad9104046b784df9cb67fe5a198458b381722275e73",
+      "v1File": "assets/exercises/supine-pelvic-tilt.glb",
+      "v1Sha256": "42874192229b750b787e0d39c44c674f5f879bbc6a5f8172cd63244ddd03b30d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "supine-serratus-punch",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_upper_quarter.py",
+      "sourceSha256": "e5b484807f6d6188a8470ab8899fc977fdd7c0c9a6a63b3a5aaa072ed2c249f6",
+      "profileSha256": "bdb8c42069047108bd0825caa9d256dcdeb6e7a85fd061bfc78f1955161ed8e8",
+      "v1File": "assets/exercises/supine-serratus-punch.glb",
+      "v1Sha256": "3d37afc9ef0f517c4c3633c44b0b1be642dee92a1c11898e31b42530a0fa66a5",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "supine-trunk-rotation",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "c416faa736b98e2d5c13fdb41c38d3efb80fda7c4b16bc3bd84b0f7ce9610077",
+      "v1File": "assets/exercises/supine-trunk-rotation.glb",
+      "v1Sha256": "d04c3386fd1165eed4f90101686ac4397e7ca58094549949d8b57195993301d9",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "thoracic-open-book",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "65fc0fa81f959a940836cb248c73615e3233826db93b80d1072f739e91b8f5d0",
+      "v1File": "assets/exercises/thoracic-open-book.glb",
+      "v1Sha256": "b6a55d1e9f97a7facb1ea0626e69aeef69a6829adeca004f90e973977392074f",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "bicycle-crunch": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/bicycle-crunch.glb",
+      "sha256": "38bea19df31c73230d4613035342390e8d681d3e7769c2c45967afba2752d653",
+      "bytes": 2139904
+    },
+    "bird-dog": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/bird-dog.glb",
+      "sha256": "be32e7b4f6a0a84fb919498f9301a0e045cdbd26149fcdd8ff9f23173e1d5951",
+      "bytes": 2142068
+    },
+    "cat-cow": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/cat-cow.glb",
+      "sha256": "4d8983b51f393d32416b6a36f4759f8abb935688199be88e724ac1d752aa4153",
+      "bytes": 2143080
+    },
+    "curl-up": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/curl-up.glb",
+      "sha256": "9eed0ee2f19c18622a93c5ff8ac1e1d2a7ab94144e5fcaf1f9eb41afd9b38890",
+      "bytes": 2127344
+    },
+    "dead-bug": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/dead-bug.glb",
+      "sha256": "d86ebc8df0cc4342d4d5a5d806fb2e4c005952ae29e81024eff75a7c3e79696f",
+      "bytes": 2143152
+    },
+    "fire-hydrant": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/fire-hydrant.glb",
+      "sha256": "201c33ef1261cf4ecf0e13842e005fc5102d8455d507d9ca7635b2e5b4ce241a",
+      "bytes": 2120764
+    },
+    "forearm-plank": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/forearm-plank.glb",
+      "sha256": "6c598a55cf0bd14953a4724b3b969effb4c4fe16e19757c3f04bda9890f4bc05",
+      "bytes": 2118084
+    },
+    "glute-bridge": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/glute-bridge.glb",
+      "sha256": "be428f3d0a49ee8726311835c92e4da87ac7d21959af25249c4ed2a764da28c7",
+      "bytes": 2136276
+    },
+    "hollow-body-hold": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/hollow-body-hold.glb",
+      "sha256": "860f7ae380b60e8eff365461ca394e34a84645ac3a1a99933bc31899a44129de",
+      "bytes": 2118228
+    },
+    "prone-hamstring-curl": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/prone-hamstring-curl.glb",
+      "sha256": "05d38a3b1a890fd352ff43b6999b7c3188a8de8f89f3fbd806db660d43926143",
+      "bytes": 2122540
+    },
+    "prone-hip-extension": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/prone-hip-extension.glb",
+      "sha256": "93a09e70a5da695a6641f0a9b9f126c4afae9255c78dea8687b9bdb2b046ac9e",
+      "bytes": 2123244
+    },
+    "quadruped-hip-extension": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/quadruped-hip-extension.glb",
+      "sha256": "62e842fb0e6ca986de60a1e478a889549530a1d1fd1b3c7f814810217d6aa2cf",
+      "bytes": 2120764
+    },
+    "quadruped-thoracic-rotation": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/quadruped-thoracic-rotation.glb",
+      "sha256": "b2e079163d398cd7d2d4e4eefee29d451ca333a5dcbde49119213b8a9e6d69fa",
+      "bytes": 2135800
+    },
+    "reverse-crunch": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/reverse-crunch.glb",
+      "sha256": "0af1627cda965707d721e0188ebb4b408a6da3b7c38fc67e93f362dc38f46f4c",
+      "bytes": 2137224
+    },
+    "side-lying-clamshell": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/side-lying-clamshell.glb",
+      "sha256": "3ff4f13556adf19ab3eccf2d79fbc1aab4d412e4203a6a0d6518a7f1b15be258",
+      "bytes": 2127100
+    },
+    "side-lying-hip-abduction": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/side-lying-hip-abduction.glb",
+      "sha256": "58e2aedf050acc36549357352c283f53b1d3d845037431fcdd53728f03f5ab9e",
+      "bytes": 2127640
+    },
+    "side-plank": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/side-plank.glb",
+      "sha256": "1598ff93e9939bffbca0a4ebd9fe314f29db346f1dcdeab89d04276c5d4157b2",
+      "bytes": 2120924
+    },
+    "single-leg-glute-bridge": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/single-leg-glute-bridge.glb",
+      "sha256": "5688baffac799ae1ffd9dfb53c6741d5d5485b7cc4e177bc609067b7079b3cf5",
+      "bytes": 2135860
+    },
+    "single-leg-romanian-deadlift": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/single-leg-romanian-deadlift.glb",
+      "sha256": "c6050a3bb73433ab861fefdc99fd5cdba91ff3f3fec8ec79c7e59baddec4c086",
+      "bytes": 2138588
+    },
+    "split-squat": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/split-squat.glb",
+      "sha256": "7db7d6e4a3dc557b419ecc944657af41607c32ec82a5fd1221bab1b6b5be2bb1",
+      "bytes": 2139040
+    },
+    "standing-hamstring-stretch": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/standing-hamstring-stretch.glb",
+      "sha256": "860ec6c6998f7de02a2b738f0cd30aecb974d0feda3637527ead7e0878f7b432",
+      "bytes": 2119116
+    },
+    "standing-hip-abduction": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/standing-hip-abduction.glb",
+      "sha256": "e811165b9f7775bad2222274a8ce0ea4243224d6934238d155ee355c35cb4cb9",
+      "bytes": 2125692
+    },
+    "standing-hip-extension": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/standing-hip-extension.glb",
+      "sha256": "f62430a0bf895d3b84bde9e7cbed1c9b6711b42b5e2c1f11a1bbf6af6be5bc9c",
+      "bytes": 2124736
+    },
+    "standing-hip-flexion": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/standing-hip-flexion.glb",
+      "sha256": "61d0a91fc4108002689fca833d1bb444e2fb5d17fe7ca82815291e9068e97909",
+      "bytes": 2125692
+    },
+    "straight-leg-raise": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/straight-leg-raise.glb",
+      "sha256": "22b1f87ef99b51c37236fd3154e615de4015d8e51604bc52e490d914a082d61d",
+      "bytes": 2123496
+    },
+    "superman": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/superman.glb",
+      "sha256": "95c7fa552f06efd7d9a5610a4dc59027847d8666b8032aabf456381492dba33d",
+      "bytes": 2134416
+    },
+    "supine-heel-slide": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/supine-heel-slide.glb",
+      "sha256": "bc326d83f99f7d9255d7b72946587503cecee4d491ac4c5616420d2ac6c42949",
+      "bytes": 2125128
+    },
+    "supine-pelvic-tilt": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/supine-pelvic-tilt.glb",
+      "sha256": "27fbeea5bf14e911254f4b94e8df2def78e171ce59dd79199afad93dd16eda4d",
+      "bytes": 2138332
+    },
+    "supine-serratus-punch": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/supine-serratus-punch.glb",
+      "sha256": "0f2815092889942d22f35a3e26110bc6dbfe66d79f67ad5370cd10febf83820f",
+      "bytes": 2121584
+    },
+    "supine-trunk-rotation": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/supine-trunk-rotation.glb",
+      "sha256": "d674e890ce7472b5ee1b454d549842d5c94fe0d5b03f9945f40a2260135a65d7",
+      "bytes": 2134008
+    },
+    "thoracic-open-book": {
+      "file": "pipeline/character-v2/catalog-v2-basic-1/thoracic-open-book.glb",
+      "sha256": "4a9c5ad0d66682f1e573de3595ecea4f34a87154a02e588a4b3627e183cb5f05",
+      "bytes": 2132700
+    }
+  },
+  "files": {
+    "bicycle-crunch-comparison.png": {
+      "bytes": 1121026,
+      "sha256": "62c6d9caf983f7ae860f2cd7ee1edc70a9862237887d10cceb7ea507219d3bd7"
+    },
+    "bicycle-crunch-v1-front.png": {
+      "bytes": 213093,
+      "sha256": "2e7af57b3d0700ae8793612336d1e5108bbff7308517681a1f8f8a52378690c3"
+    },
+    "bicycle-crunch-v1-quarter.png": {
+      "bytes": 243637,
+      "sha256": "f69744249dca82f5850cf19853acebe7268d9f25a93b0cd73a382d9bd89815f3"
+    },
+    "bicycle-crunch-v1-side.png": {
+      "bytes": 216092,
+      "sha256": "05ab789e175c6e962b477855767bd63d8967b59834a247cdf04db2c3097d9785"
+    },
+    "bicycle-crunch-v2-front.png": {
+      "bytes": 214096,
+      "sha256": "3e4bd26b31e98eba8a236f268a3a20cf12223fff7f35e6b2c4c3948aebb928af"
+    },
+    "bicycle-crunch-v2-quarter.png": {
+      "bytes": 245154,
+      "sha256": "66ff7e03090a477ec81a5ce4641b02f9209d05252094b5244cfc367c753c4064"
+    },
+    "bicycle-crunch-v2-side.png": {
+      "bytes": 216177,
+      "sha256": "5480a138bfe06bb9219a3026f47c68aab3eed800750b58fca43e72c10249d8b9"
+    },
+    "bicycle-crunch.glb": {
+      "bytes": 2139904,
+      "sha256": "38bea19df31c73230d4613035342390e8d681d3e7769c2c45967afba2752d653"
+    },
+    "bird-dog-comparison.png": {
+      "bytes": 1118560,
+      "sha256": "3e4955e9f19d90bc067c21d6d7708f539549350fda9cb3accd7a8d355b8e6681"
+    },
+    "bird-dog-v1-front.png": {
+      "bytes": 213315,
+      "sha256": "fdcd163916cc4f5a8bb3a8888d8ea5c521dfd951d7469540e4436a9d545fe4f2"
+    },
+    "bird-dog-v1-quarter.png": {
+      "bytes": 244828,
+      "sha256": "861d6182f57f392ca3be788d078033d35900a4e63bba44d1b8411c3f8e748031"
+    },
+    "bird-dog-v1-side.png": {
+      "bytes": 214859,
+      "sha256": "5f4a957ec1fa3e3373a8aef383b70d50ffa198953ca247dea3efde69d1cca814"
+    },
+    "bird-dog-v2-front.png": {
+      "bytes": 214407,
+      "sha256": "3c25c2b5f1d8feb39b31b69be40f496db7c98cc126dc1921c387186ae1b288ab"
+    },
+    "bird-dog-v2-quarter.png": {
+      "bytes": 246058,
+      "sha256": "8baf0cb2c0eeb2ec9c60ad2efc7bee060e5d2e358b4ccc2d71cf4e3ee7e36830"
+    },
+    "bird-dog-v2-side.png": {
+      "bytes": 216389,
+      "sha256": "446a93eda079e604dc7708e418376ce18edb55f486c8a292d8e67919b2c6361f"
+    },
+    "bird-dog.glb": {
+      "bytes": 2142068,
+      "sha256": "be32e7b4f6a0a84fb919498f9301a0e045cdbd26149fcdd8ff9f23173e1d5951"
+    },
+    "cat-cow-comparison.png": {
+      "bytes": 1118182,
+      "sha256": "e3453cc9d6246893101916cbfcf466b19fec97642713c899ac421614eac89f1d"
+    },
+    "cat-cow-v1-front.png": {
+      "bytes": 213384,
+      "sha256": "5eb6dd1497097b640939c7e9d8c5e94a9d97c9e1e49429cee776005b63180f54"
+    },
+    "cat-cow-v1-quarter.png": {
+      "bytes": 245025,
+      "sha256": "b9507bcfdd71dfad0603e3b173c899c906643d80417f2db0b682f24c6a5ce711"
+    },
+    "cat-cow-v1-side.png": {
+      "bytes": 214654,
+      "sha256": "6e5a66ef3a492aba8a68986444f6ccc070b30ff17c2ecc0df30e5c1f42d9e2fb"
+    },
+    "cat-cow-v2-front.png": {
+      "bytes": 214793,
+      "sha256": "42e544f8716b2874019078c64b0ddd678a3fbbdd5ab1e3128eebb0892d99d957"
+    },
+    "cat-cow-v2-quarter.png": {
+      "bytes": 246230,
+      "sha256": "9cf8288c20042df951e7f10715e2cc28440d0c3020f8dd446ab7cafea063c89a"
+    },
+    "cat-cow-v2-side.png": {
+      "bytes": 216173,
+      "sha256": "25781eedbc344e1063704c89a3e9f332b04761a191d83e87f9bf1c3a66708e65"
+    },
+    "cat-cow.glb": {
+      "bytes": 2143080,
+      "sha256": "4d8983b51f393d32416b6a36f4759f8abb935688199be88e724ac1d752aa4153"
+    },
+    "curl-up-comparison.png": {
+      "bytes": 1098081,
+      "sha256": "457a562a8c45c9cc97c7f2a53d73069958764853b4ad7869ce2c73fb6ccd1c6a"
+    },
+    "curl-up-v1-front.png": {
+      "bytes": 208178,
+      "sha256": "8db137f0de5bfdf55e73e6b1f3d0cb39cfffec015d22aab63e53637fc0347ad6"
+    },
+    "curl-up-v1-quarter.png": {
+      "bytes": 242202,
+      "sha256": "9e4baba5e7a1504bcc7a3553f4ac015bdfe5c43bc2f9bee2258cdb21bf755c01"
+    },
+    "curl-up-v1-side.png": {
+      "bytes": 212345,
+      "sha256": "8f2ce5f7951107974f30fca6bc14032407a8666bd3ab61c5734582ccb598c229"
+    },
+    "curl-up-v2-front.png": {
+      "bytes": 209586,
+      "sha256": "f62d164d6150974e503ddd46668252f07523c556fb78e292f6fc32fd3b11d501"
+    },
+    "curl-up-v2-quarter.png": {
+      "bytes": 242885,
+      "sha256": "fda511802510f4e6b8c5f4980d6d57ef23cb542e6f4092dd256ac94e49327672"
+    },
+    "curl-up-v2-side.png": {
+      "bytes": 213401,
+      "sha256": "a0321fe32e706794f048f05da9567142f19f29248f3845070f788ddcbea97a6e"
+    },
+    "curl-up.glb": {
+      "bytes": 2127344,
+      "sha256": "9eed0ee2f19c18622a93c5ff8ac1e1d2a7ab94144e5fcaf1f9eb41afd9b38890"
+    },
+    "dead-bug-comparison.png": {
+      "bytes": 1126609,
+      "sha256": "e3cfa163e24c106d3d04547c840182220f0860dc606d7e34d89a05004f12e5da"
+    },
+    "dead-bug-v1-front.png": {
+      "bytes": 213342,
+      "sha256": "b23906c4371b75097e99d925c4131fd0d7afda050b96e36efd0b3c570626e226"
+    },
+    "dead-bug-v1-quarter.png": {
+      "bytes": 247679,
+      "sha256": "70e9d11f0fb2e88be6b0db71a5e1ebd623d47246b183f2cfc4ddd4a828a0b39f"
+    },
+    "dead-bug-v1-side.png": {
+      "bytes": 215096,
+      "sha256": "cfef5e737008d8d2766b4caa33da9827a2f843d0ab16db467e593e9004ec72bd"
+    },
+    "dead-bug-v2-front.png": {
+      "bytes": 214569,
+      "sha256": "6db8e48316ea18783addad017ec7ab5dcd8b53e53a8c688b730ede8bac9a61e3"
+    },
+    "dead-bug-v2-quarter.png": {
+      "bytes": 247139,
+      "sha256": "8bf6decd8e35415e535db38be05a80cbe662ba23a712599c89e887ec9f932e9a"
+    },
+    "dead-bug-v2-side.png": {
+      "bytes": 214227,
+      "sha256": "654fb3b1a0bdb33e4f39c2fa53537613993fd76f01a473ffcb8dcc356c871eee"
+    },
+    "dead-bug.glb": {
+      "bytes": 2143152,
+      "sha256": "d86ebc8df0cc4342d4d5a5d806fb2e4c005952ae29e81024eff75a7c3e79696f"
+    },
+    "fire-hydrant-comparison.png": {
+      "bytes": 1118661,
+      "sha256": "10c14f5fa9b4f235cb14ee043324795fb00e697470dd402f5d4261527016420c"
+    },
+    "fire-hydrant-v1-front.png": {
+      "bytes": 213416,
+      "sha256": "16004813db0c293fdf2d2965566edd342abc0984849c401c3c5e2d8fbac94c04"
+    },
+    "fire-hydrant-v1-quarter.png": {
+      "bytes": 245274,
+      "sha256": "bf5ccb68f6cf4f4567c2fe11e4c8dbcc21821c95123ca18ba5f54c0a8795ae1c"
+    },
+    "fire-hydrant-v1-side.png": {
+      "bytes": 216499,
+      "sha256": "3f5a11786ec69f54e2a36e35ff7b344cee5d1d3984192d7e7826aff2d627c590"
+    },
+    "fire-hydrant-v2-front.png": {
+      "bytes": 214652,
+      "sha256": "6fcdd4791c9a40a834afa685b0ee6f33520569a11b2db78d464c963f14a7e10a"
+    },
+    "fire-hydrant-v2-quarter.png": {
+      "bytes": 246221,
+      "sha256": "12346643740728a610b41e7863d2272d31ca7154d10c41727593ea219c24780b"
+    },
+    "fire-hydrant-v2-side.png": {
+      "bytes": 217418,
+      "sha256": "052c5f124c922169f5be5d2aa4a41d438609cf50331c77bcc443fc239d0922d2"
+    },
+    "fire-hydrant.glb": {
+      "bytes": 2120764,
+      "sha256": "201c33ef1261cf4ecf0e13842e005fc5102d8455d507d9ca7635b2e5b4ce241a"
+    },
+    "forearm-plank-comparison.png": {
+      "bytes": 1093195,
+      "sha256": "deb31dde3cbb2962b667b6b944de6f0a59699b0e6284814f9eb03c2f58b93cf0"
+    },
+    "forearm-plank-v1-front.png": {
+      "bytes": 210392,
+      "sha256": "5a73460d9027572060800ce2c2ffdecd51880521b2e509c5dd902f3c15107913"
+    },
+    "forearm-plank-v1-quarter.png": {
+      "bytes": 241176,
+      "sha256": "ee63bcb776c33b012b0bb219437b91b88864570820fcd53dca31cf69cc61d3eb"
+    },
+    "forearm-plank-v1-side.png": {
+      "bytes": 205702,
+      "sha256": "3045d0cb42a93ccfa800b15eba387b71e7b7c5fe9283c542b0909e00b084ff19"
+    },
+    "forearm-plank-v2-front.png": {
+      "bytes": 210661,
+      "sha256": "46692990741c9b6f8a942d413bc033fbd42c1e9349cd7d42618bcb0b72c13c4e"
+    },
+    "forearm-plank-v2-quarter.png": {
+      "bytes": 242664,
+      "sha256": "518200bcf713241e092c94fd8b4842f4ce5a2956730486381a2ca59d8d70de3e"
+    },
+    "forearm-plank-v2-side.png": {
+      "bytes": 207332,
+      "sha256": "711c5721bb50990891f5cfb435eb3166fbc16a98bab3f8f97c7dba223a97721a"
+    },
+    "forearm-plank.glb": {
+      "bytes": 2118084,
+      "sha256": "6c598a55cf0bd14953a4724b3b969effb4c4fe16e19757c3f04bda9890f4bc05"
+    },
+    "glute-bridge-comparison.png": {
+      "bytes": 1101501,
+      "sha256": "26c43ccf7777bc5110c3fe8f13b25e11863af040d5ee029852bb62f387d9bc1a"
+    },
+    "glute-bridge-v1-front.png": {
+      "bytes": 210557,
+      "sha256": "1446d3cef840b6ee61618b4c5317e775645c50c6f4e194b1c388f805e1bd260a"
+    },
+    "glute-bridge-v1-quarter.png": {
+      "bytes": 242300,
+      "sha256": "e55b5455cb9ca25b93ab145102c8a85739128880e8f7989b7bbca28573a82c84"
+    },
+    "glute-bridge-v1-side.png": {
+      "bytes": 212013,
+      "sha256": "a6ac61683c66ff00c919d0c0cee9cc57462600f3abf3814952a5c4ce2dcf4ed2"
+    },
+    "glute-bridge-v2-front.png": {
+      "bytes": 211101,
+      "sha256": "fd0cbc43aab411b2777b47f111c1a3fea2bcea614a318fcd1856dee3357f71ff"
+    },
+    "glute-bridge-v2-quarter.png": {
+      "bytes": 243140,
+      "sha256": "f43ac847bbe3b142331fb8c4d8a9a3936602b5673773d974d56b686b8d48ce7c"
+    },
+    "glute-bridge-v2-side.png": {
+      "bytes": 213151,
+      "sha256": "39c20800c2b122c310f7f875c00b6870bf816b141a8d9b3e7fa9ff5f61be4fe2"
+    },
+    "glute-bridge.glb": {
+      "bytes": 2136276,
+      "sha256": "be428f3d0a49ee8726311835c92e4da87ac7d21959af25249c4ed2a764da28c7"
+    },
+    "hollow-body-hold-comparison.png": {
+      "bytes": 1113314,
+      "sha256": "6a11593bd8218890176aaebb0be06f3865a14e4826763a9be5cd367496701aa6"
+    },
+    "hollow-body-hold-v1-front.png": {
+      "bytes": 209314,
+      "sha256": "ad0f3a0d27e2e954b2844dfdb058d35e5e451dd8209998f3d3ae3cd3610e48f4"
+    },
+    "hollow-body-hold-v1-quarter.png": {
+      "bytes": 242651,
+      "sha256": "0e665d2ab4191610a3d0dffa1a5ae6120553982196b27bdbcc7e0ed0e3e3c8e3"
+    },
+    "hollow-body-hold-v1-side.png": {
+      "bytes": 213026,
+      "sha256": "c16951b75e2f14fffef864baf57c9a5d616520450ddce7e5a0066cda03ce75dd"
+    },
+    "hollow-body-hold-v2-front.png": {
+      "bytes": 210635,
+      "sha256": "0274bbd1ca5802ef788f10727330f47c20233e553c83591a8405042252703d4f"
+    },
+    "hollow-body-hold-v2-quarter.png": {
+      "bytes": 244048,
+      "sha256": "f5e7a4b6302f9b11561af6808cc5e99fc25e0c073cdbbf9a5d9d1f320ffe7994"
+    },
+    "hollow-body-hold-v2-side.png": {
+      "bytes": 213165,
+      "sha256": "99682fd3ee6496923096f1d78e684698961d6ce4410992201d53a602b5b6a412"
+    },
+    "hollow-body-hold.glb": {
+      "bytes": 2118228,
+      "sha256": "860f7ae380b60e8eff365461ca394e34a84645ac3a1a99933bc31899a44129de"
+    },
+    "prone-hamstring-curl-comparison.png": {
+      "bytes": 1089437,
+      "sha256": "6bbf74613db91cadd450faf66f9b62828bcefebda93e0e82af36ec312ea2f24d"
+    },
+    "prone-hamstring-curl-v1-front.png": {
+      "bytes": 207823,
+      "sha256": "a5c67722e90960304247949b1c525f851dffec56c63e7a11e3c121f3cdc901ff"
+    },
+    "prone-hamstring-curl-v1-quarter.png": {
+      "bytes": 240771,
+      "sha256": "0ff75374a6c7ee4d1191f6edd695b71df825b348ecf1e7edd4c5372dbc6c0be5"
+    },
+    "prone-hamstring-curl-v1-side.png": {
+      "bytes": 204615,
+      "sha256": "f2f09c38b6eef146cd950f98dc0174735d23eaffc3adea6bc7a330dd25eef3c9"
+    },
+    "prone-hamstring-curl-v2-front.png": {
+      "bytes": 209312,
+      "sha256": "036d60b3f0d840b6b73ca3057ab97e905aad81863353806a107087422d29c93a"
+    },
+    "prone-hamstring-curl-v2-quarter.png": {
+      "bytes": 241881,
+      "sha256": "cb24e046549d6cc8903cc07736fa693ac25b38379bf12b6dcc4e21db4cb6cb8f"
+    },
+    "prone-hamstring-curl-v2-side.png": {
+      "bytes": 205900,
+      "sha256": "86cb9bc0253a49a79b32f10dc40eb0850e9e83558259ab2d50829ecd23c98d4e"
+    },
+    "prone-hamstring-curl.glb": {
+      "bytes": 2122540,
+      "sha256": "05d38a3b1a890fd352ff43b6999b7c3188a8de8f89f3fbd806db660d43926143"
+    },
+    "prone-hip-extension-comparison.png": {
+      "bytes": 1088674,
+      "sha256": "56810757191312510ce1f7b81b173191288e4dc8f8f1bab3d90b5e909531b132"
+    },
+    "prone-hip-extension-v1-front.png": {
+      "bytes": 207560,
+      "sha256": "fae0d85b2b418862945f7d615fb8cb8ef61e0aaf107ccd003e562c58a66c3602"
+    },
+    "prone-hip-extension-v1-quarter.png": {
+      "bytes": 239639,
+      "sha256": "91e3dfb4fc56c6431a588d33c56880492882406c42653623db9c8f455a6ee597"
+    },
+    "prone-hip-extension-v1-side.png": {
+      "bytes": 204377,
+      "sha256": "eda60009b6f94cefa283de180eb93986bf212845dbfec4142d0ff10879573a85"
+    },
+    "prone-hip-extension-v2-front.png": {
+      "bytes": 209067,
+      "sha256": "2033192fa7799ab462581909d5b3fe8e23ed9112ec6a2200721fcfe654d90eb4"
+    },
+    "prone-hip-extension-v2-quarter.png": {
+      "bytes": 241113,
+      "sha256": "9bc0383a8ee21c33a4b6dace07562ed0fec2fe5fde47951a8e6361a7815c581e"
+    },
+    "prone-hip-extension-v2-side.png": {
+      "bytes": 205429,
+      "sha256": "9bccdfaa440f3719d233db66bb128c3291465e7343475f679f43140357a64140"
+    },
+    "prone-hip-extension.glb": {
+      "bytes": 2123244,
+      "sha256": "93a09e70a5da695a6641f0a9b9f126c4afae9255c78dea8687b9bdb2b046ac9e"
+    },
+    "quadruped-hip-extension-comparison.png": {
+      "bytes": 1122639,
+      "sha256": "258c675f9005d149fc7ed350121f84cd65f54ff3c99959bd9b00da6c3844dc45"
+    },
+    "quadruped-hip-extension-v1-front.png": {
+      "bytes": 213268,
+      "sha256": "e6d674a498e862c565c320556f4877b2d191b2ee22081360a90b1ea150ca7bf0"
+    },
+    "quadruped-hip-extension-v1-quarter.png": {
+      "bytes": 245886,
+      "sha256": "73d99ebd006aeee73019114ce5a20f8d203486400f2c4386ebba7fe848106ae9"
+    },
+    "quadruped-hip-extension-v1-side.png": {
+      "bytes": 214498,
+      "sha256": "7185f532410ddc6c5906f0f7a7ade3bbae310b3ff4bc3f017a6274dcb303e06d"
+    },
+    "quadruped-hip-extension-v2-front.png": {
+      "bytes": 214465,
+      "sha256": "8965edfac7b4e0d26c87a4c161e557ccaf31a241f6d7737fa5fb3070c4ef2879"
+    },
+    "quadruped-hip-extension-v2-quarter.png": {
+      "bytes": 246668,
+      "sha256": "68745f2c4aa746ee8451c58aca4d6c2761b1ae06ea5479ff539b3aba65df0f6c"
+    },
+    "quadruped-hip-extension-v2-side.png": {
+      "bytes": 215908,
+      "sha256": "d6048364c7ea42a10521a1cd961ead294f95cf81799e4639eeea0b693200e6a3"
+    },
+    "quadruped-hip-extension.glb": {
+      "bytes": 2120764,
+      "sha256": "62e842fb0e6ca986de60a1e478a889549530a1d1fd1b3c7f814810217d6aa2cf"
+    },
+    "quadruped-thoracic-rotation-comparison.png": {
+      "bytes": 1141062,
+      "sha256": "5a63192f0d3a141038a7dd8d0f4f75df4faf8c11ef9120093813bc5355b0531f"
+    },
+    "quadruped-thoracic-rotation-v1-front.png": {
+      "bytes": 216922,
+      "sha256": "1abbed3715ff8f60dad986b74d8b488fc51fffeef42dfd58498bac69848cd8fe"
+    },
+    "quadruped-thoracic-rotation-v1-quarter.png": {
+      "bytes": 248440,
+      "sha256": "544e064f56a934c0a18a7d471d58a974fe510ef8d15c60fe57be8f6437bc114c"
+    },
+    "quadruped-thoracic-rotation-v1-side.png": {
+      "bytes": 217815,
+      "sha256": "e82b5ad59a57111dc1e3a16549cfeeda545dff712caca7126904439bed8ab466"
+    },
+    "quadruped-thoracic-rotation-v2-front.png": {
+      "bytes": 217114,
+      "sha256": "c550769e6f8fcce21fe30fcf0c4b9861646cd39b20177017eab462d23cc96764"
+    },
+    "quadruped-thoracic-rotation-v2-quarter.png": {
+      "bytes": 249744,
+      "sha256": "c5284e0d95be61626cec030376c28e9a6edbd5081e9381655c1b22ba4a3bbcee"
+    },
+    "quadruped-thoracic-rotation-v2-side.png": {
+      "bytes": 219382,
+      "sha256": "2d345ee62156f5b7dd6a50aa0727aa6b84c6ff63d94388a995ba9d2eb3740741"
+    },
+    "quadruped-thoracic-rotation.glb": {
+      "bytes": 2135800,
+      "sha256": "b2e079163d398cd7d2d4e4eefee29d451ca333a5dcbde49119213b8a9e6d69fa"
+    },
+    "reverse-crunch-comparison.png": {
+      "bytes": 1114752,
+      "sha256": "6ab0eb04bb30fef1bfe932184de1f0b13a7ebe09de2a61023eee48e3a573a01f"
+    },
+    "reverse-crunch-v1-front.png": {
+      "bytes": 212472,
+      "sha256": "ac3b4cd3c0ec7b959bfd8b937af8ae15f519319bb663cc38dc22db1c22a1995c"
+    },
+    "reverse-crunch-v1-quarter.png": {
+      "bytes": 244573,
+      "sha256": "d608ab48920df4d4921ebe99cb1ef5228178dc0fa4a59c82d31078a7b0e9dea6"
+    },
+    "reverse-crunch-v1-side.png": {
+      "bytes": 212215,
+      "sha256": "eb90381445e974c3aea5dc746f6816ad7a34622ebeec4e4ec7c2c04427381ee3"
+    },
+    "reverse-crunch-v2-front.png": {
+      "bytes": 213492,
+      "sha256": "42c33ee7117a64409a6108057aa286e9a3a643b739f873bd73047b155d095ad7"
+    },
+    "reverse-crunch-v2-quarter.png": {
+      "bytes": 245746,
+      "sha256": "436916f3c4a9696338c18d3b845bf2f23495a7662f6a2937eb242d879da24b68"
+    },
+    "reverse-crunch-v2-side.png": {
+      "bytes": 212950,
+      "sha256": "76a7f07112ba4aa975a6badde00a375fc34196979bcb2e9007100e242e55bc56"
+    },
+    "reverse-crunch.glb": {
+      "bytes": 2137224,
+      "sha256": "0af1627cda965707d721e0188ebb4b408a6da3b7c38fc67e93f362dc38f46f4c"
+    },
+    "side-lying-clamshell-comparison.png": {
+      "bytes": 1128859,
+      "sha256": "f1abdc24eb9277eed2994b8364008c98e46c1741c951db8d593434d3fe65787c"
+    },
+    "side-lying-clamshell-v1-front.png": {
+      "bytes": 216678,
+      "sha256": "f759bf883cebb1039a74c23a4aa71b4ade9cf913f59236c1251f6378db6b8335"
+    },
+    "side-lying-clamshell-v1-quarter.png": {
+      "bytes": 243862,
+      "sha256": "f8cd93e185daba22611ac22c6bae38dde577742972122afd421b74540ed02dd1"
+    },
+    "side-lying-clamshell-v1-side.png": {
+      "bytes": 212032,
+      "sha256": "035ec57ac1afe7b7f7e347dbce1f9c4004c3a924ae6f9718b031041041b42993"
+    },
+    "side-lying-clamshell-v2-front.png": {
+      "bytes": 217580,
+      "sha256": "3b39e1e25889c7e825618aee8e173e033f20dd3dfb2fbc1a9a3740b492e9ac95"
+    },
+    "side-lying-clamshell-v2-quarter.png": {
+      "bytes": 245516,
+      "sha256": "51ae3bafc11cd29832cfdb6a2544adcdd69dbedbdc13fcb07215def8ee6238ed"
+    },
+    "side-lying-clamshell-v2-side.png": {
+      "bytes": 213042,
+      "sha256": "085a1a086e68448f188864c4af9cf98d7c4f11ac2e9bfa06597e9d86d28b7cc8"
+    },
+    "side-lying-clamshell.glb": {
+      "bytes": 2127100,
+      "sha256": "3ff4f13556adf19ab3eccf2d79fbc1aab4d412e4203a6a0d6518a7f1b15be258"
+    },
+    "side-lying-hip-abduction-comparison.png": {
+      "bytes": 1141465,
+      "sha256": "095c6be8bc85c590c5d5bd03b7d02daf13460ac8b693f6f82c868c60c9f4f7b6"
+    },
+    "side-lying-hip-abduction-v1-front.png": {
+      "bytes": 216896,
+      "sha256": "e43ad2978384f8a673879c6a5ea7546f713a2a3f0436c24043b8fac3708c518f"
+    },
+    "side-lying-hip-abduction-v1-quarter.png": {
+      "bytes": 245373,
+      "sha256": "26ad278d76f327a8d8c585fe64608067a7da85173058e5d9300996f516739967"
+    },
+    "side-lying-hip-abduction-v1-side.png": {
+      "bytes": 208460,
+      "sha256": "6a5d774ef3f9c1dcb39e36b0f050f87f636ba320d9ccf004e8ade23e2c3eb492"
+    },
+    "side-lying-hip-abduction-v2-front.png": {
+      "bytes": 218713,
+      "sha256": "142e3009f9e7b7607556ad8af136db0829aff1a92651bf015022774e6b70615a"
+    },
+    "side-lying-hip-abduction-v2-quarter.png": {
+      "bytes": 247506,
+      "sha256": "584aca2f1040a483c280d07207faa852b59be4854e3bba1c5f7d21a2bf00805f"
+    },
+    "side-lying-hip-abduction-v2-side.png": {
+      "bytes": 210070,
+      "sha256": "9fa0d8dfde3803157168a0eb2befa8f46c132e50bc9517b6d56aff73d1072726"
+    },
+    "side-lying-hip-abduction.glb": {
+      "bytes": 2127640,
+      "sha256": "58e2aedf050acc36549357352c283f53b1d3d845037431fcdd53728f03f5ab9e"
+    },
+    "side-plank-comparison.png": {
+      "bytes": 1158626,
+      "sha256": "e6a1c91cd9b2cf77ab976ee4caee96a1f8fa5b829f5a6043c612eeb680135de8"
+    },
+    "side-plank-v1-front.png": {
+      "bytes": 221191,
+      "sha256": "0711593758f801e6897eb4dea066c9913419542c91abf5bb41538f40db87e9dc"
+    },
+    "side-plank-v1-quarter.png": {
+      "bytes": 248748,
+      "sha256": "4884873f7596ab45dfcbfb6e4f95c678d41068bf63207ef15f021fb5d5e06ca3"
+    },
+    "side-plank-v1-side.png": {
+      "bytes": 213982,
+      "sha256": "8dac5e799076f60080dd73c297ea2849ca3837619b971aaaa15a3e33994b91bd"
+    },
+    "side-plank-v2-front.png": {
+      "bytes": 222143,
+      "sha256": "edb08c3fa2d6c364b74a50955a43fcb80078b14022979d9cc9db34de170ca0df"
+    },
+    "side-plank-v2-quarter.png": {
+      "bytes": 250485,
+      "sha256": "f667b3c42750ecbcd362bf128c41d24ae53b3249d66cf18b3e7baa6f4069ad0d"
+    },
+    "side-plank-v2-side.png": {
+      "bytes": 215021,
+      "sha256": "0303ba8d105ffc5ed2e6a1a6c0cddace6c097191a0cb493312ad1a8dcf515892"
+    },
+    "side-plank.glb": {
+      "bytes": 2120924,
+      "sha256": "1598ff93e9939bffbca0a4ebd9fe314f29db346f1dcdeab89d04276c5d4157b2"
+    },
+    "single-leg-glute-bridge-comparison.png": {
+      "bytes": 1128653,
+      "sha256": "0ca1c2e446babf69d76898e356c0b3153a0e27a625c16d0abece44ab854c3126"
+    },
+    "single-leg-glute-bridge-v1-front.png": {
+      "bytes": 212753,
+      "sha256": "423480a30130f155d7207dfa92af3f8dce33d50476cc13d52c0f1d857a0cfda6"
+    },
+    "single-leg-glute-bridge-v1-quarter.png": {
+      "bytes": 247013,
+      "sha256": "22dd526bff4a4159da1f764ccddefd47799860da413e8e37ee263625a1246f24"
+    },
+    "single-leg-glute-bridge-v1-side.png": {
+      "bytes": 217840,
+      "sha256": "bd10d7e6652075d386d98fbd633f2cff7d77d7c50c252666b097e9334da48f2e"
+    },
+    "single-leg-glute-bridge-v2-front.png": {
+      "bytes": 213300,
+      "sha256": "47219d469354fdbd4e14cea9310086228308859796e7f6243d99fee48e84f31b"
+    },
+    "single-leg-glute-bridge-v2-quarter.png": {
+      "bytes": 248013,
+      "sha256": "06927e246bd243273418123a8b82d3a88519ac79509dc557a116af55af3bc932"
+    },
+    "single-leg-glute-bridge-v2-side.png": {
+      "bytes": 218924,
+      "sha256": "f6e4565f0418f0bb75883760f3db9eda3d337aec89f88a93e38deb94b90fe1cf"
+    },
+    "single-leg-glute-bridge.glb": {
+      "bytes": 2135860,
+      "sha256": "5688baffac799ae1ffd9dfb53c6741d5d5485b7cc4e177bc609067b7079b3cf5"
+    },
+    "single-leg-romanian-deadlift-comparison.png": {
+      "bytes": 1108392,
+      "sha256": "e19cab4f006872d48d91d4ee7e710777a93ea8af9a7969633b0e18c709aa07b3"
+    },
+    "single-leg-romanian-deadlift-v1-front.png": {
+      "bytes": 206737,
+      "sha256": "83876f7fed0dd3ddae6ea862dd68b19d710353b9906c565f0438020f5f165e50"
+    },
+    "single-leg-romanian-deadlift-v1-quarter.png": {
+      "bytes": 241136,
+      "sha256": "8fd97568a18b36a9256f4d6492367e1ab996b79d120eecb586ca54fab7c2425c"
+    },
+    "single-leg-romanian-deadlift-v1-side.png": {
+      "bytes": 210279,
+      "sha256": "2a91a1e2f7c465e3157967cc8b1c9b6c91a48baf0e5ba318bfabdb59e3ab0324"
+    },
+    "single-leg-romanian-deadlift-v2-front.png": {
+      "bytes": 207822,
+      "sha256": "65272be02113a0456540d74592d7e75f751767d2308459dfe24d1f911dd2524b"
+    },
+    "single-leg-romanian-deadlift-v2-quarter.png": {
+      "bytes": 241335,
+      "sha256": "3f76d6c4375f7b2908da405340e6eee8dd467f70b2b62f733e32fc2087c8aac2"
+    },
+    "single-leg-romanian-deadlift-v2-side.png": {
+      "bytes": 210777,
+      "sha256": "8874291f585ceb1315c14ba9be1c3cbdc361c75b5ca929149baf500aebb0bf40"
+    },
+    "single-leg-romanian-deadlift.glb": {
+      "bytes": 2138588,
+      "sha256": "c6050a3bb73433ab861fefdc99fd5cdba91ff3f3fec8ec79c7e59baddec4c086"
+    },
+    "split-squat-comparison.png": {
+      "bytes": 1098738,
+      "sha256": "36244c95e15a6f1e57e5292fca71f3c901f5cf2700357db41d57ebb6065a8145"
+    },
+    "split-squat-v1-front.png": {
+      "bytes": 206341,
+      "sha256": "b4f4587ed14bf79243e22c12f494e2085845cf51e85fb70da41a67ef2efe517a"
+    },
+    "split-squat-v1-quarter.png": {
+      "bytes": 236471,
+      "sha256": "031d9ac7590f5e122706b94e5c52c7c3942b8ab21f673892f1a9fe17ebd68422"
+    },
+    "split-squat-v1-side.png": {
+      "bytes": 209468,
+      "sha256": "b8126d3ec178d850b59bcff1c2b1da06dd7dae1c8db95f6e50cd30a7773266d4"
+    },
+    "split-squat-v2-front.png": {
+      "bytes": 208590,
+      "sha256": "f35b01831a231b612c3d0ffed80307c5053e2a1da2a9a8a8ff50dd30c5c89c70"
+    },
+    "split-squat-v2-quarter.png": {
+      "bytes": 238009,
+      "sha256": "796623802b8d96eb694dc8f60d9dd0c678883b7277311d117b15d85a624f9574"
+    },
+    "split-squat-v2-side.png": {
+      "bytes": 210632,
+      "sha256": "2aea09a3b04c16d2da0d91a054bf00cd787d343ebda4033f9a38396ee814f462"
+    },
+    "split-squat.glb": {
+      "bytes": 2139040,
+      "sha256": "7db7d6e4a3dc557b419ecc944657af41607c32ec82a5fd1221bab1b6b5be2bb1"
+    },
+    "standing-hamstring-stretch-comparison.png": {
+      "bytes": 1088784,
+      "sha256": "8c3ceeaa83b3f6a06a83462e26984df67ed7ebfae4c1086c0ebadfba94b039f8"
+    },
+    "standing-hamstring-stretch-v1-front.png": {
+      "bytes": 205524,
+      "sha256": "b93fdc0cba7e5caba7559cb05f11acf52b195b4305ab834a0b5846469ff1e147"
+    },
+    "standing-hamstring-stretch-v1-quarter.png": {
+      "bytes": 235120,
+      "sha256": "541154dc46bb417cd2e96b29d87ba4b88469cd37231a0ef470bbcd888584d4bc"
+    },
+    "standing-hamstring-stretch-v1-side.png": {
+      "bytes": 206651,
+      "sha256": "922081cb23c567972dad37f864c89d12f50d03fcf31e8f2dea3a12e6ef6945f7"
+    },
+    "standing-hamstring-stretch-v2-front.png": {
+      "bytes": 207909,
+      "sha256": "084c295b71950ad59e83b924bd45e88611e9baef5462d543d5152485dce64a3a"
+    },
+    "standing-hamstring-stretch-v2-quarter.png": {
+      "bytes": 237058,
+      "sha256": "047fc97d05ac2f27cd3f22f5be6fc07de60a3557678a772c1b0ad9ca53dc5f29"
+    },
+    "standing-hamstring-stretch-v2-side.png": {
+      "bytes": 207882,
+      "sha256": "dca36ae1bccc0f869d611a1b5ddf220d4e1bd8e4e021babc62cffeb51775bd56"
+    },
+    "standing-hamstring-stretch.glb": {
+      "bytes": 2119116,
+      "sha256": "860ec6c6998f7de02a2b738f0cd30aecb974d0feda3637527ead7e0878f7b432"
+    },
+    "standing-hip-abduction-comparison.png": {
+      "bytes": 1081548,
+      "sha256": "6ea68118b86ebf1e29bd5d32504912d343a9336e26b655bf27ce9ee235fff0f1"
+    },
+    "standing-hip-abduction-v1-front.png": {
+      "bytes": 207195,
+      "sha256": "2be0c91e7ab6bd3d58f3560d90966ab49bd019af850a32c161aa275bf6871883"
+    },
+    "standing-hip-abduction-v1-quarter.png": {
+      "bytes": 231119,
+      "sha256": "22047459dbb0e6b9b63127c645cedcbffeb9d60243b86af4bc4ce42fc3e572e9"
+    },
+    "standing-hip-abduction-v1-side.png": {
+      "bytes": 202216,
+      "sha256": "847f2632461fa99e71fff807e239b3999f38d2dc70109dfe6413ca5a4944f693"
+    },
+    "standing-hip-abduction-v2-front.png": {
+      "bytes": 209064,
+      "sha256": "f06f980ee08e810121a02c9a9e44c5ec57f8b5e63f8c7f43355b324c5058692d"
+    },
+    "standing-hip-abduction-v2-quarter.png": {
+      "bytes": 232652,
+      "sha256": "a882135c7ce3810c70259e79e570cf46883329072c7bf144272f7a97847d59d6"
+    },
+    "standing-hip-abduction-v2-side.png": {
+      "bytes": 203444,
+      "sha256": "f2511ceff499671ef7e9b94f876f61975283a27ae4df303d960b0549f565cdda"
+    },
+    "standing-hip-abduction.glb": {
+      "bytes": 2125692,
+      "sha256": "e811165b9f7775bad2222274a8ce0ea4243224d6934238d155ee355c35cb4cb9"
+    },
+    "standing-hip-extension-comparison.png": {
+      "bytes": 1077925,
+      "sha256": "7147de14dcc782bc5a5af11eb6831c9e797a354a22ba67f0e4a0f1fc2cea8618"
+    },
+    "standing-hip-extension-v1-front.png": {
+      "bytes": 205432,
+      "sha256": "ae742433386ed06465bb94df604d317db3ff8adfa8f68fc035bd05317638e578"
+    },
+    "standing-hip-extension-v1-quarter.png": {
+      "bytes": 229891,
+      "sha256": "430a43cf96c9ea94788690f11f57a1a3f4dab6dd135e8c84b716a08ac3b8b9d4"
+    },
+    "standing-hip-extension-v1-side.png": {
+      "bytes": 204298,
+      "sha256": "e3809b38662ca7a33811405bd6efe74b754b9842cb0ff759b3f433cb543273ee"
+    },
+    "standing-hip-extension-v2-front.png": {
+      "bytes": 207910,
+      "sha256": "507f057fd1c59fced12628646a70a4b60a4f3cf9bcd0cd9c0c25359d31b3e753"
+    },
+    "standing-hip-extension-v2-quarter.png": {
+      "bytes": 231423,
+      "sha256": "2a209a9587b3322c3c981499690627c423f3f4c30590c498b264aa7b0b3b6104"
+    },
+    "standing-hip-extension-v2-side.png": {
+      "bytes": 205871,
+      "sha256": "e36213cc6a14f54aa5bbf13eecfce7a3de1e05f4b5512f2ac69d316695eb0409"
+    },
+    "standing-hip-extension.glb": {
+      "bytes": 2124736,
+      "sha256": "f62430a0bf895d3b84bde9e7cbed1c9b6711b42b5e2c1f11a1bbf6af6be5bc9c"
+    },
+    "standing-hip-flexion-comparison.png": {
+      "bytes": 1080862,
+      "sha256": "61d8d3e91736b7c9407f1a3e426c86bc55b3568f92c93b460f6568bc59bc9d2e"
+    },
+    "standing-hip-flexion-v1-front.png": {
+      "bytes": 205551,
+      "sha256": "8297304f22f06478b2ee263423d029464cd704b70aab7ab1963ba8d6077aac63"
+    },
+    "standing-hip-flexion-v1-quarter.png": {
+      "bytes": 231599,
+      "sha256": "f706c9f48814255f685d31949e31e4ce30915fa23cb3d52a44a429926596b6a5"
+    },
+    "standing-hip-flexion-v1-side.png": {
+      "bytes": 204882,
+      "sha256": "ecbdefd68ae73cc4d33b58d3b440cdeac22040c44d93f7d83fd962b34ea51c26"
+    },
+    "standing-hip-flexion-v2-front.png": {
+      "bytes": 207921,
+      "sha256": "df73b1a32f81f4b8d0abb6918e1bf7e2f0bbb99e73cf5e2034674b75e41d99e1"
+    },
+    "standing-hip-flexion-v2-quarter.png": {
+      "bytes": 233440,
+      "sha256": "f3533f6e9cd3d5dc9289f9c34c556744c453377fac666bc209653f7ab1683e5a"
+    },
+    "standing-hip-flexion-v2-side.png": {
+      "bytes": 206356,
+      "sha256": "533e929894849a721ed06fb8df339e3599fb939251e550a5794bd3938804f8f6"
+    },
+    "standing-hip-flexion.glb": {
+      "bytes": 2125692,
+      "sha256": "61d0a91fc4108002689fca833d1bb444e2fb5d17fe7ca82815291e9068e97909"
+    },
+    "straight-leg-raise-comparison.png": {
+      "bytes": 1108218,
+      "sha256": "ed10a2413ffeb76f8e2450631bafafdc80eba4197e954c2f28626ac236b5c310"
+    },
+    "straight-leg-raise-v1-front.png": {
+      "bytes": 209909,
+      "sha256": "7a534123ab61b89ae98600bcffd3a464fe1d5dc383699cde976db446888908a6"
+    },
+    "straight-leg-raise-v1-quarter.png": {
+      "bytes": 244121,
+      "sha256": "00ff6d118ee1a28bf03059c8e72e231665738b983066142989def7d433dfc08d"
+    },
+    "straight-leg-raise-v1-side.png": {
+      "bytes": 207430,
+      "sha256": "dea3bdc6cd65fd38cfc16f1f7e6bed40d807728a9570541a8e3441db137f90d8"
+    },
+    "straight-leg-raise-v2-front.png": {
+      "bytes": 210569,
+      "sha256": "71a6733cf363a85c0767269ec5b0c6d7893b96c69a1d207faf9aa1f7cddc8dca"
+    },
+    "straight-leg-raise-v2-quarter.png": {
+      "bytes": 244161,
+      "sha256": "7b30f70c9bb1e0b0abee9ed0e91735641b872d134ecbb4ba26d020dcb7c500ab"
+    },
+    "straight-leg-raise-v2-side.png": {
+      "bytes": 208424,
+      "sha256": "7de67a3bd5281158b2bad671743ca64b50ce8da4414efee07b76c88a6b388f19"
+    },
+    "straight-leg-raise.glb": {
+      "bytes": 2123496,
+      "sha256": "22b1f87ef99b51c37236fd3154e615de4015d8e51604bc52e490d914a082d61d"
+    },
+    "superman-comparison.png": {
+      "bytes": 1100633,
+      "sha256": "7669b76ff6b7ab7bc72bddada8b305ccdb417fbe41f560c7bdf8f3e23b530fa7"
+    },
+    "superman-v1-front.png": {
+      "bytes": 209183,
+      "sha256": "cb40ba2468ac4571ce4f5cb1dc2ae0a2e2dfa007f2407a7ce9ee5b1fb4081771"
+    },
+    "superman-v1-quarter.png": {
+      "bytes": 242294,
+      "sha256": "6995ed7e016479bb1b76a770a6133af1b723b794d29bcd1a487317cb629b48f5"
+    },
+    "superman-v1-side.png": {
+      "bytes": 207143,
+      "sha256": "9c5e2717aef80232611e8e1630f767b68367f2f6def1a5369c80197746032883"
+    },
+    "superman-v2-front.png": {
+      "bytes": 210798,
+      "sha256": "fdb25685ec2856db252308b4d1f8e20fd1ca23d2e4d471238965b448af73dcfd"
+    },
+    "superman-v2-quarter.png": {
+      "bytes": 243708,
+      "sha256": "85b413f5cda0f492fcc6c7718ca0a22d14fc638f122c812080cc26390c2ccc43"
+    },
+    "superman-v2-side.png": {
+      "bytes": 207409,
+      "sha256": "518e21d04cc0322e481472e35f279467a759cc0b86d534d553a4cce1d1239a67"
+    },
+    "superman.glb": {
+      "bytes": 2134416,
+      "sha256": "95c7fa552f06efd7d9a5610a4dc59027847d8666b8032aabf456381492dba33d"
+    },
+    "supine-heel-slide-comparison.png": {
+      "bytes": 1094980,
+      "sha256": "e5c63d9db06d4bba855c28d42a1c5f20f0006e087e290eb5b94d1f563f9885f8"
+    },
+    "supine-heel-slide-v1-front.png": {
+      "bytes": 208365,
+      "sha256": "a3f50c1c828c14ecfc1c292e31c728c58b10e4ece5eb7d2526b308aab45be5c4"
+    },
+    "supine-heel-slide-v1-quarter.png": {
+      "bytes": 241998,
+      "sha256": "3c5b405e022fcaa9696f6165a758a47b652d408a4170c3599ff6cb85ad73f069"
+    },
+    "supine-heel-slide-v1-side.png": {
+      "bytes": 210727,
+      "sha256": "2972d550d586434c2d51540b529c8945a92b330f97061694db5ce2216899fdd2"
+    },
+    "supine-heel-slide-v2-front.png": {
+      "bytes": 209271,
+      "sha256": "a94b69ecfa066f60a9172b98ba40c4abad5589edaf860438772d5edfb08cd43b"
+    },
+    "supine-heel-slide-v2-quarter.png": {
+      "bytes": 243093,
+      "sha256": "b9dba0e5b6d6d29d79ae7386816c8913c189185c8ca40deb0027fd0a2f611bff"
+    },
+    "supine-heel-slide-v2-side.png": {
+      "bytes": 212256,
+      "sha256": "0a61c1900c9186fa61d029d5d9ae974d08535f4813a48da00a9cbddb94f12720"
+    },
+    "supine-heel-slide.glb": {
+      "bytes": 2125128,
+      "sha256": "bc326d83f99f7d9255d7b72946587503cecee4d491ac4c5616420d2ac6c42949"
+    },
+    "supine-pelvic-tilt-comparison.png": {
+      "bytes": 1092488,
+      "sha256": "71b4bc40ee419d43d7b74c53151762bf4a4214e7b60f3f4e674e7509b58dd5db"
+    },
+    "supine-pelvic-tilt-v1-front.png": {
+      "bytes": 209132,
+      "sha256": "393764aaec100f3d81d84d832d9615773650004a07a3579d1cfbe3d1334cd650"
+    },
+    "supine-pelvic-tilt-v1-quarter.png": {
+      "bytes": 241770,
+      "sha256": "0de6d5ffa289cab0b30700c5fa2e95c0886e8ee70301a147efee06831f3b4052"
+    },
+    "supine-pelvic-tilt-v1-side.png": {
+      "bytes": 210102,
+      "sha256": "a9e85f1149db3f9d5b85bbf75ac56b8128e4eb252058fe02aa7b26b105df4c18"
+    },
+    "supine-pelvic-tilt-v2-front.png": {
+      "bytes": 209884,
+      "sha256": "f0ed44f4c39f266befbd5b436349f88eb9388f1a6c02a1ae7e92745a8e9a5a78"
+    },
+    "supine-pelvic-tilt-v2-quarter.png": {
+      "bytes": 242482,
+      "sha256": "8ad65ce96538c1420d05675a6f3c1b2e85d74feae645c4853600acbe81f3b6b9"
+    },
+    "supine-pelvic-tilt-v2-side.png": {
+      "bytes": 210918,
+      "sha256": "4ca36198d558271263c9f427c7ccb114fb9fc54f44b5bd5950044205cf979623"
+    },
+    "supine-pelvic-tilt.glb": {
+      "bytes": 2138332,
+      "sha256": "27fbeea5bf14e911254f4b94e8df2def78e171ce59dd79199afad93dd16eda4d"
+    },
+    "supine-serratus-punch-comparison.png": {
+      "bytes": 1129274,
+      "sha256": "736651753d9cde0bc83cf819924593db89393226b3c60e0a14d7532cd7100c70"
+    },
+    "supine-serratus-punch-v1-front.png": {
+      "bytes": 212901,
+      "sha256": "9db559497a8779b2b40623be3abd0171024a1b8e1d16cb62319201ed8a46de6f"
+    },
+    "supine-serratus-punch-v1-quarter.png": {
+      "bytes": 247701,
+      "sha256": "484222820f63dd9771b2ba7160e9b3c1d49dfefaec77bec224b2f797038059c4"
+    },
+    "supine-serratus-punch-v1-side.png": {
+      "bytes": 216180,
+      "sha256": "20a4e95df2e31d930ac7e97c098f841c8043190fdebb8d223eef985924745fe0"
+    },
+    "supine-serratus-punch-v2-front.png": {
+      "bytes": 213986,
+      "sha256": "5856654a6eff6ffa16624d079fd1f4eb7971b93bec6d5a8db00aec1dc88ba955"
+    },
+    "supine-serratus-punch-v2-quarter.png": {
+      "bytes": 247677,
+      "sha256": "db93ff3353ce10deccd07e07b93bbf5b2a9c262fc33b82017148dd71e8e4fb56"
+    },
+    "supine-serratus-punch-v2-side.png": {
+      "bytes": 215242,
+      "sha256": "86ec98ac9abd91df5ce199cdd0c783c21628ab7aff6063a4ae5c7252e30971f4"
+    },
+    "supine-serratus-punch.glb": {
+      "bytes": 2121584,
+      "sha256": "0f2815092889942d22f35a3e26110bc6dbfe66d79f67ad5370cd10febf83820f"
+    },
+    "supine-trunk-rotation-comparison.png": {
+      "bytes": 1102049,
+      "sha256": "8226c9daa5e402fb3f03f6d20aee53f419a8e545bdabf08752ed6df99a765add"
+    },
+    "supine-trunk-rotation-v1-front.png": {
+      "bytes": 209593,
+      "sha256": "64c38542af27c50ea2ee63b203e482e10dfe21b846f3eb79b26ce411cc5ca4ed"
+    },
+    "supine-trunk-rotation-v1-quarter.png": {
+      "bytes": 242281,
+      "sha256": "b62d4800fdb6661fdf4cff486012061f3d64bef71f49060cead0da0f338a9d97"
+    },
+    "supine-trunk-rotation-v1-side.png": {
+      "bytes": 210946,
+      "sha256": "791f17788ff9a504052e67724a7b4c1bb68d4cc6d7c14c8a9698dc1769b5db4c"
+    },
+    "supine-trunk-rotation-v2-front.png": {
+      "bytes": 210442,
+      "sha256": "e179bf65f68c9461185c608dfa8c5e5d37ab3eefcdd271982ceb8183d6aac6ab"
+    },
+    "supine-trunk-rotation-v2-quarter.png": {
+      "bytes": 243459,
+      "sha256": "3e7555e2ac4210b16d45716f067458d6647bbffd4887eadd947f83f9be8f7bd8"
+    },
+    "supine-trunk-rotation-v2-side.png": {
+      "bytes": 212287,
+      "sha256": "32b7c2b55aa9afe794ee145f43c83e0cfe530e61bca450bfee4c0e768aeb059f"
+    },
+    "supine-trunk-rotation.glb": {
+      "bytes": 2134008,
+      "sha256": "d674e890ce7472b5ee1b454d549842d5c94fe0d5b03f9945f40a2260135a65d7"
+    },
+    "thoracic-open-book-comparison.png": {
+      "bytes": 1142253,
+      "sha256": "8750e5431b1e4e96607bf5f1266086ea4ab1d6d4ae82c46e3119b97973e9dfdc"
+    },
+    "thoracic-open-book-v1-front.png": {
+      "bytes": 216811,
+      "sha256": "12fc868ae112648ac27435c8331885b9c8afe2d76e94198b2891a6b5ecb058e3"
+    },
+    "thoracic-open-book-v1-quarter.png": {
+      "bytes": 245366,
+      "sha256": "e416427e064795646841060b6b152017b88fc2d8294a3c00a4c6d6adfe8f2fe6"
+    },
+    "thoracic-open-book-v1-side.png": {
+      "bytes": 215349,
+      "sha256": "d0dc702f61f8da96d709a48ca9811918e5671db4a66fce221326f3dc6de84d85"
+    },
+    "thoracic-open-book-v2-front.png": {
+      "bytes": 218183,
+      "sha256": "bc6f087c9ba23ae0a1a12abbbacda0bf373a7af2cbfee8d23ae3a75ab18a0e26"
+    },
+    "thoracic-open-book-v2-quarter.png": {
+      "bytes": 247056,
+      "sha256": "7d6300b07dd4fe003843e74ad473bc17683e6fdd3d9b7099622205691433bb98"
+    },
+    "thoracic-open-book-v2-side.png": {
+      "bytes": 215467,
+      "sha256": "5301d6d1c5617da454d2fc77807c154ad317827f37416003c901d83084cd861f"
+    },
+    "thoracic-open-book.glb": {
+      "bytes": 2132700,
+      "sha256": "4a9c5ad0d66682f1e573de3595ecea4f34a87154a02e588a4b3627e183cb5f05"
+    }
+  }
+}

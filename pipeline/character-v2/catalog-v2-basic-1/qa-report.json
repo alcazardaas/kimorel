@@ -1,0 +1,398 @@
+{
+  "schema": "kimorel.basic-catalog-qa/v1",
+  "results": [
+    {
+      "id": "bicycle-crunch",
+      "status": "rejected",
+      "error": "whole-mesh 6x deformation bound, pelvis actual floor support: {\"id\":\"bicycle-crunch\",\"sha256\":\"38bea19df31c73230d4613035342390e8d681d3e7769c2c45967afba2752d653\",\"samples\":121,\"source\":\"assets/exercises/bicycle-crunch.glb\",\"sourceSha256\":\"b7a7f0a33b976c9f3f893f901baa5512a2c9ac58dc51e1399d7115d26aa4c2b6\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":6.068732754648519e-7,\"rotationError\":5.012920079039418e-10,\"morphError\":4.433688702842886e-7,\"loopErrorMeters\":8.560737486197927e-8,\"movementMeters\":0.5205359567414133,\"edgeRatio\":6.0267593887861945,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":0.9333333333333333,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.02890751764614436},\"contacts\":{\"pelvis\":{\"minimumY\":-0.020720499376111236,\"maximumY\":-0.011663722595676046,\"driftMeters\":0.00905677678043519}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "bird-dog",
+      "status": "rejected",
+      "error": "whole-mesh 6x deformation bound, right_hand actual floor support, left_hand actual floor support: {\"id\":\"bird-dog\",\"sha256\":\"be32e7b4f6a0a84fb919498f9301a0e045cdbd26149fcdd8ff9f23173e1d5951\",\"samples\":121,\"source\":\"assets/exercises/bird-dog.glb\",\"sourceSha256\":\"1be835a6ac79a6992fcc188276f236d7b7f192e6c8203bf7eb1c1c1eccf3d1bf\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":5.66032623874868e-7,\"rotationError\":5.369589750614523e-8,\"morphError\":0,\"loopErrorMeters\":3.6626004926321817e-8,\"movementMeters\":0.6228965056716342,\"edgeRatio\":6.1168411180349285,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":1.1333333333333333,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.029339597145236065},\"contacts\":{\"right_hand\":{\"minimumY\":0.013126009496017513,\"maximumY\":0.013126023708126145,\"driftMeters\":1.4212108632311038e-8},\"left_shin\":{\"minimumY\":0.005134241522278937,\"maximumY\":0.0051342603613704985,\"driftMeters\":1.883909156192437e-8},\"left_hand\":{\"minimumY\":0.013110302852081224,\"maximumY\":0.013110302852081224,\"driftMeters\":0},\"right_shin\":{\"minimumY\":0.00513828763336786,\"maximumY\":0.00513828763336786,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n3 !== 0\n"
+    },
+    {
+      "id": "cat-cow",
+      "status": "rejected",
+      "error": "left_hand actual floor support, right_hand actual floor support, left_shin actual floor support, right_shin actual floor support, left_foot actual floor support, right_foot actual floor support: {\"id\":\"cat-cow\",\"sha256\":\"4d8983b51f393d32416b6a36f4759f8abb935688199be88e724ac1d752aa4153\",\"samples\":121,\"source\":\"assets/exercises/cat-cow.glb\",\"sourceSha256\":\"bf2e74db53d8873f846024f718c786c3fa75b74c0f30665fa9b253135d4a078e\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":5.49708138817393e-7,\"rotationError\":1.479883438015861e-9,\"morphError\":0,\"loopErrorMeters\":4.970291009106104e-8,\"movementMeters\":0.05456549754769356,\"edgeRatio\":5.386590432477662,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":3,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.0258369295892467},\"contacts\":{\"left_hand\":{\"minimumY\":0.013023805457787429,\"maximumY\":0.013040137116678696,\"driftMeters\":0.000016331658891267573},\"right_hand\":{\"minimumY\":0.013042863673797523,\"maximumY\":0.013058799471876178,\"driftMeters\":0.000015935798078655153},\"left_shin\":{\"minimumY\":0.006045600183104053,\"maximumY\":0.008126693781462514,\"driftMeters\":0.002081093598358461},\"right_shin\":{\"minimumY\":0.0060720247815888185,\"maximumY\":0.008131697915113617,\"driftMeters\":0.0020596731335247986},\"left_foot\":{\"minimumY\":0.01000002348485677,\"maximumY\":0.010000380090623085,\"driftMeters\":3.5660576631554863e-7},\"right_foot\":{\"minimumY\":0.010071668196918494,\"maximumY\":0.010072016464572297,\"driftMeters\":3.482676538026086e-7}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n6 !== 0\n"
+    },
+    {
+      "id": "curl-up",
+      "status": "rejected",
+      "error": "pelvis actual floor support: {\"id\":\"curl-up\",\"sha256\":\"9eed0ee2f19c18622a93c5ff8ac1e1d2a7ab94144e5fcaf1f9eb41afd9b38890\",\"samples\":121,\"source\":\"assets/exercises/curl-up.glb\",\"sourceSha256\":\"86ac35a00d83aed746bbdc7ee28064488adcbfb47735789ebc91720abc1d68f7\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":3.901494146516619e-7,\"rotationError\":3.821415084370727e-8,\"morphError\":8.86879331085666e-8,\"loopErrorMeters\":3.585049547475912e-9,\"movementMeters\":0.17665792437093553,\"edgeRatio\":4.259319607993265,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[17193,17195],\"time\":2,\"restMeters\":0.0076703415099455335,\"posedMeters\":0.03267043599331568},\"contacts\":{\"pelvis\":{\"minimumY\":-0.018619595190842664,\"maximumY\":-0.008438463281474214,\"driftMeters\":0.01018113190936845},\"left_foot\":{\"minimumY\":2.4968461499047523e-7,\"maximumY\":2.4968461499047523e-7,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.00007189084173838019,\"maximumY\":0.00007189084173838019,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "dead-bug",
+      "status": "rejected",
+      "error": "whole-mesh 6x deformation bound, chest actual floor support: {\"id\":\"dead-bug\",\"sha256\":\"d86ebc8df0cc4342d4d5a5d806fb2e4c005952ae29e81024eff75a7c3e79696f\",\"samples\":121,\"source\":\"assets/exercises/dead-bug.glb\",\"sourceSha256\":\"1d2834871515e4f481a397f75c613c4b84f434eac1855008d51eabf5687b5fb1\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":8.711931580501792e-7,\"rotationError\":7.626916853631371e-8,\"morphError\":4.172323518902843e-7,\"loopErrorMeters\":7.019159579485167e-8,\"movementMeters\":0.7353920056210931,\"edgeRatio\":6.094393324545428,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":2.1333333333333333,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.029231925684579756},\"contacts\":{\"chest\":{\"minimumY\":0.01526559712358204,\"maximumY\":0.01526559712358204,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "fire-hydrant",
+      "status": "rejected",
+      "error": "left_hand actual floor support, right_hand actual floor support, left_foot actual floor support: {\"id\":\"fire-hydrant\",\"sha256\":\"201c33ef1261cf4ecf0e13842e005fc5102d8455d507d9ca7635b2e5b4ce241a\",\"samples\":121,\"source\":\"assets/exercises/fire-hydrant.glb\",\"sourceSha256\":\"a25e488ee30a3ca8ff785d4ae756fe76035ab9c19050b081d574d3062e115435\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.6571817612224487e-7,\"rotationError\":1.380441227993856e-8,\"morphError\":0,\"loopErrorMeters\":3.573035222817258e-8,\"movementMeters\":0.33382150263515376,\"edgeRatio\":5.136433956103549,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":0,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.02463704715018049},\"contacts\":{\"left_hand\":{\"minimumY\":0.013110302852081224,\"maximumY\":0.013110302852081224,\"driftMeters\":0},\"right_hand\":{\"minimumY\":0.013126009496017513,\"maximumY\":0.013126009496017513,\"driftMeters\":0},\"left_shin\":{\"minimumY\":0.005134241522278937,\"maximumY\":0.005134241522278937,\"driftMeters\":0},\"left_foot\":{\"minimumY\":0.010000234880396818,\"maximumY\":0.010000234880396818,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n3 !== 0\n"
+    },
+    {
+      "id": "forearm-plank",
+      "status": "rejected",
+      "error": "left_forearm actual floor support, right_forearm actual floor support: {\"id\":\"forearm-plank\",\"sha256\":\"6c598a55cf0bd14953a4724b3b969effb4c4fe16e19757c3f04bda9890f4bc05\",\"samples\":121,\"source\":\"assets/exercises/forearm-plank.glb\",\"sourceSha256\":\"53a62fcf59f0bbb8a416f329d22c3b00e26c55be5374e77e73b7bad055c67e84\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":2.813549824434882e-7,\"rotationError\":1.3033644052917737e-8,\"morphError\":0,\"loopErrorMeters\":0,\"movementMeters\":0,\"edgeRatio\":4.416324220694141,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[13071,13096],\"time\":0,\"restMeters\":0.007263722509138132,\"posedMeters\":0.03207895364950795},\"contacts\":{\"left_foot\":{\"minimumY\":2.595032918915191e-7,\"maximumY\":2.595032918915191e-7,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.00007190166225290277,\"maximumY\":0.00007190166225290277,\"driftMeters\":0},\"left_forearm\":{\"minimumY\":0.011341313878556103,\"maximumY\":0.011341313878556103,\"driftMeters\":0},\"right_forearm\":{\"minimumY\":0.011192837902528372,\"maximumY\":0.011192837902528372,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "glute-bridge",
+      "status": "rejected",
+      "error": "chest actual floor support: {\"id\":\"glute-bridge\",\"sha256\":\"be428f3d0a49ee8726311835c92e4da87ac7d21959af25249c4ed2a764da28c7\",\"samples\":121,\"source\":\"assets/exercises/glute-bridge.glb\",\"sourceSha256\":\"cfe5b79282955a8bd49aa9233890986435cc5ca04745ab1dd3bddc56c581d208\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":3.541440861020132e-7,\"rotationError\":7.51620987671231e-14,\"morphError\":8.821656660717991e-8,\"loopErrorMeters\":5.026781208996429e-8,\"movementMeters\":0.19633362579258046,\"edgeRatio\":4.0151717325300895,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":4,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.008926291547139188},\"contacts\":{\"left_foot\":{\"minimumY\":-2.495159938560587e-8,\"maximumY\":4.422248629960823e-7,\"driftMeters\":4.671764623816882e-7},\"right_foot\":{\"minimumY\":0.0000716129917682027,\"maximumY\":0.00007208727749631605,\"driftMeters\":4.7428572811335223e-7},\"chest\":{\"minimumY\":0.015265582111331067,\"maximumY\":0.01928387249470917,\"driftMeters\":0.004018290383378103}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "hollow-body-hold",
+      "status": "rejected",
+      "error": "pelvis actual floor support: {\"id\":\"hollow-body-hold\",\"sha256\":\"860f7ae380b60e8eff365461ca394e34a84645ac3a1a99933bc31899a44129de\",\"samples\":121,\"source\":\"assets/exercises/hollow-body-hold.glb\",\"sourceSha256\":\"088dd9c4c24a8190646853c80380aa8d17a2e840a2781b6cbec4420cebff0746\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.780576391486865e-7,\"rotationError\":3.940490045373224e-9,\"morphError\":0,\"loopErrorMeters\":0,\"movementMeters\":0,\"edgeRatio\":5.289265575944358,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12573,12586],\"time\":0,\"restMeters\":0.005854486171806535,\"posedMeters\":0.030965932173378573},\"contacts\":{\"pelvis\":{\"minimumY\":-0.020761640297443176,\"maximumY\":-0.020761640297443176,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "status": "rejected",
+      "error": "pelvis actual floor support, chest actual floor support: {\"id\":\"prone-hamstring-curl\",\"sha256\":\"05d38a3b1a890fd352ff43b6999b7c3188a8de8f89f3fbd806db660d43926143\",\"samples\":121,\"source\":\"assets/exercises/prone-hamstring-curl.glb\",\"sourceSha256\":\"c7b71b630974134a0770196536380e6e74ee285157687fd3cc4dc4f2cedd4529\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.830361654860439e-7,\"rotationError\":1.4648174673226322e-8,\"morphError\":0,\"loopErrorMeters\":8.240060842168362e-9,\"movementMeters\":0.39359656859885805,\"edgeRatio\":2.5973670954436057,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":0,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.005774312406375255},\"contacts\":{\"pelvis\":{\"minimumY\":0.027349803792678703,\"maximumY\":0.027349803792678703,\"driftMeters\":0},\"chest\":{\"minimumY\":0.012267086970892963,\"maximumY\":0.012267086970892963,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "prone-hip-extension",
+      "status": "rejected",
+      "error": "pelvis actual floor support, chest actual floor support: {\"id\":\"prone-hip-extension\",\"sha256\":\"93a09e70a5da695a6641f0a9b9f126c4afae9255c78dea8687b9bdb2b046ac9e\",\"samples\":121,\"source\":\"assets/exercises/prone-hip-extension.glb\",\"sourceSha256\":\"0cc528caa0eb8bc33ba718b24a95fa3208cb5cdc98f4457d2524fe4fab1483b2\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.4906217894342465e-7,\"rotationError\":1.4648174673226322e-8,\"morphError\":0,\"loopErrorMeters\":1.0782887986347889e-8,\"movementMeters\":0.25127992943688565,\"edgeRatio\":2.638900978341556,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":4,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.005866648070334072},\"contacts\":{\"pelvis\":{\"minimumY\":0.026096438788890643,\"maximumY\":0.02697072916319576,\"driftMeters\":0.0008742903743051179},\"chest\":{\"minimumY\":0.012267086970892963,\"maximumY\":0.012267086970892963,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "status": "rejected",
+      "error": "left_hand actual floor support, right_hand actual floor support, left_foot actual floor support: {\"id\":\"quadruped-hip-extension\",\"sha256\":\"62e842fb0e6ca986de60a1e478a889549530a1d1fd1b3c7f814810217d6aa2cf\",\"samples\":121,\"source\":\"assets/exercises/quadruped-hip-extension.glb\",\"sourceSha256\":\"222be17bc03c4742a99cca68aef059dc999106747ca72b639a56a478f3b9f6fa\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.6571817612224487e-7,\"rotationError\":1.0070734246525603e-9,\"morphError\":0,\"loopErrorMeters\":3.573035222817258e-8,\"movementMeters\":0.38852554694304703,\"edgeRatio\":5.136433956103549,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":0,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.02463704715018049},\"contacts\":{\"left_hand\":{\"minimumY\":0.013110302852081224,\"maximumY\":0.013110302852081224,\"driftMeters\":0},\"right_hand\":{\"minimumY\":0.013126009496017513,\"maximumY\":0.013126009496017513,\"driftMeters\":0},\"left_shin\":{\"minimumY\":0.005134241522278937,\"maximumY\":0.005134241522278937,\"driftMeters\":0},\"left_foot\":{\"minimumY\":0.010000234880396818,\"maximumY\":0.010000234880396818,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n3 !== 0\n"
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "status": "rejected",
+      "error": "left_hand actual floor support, left_foot actual floor support, right_foot actual floor support: {\"id\":\"quadruped-thoracic-rotation\",\"sha256\":\"b2e079163d398cd7d2d4e4eefee29d451ca333a5dcbde49119213b8a9e6d69fa\",\"samples\":121,\"source\":\"assets/exercises/quadruped-thoracic-rotation.glb\",\"sourceSha256\":\"117a18c877a1641ddc94de4b5ee4d7fc1870e67bc653e70d0dc4e98380ddfb0a\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":5.49208645420546e-7,\"rotationError\":3.4431058781869694e-8,\"morphError\":0,\"loopErrorMeters\":3.6626004926321817e-8,\"movementMeters\":0.4912830264295649,\"edgeRatio\":5.6530192153814705,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[13071,13096],\"time\":2,\"restMeters\":0.007263722509138132,\"posedMeters\":0.04106196291935677},\"contacts\":{\"left_hand\":{\"minimumY\":0.01305205966128984,\"maximumY\":0.01325492443018422,\"driftMeters\":0.00020286476889437924},\"left_shin\":{\"minimumY\":0.005134241522278937,\"maximumY\":0.005134241522278937,\"driftMeters\":0},\"right_shin\":{\"minimumY\":0.00513828763336786,\"maximumY\":0.00513828763336786,\"driftMeters\":0},\"left_foot\":{\"minimumY\":0.010000234880396818,\"maximumY\":0.010000234880396818,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.010071876608125821,\"maximumY\":0.010071876608125821,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n3 !== 0\n"
+    },
+    {
+      "id": "reverse-crunch",
+      "status": "rejected",
+      "error": "chest actual floor support: {\"id\":\"reverse-crunch\",\"sha256\":\"0af1627cda965707d721e0188ebb4b408a6da3b7c38fc67e93f362dc38f46f4c\",\"samples\":121,\"source\":\"assets/exercises/reverse-crunch.glb\",\"sourceSha256\":\"f0d6146cdf94849f176221e8c86acd657c5273e2471f6fccee51706713a87183\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":6.304383807099791e-7,\"rotationError\":7.571721027943568e-14,\"morphError\":0,\"loopErrorMeters\":7.929647875126993e-8,\"movementMeters\":0.23323795180612533,\"edgeRatio\":3.1219878508594388,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":2,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.006940618140344763},\"contacts\":{\"chest\":{\"minimumY\":0.015265582111331067,\"maximumY\":0.017098884387030285,\"driftMeters\":0.0018333022756992171}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "side-lying-clamshell",
+      "status": "rejected",
+      "error": "pelvis actual floor support, right_foot actual floor support: {\"id\":\"side-lying-clamshell\",\"sha256\":\"3ff4f13556adf19ab3eccf2d79fbc1aab4d412e4203a6a0d6518a7f1b15be258\",\"samples\":121,\"source\":\"assets/exercises/side-lying-clamshell.glb\",\"sourceSha256\":\"72d3e6fc0c214a101825e8f4c6acd15f8aca9ac3945fbcd14cd04bdc4231b0df\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.607244602549201e-7,\"rotationError\":2.3756967282295705e-8,\"morphError\":0,\"loopErrorMeters\":3.027291454502241e-7,\"movementMeters\":0.22240507713147026,\"edgeRatio\":5.6747572766022065,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12191,12198],\"time\":0,\"restMeters\":0.0070704167336399296,\"posedMeters\":0.04012289880783319},\"contacts\":{\"pelvis\":{\"minimumY\":0.05814120936156462,\"maximumY\":0.05814120936156462,\"driftMeters\":0},\"left_foot\":{\"minimumY\":0.0052910333282995825,\"maximumY\":0.0052910333282995825,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.13029077204107942,\"maximumY\":0.13029121891094153,\"driftMeters\":4.468698621140632e-7}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "side-lying-hip-abduction",
+      "status": "rejected",
+      "error": "pelvis actual floor support: {\"id\":\"side-lying-hip-abduction\",\"sha256\":\"58e2aedf050acc36549357352c283f53b1d3d845037431fcdd53728f03f5ab9e\",\"samples\":121,\"source\":\"assets/exercises/side-lying-hip-abduction.glb\",\"sourceSha256\":\"908b1ae11f4b446558d604cfd77c43b481964155ceed900962a32b59c2d50b3a\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.886570733875019e-7,\"rotationError\":1.0007146444834802e-8,\"morphError\":6.631032234416523e-8,\"loopErrorMeters\":1.899927097656434e-7,\"movementMeters\":0.5369171057273786,\"edgeRatio\":5.6747572766022065,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12191,12198],\"time\":0,\"restMeters\":0.0070704167336399296,\"posedMeters\":0.04012289880783319},\"contacts\":{\"pelvis\":{\"minimumY\":0.05508251967013883,\"maximumY\":0.05704541726810072,\"driftMeters\":0.0019628975979618934}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "side-plank",
+      "sha256": "1598ff93e9939bffbca0a4ebd9fe314f29db346f1dcdeab89d04276c5d4157b2",
+      "samples": 121,
+      "source": "assets/exercises/side-plank.glb",
+      "sourceSha256": "4dfc03975511ba96a188dd152c3d9b50a7608ec4d57d18c9d891fdd48dd80dd9",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 4.6311244953958806e-7,
+      "rotationError": 1.0752172985295516e-7,
+      "morphError": 1.827416841460039e-8,
+      "loopErrorMeters": 0,
+      "movementMeters": 0,
+      "edgeRatio": 4.213938779374035,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          13070,
+          13096
+        ],
+        "time": 0,
+        "restMeters": 0.0068712309724442465,
+        "posedMeters": 0.028954946656818775
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": -0.004709216935588845,
+          "maximumY": -0.004709216935588845,
+          "driftMeters": 0
+        },
+        "right_foot": {
+          "minimumY": -0.004709141532137973,
+          "maximumY": -0.004709141532137973,
+          "driftMeters": 0
+        },
+        "left_forearm": {
+          "minimumY": -0.0003173833361949088,
+          "maximumY": -0.0003173833361949088,
+          "driftMeters": 0
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "status": "rejected",
+      "error": "chest actual floor support: {\"id\":\"single-leg-glute-bridge\",\"sha256\":\"5688baffac799ae1ffd9dfb53c6741d5d5485b7cc4e177bc609067b7079b3cf5\",\"samples\":121,\"source\":\"assets/exercises/single-leg-glute-bridge.glb\",\"sourceSha256\":\"f4e4fde2f92e2d381a9069109e46ff7e051783e1ad4da51011802f1b75716184\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.835172407181429e-7,\"rotationError\":1.099120794378905e-13,\"morphError\":0,\"loopErrorMeters\":5.026781208996429e-8,\"movementMeters\":0.1748290365113228,\"edgeRatio\":4.91932722648029,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":0.7333333333333333,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.010936356391329921},\"contacts\":{\"chest\":{\"minimumY\":0.015265582111331067,\"maximumY\":0.01908730621400947,\"driftMeters\":0.0038217241026784043},\"left_foot\":{\"minimumY\":2.3167168603649424e-8,\"maximumY\":3.877927082264476e-7,\"driftMeters\":3.646255396227982e-7}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "single-leg-romanian-deadlift",
+      "sha256": "c6050a3bb73433ab861fefdc99fd5cdba91ff3f3fec8ec79c7e59baddec4c086",
+      "samples": 121,
+      "source": "assets/exercises/single-leg-romanian-deadlift.glb",
+      "sourceSha256": "5fe943c02749f4e48eac15e2e266dd9a31f01b7d084accddcbc35087b8a5b12a",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 6.276886716822427e-7,
+      "rotationError": 5.344935605222645e-11,
+      "morphError": 1.0015994106327142e-7,
+      "loopErrorMeters": 1.0533988058477965e-7,
+      "movementMeters": 0.5799999434666259,
+      "edgeRatio": 4.403586504479907,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 2,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.032308396633725936
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": 3.6283974384071493e-7,
+          "maximumY": 6.296106981745764e-7,
+          "driftMeters": 2.6677095433386144e-7
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "split-squat",
+      "sha256": "7db7d6e4a3dc557b419ecc944657af41607c32ec82a5fd1221bab1b6b5be2bb1",
+      "samples": 121,
+      "source": "assets/exercises/split-squat.glb",
+      "sourceSha256": "e12ca471b6eefcfa054295e3f41213ac8c5565c4427ba0943cc03419de535952",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 7.577750101049474e-7,
+      "rotationError": 9.514823373635295e-10,
+      "morphError": 8.738255208307066e-8,
+      "loopErrorMeters": 1.814600007647593e-7,
+      "movementMeters": 0.2790892910297116,
+      "edgeRatio": 4.411669058856485,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 2,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.03236769701816178
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": -9.437355992687746e-8,
+          "maximumY": 2.9900393710285966e-7,
+          "driftMeters": 3.933774970297371e-7
+        },
+        "right_foot": {
+          "minimumY": 0.00007147481055577373,
+          "maximumY": 0.00007180009262563666,
+          "driftMeters": 3.2528206986293107e-7
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "standing-hamstring-stretch",
+      "sha256": "860ec6c6998f7de02a2b738f0cd30aecb974d0feda3637527ead7e0878f7b432",
+      "samples": 121,
+      "source": "assets/exercises/standing-hamstring-stretch.glb",
+      "sourceSha256": "487bd8fdeb7e10c5a8f728ab7092a2d1f03f3ad8eedf4e5814f5c10d29e67870",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 4.001543120071344e-7,
+      "rotationError": 1.532107773982716e-14,
+      "morphError": 1.0526915512898416e-8,
+      "loopErrorMeters": 0,
+      "movementMeters": 0,
+      "edgeRatio": 4.069848822182048,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 0,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.029859817640141905
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": 4.83002910597885e-7,
+          "maximumY": 4.83002910597885e-7,
+          "driftMeters": 0
+        },
+        "right_foot": {
+          "minimumY": 0.00007201183584958082,
+          "maximumY": 0.00007201183584958082,
+          "driftMeters": 0
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "standing-hip-abduction",
+      "sha256": "e811165b9f7775bad2222274a8ce0ea4243224d6934238d155ee355c35cb4cb9",
+      "samples": 121,
+      "source": "assets/exercises/standing-hip-abduction.glb",
+      "sourceSha256": "8ae035a5fe51505dd5f019fe04dba4187c0a78f1cb8d6fcd2e241f3f94eabc5e",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 5.946001402371734e-7,
+      "rotationError": 7.583034200564498e-11,
+      "morphError": 8.022644604199769e-8,
+      "loopErrorMeters": 8.177977006383523e-8,
+      "movementMeters": 0.4085338798897566,
+      "edgeRatio": 2.620755744348226,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          20160,
+          20161
+        ],
+        "time": 2,
+        "restMeters": 0.0022231406629062023,
+        "posedMeters": 0.005826308662805553
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": 6.288915603662459e-7,
+          "maximumY": 6.288915603662459e-7,
+          "driftMeters": 0
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "standing-hip-extension",
+      "sha256": "f62430a0bf895d3b84bde9e7cbed1c9b6711b42b5e2c1f11a1bbf6af6be5bc9c",
+      "samples": 121,
+      "source": "assets/exercises/standing-hip-extension.glb",
+      "sourceSha256": "5a7df38d047a4f30d8b55fc454e6e80668899f24a83ca0829d8b4350c779873d",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 5.946001402371734e-7,
+      "rotationError": 7.832157145060137e-11,
+      "morphError": 0,
+      "loopErrorMeters": 8.177977006383523e-8,
+      "movementMeters": 0.3700000672386118,
+      "edgeRatio": 1.785312716469533,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          24917,
+          24918
+        ],
+        "time": 2,
+        "restMeters": 0.009050610238928515,
+        "posedMeters": 0.016158169551368437
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": 6.288915603662459e-7,
+          "maximumY": 6.288915603662459e-7,
+          "driftMeters": 0
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-core-and-semantic-support",
+      "id": "standing-hip-flexion",
+      "sha256": "61d0a91fc4108002689fca833d1bb444e2fb5d17fe7ca82815291e9068e97909",
+      "samples": 121,
+      "source": "assets/exercises/standing-hip-flexion.glb",
+      "sourceSha256": "37e3a1eb7e4f531b1598ea3e11d488b6977b619138b2e7404e974ad05707c9c1",
+      "bodySha256": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+      "jointErrorMeters": 5.946001402371734e-7,
+      "rotationError": 5.130769142880354e-10,
+      "morphError": 6.806555297167449e-8,
+      "loopErrorMeters": 8.177977006383523e-8,
+      "movementMeters": 0.5889822001178693,
+      "edgeRatio": 4.374647960493092,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          17183,
+          17339
+        ],
+        "time": 2,
+        "restMeters": 0.005053719983005689,
+        "posedMeters": 0.02210824581655902
+      },
+      "contacts": {
+        "left_foot": {
+          "minimumY": 6.288915603662459e-7,
+          "maximumY": 6.288915603662459e-7,
+          "driftMeters": 0
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "id": "straight-leg-raise",
+      "status": "rejected",
+      "error": "pelvis actual floor support, chest actual floor support: {\"id\":\"straight-leg-raise\",\"sha256\":\"22b1f87ef99b51c37236fd3154e615de4015d8e51604bc52e490d914a082d61d\",\"samples\":121,\"source\":\"assets/exercises/straight-leg-raise.glb\",\"sourceSha256\":\"0c224fcf3e754f48e35800d2772ce891c1c6cbb89c015dffc1a597fe6b23715d\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":6.339863449630412e-7,\"rotationError\":8.593126210598712e-14,\"morphError\":1.1912129116442571e-7,\"loopErrorMeters\":1.500302427506095e-8,\"movementMeters\":0.5765818823505505,\"edgeRatio\":3.9808664007884236,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":2,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.008850025969189804},\"contacts\":{\"pelvis\":{\"minimumY\":-0.013045596357925241,\"maximumY\":-0.00929851445497393,\"driftMeters\":0.0037470819029513103},\"chest\":{\"minimumY\":0.01526559712358204,\"maximumY\":0.01526559712358204,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    },
+    {
+      "id": "superman",
+      "status": "rejected",
+      "error": "pelvis actual floor support: {\"id\":\"superman\",\"sha256\":\"95c7fa552f06efd7d9a5610a4dc59027847d8666b8032aabf456381492dba33d\",\"samples\":121,\"source\":\"assets/exercises/superman.glb\",\"sourceSha256\":\"11b0b6b94e4f99a5bf19118eeab54ddb25759fcffb145fb23cf683f4311e951b\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":5.67395421927338e-7,\"rotationError\":1.2943283111965798e-9,\"morphError\":0,\"loopErrorMeters\":8.90278646068651e-8,\"movementMeters\":0.25127992943688565,\"edgeRatio\":5.818595943986111,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":2,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.027909055941328805},\"contacts\":{\"pelvis\":{\"minimumY\":0.024339525987909758,\"maximumY\":0.027054660382737808,\"driftMeters\":0.0027151343948280497}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "supine-heel-slide",
+      "status": "rejected",
+      "error": "chest actual floor support: {\"id\":\"supine-heel-slide\",\"sha256\":\"bc326d83f99f7d9255d7b72946587503cecee4d491ac4c5616420d2ac6c42949\",\"samples\":121,\"source\":\"assets/exercises/supine-heel-slide.glb\",\"sourceSha256\":\"933f07e9af352873f4b89944b9608c5deafbfaf58758c551a8b58a69ad0a0360\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":3.272366883862202e-7,\"rotationError\":8.804068585277491e-14,\"morphError\":8.530984385579643e-8,\"loopErrorMeters\":5.149630305985102e-8,\"movementMeters\":0.44999997339183145,\"edgeRatio\":4.342617833632209,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":2,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.009654250289409406},\"contacts\":{\"chest\":{\"minimumY\":0.01526559712358204,\"maximumY\":0.01526559712358204,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.00007207878991617907,\"maximumY\":0.00007207878991617907,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "supine-pelvic-tilt",
+      "status": "rejected",
+      "error": "chest actual floor support: {\"id\":\"supine-pelvic-tilt\",\"sha256\":\"27fbeea5bf14e911254f4b94e8df2def78e171ce59dd79199afad93dd16eda4d\",\"samples\":121,\"source\":\"assets/exercises/supine-pelvic-tilt.glb\",\"sourceSha256\":\"42874192229b750b787e0d39c44c674f5f879bbc6a5f8172cd63244ddd03b30d\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":2.9750467212572395e-7,\"rotationError\":5.5844218138645374e-14,\"morphError\":9.590742644505212e-8,\"loopErrorMeters\":5.026781208996429e-8,\"movementMeters\":0.036678842825755245,\"edgeRatio\":4.0151717325300895,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":4,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.008926291547139188},\"contacts\":{\"chest\":{\"minimumY\":0.015265582111331067,\"maximumY\":0.01590511994133958,\"driftMeters\":0.0006395378300085141},\"left_foot\":{\"minimumY\":-1.003082806452088e-7,\"maximumY\":3.9375389018943274e-7,\"driftMeters\":4.940621708346415e-7},\"right_foot\":{\"minimumY\":0.00007153734209229892,\"maximumY\":0.00007203783233498268,\"driftMeters\":5.004902426837543e-7}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "supine-serratus-punch",
+      "status": "rejected",
+      "error": "whole-mesh 6x deformation bound, pelvis actual floor support, chest actual floor support: {\"id\":\"supine-serratus-punch\",\"sha256\":\"0f2815092889942d22f35a3e26110bc6dbfe66d79f67ad5370cd10febf83820f\",\"samples\":121,\"source\":\"assets/exercises/supine-serratus-punch.glb\",\"sourceSha256\":\"3d37afc9ef0f517c4c3633c44b0b1be642dee92a1c11898e31b42530a0fa66a5\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.5515430479359585e-7,\"rotationError\":2.9799954059939182e-8,\"morphError\":5.92877644756129e-8,\"loopErrorMeters\":0,\"movementMeters\":0.05500002477248233,\"edgeRatio\":6.442643047525187,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12634,12658],\"time\":2,\"restMeters\":0.0047965275832865814,\"posedMeters\":0.03090231508672408},\"contacts\":{\"pelvis\":{\"minimumY\":-0.008438463281474214,\"maximumY\":-0.008438463281474214,\"driftMeters\":0},\"chest\":{\"minimumY\":0.01526559712358204,\"maximumY\":0.01526559712358204,\"driftMeters\":0},\"left_foot\":{\"minimumY\":2.4968461499047523e-7,\"maximumY\":2.4968461499047523e-7,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.00007189084173838019,\"maximumY\":0.00007189084173838019,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n3 !== 0\n"
+    },
+    {
+      "id": "supine-trunk-rotation",
+      "status": "rejected",
+      "error": "chest actual floor support: {\"id\":\"supine-trunk-rotation\",\"sha256\":\"d674e890ce7472b5ee1b454d549842d5c94fe0d5b03f9945f40a2260135a65d7\",\"samples\":121,\"source\":\"assets/exercises/supine-trunk-rotation.glb\",\"sourceSha256\":\"d04c3386fd1165eed4f90101686ac4397e7ca58094549949d8b57195993301d9\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":4.4216212511982924e-7,\"rotationError\":1.3660619302413579e-8,\"morphError\":0,\"loopErrorMeters\":6.539549038728791e-8,\"movementMeters\":0.2999999989445253,\"edgeRatio\":4.607850137185762,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[20160,20161],\"time\":3,\"restMeters\":0.0022231406629062023,\"posedMeters\":0.010243899008555591},\"contacts\":{\"chest\":{\"minimumY\":0.010595764187085379,\"maximumY\":0.015581196576535129,\"driftMeters\":0.00498543238944975}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+    },
+    {
+      "id": "thoracic-open-book",
+      "status": "rejected",
+      "error": "pelvis actual floor support, right_foot actual floor support: {\"id\":\"thoracic-open-book\",\"sha256\":\"4a9c5ad0d66682f1e573de3595ecea4f34a87154a02e588a4b3627e183cb5f05\",\"samples\":121,\"source\":\"assets/exercises/thoracic-open-book.glb\",\"sourceSha256\":\"b6a55d1e9f97a7facb1ea0626e69aeef69a6829adeca004f90e973977392074f\",\"bodySha256\":\"679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc\",\"jointErrorMeters\":7.764284142521884e-7,\"rotationError\":1.2185794673325034e-7,\"morphError\":0,\"loopErrorMeters\":6.051181394769416e-8,\"movementMeters\":0.7208225995057373,\"edgeRatio\":5.63249960585215,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12191,12198],\"time\":4,\"restMeters\":0.0070704167336399296,\"posedMeters\":0.039824119465437346},\"contacts\":{\"pelvis\":{\"minimumY\":0.05814120936156462,\"maximumY\":0.07276866349271441,\"driftMeters\":0.01462745413114979},\"left_foot\":{\"minimumY\":0.0052910333282995825,\"maximumY\":0.0052910333282995825,\"driftMeters\":0},\"right_foot\":{\"minimumY\":0.13029092680763793,\"maximumY\":0.13029092680763793,\"driftMeters\":0}},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n2 !== 0\n"
+    }
+  ],
+  "passed": 7,
+  "rejected": 24,
+  "limitations": [
+    "Paired/sliding contact patch validation and visual acceptance remain required before activation."
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
