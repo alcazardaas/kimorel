@@ -1,0 +1,332 @@
+{
+  "schema": "kimorel.basic-repair/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "894dde755f81446598c2eb54a166293ac3609c36e8e6f0a4fe6fdd7187fdf056",
+  "repairSha256": "4f4228464a38d5f2a1f60aaaf2ab881d4d7e04597a6068f8c24d8e1b89478210",
+  "inputBody": {
+    "source.blend": "53463aaaad1d13b997fa59eb1e4c847f824e86a754e8db70fb76c84fc24c671b",
+    "character.glb": "679001b03a0bcb858d43839c2c007c43e553bb82b367e82667d6d9abda5b75dc",
+    "native-weight-proof.json": "d56a83fe5879cad8c0995c9bbeb55c888dcd87f3ba826a104e699a96839d28b4"
+  },
+  "contactCorrections": {
+    "forearm-plank": {
+      "rootY": -0.0113,
+      "spineX": 0.0
+    },
+    "supine-serratus-punch": {
+      "rootY": 0.00844,
+      "spineX": -0.1
+    }
+  },
+  "exercises": {
+    "bodyweight-squat": {
+      "sha256": "02e84b42f0ba2b5a2d452e2df2009116ddcca047e0471e0cd1690fcd41a3df85",
+      "bytes": 2136660
+    },
+    "push-up": {
+      "sha256": "75d40dae2e3bd7f2cb9bf0454dccff1e1f38bbd29cc340653d5c956343a8ef89",
+      "bytes": 2136116
+    },
+    "dumbbell-shoulder-press": {
+      "sha256": "0ee46a616b97d5d5b6c71b3ab971896be0d48167bb58881c2d3759d4eceb0ca7",
+      "bytes": 2149004
+    },
+    "reverse-lunge": {
+      "sha256": "32cfa3ef13a1da238efbac0f7ab204b8d849543edc554dce00a3c562ce414d55",
+      "bytes": 2138588
+    },
+    "standing-calf-raise": {
+      "sha256": "cd76a17097735db2a43ef0d6f00db4bb799c63e6c5bdfb5e0d9c7140a0428181",
+      "bytes": 2122616
+    },
+    "lateral-lunge": {
+      "sha256": "338eb14ed8c53e9a4c6280877f6293251da1c619266fc65bd4df3ce5cd3638ca",
+      "bytes": 2138604
+    },
+    "forearm-plank": {
+      "sha256": "04b4ba46a78da7e6f10c74fde51010e0acf6fce9771b304e75acf03861a7843d",
+      "bytes": 2118220
+    },
+    "supine-serratus-punch": {
+      "sha256": "daefee9c3c9a3681080c6b26284f25b30667b4d23acc910cd132624a00b2ce77",
+      "bytes": 2121592
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "bodyweight-squat-comparison.png": {
+      "bytes": 1117524,
+      "sha256": "d6f8eff6b31d041f9b880fbc1c34844e2bb26e21beebbcab925bbafb383a8061"
+    },
+    "bodyweight-squat-v1-front.png": {
+      "bytes": 209720,
+      "sha256": "b29c4200d1a9a4d1238945aa109fff6e84ca6faf26bb9ebf9490c6145c9f7bdc"
+    },
+    "bodyweight-squat-v1-quarter.png": {
+      "bytes": 244180,
+      "sha256": "23d482c361cbb6446f7488bcd26be070bf3c0b2ac3e895f76b03421480fe718d"
+    },
+    "bodyweight-squat-v1-side.png": {
+      "bytes": 211166,
+      "sha256": "00475878660d8b4430ba8ca469a3c680b1587fa6b79ab8d36a3152edbac0d9cc"
+    },
+    "bodyweight-squat-v2-front.png": {
+      "bytes": 210930,
+      "sha256": "fab420f334e03ea707a85cd89e95930e706f0fa5dba6ffd5e22248d9bdb930d0"
+    },
+    "bodyweight-squat-v2-quarter.png": {
+      "bytes": 245045,
+      "sha256": "699a176a5cd927a2bea8022635eab2f8a7982e075040f790d4d82835f6af9255"
+    },
+    "bodyweight-squat-v2-side.png": {
+      "bytes": 212150,
+      "sha256": "73965972d5a2b3d0f5142c521e6670994555d082408f4359aaf03a4c1ab7daa8"
+    },
+    "bodyweight-squat.glb": {
+      "bytes": 2136660,
+      "sha256": "02e84b42f0ba2b5a2d452e2df2009116ddcca047e0471e0cd1690fcd41a3df85"
+    },
+    "character.glb": {
+      "bytes": 2086164,
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86"
+    },
+    "dumbbell-shoulder-press-comparison.png": {
+      "bytes": 1087040,
+      "sha256": "d9a218eaeb0951a18bc97912ad5aa31c817e6cf2468c321945f671025b6c1b5a"
+    },
+    "dumbbell-shoulder-press-v1-front.png": {
+      "bytes": 208906,
+      "sha256": "6c56961edf1aea1d861ff1da7473269be45a857dd83d793cf4c67be6d2a72566"
+    },
+    "dumbbell-shoulder-press-v1-quarter.png": {
+      "bytes": 231565,
+      "sha256": "d361ce83d1c21ac123ff3e9a8f021905326db558f644bd86c748a1a27692db1e"
+    },
+    "dumbbell-shoulder-press-v1-side.png": {
+      "bytes": 202782,
+      "sha256": "671ad8a53bad3badc352c1434c5c1aec6646824f39151e66ef60d86b31859730"
+    },
+    "dumbbell-shoulder-press-v2-front.png": {
+      "bytes": 210598,
+      "sha256": "3d94458e4782d820455748deb1234442f427a0f62e474df64c63e53d6767b4e0"
+    },
+    "dumbbell-shoulder-press-v2-quarter.png": {
+      "bytes": 232225,
+      "sha256": "8bc9cabd756a935c00eafe8dacc612734a24ac348d6f4da5712fa834360b1245"
+    },
+    "dumbbell-shoulder-press-v2-side.png": {
+      "bytes": 203197,
+      "sha256": "68468d576669e14db5e4d4987a8374a680af8ce63c452bcab8100186e0ce66a4"
+    },
+    "dumbbell-shoulder-press.glb": {
+      "bytes": 2149004,
+      "sha256": "0ee46a616b97d5d5b6c71b3ab971896be0d48167bb58881c2d3759d4eceb0ca7"
+    },
+    "forearm-plank-comparison.png": {
+      "bytes": 1093355,
+      "sha256": "aab4bdb93d0a3011771a302a173664461a408516e26298c15cb88f0d34657531"
+    },
+    "forearm-plank-v1-front.png": {
+      "bytes": 210383,
+      "sha256": "90d532adaefdb48cf2743a0b2bfd989c2bab8e383f84f9d11ae71f4e88e30608"
+    },
+    "forearm-plank-v1-quarter.png": {
+      "bytes": 241184,
+      "sha256": "795609733de0f4e18bf9c26cf3dd6b0fcd68f04e59c76718cada847a37c86f60"
+    },
+    "forearm-plank-v1-side.png": {
+      "bytes": 205892,
+      "sha256": "42cda1b33a5c8aab08defa16cb189b68a301304bef2c87fcea7cda9590d961c1"
+    },
+    "forearm-plank-v2-front.png": {
+      "bytes": 210554,
+      "sha256": "2a800fbf4305a8ec870b4c75ef49b2ea4ac1118f682402b0a320feebae38187b"
+    },
+    "forearm-plank-v2-quarter.png": {
+      "bytes": 242163,
+      "sha256": "f759e4e6cd29993f94d6f30abe840c4e3f6186f6f83efee100c33eee3e38eaea"
+    },
+    "forearm-plank-v2-side.png": {
+      "bytes": 207311,
+      "sha256": "ff2fb7a3eaac7fc629cad3ed29affad7456bb2fdb4ce62f4d5082c5dd2d89522"
+    },
+    "forearm-plank.glb": {
+      "bytes": 2118220,
+      "sha256": "04b4ba46a78da7e6f10c74fde51010e0acf6fce9771b304e75acf03861a7843d"
+    },
+    "lateral-lunge-comparison.png": {
+      "bytes": 1106675,
+      "sha256": "bd6a2b23625006d251b07a70ec4fb62fde02c54b18eedbb52111521932dacf3a"
+    },
+    "lateral-lunge-v1-front.png": {
+      "bytes": 208772,
+      "sha256": "9ea270621c07d88901c33c796ec79ac6e3593acb969dc227ecf3ab576a419681"
+    },
+    "lateral-lunge-v1-quarter.png": {
+      "bytes": 236276,
+      "sha256": "4665405329b2822c7d476e75de9ae64aad10ffc3518e0c35995fc376370b7955"
+    },
+    "lateral-lunge-v1-side.png": {
+      "bytes": 210813,
+      "sha256": "56d78815dac5ee6da2e35dc0654bf7a301136d5de634271273df2f4f3c4519b9"
+    },
+    "lateral-lunge-v2-front.png": {
+      "bytes": 210913,
+      "sha256": "aff12d00101e799c7e8a5c5e38c90407d2e5ecc2fb9f14977f964d6c76b531ca"
+    },
+    "lateral-lunge-v2-quarter.png": {
+      "bytes": 238538,
+      "sha256": "72af2e6257dac43805051c2b4053f6f7a3ed9450d194fd9e3f4c603b2bcbedbc"
+    },
+    "lateral-lunge-v2-side.png": {
+      "bytes": 211638,
+      "sha256": "848d71f9516698bf457589f1949dfbaf34bf0d698813b6e8c6568f042398ce1b"
+    },
+    "lateral-lunge.glb": {
+      "bytes": 2138604,
+      "sha256": "338eb14ed8c53e9a4c6280877f6293251da1c619266fc65bd4df3ce5cd3638ca"
+    },
+    "native-weight-proof.json": {
+      "bytes": 601207,
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+    },
+    "push-up-comparison.png": {
+      "bytes": 1074252,
+      "sha256": "1402e1c9bc2fa5823257473379ab012893aa34a55efcc726eaa35119649d942e"
+    },
+    "push-up-v1-front.png": {
+      "bytes": 207633,
+      "sha256": "b928ea413f5239b2be8aaad2795dd29195f940da848b0f0cf6d5183df30db4bd"
+    },
+    "push-up-v1-quarter.png": {
+      "bytes": 239511,
+      "sha256": "249e60ca7222ee756c0cff4138f729c24cf89afd1b7154998e1029d0f6a8862d"
+    },
+    "push-up-v1-side.png": {
+      "bytes": 201416,
+      "sha256": "e8b9358a46bbf2253326624ba6aac82a904d48d8654bcdcbba6f22ca9325cf21"
+    },
+    "push-up-v2-front.png": {
+      "bytes": 208296,
+      "sha256": "254f0ab3b4df5a67e4d417cf0f375abad184ac0f3eed3cb386c9c3e79938360f"
+    },
+    "push-up-v2-quarter.png": {
+      "bytes": 240139,
+      "sha256": "3c0208dc3039604b23e8bd1732cd848b5aed94ac639dc97a75e000f01d2424a1"
+    },
+    "push-up-v2-side.png": {
+      "bytes": 202924,
+      "sha256": "98e05ad2762c12e80e54cbb94714c3529dfee380752f06cd04c8935e425b5d15"
+    },
+    "push-up.glb": {
+      "bytes": 2136116,
+      "sha256": "75d40dae2e3bd7f2cb9bf0454dccff1e1f38bbd29cc340653d5c956343a8ef89"
+    },
+    "reverse-lunge-comparison.png": {
+      "bytes": 1092992,
+      "sha256": "f65aee0f3c06ff4017bbb6875369252738bbf20185d2da0c6283c15331d8587d"
+    },
+    "reverse-lunge-v1-front.png": {
+      "bytes": 207122,
+      "sha256": "af0ff3ea76ae7e6b50e69ef6add43c3f5fc1bfb9f6ce418ee46e0ce31e1d4846"
+    },
+    "reverse-lunge-v1-quarter.png": {
+      "bytes": 235347,
+      "sha256": "25193b6e4a0991a95f29ae70d26ce84eca92804a5b59224b4c66004cac1204ab"
+    },
+    "reverse-lunge-v1-side.png": {
+      "bytes": 208191,
+      "sha256": "587606d37a70bf3c9baf1c1640f349734acfd66a6863ad0e9aba7950adc8bd4c"
+    },
+    "reverse-lunge-v2-front.png": {
+      "bytes": 209622,
+      "sha256": "12556a544de95f4aac1059326c4e496d4a0fe8e0a0118bbbc16dd5937ed59371"
+    },
+    "reverse-lunge-v2-quarter.png": {
+      "bytes": 237338,
+      "sha256": "4c3095cb797fb1e77d7d1ed8d12330a6f03be451e9f6faa9e943495e856212a0"
+    },
+    "reverse-lunge-v2-side.png": {
+      "bytes": 209542,
+      "sha256": "a94257789b9cb2d1c8e140294b0a10b2f1a9eb39a8985a9a06feeff283b726ef"
+    },
+    "reverse-lunge.glb": {
+      "bytes": 2138588,
+      "sha256": "32cfa3ef13a1da238efbac0f7ab204b8d849543edc554dce00a3c562ce414d55"
+    },
+    "source.blend": {
+      "bytes": 2576901,
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc"
+    },
+    "standing-calf-raise-comparison.png": {
+      "bytes": 1064865,
+      "sha256": "7d44917f3deed51625613cb8cbc1bbfbc805306e92c5ea048f6d4cad29abff00"
+    },
+    "standing-calf-raise-v1-front.png": {
+      "bytes": 202803,
+      "sha256": "f2c1312941374dea13f67477b753bc705d857020437d933cd02d32d01dcb89bb"
+    },
+    "standing-calf-raise-v1-quarter.png": {
+      "bytes": 229275,
+      "sha256": "a8ac0c1d9995b6697e585f9b77fb486df79ff4d6e71e213db5ea66e24f0474c9"
+    },
+    "standing-calf-raise-v1-side.png": {
+      "bytes": 200386,
+      "sha256": "907952cfa397ec012e22136d0b729d8d0b6a4c10fd2bcb48aebad49f7b72c5a2"
+    },
+    "standing-calf-raise-v2-front.png": {
+      "bytes": 205498,
+      "sha256": "6e495e77c6dc2489c41ee081324934865675835b4c76777d44b70f6d586760cc"
+    },
+    "standing-calf-raise-v2-quarter.png": {
+      "bytes": 231197,
+      "sha256": "3531e341c7e56841ad33d83b98f2a8f2f79fc7ca66548471582e7ebfe5607ce4"
+    },
+    "standing-calf-raise-v2-side.png": {
+      "bytes": 201951,
+      "sha256": "707ccfc1a8c4c9cf5ff91b33a8f4f2664b5b40420ccdad098508ed4ec92cb6b2"
+    },
+    "standing-calf-raise.glb": {
+      "bytes": 2122616,
+      "sha256": "cd76a17097735db2a43ef0d6f00db4bb799c63e6c5bdfb5e0d9c7140a0428181"
+    },
+    "supine-serratus-punch-comparison.png": {
+      "bytes": 1127019,
+      "sha256": "915ef09d7319a39df1fdec85cff79c429cade2ccef5f26eb61ee7a52ac66b99f"
+    },
+    "supine-serratus-punch-v1-front.png": {
+      "bytes": 212853,
+      "sha256": "38828c3539fa09a4e1a9e36b91af095cddf07600e81c95d2a9f404432ebb09df"
+    },
+    "supine-serratus-punch-v1-quarter.png": {
+      "bytes": 247458,
+      "sha256": "535207cdedb596e781c7504e5ad05459c1ff2846fbdb1bdbee16014ae22a25c2"
+    },
+    "supine-serratus-punch-v1-side.png": {
+      "bytes": 216263,
+      "sha256": "dbc22cddea2a078fc18c5aecf215440608ec591e4e853288e95d8996f28adacf"
+    },
+    "supine-serratus-punch-v2-front.png": {
+      "bytes": 213648,
+      "sha256": "c3e72b3f788b56c9f58cae13d6d6530f84aadb5873643d544007b98fae226fd7"
+    },
+    "supine-serratus-punch-v2-quarter.png": {
+      "bytes": 247283,
+      "sha256": "61097c882424b24413cf4504e3316e087ce568f8862a012d651e8f913b81d7e2"
+    },
+    "supine-serratus-punch-v2-side.png": {
+      "bytes": 215598,
+      "sha256": "ff0233ebeac7f0df462529d7934521fdafd78fea02a7be6393adb6fe3b6a9e3b"
+    },
+    "supine-serratus-punch.glb": {
+      "bytes": 2121592,
+      "sha256": "daefee9c3c9a3681080c6b26284f25b30667b4d23acc910cd132624a00b2ce77"
+    }
+  }
+}

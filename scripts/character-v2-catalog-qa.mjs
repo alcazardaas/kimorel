@@ -394,14 +394,21 @@ export async function validateCatalogExercise(id, bytes) {
 export async function validateRetargetExercise(
   id,
   bytes,
-  { clip = 'rep', kind = 'repetition', profile = null } = {},
+  {
+    clip = 'rep',
+    kind = 'repetition',
+    profile = null,
+    referenceBytes: suppliedReference,
+    sourceAdjust = null,
+  } = {},
 ) {
   if (existing.includes(id)) await assertLegacyCopy(id, bytes);
   const catalog = JSON.parse(
     await readFile('packages/data/src/exercises.json', 'utf8'),
   );
   const entry = catalog.find((entry) => entry.id === id);
-  const referenceBytes = await readFile(folder + 'character.glb');
+  const referenceBytes =
+    suppliedReference ?? (await readFile(folder + 'character.glb'));
   const originalBytes = await readFile(
     'pipeline/character-v2/exercise-pilot/character.glb',
   );
@@ -543,6 +550,7 @@ export async function validateRetargetExercise(
     for (let frame = 0; frame <= 120; frame++) {
       const time = frame / 30;
       original.sample(time);
+      const restoreSource = sourceAdjust?.(source, sourceBones, sourceRest);
       playback.sample(time);
       const points = Array.from({ length: 26939 }, (_, i) => position(mesh, i));
       assert(
@@ -680,6 +688,7 @@ export async function validateRetargetExercise(
             report.loopErrorMeters,
             points[i].distanceTo(firstPoints[i]),
           );
+      restoreSource?.();
     }
   } finally {
     playback.close();

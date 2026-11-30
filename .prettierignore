@@ -54,3 +54,8 @@ pipeline/character-v2/catalog-v2-groin-1/native-weight-proof.json
 # Basic catalog attempt retains generator-bound provenance bytes.
 pipeline/character-v2/catalog-v2-basic-1/manifest.json
 pipeline/character-v2/catalog-v2-basic-1/qa-report.json
+
+# Preserve generator-bound repair evidence and observed report serialization.
+pipeline/character-v2/catalog-v2-basic-repair-1/manifest.json
+pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json

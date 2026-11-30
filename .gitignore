@@ -69,3 +69,12 @@ test-results/
 /pipeline/character-v2/catalog-v2-basic-1/supine-pelvic-tilt.glb
 /pipeline/character-v2/catalog-v2-basic-1/supine-trunk-rotation.glb
 /pipeline/character-v2/catalog-v2-basic-1/thoracic-open-book.glb
+
+# Retain complete bounded repair evidence locally; commit only two diagnostic clips.
+/pipeline/character-v2/catalog-v2-basic-repair-1/*.png
+/pipeline/character-v2/catalog-v2-basic-repair-1/bodyweight-squat.glb
+/pipeline/character-v2/catalog-v2-basic-repair-1/push-up.glb
+/pipeline/character-v2/catalog-v2-basic-repair-1/dumbbell-shoulder-press.glb
+/pipeline/character-v2/catalog-v2-basic-repair-1/reverse-lunge.glb
+/pipeline/character-v2/catalog-v2-basic-repair-1/standing-calf-raise.glb
+/pipeline/character-v2/catalog-v2-basic-repair-1/lateral-lunge.glb

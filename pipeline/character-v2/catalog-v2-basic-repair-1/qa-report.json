@@ -1,0 +1,307 @@
+{
+  "schema": "kimorel.basic-repair-qa/v1",
+  "native": {
+    "changedVertices": 951,
+    "boundaryEdges": 426
+  },
+  "results": [
+    {
+      "status": "passed-implemented-checks",
+      "id": "bodyweight-squat",
+      "sha256": "02e84b42f0ba2b5a2d452e2df2009116ddcca047e0471e0cd1690fcd41a3df85",
+      "samples": 121,
+      "source": "pipeline/character-v2/exercise-pilot/bodyweight-squat.glb",
+      "sourceSha256": "aa4d75481e1681078b6ba0122d2962937dc1b8515653091f4650c3f58f3b89c4",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 0,
+      "rotationError": 4.7913689682488325e-9,
+      "morphError": 0,
+      "loopErrorMeters": 7.414213449946892e-8,
+      "movementMeters": 0.4642274342949514,
+      "edgeRatio": 4.616387385726607,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          13071,
+          13096
+        ],
+        "time": 2,
+        "restMeters": 0.007263722509138132,
+        "posedMeters": 0.03353215696460369
+      },
+      "contacts": {
+        "left": {
+          "minimumY": 5.1223674656097895e-8,
+          "maximumY": 4.3066196083949015e-7,
+          "driftMeters": 3.7943828618339226e-7
+        },
+        "right": {
+          "minimumY": 0.00007169095134022287,
+          "maximumY": 0.00007207179083843981,
+          "driftMeters": 3.8083949821694774e-7
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-implemented-checks",
+      "id": "push-up",
+      "sha256": "75d40dae2e3bd7f2cb9bf0454dccff1e1f38bbd29cc340653d5c956343a8ef89",
+      "samples": 121,
+      "source": "pipeline/character-v2/exercise-pilot/push-up.glb",
+      "sourceSha256": "96b075f4a9868b8ea6e1d74cd2db347138f1363363d4953f98107d6f48170484",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 0,
+      "rotationError": 7.199538210045375e-8,
+      "morphError": 0,
+      "loopErrorMeters": 3.8140387123272666e-8,
+      "movementMeters": 0.2477989114311765,
+      "edgeRatio": 4.851955766541807,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          13071,
+          13096
+        ],
+        "time": 0,
+        "restMeters": 0.007263722509138132,
+        "posedMeters": 0.03524326031477228
+      },
+      "contacts": {
+        "left": {
+          "minimumY": 1.7532440915388192e-7,
+          "maximumY": 8.450948298967254e-7,
+          "driftMeters": 6.697704207428434e-7
+        },
+        "right": {
+          "minimumY": 0.00007181724842679309,
+          "maximumY": 0.0000724860639419924,
+          "driftMeters": 6.688155151993169e-7
+        },
+        "leftPalm": {
+          "minimumY": 0.002039842509450347,
+          "maximumY": 0.0023753390948253734,
+          "driftMeters": 0.00033549658537502646
+        },
+        "rightPalm": {
+          "minimumY": 0.002058653240782545,
+          "maximumY": 0.0023784206685139825,
+          "driftMeters": 0.0003197674277314374
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-implemented-checks",
+      "id": "dumbbell-shoulder-press",
+      "sha256": "0ee46a616b97d5d5b6c71b3ab971896be0d48167bb58881c2d3759d4eceb0ca7",
+      "samples": 121,
+      "source": "pipeline/character-v2/exercise-pilot/dumbbell-shoulder-press.glb",
+      "sourceSha256": "1013c7f16017c34e50df2288291b4458f9d91f171d62cd6649f4434dcc614c42",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 0,
+      "rotationError": 1.1010224920671163e-7,
+      "morphError": 0,
+      "loopErrorMeters": 2.6028693087379587e-9,
+      "movementMeters": 0.4224041980376619,
+      "edgeRatio": 5.84298099256652,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 2,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04379026897348507
+      },
+      "contacts": {
+        "left": {
+          "minimumY": 4.428858910148631e-7,
+          "maximumY": 4.428858910148631e-7,
+          "driftMeters": 0
+        },
+        "right": {
+          "minimumY": 0.00007208449329921054,
+          "maximumY": 0.00007208449329921054,
+          "driftMeters": 0
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-implemented-checks",
+      "id": "reverse-lunge",
+      "sha256": "32cfa3ef13a1da238efbac0f7ab204b8d849543edc554dce00a3c562ce414d55",
+      "samples": 121,
+      "source": "assets/exercises/reverse-lunge.glb",
+      "sourceSha256": "37d660a3ce2a27733b77dfe348873eca6a2121fa6bfaa32f3dc8f9f78141637a",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.477960872005716e-7,
+      "rotationError": 7.4495964952348e-14,
+      "morphError": 7.81839204766488e-8,
+      "loopErrorMeters": 1.0533983227904545e-7,
+      "movementMeters": 0.6700001909391172,
+      "edgeRatio": 4.279122578262883,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 2,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.031395225088050725
+      },
+      "contacts": {
+        "left": {
+          "minimumY": 1.0041425654340463e-7,
+          "maximumY": 4.100455764238786e-7,
+          "driftMeters": 3.09631319880474e-7
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-implemented-checks",
+      "id": "standing-calf-raise",
+      "sha256": "cd76a17097735db2a43ef0d6f00db4bb799c63e6c5bdfb5e0d9c7140a0428181",
+      "samples": 121,
+      "source": "assets/exercises/standing-calf-raise.glb",
+      "sourceSha256": "c9b41a083fdb1244d24e865fadd5e19224a1b3319dde52903ca5357ad6357ab7",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.994165753512653e-7,
+      "rotationError": 3.3306690738754696e-15,
+      "morphError": 0,
+      "loopErrorMeters": 1.8173863673388768e-8,
+      "movementMeters": 0.050026909321161654,
+      "edgeRatio": 1.5443722441471182,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          12560,
+          12580
+        ],
+        "time": 0,
+        "restMeters": 0.011708710510397657,
+        "posedMeters": 0.01808260752701178
+      },
+      "contacts": {
+        "left": {
+          "minimumY": -0.004613308219289916,
+          "maximumY": 0.0017223039220047517,
+          "driftMeters": 0.006335612141294668
+        },
+        "right": {
+          "minimumY": -0.0046117862419301076,
+          "maximumY": 0.0017280777909021022,
+          "driftMeters": 0.00633986403283221
+        }
+      },
+      "heelRiseMeters": 0.0504998656055441,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-implemented-checks",
+      "id": "lateral-lunge",
+      "sha256": "338eb14ed8c53e9a4c6280877f6293251da1c619266fc65bd4df3ce5cd3638ca",
+      "samples": 121,
+      "source": "assets/exercises/lateral-lunge.glb",
+      "sourceSha256": "6dbb983b29ddeedac1d2897b11918c9a97c2b2481cb3075b617be20e44df3111",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.594161364292936e-7,
+      "rotationError": 7.142275659788311e-10,
+      "morphError": 1.2637559354544692e-7,
+      "loopErrorMeters": 1.0533982687112665e-7,
+      "movementMeters": 0.3740473790708737,
+      "edgeRatio": 3.30871952199628,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 2,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.024275535988144154
+      },
+      "contacts": {
+        "left": {
+          "minimumY": 5.563724573536682e-7,
+          "maximumY": 6.977200180252607e-7,
+          "driftMeters": 1.413475606715925e-7
+        },
+        "right": {
+          "minimumY": 0.00007219950334266985,
+          "maximumY": 0.00007246693289851211,
+          "driftMeters": 2.674295558422607e-7
+        }
+      },
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    {
+      "status": "passed-implemented-checks",
+      "id": "forearm-plank",
+      "sha256": "04b4ba46a78da7e6f10c74fde51010e0acf6fce9771b304e75acf03861a7843d",
+      "samples": 121,
+      "source": "assets/exercises/forearm-plank.glb",
+      "sourceSha256": "53a62fcf59f0bbb8a416f329d22c3b00e26c55be5374e77e73b7bad055c67e84",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 2.5791603788005907e-7,
+      "rotationError": 1.3033644052917737e-8,
+      "morphError": 0,
+      "loopErrorMeters": 0,
+      "movementMeters": 0,
+      "edgeRatio": 4.41632404896376,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          13071,
+          13096
+        ],
+        "time": 0,
+        "restMeters": 0.007263722509138132,
+        "posedMeters": 0.03207895240210611
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "anatomicalPatchContacts": {
+        "leftForearm": {
+          "minimumY": 0.000041288994077493067,
+          "maximumY": 0.000041288994077493067
+        },
+        "rightForearm": {
+          "minimumY": -0.00010718633732359137,
+          "maximumY": -0.00010718633732359137
+        }
+      },
+      "minimumSkinY": -0.00010718633732359137
+    },
+    {
+      "id": "supine-serratus-punch",
+      "status": "rejected",
+      "error": "Fixed anatomical support back: {\"lo\":0.014000336465243807,\"hi\":0.014000336465243807,\"core\":{\"id\":\"supine-serratus-punch\",\"sha256\":\"daefee9c3c9a3681080c6b26284f25b30667b4d23acc910cd132624a00b2ce77\",\"samples\":121,\"source\":\"assets/exercises/supine-serratus-punch.glb\",\"sourceSha256\":\"3d37afc9ef0f517c4c3633c44b0b1be642dee92a1c11898e31b42530a0fa66a5\",\"bodySha256\":\"07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86\",\"jointErrorMeters\":4.4959904676712427e-7,\"rotationError\":4.550048671170259e-8,\"morphError\":5.951433779127768e-8,\"loopErrorMeters\":0,\"movementMeters\":0.05500003463022933,\"edgeRatio\":5.4256251347252045,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[12264,13095],\"time\":2,\"restMeters\":0.007494508202096729,\"posedMeters\":0.04066239207370021},\"contacts\":{},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false},\"minimumSkinY\":-0.0026140246529823795}"
+    }
+  ],
+  "rejected": 1,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "limitations": [
+    "Sampled engineering checks are not full visual/temporal acceptance or authorization for rollout.",
+    "Full-batch source, neutral and image binding uses retained local artifacts; fixture-only checkout is not complete-batch evidence."
+  ]
+}
