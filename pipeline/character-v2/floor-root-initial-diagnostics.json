@@ -1,0 +1,1816 @@
+{
+  "schema": "kimorel.floor-root-plan/v1",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "contractsSha256": "13ea41ff96a5c4273bf17d6e289235c8be4b725c1d64b8d50c1b68960e0c20e1",
+  "results": [
+    {
+      "id": "side-lying-clamshell",
+      "family": "side-support",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "pelvisSide",
+          "from": 0,
+          "to": 1,
+          "vertices": 172,
+          "samples": 121,
+          "minimumY": 0.028972075616132135,
+          "maximumY": 0.028972075616132135,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sideFoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 262,
+          "samples": 121,
+          "minimumY": 0.0052910333282995825,
+          "maximumY": 0.0052910333282995825,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_upper_arm",
+          "patch": "shoulderSide",
+          "from": 0,
+          "to": 1,
+          "vertices": 146,
+          "samples": 121,
+          "minimumY": 0.10142726672687984,
+          "maximumY": 0.10142726672687984,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.002704228826355252,
+      "rootInterval": {
+        "lower": -0.005295771173644748,
+        "upper": -0.09342726672687984,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 6.615792700828586e-7,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [
+        "right_foot"
+      ],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "side-lying-clamshell",
+        "sha256": "7c767dc040f4e5fec2a9e315e78cc254e665ebdcbf513fbf7b12d465051b7774",
+        "samples": 121,
+        "source": "assets/exercises/side-lying-clamshell.glb",
+        "sourceSha256": "72d3e6fc0c214a101825e8f4c6acd15f8aca9ac3945fbcd14cd04bdc4231b0df",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.607244602549201e-7,
+        "rotationError": 2.3756967282295705e-8,
+        "morphError": 0,
+        "loopErrorMeters": 3.027291454502241e-7,
+        "movementMeters": 0.22240507713147026,
+        "edgeRatio": 4.7007601122548275,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12264,
+            13095
+          ],
+          "time": 0,
+          "restMeters": 0.007494508202096729,
+          "posedMeters": 0.03522988521738294
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "side-lying-hip-abduction",
+      "family": "side-support",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "pelvisSide",
+          "from": 0,
+          "to": 1,
+          "vertices": 172,
+          "samples": 121,
+          "minimumY": 0.03261646587769621,
+          "maximumY": 0.03517007364334519,
+          "driftMeters": 0.002553607765648981
+        },
+        {
+          "bone": "left_upper_arm",
+          "patch": "shoulderSide",
+          "from": 0,
+          "to": 1,
+          "vertices": 146,
+          "samples": 121,
+          "minimumY": 0.10142726672687984,
+          "maximumY": 0.10142726672687984,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.0009732569465076555,
+      "rootInterval": {
+        "lower": -0.0070267430534923445,
+        "upper": -0.09342726672687984,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "side-lying-hip-abduction",
+        "sha256": "1f5a9c281b0951de075598f9de6567d47c383b442b614226dadf8caeddb9b0f9",
+        "samples": 121,
+        "source": "assets/exercises/side-lying-hip-abduction.glb",
+        "sourceSha256": "908b1ae11f4b446558d604cfd77c43b481964155ceed900962a32b59c2d50b3a",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.886570733875019e-7,
+        "rotationError": 1.0007146444834802e-8,
+        "morphError": 6.631032234416523e-8,
+        "loopErrorMeters": 1.899927097656434e-7,
+        "movementMeters": 0.5369171057273786,
+        "edgeRatio": 4.7007601122548275,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12264,
+            13095
+          ],
+          "time": 0,
+          "restMeters": 0.007494508202096729,
+          "posedMeters": 0.03522988521738294
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "side-plank",
+      "family": "side-support",
+      "supports": [
+        {
+          "bone": "left_foot",
+          "patch": "sideFoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 262,
+          "samples": 121,
+          "minimumY": -0.004709216935588845,
+          "maximumY": -0.004709216935588845,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sideFoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 262,
+          "samples": 121,
+          "minimumY": -0.004709141532137973,
+          "maximumY": -0.004709141532137973,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_forearm",
+          "patch": "forearm:left_forearm",
+          "from": 0,
+          "to": 1,
+          "vertices": 154,
+          "samples": 121,
+          "minimumY": -0.0003173833361949088,
+          "maximumY": -0.0003173833361949088,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.004709216935588845,
+      "rootInterval": {
+        "lower": -0.0032907830644111555,
+        "upper": 0.00831738333619491,
+        "rootY": 0,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "side-plank",
+        "sha256": "7ff09cebc9e43ee3d779535f44b93277d2f1262c71b9379ae5673d99e4ed20a9",
+        "samples": 121,
+        "source": "assets/exercises/side-plank.glb",
+        "sourceSha256": "4dfc03975511ba96a188dd152c3d9b50a7608ec4d57d18c9d891fdd48dd80dd9",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.6311244953958806e-7,
+        "rotationError": 1.0752172985295516e-7,
+        "morphError": 1.827416841460039e-8,
+        "loopErrorMeters": 0,
+        "movementMeters": 0,
+        "edgeRatio": 4.213938779374035,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13070,
+            13096
+          ],
+          "time": 0,
+          "restMeters": 0.0068712309724442465,
+          "posedMeters": 0.028954946656818775
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "thoracic-open-book",
+      "family": "side-support",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "pelvisSide",
+          "from": 0,
+          "to": 1,
+          "vertices": 172,
+          "samples": 121,
+          "minimumY": 0.028972075616132135,
+          "maximumY": 0.02905690770008072,
+          "driftMeters": 0.00008483208394858416
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sideFoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 262,
+          "samples": 121,
+          "minimumY": 0.0052910333282995825,
+          "maximumY": 0.0052910333282995825,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.002704228826355252,
+      "rootInterval": {
+        "lower": -0.005295771173644748,
+        "upper": -0.02105690770008072,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 2.5906251563104427e-7,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "chest": 0.35000012531062336
+      },
+      "elevatedPairedBones": [
+        "right_foot"
+      ],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "thoracic-open-book",
+        "sha256": "f7a22f41817ec576eda49b0ea3324bfcdc69ec5116e6c840b2474c645f38ee17",
+        "samples": 121,
+        "source": "assets/exercises/thoracic-open-book.glb",
+        "sourceSha256": "b6a55d1e9f97a7facb1ea0626e69aeef69a6829adeca004f90e973977392074f",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 7.764284142521884e-7,
+        "rotationError": 1.2185794673325034e-7,
+        "morphError": 0,
+        "loopErrorMeters": 6.051181394769416e-8,
+        "movementMeters": 0.7208225995057373,
+        "edgeRatio": 5.2310792306078175,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            15845,
+            15847
+          ],
+          "time": 0.43333333333333335,
+          "restMeters": 0.005363699787233592,
+          "posedMeters": 0.028057938556213212
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "bird-dog",
+      "family": "quadruped",
+      "supports": [
+        {
+          "bone": "right_hand",
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 0.5,
+          "vertices": 15,
+          "samples": 61,
+          "minimumY": 0.013126009496017513,
+          "maximumY": 0.013126023708126145,
+          "driftMeters": 1.4212108632311038e-8
+        },
+        {
+          "bone": "left_shin",
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 0.5,
+          "vertices": 309,
+          "samples": 61,
+          "minimumY": 0.005134241522278937,
+          "maximumY": 0.0051342603613704985,
+          "driftMeters": 1.883909156192437e-8
+        },
+        {
+          "bone": "left_hand",
+          "patch": "palm:left_hand",
+          "from": 0.5,
+          "to": 1,
+          "vertices": 16,
+          "samples": 61,
+          "minimumY": 0.013110302852081224,
+          "maximumY": 0.013110302852081224,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_shin",
+          "patch": "patella:right_shin",
+          "from": 0.5,
+          "to": 1,
+          "vertices": 310,
+          "samples": 61,
+          "minimumY": 0.00513828763336786,
+          "maximumY": 0.00513828763336786,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": 0.0037988406420366855,
+      "rootInterval": {
+        "lower": -0.011798840642036686,
+        "upper": -0.005126023708126145,
+        "rootY": -0.008462432175081415,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 3.2141805956250935e-8,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "bird-dog",
+        "sha256": "759437ee253405cb3b0a43974442b65a4e2bc7e4c8bd091e45b08949bd52e0e1",
+        "samples": 121,
+        "source": "assets/exercises/bird-dog.glb",
+        "sourceSha256": "1be835a6ac79a6992fcc188276f236d7b7f192e6c8203bf7eb1c1c1eccf3d1bf",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 5.66032623874868e-7,
+        "rotationError": 5.369589750614523e-8,
+        "morphError": 0,
+        "loopErrorMeters": 3.6626004926321817e-8,
+        "movementMeters": 0.6228965056716342,
+        "edgeRatio": 5.6998947740887305,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13071,
+            13096
+          ],
+          "time": 0.7,
+          "restMeters": 0.007263722509138132,
+          "posedMeters": 0.04140245397026712
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "cat-cow",
+      "family": "quadruped",
+      "supports": [
+        {
+          "bone": "left_hand",
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 16,
+          "samples": 121,
+          "minimumY": 0.013127214871557994,
+          "maximumY": 0.01317176349081432,
+          "driftMeters": 0.000044548619256325195
+        },
+        {
+          "bone": "right_hand",
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.013142844971589187,
+          "maximumY": 0.013187028527477319,
+          "driftMeters": 0.00004418355588813212
+        },
+        {
+          "bone": "left_shin",
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "vertices": 309,
+          "samples": 121,
+          "minimumY": 0.006045600183104053,
+          "maximumY": 0.008126693781462514,
+          "driftMeters": 0.002081093598358461
+        },
+        {
+          "bone": "right_shin",
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "vertices": 310,
+          "samples": 121,
+          "minimumY": 0.0060720247815888185,
+          "maximumY": 0.008131697915113617,
+          "driftMeters": 0.0020596731335247986
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 0.01000002348485677,
+          "maximumY": 0.010000380090623085,
+          "driftMeters": 3.5660576631554863e-7
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 577,
+          "samples": 121,
+          "minimumY": 0.010071668196918494,
+          "maximumY": 0.010072016464572297,
+          "driftMeters": 3.482676538026086e-7
+        }
+      ],
+      "minimumSkinY": 0.006045600183104053,
+      "rootInterval": {
+        "lower": -0.014045600183104053,
+        "upper": -0.0051870285274773185,
+        "rootY": -0.009616314355290687,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0.00021910822123869385,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "spine": 0.2800000856636401,
+        "chest": 0.12000011634863714
+      },
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "cat-cow",
+        "sha256": "c3a6d4ee9decc4b2db67f100bd58de11b5897674d1df7ce56cf3091025946d79",
+        "samples": 121,
+        "source": "assets/exercises/cat-cow.glb",
+        "sourceSha256": "bf2e74db53d8873f846024f718c786c3fa75b74c0f30665fa9b253135d4a078e",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 5.49708138817393e-7,
+        "rotationError": 1.479883438015861e-9,
+        "morphError": 0,
+        "loopErrorMeters": 4.970291009106104e-8,
+        "movementMeters": 0.05456549754769356,
+        "edgeRatio": 5.291193022316136,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13071,
+            13096
+          ],
+          "time": 3,
+          "restMeters": 0.007263722509138132,
+          "posedMeters": 0.038433757856392345
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "fire-hydrant",
+      "family": "quadruped",
+      "supports": [
+        {
+          "bone": "left_hand",
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 16,
+          "samples": 121,
+          "minimumY": 0.013110302852081224,
+          "maximumY": 0.013110302852081224,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_hand",
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.013126009496017513,
+          "maximumY": 0.013126009496017513,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_shin",
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "vertices": 309,
+          "samples": 121,
+          "minimumY": 0.005134241522278937,
+          "maximumY": 0.005134241522278937,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 0.010000234880396818,
+          "maximumY": 0.010000234880396818,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": 0.005134241522278937,
+      "rootInterval": {
+        "lower": -0.013134241522278937,
+        "upper": -0.005126009496017513,
+        "rootY": -0.009130125509148225,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "fire-hydrant",
+        "sha256": "6fd5dac81a0e8ff960732998f563a32648668788852ca691a829e1ef8459dd22",
+        "samples": 121,
+        "source": "assets/exercises/fire-hydrant.glb",
+        "sourceSha256": "a25e488ee30a3ca8ff785d4ae756fe76035ab9c19050b081d574d3062e115435",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.6571817612224487e-7,
+        "rotationError": 1.380441227993856e-8,
+        "morphError": 0,
+        "loopErrorMeters": 3.573035222817258e-8,
+        "movementMeters": 0.33382150263515376,
+        "edgeRatio": 5.094378426603883,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13071,
+            13096
+          ],
+          "time": 0,
+          "restMeters": 0.007263722509138132,
+          "posedMeters": 0.03700415124739032
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "family": "quadruped",
+      "supports": [
+        {
+          "bone": "left_hand",
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 16,
+          "samples": 121,
+          "minimumY": 0.013110302852081224,
+          "maximumY": 0.013110302852081224,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_hand",
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.013126009496017513,
+          "maximumY": 0.013126009496017513,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_shin",
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "vertices": 309,
+          "samples": 121,
+          "minimumY": 0.005134241522278937,
+          "maximumY": 0.005134241522278937,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 0.010000234880396818,
+          "maximumY": 0.010000234880396818,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": 0.004065817555504531,
+      "rootInterval": {
+        "lower": -0.01206581755550453,
+        "upper": -0.005126009496017513,
+        "rootY": -0.008595913525761022,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "quadruped-hip-extension",
+        "sha256": "4fb8dfc2b635b5f50cc443c4f95bc3292c0fbc50fe2df3441fd6cda84f47c66d",
+        "samples": 121,
+        "source": "assets/exercises/quadruped-hip-extension.glb",
+        "sourceSha256": "222be17bc03c4742a99cca68aef059dc999106747ca72b639a56a478f3b9f6fa",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.6571817612224487e-7,
+        "rotationError": 1.0070734246525603e-9,
+        "morphError": 0,
+        "loopErrorMeters": 3.573035222817258e-8,
+        "movementMeters": 0.38852554694304703,
+        "edgeRatio": 5.094378426603883,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13071,
+            13096
+          ],
+          "time": 0,
+          "restMeters": 0.007263722509138132,
+          "posedMeters": 0.03700415124739032
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "family": "quadruped",
+      "supports": [
+        {
+          "bone": "left_hand",
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "vertices": 16,
+          "samples": 121,
+          "minimumY": 0.013109130630050711,
+          "maximumY": 0.01325492443018422,
+          "driftMeters": 0.00014579380013350803
+        },
+        {
+          "bone": "left_shin",
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "vertices": 309,
+          "samples": 121,
+          "minimumY": 0.005134241522278937,
+          "maximumY": 0.005134241522278937,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_shin",
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "vertices": 310,
+          "samples": 121,
+          "minimumY": 0.00513828763336786,
+          "maximumY": 0.00513828763336786,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 0.010000234880396818,
+          "maximumY": 0.010000234880396818,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 577,
+          "samples": 121,
+          "minimumY": 0.010071876608125821,
+          "maximumY": 0.010071876608125821,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": 0.005134241522278937,
+      "rootInterval": {
+        "lower": -0.013134241522278937,
+        "upper": -0.005254924430184219,
+        "rootY": -0.009194582976231578,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0.0014858168105631366,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "chest": 0.4500002227350316
+      },
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "quadruped-thoracic-rotation",
+        "sha256": "01aa7584537a70092fd309aba2d481bfc74948aaa04963b8307679fa7ae2e8e2",
+        "samples": 121,
+        "source": "assets/exercises/quadruped-thoracic-rotation.glb",
+        "sourceSha256": "117a18c877a1641ddc94de4b5ee4d7fc1870e67bc653e70d0dc4e98380ddfb0a",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 5.49208645420546e-7,
+        "rotationError": 3.4431058781869694e-8,
+        "morphError": 0,
+        "loopErrorMeters": 3.6626004926321817e-8,
+        "movementMeters": 0.4912830264295649,
+        "edgeRatio": 5.6530192153814705,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13071,
+            13096
+          ],
+          "time": 2,
+          "restMeters": 0.007263722509138132,
+          "posedMeters": 0.04106196291935677
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "bicycle-crunch",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "sacrum",
+          "from": 0,
+          "to": 1,
+          "vertices": 126,
+          "samples": 121,
+          "minimumY": -0.011542617340297918,
+          "maximumY": -0.0044034082165260065,
+          "driftMeters": 0.007139209123771912
+        }
+      ],
+      "minimumSkinY": -0.020720499376111236,
+      "rootInterval": {
+        "lower": 0.012720499376111236,
+        "upper": 0.012403408216526007,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "spine": 0.11999998162551619
+      },
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "bicycle-crunch",
+        "sha256": "24ffe35bd3ca2ae27829d6fd2c63d6bc331e5972b85465e876b24f74a59318e0",
+        "samples": 121,
+        "source": "assets/exercises/bicycle-crunch.glb",
+        "sourceSha256": "b7a7f0a33b976c9f3f893f901baa5512a2c9ac58dc51e1399d7115d26aa4c2b6",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 6.068732754648519e-7,
+        "rotationError": 5.012920079039418e-10,
+        "morphError": 4.433688702842886e-7,
+        "loopErrorMeters": 8.560737486197927e-8,
+        "movementMeters": 0.5205359567414133,
+        "edgeRatio": 5.321957816221186,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13070,
+            13096
+          ],
+          "time": 3,
+          "restMeters": 0.0068712309724442465,
+          "posedMeters": 0.03656840138086076
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "curl-up",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "sacrum",
+          "from": 0,
+          "to": 1,
+          "vertices": 126,
+          "samples": 121,
+          "minimumY": -0.01020154841814424,
+          "maximumY": -0.004359345093999397,
+          "driftMeters": 0.005842203324144842
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 2.4968461499047523e-7,
+          "maximumY": 2.4968461499047523e-7,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 577,
+          "samples": 121,
+          "minimumY": 0.00007189084173838019,
+          "maximumY": 0.00007189084173838019,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.018619595190842664,
+      "rootInterval": {
+        "lower": 0.010619595190842664,
+        "upper": 0.00792810915826162,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "spine": 0.279999997131436
+      },
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "curl-up",
+        "sha256": "1da8ce59b87ac1f2b8614e2b7393d4a887f41ff6d51c13dbc5868c05ef062e5f",
+        "samples": 121,
+        "source": "assets/exercises/curl-up.glb",
+        "sourceSha256": "86ac35a00d83aed746bbdc7ee28064488adcbfb47735789ebc91720abc1d68f7",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 3.901494146516619e-7,
+        "rotationError": 3.821415084370727e-8,
+        "morphError": 8.86879331085666e-8,
+        "loopErrorMeters": 3.585049547475912e-9,
+        "movementMeters": 0.17665792437093553,
+        "edgeRatio": 4.259319607993265,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            17193,
+            17195
+          ],
+          "time": 2,
+          "restMeters": 0.0076703415099455335,
+          "posedMeters": 0.03267043599331568
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "dead-bug",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.02210334366407347,
+          "maximumY": 0.02210334366407347,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.01319566482710147,
+      "rootInterval": {
+        "lower": 0.00519566482710147,
+        "upper": -0.01410334366407347,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval",
+        "Core retarget/deformation: whole-mesh 6x deformation bound: {\"id\":\"dead-bug\",\"sha256\":\"e589bbec94597fb7d472bb9520ab4fb8306caaf2a371a56ce2a8c3411abd053b\",\"samples\":121,\"source\":\"assets/exercises/dead-bug.glb\",\"sourceSha256\":\"1d2834871515e4f481a397f75c613c4b84f434eac1855008d51eabf5687b5fb1\",\"bodySha256\":\"07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86\",\"jointErrorMeters\":8.711931580501792e-7,\"rotationError\":7.626916853631371e-8,\"morphError\":4.172323518902843e-7,\"loopErrorMeters\":7.019159579485167e-8,\"movementMeters\":0.7353920056210931,\"edgeRatio\":6.004443080461034,\"testedEdges\":78222,\"worstEdge\":{\"vertices\":[13071,13096],\"time\":2.433333333333333,\"restMeters\":0.007263722509138132,\"posedMeters\":0.043614608358383516},\"contacts\":{},\"heelRiseMeters\":0,\"anatomicalValidation\":false,\"humanApproval\":false}\n\n1 !== 0\n"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": null
+    },
+    {
+      "id": "glute-bridge",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": -2.495159938560587e-8,
+          "maximumY": 4.422248629960823e-7,
+          "driftMeters": 4.671764623816882e-7
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 577,
+          "samples": 121,
+          "minimumY": 0.0000716129917682027,
+          "maximumY": 0.00007208727749631605,
+          "driftMeters": 4.7428572811335223e-7
+        },
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.021789292224941886,
+          "maximumY": 0.033045687396077404,
+          "driftMeters": 0.011256395171135518
+        }
+      ],
+      "minimumSkinY": -0.008438468472941784,
+      "rootInterval": {
+        "lower": 0.00043846847294178384,
+        "upper": -0.025045687396077404,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 2.1979742159672355e-7,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [
+        "back vertical contact drift",
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "glute-bridge",
+        "sha256": "c5131760afe4974c906478c2f9872ab5008cc01c22f1001daa2911a731bf7096",
+        "samples": 121,
+        "source": "assets/exercises/glute-bridge.glb",
+        "sourceSha256": "cfe5b79282955a8bd49aa9233890986435cc5ca04745ab1dd3bddc56c581d208",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 3.541440861020132e-7,
+        "rotationError": 7.51620987671231e-14,
+        "morphError": 8.821656660717991e-8,
+        "loopErrorMeters": 5.026781208996429e-8,
+        "movementMeters": 0.19633362579258046,
+        "edgeRatio": 4.0151717325300895,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 4,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.008926291547139188
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "hollow-body-hold",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "sacrum",
+          "from": 0,
+          "to": 1,
+          "vertices": 126,
+          "samples": 121,
+          "minimumY": -0.011617120820245942,
+          "maximumY": -0.011617120820245942,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.020761640297443176,
+      "rootInterval": {
+        "lower": 0.012761640297443175,
+        "upper": 0.019617120820245942,
+        "rootY": 0.016189380558844557,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "hollow-body-hold",
+        "sha256": "0494844da945e600d2fe53bf20800cfc717a9f126ed9c1c7a12e548682a021a4",
+        "samples": 121,
+        "source": "assets/exercises/hollow-body-hold.glb",
+        "sourceSha256": "088dd9c4c24a8190646853c80380aa8d17a2e840a2781b6cbec4420cebff0746",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.780576391486865e-7,
+        "rotationError": 3.940490045373224e-9,
+        "morphError": 0,
+        "loopErrorMeters": 0,
+        "movementMeters": 0,
+        "edgeRatio": 5.239751756065452,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            14806,
+            14808
+          ],
+          "time": 0,
+          "restMeters": 0.004291352552957034,
+          "posedMeters": 0.022485622075252582
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "reverse-crunch",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.021789292224941886,
+          "maximumY": 0.022836672033356254,
+          "driftMeters": 0.0010473798084143678
+        }
+      ],
+      "minimumSkinY": -0.012922846182460371,
+      "rootInterval": {
+        "lower": 0.004922846182460371,
+        "upper": -0.014836672033356254,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "spine": 0.14999984317214818,
+        "chest": 0.1500000452749895
+      },
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "reverse-crunch",
+        "sha256": "13839ca0c8b8156a8f223ab0d8e118a2a33fa069d50fe1f8564c12f374ebe19b",
+        "samples": 121,
+        "source": "assets/exercises/reverse-crunch.glb",
+        "sourceSha256": "f0d6146cdf94849f176221e8c86acd657c5273e2471f6fccee51706713a87183",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 6.304383807099791e-7,
+        "rotationError": 7.571721027943568e-14,
+        "morphError": 0,
+        "loopErrorMeters": 7.929647875126993e-8,
+        "movementMeters": 0.23323795180612533,
+        "edgeRatio": 3.1219878508594388,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 2,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.006940618140344763
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.021789292224941886,
+          "maximumY": 0.031416547561844074,
+          "driftMeters": 0.009627255336902188
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 2.3167168603649424e-8,
+          "maximumY": 3.877927082264476e-7,
+          "driftMeters": 3.646255396227982e-7
+        }
+      ],
+      "minimumSkinY": -0.008236063565503477,
+      "rootInterval": {
+        "lower": 0.00023606356550347728,
+        "upper": -0.023416547561844074,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 1.699987490777488e-7,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [
+        "back vertical contact drift",
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "single-leg-glute-bridge",
+        "sha256": "c1aa5153ee327e5568f3e502cdf014a7d9945f2eddb9d23f44cde17fa6e7c046",
+        "samples": 121,
+        "source": "assets/exercises/single-leg-glute-bridge.glb",
+        "sourceSha256": "f4e4fde2f92e2d381a9069109e46ff7e051783e1ad4da51011802f1b75716184",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.835172407181429e-7,
+        "rotationError": 1.099120794378905e-13,
+        "morphError": 0,
+        "loopErrorMeters": 5.026781208996429e-8,
+        "movementMeters": 0.1748290365113228,
+        "edgeRatio": 4.91932722648029,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 0.7333333333333333,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.010936356391329921
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "straight-leg-raise",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "sacrum",
+          "from": 0,
+          "to": 1,
+          "vertices": 126,
+          "samples": 121,
+          "minimumY": -0.006538455936556079,
+          "maximumY": -0.004724649389805492,
+          "driftMeters": 0.001813806546750587
+        },
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.021789308556328657,
+          "maximumY": 0.021789308556328657,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": -0.013045596357925241,
+      "rootInterval": {
+        "lower": 0.005045596357925241,
+        "upper": -0.013789308556328657,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "straight-leg-raise",
+        "sha256": "28706c150c485d38b752f20b6408dd24be0a1aa160a8def7d86e6066539096bc",
+        "samples": 121,
+        "source": "assets/exercises/straight-leg-raise.glb",
+        "sourceSha256": "0c224fcf3e754f48e35800d2772ce891c1c6cbb89c015dffc1a597fe6b23715d",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 6.339863449630412e-7,
+        "rotationError": 8.593126210598712e-14,
+        "morphError": 1.1912129116442571e-7,
+        "loopErrorMeters": 1.500302427506095e-8,
+        "movementMeters": 0.5765818823505505,
+        "edgeRatio": 3.9808664007884236,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 2,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.008850025969189804
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "supine-heel-slide",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.021789308556328657,
+          "maximumY": 0.021789308556328657,
+          "driftMeters": 0
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 577,
+          "samples": 121,
+          "minimumY": 0.00007207878991617907,
+          "maximumY": 0.00007207878991617907,
+          "driftMeters": 0
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "sliding": true,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": 1.8479046298008894e-7,
+          "maximumY": 5.610304132253746e-7,
+          "driftMeters": 3.7623995024528567e-7
+        }
+      ],
+      "minimumSkinY": -0.013196448425096964,
+      "rootInterval": {
+        "lower": 0.005196448425096964,
+        "upper": -0.013789308556328657,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 1.7016651707409094e-7,
+      "maximumSlidingSkinErrorMeters": 1.7897706994229878e-7,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "supine-heel-slide",
+        "sha256": "3aa5c0fac8d4f5c8fb0b89e09c10569bb60be801e1abda61c5915e4a059f3da3",
+        "samples": 121,
+        "source": "assets/exercises/supine-heel-slide.glb",
+        "sourceSha256": "933f07e9af352873f4b89944b9608c5deafbfaf58758c551a8b58a69ad0a0360",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 3.272366883862202e-7,
+        "rotationError": 8.804068585277491e-14,
+        "morphError": 8.530984385579643e-8,
+        "loopErrorMeters": 5.149630305985102e-8,
+        "movementMeters": 0.44999997339183145,
+        "edgeRatio": 4.342617833632209,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 2,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.009654250289409406
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "supine-pelvic-tilt",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.021678126026200784,
+          "maximumY": 0.021789308556328657,
+          "driftMeters": 0.00011118253012787349
+        },
+        {
+          "bone": "left_foot",
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 573,
+          "samples": 121,
+          "minimumY": -1.003082806452088e-7,
+          "maximumY": 3.9375389018943274e-7,
+          "driftMeters": 4.940621708346415e-7
+        },
+        {
+          "bone": "right_foot",
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "vertices": 577,
+          "samples": 121,
+          "minimumY": 0.00007153734209229892,
+          "maximumY": 0.00007203783233498268,
+          "driftMeters": 5.004902426837543e-7
+        }
+      ],
+      "minimumSkinY": -0.008438468472941784,
+      "rootInterval": {
+        "lower": 0.00043846847294178384,
+        "upper": -0.013789308556328657,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 1.6489365473049133e-7,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "spine": 0.07000010513686247
+      },
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "supine-pelvic-tilt",
+        "sha256": "40ce3d53924cd1579ea73c0fefe5822989d58f87752a7bfed252248efe2f2898",
+        "samples": 121,
+        "source": "assets/exercises/supine-pelvic-tilt.glb",
+        "sourceSha256": "42874192229b750b787e0d39c44c674f5f879bbc6a5f8172cd63244ddd03b30d",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 2.9750467212572395e-7,
+        "rotationError": 5.5844218138645374e-14,
+        "morphError": 9.590742644505212e-8,
+        "loopErrorMeters": 5.026781208996429e-8,
+        "movementMeters": 0.036678842825755245,
+        "edgeRatio": 4.0151717325300895,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 4,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.008926291547139188
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "supine-trunk-rotation",
+      "family": "supine",
+      "supports": [
+        {
+          "bone": "chest",
+          "patch": "back",
+          "from": 0,
+          "to": 1,
+          "vertices": 15,
+          "samples": 121,
+          "minimumY": 0.01959261681026602,
+          "maximumY": 0.02530745940790832,
+          "driftMeters": 0.005714842597642298
+        }
+      ],
+      "minimumSkinY": -0.028713648593129804,
+      "rootInterval": {
+        "lower": 0.020713648593129803,
+        "upper": -0.01730745940790832,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "spine": 0.3800001237697463
+      },
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "supine-trunk-rotation",
+        "sha256": "16213486b1f129325ea353485d9a54fd9bbec35011455f4ee712634805f7b7f6",
+        "samples": 121,
+        "source": "assets/exercises/supine-trunk-rotation.glb",
+        "sourceSha256": "d04c3386fd1165eed4f90101686ac4397e7ca58094549949d8b57195993301d9",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.4216212511982924e-7,
+        "rotationError": 1.3660619302413579e-8,
+        "morphError": 0,
+        "loopErrorMeters": 6.539549038728791e-8,
+        "movementMeters": 0.2999999989445253,
+        "edgeRatio": 4.607850137185762,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 3,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.010243899008555591
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "family": "prone",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "pelvisFront",
+          "from": 0,
+          "to": 1,
+          "vertices": 72,
+          "samples": 121,
+          "minimumY": 0.027349803792678703,
+          "maximumY": 0.027349803792678703,
+          "driftMeters": 0
+        },
+        {
+          "bone": "chest",
+          "patch": "chestFront",
+          "from": 0,
+          "to": 1,
+          "vertices": 11,
+          "samples": 121,
+          "minimumY": 0.012388933756015014,
+          "maximumY": 0.012388933756015014,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": 0.012267086970892963,
+      "rootInterval": {
+        "lower": -0.020267086970892963,
+        "upper": -0.019349803792678703,
+        "rootY": -0.019808445381785833,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "prone-hamstring-curl",
+        "sha256": "4884ee7e8e74cb89c2c4759912ff2291c9fef748dec43adffcabe249b0023d7f",
+        "samples": 121,
+        "source": "assets/exercises/prone-hamstring-curl.glb",
+        "sourceSha256": "c7b71b630974134a0770196536380e6e74ee285157687fd3cc4dc4f2cedd4529",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.830361654860439e-7,
+        "rotationError": 1.4648174673226322e-8,
+        "morphError": 0,
+        "loopErrorMeters": 8.240060842168362e-9,
+        "movementMeters": 0.39359656859885805,
+        "edgeRatio": 2.5973670954436057,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 0,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.005774312406375255
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "prone-hip-extension",
+      "family": "prone",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "pelvisFront",
+          "from": 0,
+          "to": 1,
+          "vertices": 72,
+          "samples": 121,
+          "minimumY": 0.026096438788890643,
+          "maximumY": 0.02697072916319576,
+          "driftMeters": 0.0008742903743051179
+        },
+        {
+          "bone": "chest",
+          "patch": "chestFront",
+          "from": 0,
+          "to": 1,
+          "vertices": 11,
+          "samples": 121,
+          "minimumY": 0.012388933756015014,
+          "maximumY": 0.012388933756015014,
+          "driftMeters": 0
+        }
+      ],
+      "minimumSkinY": 0.012267086970892963,
+      "rootInterval": {
+        "lower": -0.020267086970892963,
+        "upper": -0.01897072916319576,
+        "rootY": -0.01961890806704436,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {},
+      "elevatedPairedBones": [],
+      "failures": [],
+      "status": "preflight-ready-not-exported",
+      "core": {
+        "id": "prone-hip-extension",
+        "sha256": "386417f25828b98b14c8c69c9a5e53f506c2f2fa239384b2781e899494c65b75",
+        "samples": 121,
+        "source": "assets/exercises/prone-hip-extension.glb",
+        "sourceSha256": "0cc528caa0eb8bc33ba718b24a95fa3208cb5cdc98f4457d2524fe4fab1483b2",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.4906217894342465e-7,
+        "rotationError": 1.4648174673226322e-8,
+        "morphError": 0,
+        "loopErrorMeters": 1.0782887986347889e-8,
+        "movementMeters": 0.25127992943688565,
+        "edgeRatio": 2.638900978341556,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            20160,
+            20161
+          ],
+          "time": 4,
+          "restMeters": 0.0022231406629062023,
+          "posedMeters": 0.005866648070334072
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "superman",
+      "family": "prone",
+      "supports": [
+        {
+          "bone": "pelvis",
+          "patch": "pelvisFront",
+          "from": 0,
+          "to": 1,
+          "vertices": 72,
+          "samples": 121,
+          "minimumY": 0.024339525987909758,
+          "maximumY": 0.027054660382737808,
+          "driftMeters": 0.0027151343948280497
+        }
+      ],
+      "minimumSkinY": 0.01085865597190264,
+      "rootInterval": {
+        "lower": -0.01885865597190264,
+        "upper": -0.019054660382737808,
+        "rootY": null,
+        "budgetMeters": 0.08
+      },
+      "maximumPinnedPlanarDriftMeters": 0,
+      "maximumPairedBoneErrorMeters": 0,
+      "maximumSlidingBoneErrorMeters": 0,
+      "maximumSlidingSkinErrorMeters": 0,
+      "articulations": {
+        "chest": 0.12000002710255091
+      },
+      "elevatedPairedBones": [],
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "status": "pending-infeasible-uniform-root",
+      "core": {
+        "id": "superman",
+        "sha256": "89a25a3ad4fddc2a0ed5af848e19e76ae94828727e1d3efc21bf51591ad0167a",
+        "samples": 121,
+        "source": "assets/exercises/superman.glb",
+        "sourceSha256": "11b0b6b94e4f99a5bf19118eeab54ddb25759fcffb145fb23cf683f4311e951b",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 5.67395421927338e-7,
+        "rotationError": 1.2943283111965798e-9,
+        "morphError": 0,
+        "loopErrorMeters": 8.90278646068651e-8,
+        "movementMeters": 0.25127992943688565,
+        "edgeRatio": 5.218149452669518,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            14806,
+            14808
+          ],
+          "time": 2,
+          "restMeters": 0.004291352552957034,
+          "posedMeters": 0.02239291897542469
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

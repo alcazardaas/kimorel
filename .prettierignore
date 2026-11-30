@@ -69,3 +69,12 @@ pipeline/character-v2/catalog-v2-serratus-contact-1/qa-report.json
 pipeline/character-v2/catalog-v2-basic-standing-1/manifest.json
 pipeline/character-v2/catalog-v2-basic-standing-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json
+
+# Independent floor feasibility plans retain exact source-ready evidence bytes.
+pipeline/character-v2/floor-root-plan.json
+pipeline/character-v2/floor-root-initial-diagnostics.json
+
+# Preserve floor-root generator and independent observed QA serialization.
+pipeline/character-v2/catalog-v2-floor-root-1/manifest.json
+pipeline/character-v2/catalog-v2-floor-root-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json
