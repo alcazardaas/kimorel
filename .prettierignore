@@ -59,3 +59,8 @@ pipeline/character-v2/catalog-v2-basic-1/qa-report.json
 pipeline/character-v2/catalog-v2-basic-repair-1/manifest.json
 pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json
+
+# Preserve contact-only successor's generator-bound provenance serialization.
+pipeline/character-v2/catalog-v2-serratus-contact-1/manifest.json
+pipeline/character-v2/catalog-v2-serratus-contact-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-serratus-contact-1/qa-report.json

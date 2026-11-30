@@ -1,0 +1,89 @@
+{
+  "schema": "kimorel.serratus-contact/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "a37631b4466cc4e19d74960767d7c5b5b1a61b89e8e5031277805c0c4d05cc28",
+  "contactSha256": "f898fe53aab5e0b4504294da2e5fa039b6268f3935e08b23caa511e970be32de",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrection": {
+    "rootY": -0.001727,
+    "spineX": -0.0764
+  },
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "reference": {
+    "id": "supine-serratus-punch",
+    "batch": "CV2-09ALL-02",
+    "clip": "rep",
+    "kind": "repetition",
+    "source": "pipeline/character/motion_upper_quarter.py",
+    "sourceSha256": "e5b484807f6d6188a8470ab8899fc977fdd7c0c9a6a63b3a5aaa072ed2c249f6",
+    "profileSha256": "bdb8c42069047108bd0825caa9d256dcdeb6e7a85fd061bfc78f1955161ed8e8",
+    "v1File": "assets/exercises/supine-serratus-punch.glb",
+    "v1Sha256": "3d37afc9ef0f517c4c3633c44b0b1be642dee92a1c11898e31b42530a0fa66a5",
+    "status": "pending",
+    "humanApproval": false,
+    "anatomicalValidation": false
+  },
+  "exercises": {
+    "supine-serratus-punch": {
+      "sha256": "aba4585fef61d10b87553269e82f56272543412a466da4229ccdf3739e2915ca",
+      "bytes": 2121312
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    },
+    "supine-serratus-punch-comparison.png": {
+      "sha256": "75a0433375ba1c719e36ed4d702abb5da709079fde5dcfaefc7d266a26f3c195",
+      "bytes": 1127917
+    },
+    "supine-serratus-punch-v1-front.png": {
+      "sha256": "fa0c59403efd7b5213031b3674ecf71ca99d3bf43046888f89cb520c445e3feb",
+      "bytes": 212794
+    },
+    "supine-serratus-punch-v1-quarter.png": {
+      "sha256": "bbcaadb182edca859b5e593808a5d9923205e7ec46e5a4e2f61afbd8396f0b30",
+      "bytes": 247427
+    },
+    "supine-serratus-punch-v1-side.png": {
+      "sha256": "edf3cffcde841836f79d9a07a3e99a5d01fcc6061d7d8b38ccb753c208f31b24",
+      "bytes": 216540
+    },
+    "supine-serratus-punch-v2-front.png": {
+      "sha256": "4df8230c3ebb62845966808be888b874b216e3cde907b03f50ccdf16240fc418",
+      "bytes": 213536
+    },
+    "supine-serratus-punch-v2-quarter.png": {
+      "sha256": "2768f52208f627145219588bac8f6d26a99c2b6739581eb013778319b5fa06c8",
+      "bytes": 247006
+    },
+    "supine-serratus-punch-v2-side.png": {
+      "sha256": "902ab04c7e3275945a70a4cf98f93c11c1822d3a65248a1179c737b730799f2e",
+      "bytes": 215659
+    },
+    "supine-serratus-punch.glb": {
+      "sha256": "aba4585fef61d10b87553269e82f56272543412a466da4229ccdf3739e2915ca",
+      "bytes": 2121312
+    }
+  }
+}

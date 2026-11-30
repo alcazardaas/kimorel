@@ -200,9 +200,10 @@ export async function validateRepairBody(proofOverride) {
 }
 // Independent source GLB transformation: declared trunk correction plus analytic
 // two-bone closure retaining original physical foot world transforms.
-function adjustSource(id) {
-  const rootY = id === 'forearm-plank' ? -0.0113 : 0.00844,
-    spineX = id === 'forearm-plank' ? 0 : -0.1;
+function adjustSource(id, declaration = null) {
+  const rootY =
+      declaration?.rootY ?? (id === 'forearm-plank' ? -0.0113 : 0.00844),
+    spineX = declaration?.spineX ?? (id === 'forearm-plank' ? 0 : -0.1);
   return (g, bones, rest) => {
     const snapshot = [...bones.values()].map((b) => ({
       b,
@@ -329,7 +330,11 @@ function patchIndices(neutral) {
     assert(v.length > 0, 'Missing fixed anatomical patch ' + n);
   return patches;
 }
-export async function validateRepairExercise(id, bytes) {
+export async function validateRepairExercise(
+  id,
+  bytes,
+  { contactCorrection = null } = {},
+) {
   const referenceBytes = await readFile(repairFolder + 'character.glb');
   if (ids.includes(id))
     return validateRetargetExercise(id, bytes, { referenceBytes });
@@ -339,7 +344,7 @@ export async function validateRepairExercise(id, bytes) {
     clip: id === 'forearm-plank' ? 'hold' : 'rep',
     kind: id === 'forearm-plank' ? 'hold' : 'repetition',
     profile: {},
-    sourceAdjust: adjustSource(id),
+    sourceAdjust: adjustSource(id, contactCorrection),
   });
   const actual = await load(bytes),
     m = body(actual),

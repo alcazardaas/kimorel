@@ -1,0 +1,47 @@
+{
+  "id": "supine-serratus-punch",
+  "sha256": "aba4585fef61d10b87553269e82f56272543412a466da4229ccdf3739e2915ca",
+  "samples": 121,
+  "source": "assets/exercises/supine-serratus-punch.glb",
+  "sourceSha256": "3d37afc9ef0f517c4c3633c44b0b1be642dee92a1c11898e31b42530a0fa66a5",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "jointErrorMeters": 4.114677267074477e-7,
+  "rotationError": 3.851358942874583e-8,
+  "morphError": 4.141754272879439e-8,
+  "loopErrorMeters": 0,
+  "movementMeters": 0.05499999738247513,
+  "edgeRatio": 5.426441640361819,
+  "testedEdges": 78222,
+  "worstEdge": {
+    "vertices": [
+      12264,
+      13095
+    ],
+    "time": 2,
+    "restMeters": 0.007494508202096729,
+    "posedMeters": 0.04066851138189088
+  },
+  "contacts": {},
+  "heelRiseMeters": 0,
+  "anatomicalValidation": false,
+  "humanApproval": false,
+  "anatomicalPatchContacts": {
+    "back": {
+      "minimumY": 0.007629166488501832,
+      "maximumY": 0.007629166488501832
+    },
+    "sacrum": {
+      "minimumY": -0.004307888317003543,
+      "maximumY": -0.004307888317003543
+    },
+    "leftSole": {
+      "minimumY": 3.5003834332469896e-7,
+      "maximumY": 3.5003834332469896e-7
+    },
+    "rightSole": {
+      "minimumY": 0.00007199371570069425,
+      "maximumY": 0.00007199371570069425
+    }
+  },
+  "minimumSkinY": -0.007640847275598377
+}
