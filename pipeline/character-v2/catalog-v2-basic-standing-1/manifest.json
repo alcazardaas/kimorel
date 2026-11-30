@@ -1,0 +1,899 @@
+{
+  "schema": "kimorel.basic-standing/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "fd06c303b0b79b472ea12944f1bac27ccc0adec526ee0a45af2b2a6024b3bf63",
+  "surfaceSha256": "beb1024fe5211b9e9f32b15e0192567604feec669ef712ce3b37a7ccf62ae751",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {},
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "bicycle-crunch",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "9bb67d2fd45ace1cfbfa7bbadb1ff0cb5b1131f57b741cf29e248fa45b47f5d5",
+      "v1File": "assets/exercises/bicycle-crunch.glb",
+      "v1Sha256": "b7a7f0a33b976c9f3f893f901baa5512a2c9ac58dc51e1399d7115d26aa4c2b6",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "bird-dog",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "0f1a58e1eeb185ad536c19ef384f9455a3201866d629f5853fc31b97e8b02ca2",
+      "v1File": "assets/exercises/bird-dog.glb",
+      "v1Sha256": "1be835a6ac79a6992fcc188276f236d7b7f192e6c8203bf7eb1c1c1eccf3d1bf",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "quadruped",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "cat-cow",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_quadruped.py",
+      "sourceSha256": "3756eb383b24ee0a3471bfd6faa47e43045140deb3474fbb8b011a49f117eff9",
+      "profileSha256": "ec311574bf0a8029ac5c8cc25962c82fd20e9e9f9309d07de7e1a8d8ca69a0b5",
+      "v1File": "assets/exercises/cat-cow.glb",
+      "v1Sha256": "bf2e74db53d8873f846024f718c786c3fa75b74c0f30665fa9b253135d4a078e",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "quadruped",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "curl-up",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "b8b23ef16903281d1463f20619155dac8878e1138af49a9a2907766d87c6055e",
+      "v1File": "assets/exercises/curl-up.glb",
+      "v1Sha256": "86ac35a00d83aed746bbdc7ee28064488adcbfb47735789ebc91720abc1d68f7",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "a6f827d0500e9abc6e0cc48a41059750201fc4d74d6bca0e8381eeb367c57a73",
+      "v1File": "assets/exercises/dead-bug.glb",
+      "v1Sha256": "1d2834871515e4f481a397f75c613c4b84f434eac1855008d51eabf5687b5fb1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "fire-hydrant",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_quadruped.py",
+      "sourceSha256": "3756eb383b24ee0a3471bfd6faa47e43045140deb3474fbb8b011a49f117eff9",
+      "profileSha256": "ec371d7c9a50088a3a7db1df08dce859395d37e3f76027b4530f9c1c92bab5d1",
+      "v1File": "assets/exercises/fire-hydrant.glb",
+      "v1Sha256": "a25e488ee30a3ca8ff785d4ae756fe76035ab9c19050b081d574d3062e115435",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "quadruped",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "glute-bridge",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "1d69ccb9309072bd92c06160066dd559557d094988e3531c865cbc52ec874a06",
+      "v1File": "assets/exercises/glute-bridge.glb",
+      "v1Sha256": "cfe5b79282955a8bd49aa9233890986435cc5ca04745ab1dd3bddc56c581d208",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "hollow-body-hold",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "00375578bb595b2b26eb1d5e9f48c3b57b058c8461e031df10f5bb5dd5e91dd1",
+      "v1File": "assets/exercises/hollow-body-hold.glb",
+      "v1Sha256": "088dd9c4c24a8190646853c80380aa8d17a2e840a2781b6cbec4420cebff0746",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "38f0a97f400db72829099a9b8645979055b9bd80ac44d2a7a061f71f1470a277",
+      "v1File": "assets/exercises/prone-hamstring-curl.glb",
+      "v1Sha256": "c7b71b630974134a0770196536380e6e74ee285157687fd3cc4dc4f2cedd4529",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "prone",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "prone-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "38f0a97f400db72829099a9b8645979055b9bd80ac44d2a7a061f71f1470a277",
+      "v1File": "assets/exercises/prone-hip-extension.glb",
+      "v1Sha256": "0cc528caa0eb8bc33ba718b24a95fa3208cb5cdc98f4457d2524fe4fab1483b2",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "prone",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_quadruped.py",
+      "sourceSha256": "3756eb383b24ee0a3471bfd6faa47e43045140deb3474fbb8b011a49f117eff9",
+      "profileSha256": "ec371d7c9a50088a3a7db1df08dce859395d37e3f76027b4530f9c1c92bab5d1",
+      "v1File": "assets/exercises/quadruped-hip-extension.glb",
+      "v1Sha256": "222be17bc03c4742a99cca68aef059dc999106747ca72b639a56a478f3b9f6fa",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "quadruped",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "6bea18a095d31ea3fba229713c4ba3505b2764db1e100d6ab8bd3df58493a901",
+      "v1File": "assets/exercises/quadruped-thoracic-rotation.glb",
+      "v1Sha256": "117a18c877a1641ddc94de4b5ee4d7fc1870e67bc653e70d0dc4e98380ddfb0a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "quadruped",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "reverse-crunch",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "27741d46f9b1522b44ab8a0ff17df596bc9e35de5596e77d9c6226bb85adf313",
+      "v1File": "assets/exercises/reverse-crunch.glb",
+      "v1Sha256": "f0d6146cdf94849f176221e8c86acd657c5273e2471f6fccee51706713a87183",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "side-lying-clamshell",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "162411292c85542c445b6e4222001d93c8d49490104932167c09ef1be8036d4b",
+      "v1File": "assets/exercises/side-lying-clamshell.glb",
+      "v1Sha256": "72d3e6fc0c214a101825e8f4c6acd15f8aca9ac3945fbcd14cd04bdc4231b0df",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "side-support",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "side-lying-hip-abduction",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "f9bd3098e9e053db5babfb9901f1fcb269bc63ed04cd6ac6838abb57747c4cdf",
+      "v1File": "assets/exercises/side-lying-hip-abduction.glb",
+      "v1Sha256": "908b1ae11f4b446558d604cfd77c43b481964155ceed900962a32b59c2d50b3a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "side-support",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "side-plank",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_holds.py",
+      "sourceSha256": "1ea7c1d316a879aca98c3a7a934fe972e557edb085756180fc1bbe044ab6cd12",
+      "profileSha256": "0fef26a60165f3fca19247dfe735bcd8e8740291e7c3470b79237fda639e5429",
+      "v1File": "assets/exercises/side-plank.glb",
+      "v1Sha256": "4dfc03975511ba96a188dd152c3d9b50a7608ec4d57d18c9d891fdd48dd80dd9",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "side-support",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "fc37f4d14663779492738d00416d629f8c274ef69901fddf014cf1e92dfdc1a1",
+      "v1File": "assets/exercises/single-leg-glute-bridge.glb",
+      "v1Sha256": "f4e4fde2f92e2d381a9069109e46ff7e051783e1ad4da51011802f1b75716184",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/single-leg-romanian-deadlift.glb",
+      "v1Sha256": "5fe943c02749f4e48eac15e2e266dd9a31f01b7d084accddcbc35087b8a5b12a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "split-squat",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_standing.py",
+      "sourceSha256": "c2af70ad13e8a3d28cfea5188b0c30b8acf6994d1267566bbb9f6a97b3a6e1e5",
+      "profileSha256": "0abff16916f4b09df63dbc30b281e4064132ed55a32862cae69ed1ff9830dd85",
+      "v1File": "assets/exercises/split-squat.glb",
+      "v1Sha256": "e12ca471b6eefcfa054295e3f41213ac8c5565c4427ba0943cc03419de535952",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "ceb72a2b0f6c8e438412ddf54eefef816b67d656f1f7b4472dffba3534fb98a2",
+      "v1File": "assets/exercises/standing-hamstring-stretch.glb",
+      "v1Sha256": "487bd8fdeb7e10c5a8f728ab7092a2d1f03f3ad8eedf4e5814f5c10d29e67870",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hip-abduction",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-abduction.glb",
+      "v1Sha256": "8ae035a5fe51505dd5f019fe04dba4187c0a78f1cb8d6fcd2e241f3f94eabc5e",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_standing.py",
+      "sourceSha256": "c2af70ad13e8a3d28cfea5188b0c30b8acf6994d1267566bbb9f6a97b3a6e1e5",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-extension.glb",
+      "v1Sha256": "5a7df38d047a4f30d8b55fc454e6e80668899f24a83ca0829d8b4350c779873d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hip-flexion",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-flexion.glb",
+      "v1Sha256": "37e3a1eb7e4f531b1598ea3e11d488b6977b619138b2e7404e974ad05707c9c1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "straight-leg-raise",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "3a320bec82de64b22716c97cd402ac8d1b2eb08aec27b115fbcfad09388d9073",
+      "v1File": "assets/exercises/straight-leg-raise.glb",
+      "v1Sha256": "0c224fcf3e754f48e35800d2772ce891c1c6cbb89c015dffc1a597fe6b23715d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "superman",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "9e44465f9d290c762e5bf42e592b37cfc5519173a468a390fc993f69d3d6610d",
+      "v1File": "assets/exercises/superman.glb",
+      "v1Sha256": "11b0b6b94e4f99a5bf19118eeab54ddb25759fcffb145fb23cf683f4311e951b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "prone",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "supine-heel-slide",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_floor.py",
+      "sourceSha256": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+      "profileSha256": "b19f97af8d016631f4bf22e46d895f400c9022e6b0ad01cd1512638eea391f54",
+      "v1File": "assets/exercises/supine-heel-slide.glb",
+      "v1Sha256": "933f07e9af352873f4b89944b9608c5deafbfaf58758c551a8b58a69ad0a0360",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "supine-pelvic-tilt",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "dd7eebea3da341d06313fad9104046b784df9cb67fe5a198458b381722275e73",
+      "v1File": "assets/exercises/supine-pelvic-tilt.glb",
+      "v1Sha256": "42874192229b750b787e0d39c44c674f5f879bbc6a5f8172cd63244ddd03b30d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "supine-trunk-rotation",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "c416faa736b98e2d5c13fdb41c38d3efb80fda7c4b16bc3bd84b0f7ce9610077",
+      "v1File": "assets/exercises/supine-trunk-rotation.glb",
+      "v1Sha256": "d04c3386fd1165eed4f90101686ac4397e7ca58094549949d8b57195993301d9",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "supine",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    },
+    {
+      "id": "thoracic-open-book",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "65fc0fa81f959a940836cb248c73615e3233826db93b80d1072f739e91b8f5d0",
+      "v1File": "assets/exercises/thoracic-open-book.glb",
+      "v1Sha256": "b6a55d1e9f97a7facb1ea0626e69aeef69a6829adeca004f90e973977392074f",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "side-support",
+      "authoringSupported": false,
+      "pendingEvidence": [
+        "Independent family-specific anatomical support/phase constraints and whole-skin feasibility required"
+      ]
+    }
+  ],
+  "selection": [
+    {
+      "id": "single-leg-romanian-deadlift",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/single-leg-romanian-deadlift.glb",
+      "v1Sha256": "5fe943c02749f4e48eac15e2e266dd9a31f01b7d084accddcbc35087b8a5b12a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "split-squat",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_standing.py",
+      "sourceSha256": "c2af70ad13e8a3d28cfea5188b0c30b8acf6994d1267566bbb9f6a97b3a6e1e5",
+      "profileSha256": "0abff16916f4b09df63dbc30b281e4064132ed55a32862cae69ed1ff9830dd85",
+      "v1File": "assets/exercises/split-squat.glb",
+      "v1Sha256": "e12ca471b6eefcfa054295e3f41213ac8c5565c4427ba0943cc03419de535952",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "batch": "CV2-09ALL-02",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "ceb72a2b0f6c8e438412ddf54eefef816b67d656f1f7b4472dffba3534fb98a2",
+      "v1File": "assets/exercises/standing-hamstring-stretch.glb",
+      "v1Sha256": "487bd8fdeb7e10c5a8f728ab7092a2d1f03f3ad8eedf4e5814f5c10d29e67870",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hip-abduction",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-abduction.glb",
+      "v1Sha256": "8ae035a5fe51505dd5f019fe04dba4187c0a78f1cb8d6fcd2e241f3f94eabc5e",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hip-extension",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_standing.py",
+      "sourceSha256": "c2af70ad13e8a3d28cfea5188b0c30b8acf6994d1267566bbb9f6a97b3a6e1e5",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-extension.glb",
+      "v1Sha256": "5a7df38d047a4f30d8b55fc454e6e80668899f24a83ca0829d8b4350c779873d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    },
+    {
+      "id": "standing-hip-flexion",
+      "batch": "CV2-09ALL-02",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_mobility.py",
+      "sourceSha256": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+      "profileSha256": "2e2497c61f0f843cca817c1e569eff4b058a5ece2f05ca0262cf038869ba452b",
+      "v1File": "assets/exercises/standing-hip-flexion.glb",
+      "v1Sha256": "37e3a1eb7e4f531b1598ea3e11d488b6977b619138b2e7404e974ad05707c9c1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "surfaceFamily": "standing",
+      "authoringSupported": true,
+      "pendingEvidence": []
+    }
+  ],
+  "exercises": {
+    "single-leg-romanian-deadlift": {
+      "sha256": "b026d21d490d1aa5ebdc3f0016931b25456ca871f1650ed895f6482ccea85deb",
+      "bytes": 2138588
+    },
+    "split-squat": {
+      "sha256": "78ed519059eae2efb39728972fa20356cd116f71412ff3bc4289886bc1ffbdfd",
+      "bytes": 2139040
+    },
+    "standing-hamstring-stretch": {
+      "sha256": "f3ba3c2cd121a94d7fb4a19c3da8b7931f9b8c71ca30779d219aef853065e693",
+      "bytes": 2119116
+    },
+    "standing-hip-abduction": {
+      "sha256": "331977827468f1238a8fd76145f9ff129519b7f65bdd6c62addb068d3e14e813",
+      "bytes": 2125692
+    },
+    "standing-hip-extension": {
+      "sha256": "dd637deb497782c611de2433b980695e3d0937266c5084cf4b3ac7ac91a47c9b",
+      "bytes": 2124736
+    },
+    "standing-hip-flexion": {
+      "sha256": "e07dc5a79cb4f65ceb152ef870914fc481cce74d625062f7d70322f38ed7fbb7",
+      "bytes": 2125692
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "single-leg-romanian-deadlift-comparison.png": {
+      "sha256": "544a630488f17fc25d0a13f1eb3af7f2b8c70d7c106f41e6ad0ad2d31199a3f4",
+      "bytes": 1107203
+    },
+    "single-leg-romanian-deadlift-v1-front.png": {
+      "sha256": "885f43647f11b4d00a207da716894885f97ae39cd22e5a38c36b6be5956602fe",
+      "bytes": 206543
+    },
+    "single-leg-romanian-deadlift-v1-quarter.png": {
+      "sha256": "ed7e8c28b786b0bb1f4d6375177a5495016282b3e12aa2f73f02e93022c67d0b",
+      "bytes": 240916
+    },
+    "single-leg-romanian-deadlift-v1-side.png": {
+      "sha256": "67f5f880f64dbe331e09d9cd2a5897fed659da54b11a728191c133be5c0dbc9d",
+      "bytes": 210437
+    },
+    "single-leg-romanian-deadlift-v2-front.png": {
+      "sha256": "c0f1f22e7335c8a3028ff73bac0ccafc597e0270fa0da958350acae8583db889",
+      "bytes": 207733
+    },
+    "single-leg-romanian-deadlift-v2-quarter.png": {
+      "sha256": "078569da49d202dbbe630f0bd3d4343c11642dd9bd6c1eb0e08a53eb142fb81b",
+      "bytes": 241354
+    },
+    "single-leg-romanian-deadlift-v2-side.png": {
+      "sha256": "4f98656234e52afd3cc07ccdb2974d89a8b38cd9b93af296b2150fcc852afe0d",
+      "bytes": 210946
+    },
+    "single-leg-romanian-deadlift.glb": {
+      "sha256": "b026d21d490d1aa5ebdc3f0016931b25456ca871f1650ed895f6482ccea85deb",
+      "bytes": 2138588
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    },
+    "split-squat-comparison.png": {
+      "sha256": "4894a7e477e628a82bf21c7a9d75bbd544675feedf8edfcb671b722d77d874c5",
+      "bytes": 1097715
+    },
+    "split-squat-v1-front.png": {
+      "sha256": "605a65d78909ed89a37b3084740b05a29be288f642f6e6b459c42dd6c007819b",
+      "bytes": 206369
+    },
+    "split-squat-v1-quarter.png": {
+      "sha256": "3e7647731d990c3d1e810410351f1a1226f96428329fd3e92783a7105e0b021e",
+      "bytes": 236426
+    },
+    "split-squat-v1-side.png": {
+      "sha256": "75058e91221252b1f710be7cf6b709c3a6408c9741ef430688531906339f333c",
+      "bytes": 209474
+    },
+    "split-squat-v2-front.png": {
+      "sha256": "c3184f5f3efa0d3ef00ff469d7547b0b29aa887c7e8c828dd5d794f7c2b8d887",
+      "bytes": 208525
+    },
+    "split-squat-v2-quarter.png": {
+      "sha256": "3bc9dce93778d7d537ef2259bf281f8c7d1d6af2e57359bb0869002cca96746c",
+      "bytes": 237825
+    },
+    "split-squat-v2-side.png": {
+      "sha256": "db7e1dd53699fb6b9d029ac1e0cb8cdc31d46e0481a0f3103db8b63188d92473",
+      "bytes": 210426
+    },
+    "split-squat.glb": {
+      "sha256": "78ed519059eae2efb39728972fa20356cd116f71412ff3bc4289886bc1ffbdfd",
+      "bytes": 2139040
+    },
+    "standing-hamstring-stretch-comparison.png": {
+      "sha256": "3761dc119ebbde77999b9c1ad73f6e569d3b3c56c62cd306d9798445e4bba4dd",
+      "bytes": 1089226
+    },
+    "standing-hamstring-stretch-v1-front.png": {
+      "sha256": "e2959a2bdbfd4653fa6fea1fd5669bb1e47f96728c1f80cf94e9bc1118eb5b1c",
+      "bytes": 205657
+    },
+    "standing-hamstring-stretch-v1-quarter.png": {
+      "sha256": "76a42c0ecc554ba18ef53de6ac0b9f273bb97b003930c991ca0700ddb0eafaaa",
+      "bytes": 235213
+    },
+    "standing-hamstring-stretch-v1-side.png": {
+      "sha256": "717b59857560cf872f483eb0d1d402e70238f131bc47b8e7d96539021f987d71",
+      "bytes": 206763
+    },
+    "standing-hamstring-stretch-v2-front.png": {
+      "sha256": "34676946e2c71ecd684ce6cb69988e83fce9958da045158ffb601bdb8b5445a2",
+      "bytes": 208150
+    },
+    "standing-hamstring-stretch-v2-quarter.png": {
+      "sha256": "1b97b5802d40c86c637138f096ee082383a9aa6b5107733047864ed665f61418",
+      "bytes": 237054
+    },
+    "standing-hamstring-stretch-v2-side.png": {
+      "sha256": "f1dc09711760fd0a12589434ebd9a99834dd952448d3ee164a60234a139ded44",
+      "bytes": 207815
+    },
+    "standing-hamstring-stretch.glb": {
+      "sha256": "f3ba3c2cd121a94d7fb4a19c3da8b7931f9b8c71ca30779d219aef853065e693",
+      "bytes": 2119116
+    },
+    "standing-hip-abduction-comparison.png": {
+      "sha256": "c8daca9c40168102b3ddce04304c52f9e972eb87e324108d2b902566e7b38669",
+      "bytes": 1081078
+    },
+    "standing-hip-abduction-v1-front.png": {
+      "sha256": "64d5e8b42d93fa18118a27c98c5e0276a7ed03dfcb81f65b9df3eaec1454213a",
+      "bytes": 206988
+    },
+    "standing-hip-abduction-v1-quarter.png": {
+      "sha256": "eb37a0560af8bc9ee6ce723ebda48232a212f6742daa912972981e9da0f3ec88",
+      "bytes": 231231
+    },
+    "standing-hip-abduction-v1-side.png": {
+      "sha256": "cfcfca574a5afd2f0b7a563b4d3c5974a765ef1fd972b7cb8f75b6c9f5548a30",
+      "bytes": 202140
+    },
+    "standing-hip-abduction-v2-front.png": {
+      "sha256": "a5e5046c9f12f36f0d487e5a80fd1a1cbbbfdcb10e06a285b881785dd15d2175",
+      "bytes": 209292
+    },
+    "standing-hip-abduction-v2-quarter.png": {
+      "sha256": "93d59de45f3bb390c956b2430d27ee43f1e60f4ab1118e70db0ef4ba42ef538e",
+      "bytes": 232602
+    },
+    "standing-hip-abduction-v2-side.png": {
+      "sha256": "b21f734d3098e2cb0f1f022859223df103eefb154447c3253811ca30d32e6a7e",
+      "bytes": 203310
+    },
+    "standing-hip-abduction.glb": {
+      "sha256": "331977827468f1238a8fd76145f9ff129519b7f65bdd6c62addb068d3e14e813",
+      "bytes": 2125692
+    },
+    "standing-hip-extension-comparison.png": {
+      "sha256": "e3b97b89d7852c039ceedfbac5ec330c4731727076bfa32af5db9344cc25d6f3",
+      "bytes": 1078662
+    },
+    "standing-hip-extension-v1-front.png": {
+      "sha256": "f5732ee43e9736b67efce7c5988d98084e9c5c628c03fb006374b7bdc67eaf34",
+      "bytes": 205519
+    },
+    "standing-hip-extension-v1-quarter.png": {
+      "sha256": "d9b52430c60d080ed4897d502e88c3dfcfc8deebbadef5ef02178f307c694a8d",
+      "bytes": 229421
+    },
+    "standing-hip-extension-v1-side.png": {
+      "sha256": "ba62e5b3da0ca2d707c07878c4201d90032c1dc14873de853bbc89ec4b83eae4",
+      "bytes": 204319
+    },
+    "standing-hip-extension-v2-front.png": {
+      "sha256": "b443f69d74cb1e06b13c9175faf8a321f1dff321a115e4e31021e90100b3da67",
+      "bytes": 207808
+    },
+    "standing-hip-extension-v2-quarter.png": {
+      "sha256": "ba801224a45204b372f3c1bbe1657cefd1c66c304721d88cc3413aff178c4087",
+      "bytes": 231218
+    },
+    "standing-hip-extension-v2-side.png": {
+      "sha256": "59f113a31e76d6700e301b7ae6e0ad2b2d3b5c7ca9026fbfa420fe6dead1246d",
+      "bytes": 205736
+    },
+    "standing-hip-extension.glb": {
+      "sha256": "dd637deb497782c611de2433b980695e3d0937266c5084cf4b3ac7ac91a47c9b",
+      "bytes": 2124736
+    },
+    "standing-hip-flexion-comparison.png": {
+      "sha256": "c94fa9d6edbcc91b0d2bccab6c9ec6f62b7785664906c06d9c67fb8f924d7d13",
+      "bytes": 1078940
+    },
+    "standing-hip-flexion-v1-front.png": {
+      "sha256": "a14e5b232085abde0219555292ddeaa471409c60eaa3b2711ef52265cc672f0d",
+      "bytes": 205649
+    },
+    "standing-hip-flexion-v1-quarter.png": {
+      "sha256": "7c745e4c7f1becb9e4a8d31775773b9d76f78307c14e13375a7d400892bec59d",
+      "bytes": 231596
+    },
+    "standing-hip-flexion-v1-side.png": {
+      "sha256": "ae9568039b58ec3087c2e6f481d59c70a3b6fcf6e459ae65795a1511eef0b1c8",
+      "bytes": 204632
+    },
+    "standing-hip-flexion-v2-front.png": {
+      "sha256": "51cefe8b0e1324b49ad3edd7dd0a636610a684e0b4e773feca31cd731db2d980",
+      "bytes": 208124
+    },
+    "standing-hip-flexion-v2-quarter.png": {
+      "sha256": "39bdadee70052dde649be3ad58945efff7899f30fa5a161be9f44456b36ffb6a",
+      "bytes": 233070
+    },
+    "standing-hip-flexion-v2-side.png": {
+      "sha256": "5efaff4fe2d4b6ff947e26d409d5803873ab01c60f7c8350e053e7b89eba9f8d",
+      "bytes": 206686
+    },
+    "standing-hip-flexion.glb": {
+      "sha256": "e07dc5a79cb4f65ceb152ef870914fc481cce74d625062f7d70322f38ed7fbb7",
+      "bytes": 2125692
+    }
+  }
+}

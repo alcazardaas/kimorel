@@ -64,3 +64,8 @@ pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json
 pipeline/character-v2/catalog-v2-serratus-contact-1/manifest.json
 pipeline/character-v2/catalog-v2-serratus-contact-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-serratus-contact-1/qa-report.json
+
+# Preserve immutable-body standing batch generation and QA evidence serialization.
+pipeline/character-v2/catalog-v2-basic-standing-1/manifest.json
+pipeline/character-v2/catalog-v2-basic-standing-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json

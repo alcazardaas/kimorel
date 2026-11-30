@@ -1,0 +1,248 @@
+{
+  "schema": "kimorel.basic-standing-qa/v1",
+  "results": [
+    {
+      "id": "single-leg-romanian-deadlift",
+      "sha256": "b026d21d490d1aa5ebdc3f0016931b25456ca871f1650ed895f6482ccea85deb",
+      "samples": 121,
+      "source": "assets/exercises/single-leg-romanian-deadlift.glb",
+      "sourceSha256": "5fe943c02749f4e48eac15e2e266dd9a31f01b7d084accddcbc35087b8a5b12a",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.276886716822427e-7,
+      "rotationError": 5.344935605222645e-11,
+      "morphError": 1.0015994106327142e-7,
+      "loopErrorMeters": 1.0533988058477965e-7,
+      "movementMeters": 0.5799999434666259,
+      "edgeRatio": 4.403586504479907,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 2,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.032308396633725936
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 3.6283974384071493e-7,
+          "maximumY": 6.296106981745764e-7,
+          "driftMeters": 2.6677095433386144e-7,
+          "vertices": 573
+        }
+      },
+      "minimumSkinY": 3.6283974384071493e-7,
+      "maximumSolePlanarDriftMeters": 6.444212167020259e-7
+    },
+    {
+      "id": "split-squat",
+      "sha256": "78ed519059eae2efb39728972fa20356cd116f71412ff3bc4289886bc1ffbdfd",
+      "samples": 121,
+      "source": "assets/exercises/split-squat.glb",
+      "sourceSha256": "e12ca471b6eefcfa054295e3f41213ac8c5565c4427ba0943cc03419de535952",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 7.577750101049474e-7,
+      "rotationError": 9.514823373635295e-10,
+      "morphError": 8.738255208307066e-8,
+      "loopErrorMeters": 1.814600007647593e-7,
+      "movementMeters": 0.2790892910297116,
+      "edgeRatio": 4.411669058856485,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 2,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.03236769701816178
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": -9.437355992687746e-8,
+          "maximumY": 2.9900393710285966e-7,
+          "driftMeters": 3.933774970297371e-7,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 0.00007147481055577373,
+          "maximumY": 0.00007180009262563666,
+          "driftMeters": 3.2528206986293107e-7,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": -9.437355992687746e-8,
+      "maximumSolePlanarDriftMeters": 3.7608179231929384e-7
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "sha256": "f3ba3c2cd121a94d7fb4a19c3da8b7931f9b8c71ca30779d219aef853065e693",
+      "samples": 121,
+      "source": "assets/exercises/standing-hamstring-stretch.glb",
+      "sourceSha256": "487bd8fdeb7e10c5a8f728ab7092a2d1f03f3ad8eedf4e5814f5c10d29e67870",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 4.001543120071344e-7,
+      "rotationError": 1.532107773982716e-14,
+      "morphError": 1.0526915512898416e-8,
+      "loopErrorMeters": 0,
+      "movementMeters": 0,
+      "edgeRatio": 4.069848822182048,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 0,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.029859817640141905
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 4.83002910597885e-7,
+          "maximumY": 4.83002910597885e-7,
+          "driftMeters": 0,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 0.00007201183584958082,
+          "maximumY": 0.00007201183584958082,
+          "driftMeters": 0,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": 4.83002910597885e-7,
+      "maximumSolePlanarDriftMeters": 0
+    },
+    {
+      "id": "standing-hip-abduction",
+      "sha256": "331977827468f1238a8fd76145f9ff129519b7f65bdd6c62addb068d3e14e813",
+      "samples": 121,
+      "source": "assets/exercises/standing-hip-abduction.glb",
+      "sourceSha256": "8ae035a5fe51505dd5f019fe04dba4187c0a78f1cb8d6fcd2e241f3f94eabc5e",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 5.946001402371734e-7,
+      "rotationError": 7.583034200564498e-11,
+      "morphError": 8.022644604199769e-8,
+      "loopErrorMeters": 8.177977006383523e-8,
+      "movementMeters": 0.4085338798897566,
+      "edgeRatio": 2.620755744348226,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          20160,
+          20161
+        ],
+        "time": 2,
+        "restMeters": 0.0022231406629062023,
+        "posedMeters": 0.005826308662805553
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 6.288915603662459e-7,
+          "maximumY": 6.288915603662459e-7,
+          "driftMeters": 0,
+          "vertices": 573
+        }
+      },
+      "minimumSkinY": 6.288915603662459e-7,
+      "maximumSolePlanarDriftMeters": 0
+    },
+    {
+      "id": "standing-hip-extension",
+      "sha256": "dd637deb497782c611de2433b980695e3d0937266c5084cf4b3ac7ac91a47c9b",
+      "samples": 121,
+      "source": "assets/exercises/standing-hip-extension.glb",
+      "sourceSha256": "5a7df38d047a4f30d8b55fc454e6e80668899f24a83ca0829d8b4350c779873d",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 5.946001402371734e-7,
+      "rotationError": 7.832157145060137e-11,
+      "morphError": 0,
+      "loopErrorMeters": 8.177977006383523e-8,
+      "movementMeters": 0.3700000672386118,
+      "edgeRatio": 1.785312716469533,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          24917,
+          24918
+        ],
+        "time": 2,
+        "restMeters": 0.009050610238928515,
+        "posedMeters": 0.016158169551368437
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 6.288915603662459e-7,
+          "maximumY": 6.288915603662459e-7,
+          "driftMeters": 0,
+          "vertices": 573
+        }
+      },
+      "minimumSkinY": 6.288915603662459e-7,
+      "maximumSolePlanarDriftMeters": 0
+    },
+    {
+      "id": "standing-hip-flexion",
+      "sha256": "e07dc5a79cb4f65ceb152ef870914fc481cce74d625062f7d70322f38ed7fbb7",
+      "samples": 121,
+      "source": "assets/exercises/standing-hip-flexion.glb",
+      "sourceSha256": "37e3a1eb7e4f531b1598ea3e11d488b6977b619138b2e7404e974ad05707c9c1",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 5.946001402371734e-7,
+      "rotationError": 5.130769142880354e-10,
+      "morphError": 6.806555297167449e-8,
+      "loopErrorMeters": 8.177977006383523e-8,
+      "movementMeters": 0.5889822001178693,
+      "edgeRatio": 4.374647960493092,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          17183,
+          17339
+        ],
+        "time": 2,
+        "restMeters": 0.005053719983005689,
+        "posedMeters": 0.02210824581655902
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 6.288915603662459e-7,
+          "maximumY": 6.288915603662459e-7,
+          "driftMeters": 0,
+          "vertices": 573
+        }
+      },
+      "minimumSkinY": 6.288915603662459e-7,
+      "maximumSolePlanarDriftMeters": 0
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
