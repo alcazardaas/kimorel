@@ -1,0 +1,1222 @@
+{
+  "schema": "kimorel.loaded-preflight/v1",
+  "status": "virtual-diagnostics-not-exports",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "sources": {
+    "assets/equipment/dumbbell.glb": "0d9cc87183a1aa14dd4ad212e016c9247e6649e91ea6471930bb7e3e96b8028b",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character-v2/build_standing_loads.py": "809628df4cb9c3edc0d934bec35db1bb1373ea65c034fdc6ee2808e3bb74fac6",
+    "pipeline/character-v2/exercise-pilot/dumbbell-shoulder-press.glb": "1013c7f16017c34e50df2288291b4458f9d91f171d62cd6649f4434dcc614c42",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/standing_load_action.py": "1ca0f4986c49d36ca88e0420e1cc8925e638b3b8292979ce148cd89b6700565c",
+    "pipeline/character-v2/standing_loads.py": "b5afa480a14a39fd51239e1182ac4903578e4dcddb1ca58cfce500b7cfab77f7",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-preflight.mjs": "98dbe883c2ab5780474accbeaf7e491a4c3e4eb009edb735c59927c588732e7b",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be"
+  },
+  "results": [
+    {
+      "id": "barbell-back-squat",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 9.231199244418009e-08,
+      "edgeRatio": 4.978097956546883,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177646697466004
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 7.545102981287855e-08,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 9.231199244418009e-08,
+          "maximumY": 1.780731416316239e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.173327701606724e-05,
+          "maximumY": 7.182029124648548e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.36000001430511475
+        }
+      ],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "barbell-bench-press",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.5742790094620818e-07,
+      "edgeRatio": 4.97809372951732,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177642300994531
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.5742790094620818e-07,
+          "maximumY": 1.5742790094620818e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.179904810649361e-05,
+          "maximumY": 7.179904810649361e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "barbell-bent-over-row",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.2833185431861127e-07,
+      "edgeRatio": 4.978144197665719,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177694792175734
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.2833185431861127e-07,
+          "maximumY": 1.2833185431861127e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.176975681169248e-05,
+          "maximumY": 7.176975681169248e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 7.767313597341341e-08,
+      "edgeRatio": 4.978138494691998,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177688860596382
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 1.0827418611982033e-07,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 7.767313597341341e-08,
+          "maximumY": 1.907299396579354e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.171859202987838e-05,
+          "maximumY": 7.183295938062786e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "barbell-front-squat",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 9.451088637049687e-08,
+      "edgeRatio": 4.978105094222045,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.00517765412125729
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 3.5770381559552256e-08,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 9.451088637049687e-08,
+          "maximumY": 1.6358270254167306e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.173618946435152e-05,
+          "maximumY": 7.180542481182925e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.40000003576278687
+        }
+      ],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "barbell-good-morning",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 8.410416185537783e-08,
+      "edgeRatio": 4.978097956546883,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177646697466004
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 6.661092150084258e-08,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 8.410416185537783e-08,
+          "maximumY": 1.6449355717471081e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.172513084912485e-05,
+          "maximumY": 7.180651864533392e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "chest",
+          "axis": 2,
+          "minMeters": 0.06,
+          "maxMeters": 0.2,
+          "mode": "travel",
+          "maximum": 0.07265551100674458
+        },
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.07,
+          "maxMeters": 0.09,
+          "mode": "travel",
+          "maximum": 0.08000004291534424
+        }
+      ],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "barbell-overhead-press",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 6.107907971610413,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 2,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.045775766390886236
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Whole-mesh 6x deformation",
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "bent-over-dumbbell-row",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.441505116193259e-07,
+      "edgeRatio": 4.978140676502237,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.0051776911298652235
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 14541,
+        "local": [
+          -0.11228068498187188,
+          0.011063888691583035,
+          -0.06391433428442751
+        ],
+        "time": 1.9333333333333333
+      },
+      "maximumGripGap": 1.912124778260388e-06,
+      "minimumHeadClearance": 0.49493964353027436,
+      "maximumBodyPenetration": 0.002719315018128124,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.441505116193259e-07,
+          "maximumY": 1.441505116193259e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.178544756208591e-05,
+          "maximumY": 7.178544756208591e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": []
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.978141182845375,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 3.7666666666666666,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177691656505297
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.9186865388987062e-06,
+      "minimumHeadClearance": 0.4663961213976585,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": []
+    },
+    {
+      "id": "dumbbell-chest-fly",
+      "family": "supported-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": -0.008438462242137233,
+      "edgeRatio": 5.141361941939507,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 1.4,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.038531979243813595
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 13664,
+        "local": [
+          -0.09001229636814323,
+          0.028721499283920537,
+          -0.015760566689057176
+        ],
+        "time": 3.1666666666666665
+      },
+      "maximumGripGap": 1.8992511239268595e-06,
+      "minimumHeadClearance": 0.4382623002802069,
+      "maximumBodyPenetration": 0.024987703631856775,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.2397964279861617e-07,
+          "maximumY": 1.2397964279861617e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.176531910448036e-05,
+          "maximumY": 7.176531910448036e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Whole-skin floor penetration",
+        "Original15mm dumbbell/body penetration",
+        "Pending independent supine bench/head support or side-paired physical surface contracts"
+      ]
+    },
+    {
+      "id": "dumbbell-floor-press",
+      "family": "supported-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": -0.008438462242137233,
+      "edgeRatio": 4.978127828249889,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177677766586332
+      },
+      "worstBodyContact": {
+        "side": "right",
+        "vertex": 18487,
+        "local": [
+          -0.08999438266916004,
+          -0.01915589604638812,
+          0.023378848732151625
+        ],
+        "time": 0.7
+      },
+      "maximumGripGap": 1.9039829709556477e-06,
+      "minimumHeadClearance": 0.33350709832266673,
+      "maximumBodyPenetration": 0.024994382669160042,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.2397964279861617e-07,
+          "maximumY": 1.2397964279861617e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.176531910448036e-05,
+          "maximumY": 7.176531910448036e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Whole-skin floor penetration",
+        "Original15mm dumbbell/body penetration",
+        "Pending independent supine bench/head support or side-paired physical surface contracts"
+      ]
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "family": "standing-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.978142984503623,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0.23333333333333334,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177693530383625
+      },
+      "worstBodyContact": {
+        "side": "right",
+        "vertex": 20900,
+        "local": [
+          0.08996474691574845,
+          -0.016052274462588056,
+          0.03958501376992826
+        ],
+        "time": 0.03333333333333333
+      },
+      "maximumGripGap": 1.9069070904716157e-06,
+      "minimumHeadClearance": 0.5577770793405706,
+      "maximumBodyPenetration": 0.024964746915748445,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Original15mm dumbbell/body penetration"
+      ]
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "family": "standing-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.978141697043409,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177692191315133
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 18677,
+        "local": [
+          -0.09022090061579596,
+          0.025316041906461195,
+          -0.030766002750159633
+        ],
+        "time": 0.3
+      },
+      "maximumGripGap": 1.9066129957993894e-06,
+      "minimumHeadClearance": 0.7349093894238039,
+      "maximumBodyPenetration": 0.024779099384204042,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Original15mm dumbbell/body penetration"
+      ]
+    },
+    {
+      "id": "dumbbell-pullover",
+      "family": "supported-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.5742790094620818e-07,
+      "edgeRatio": 6.019357244630433,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.9,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04511212224123314
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.9804531156998595e-06,
+      "minimumHeadClearance": 0.14823282318504313,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.5742790094620818e-07,
+          "maximumY": 1.5742790094620818e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.179904810649361e-05,
+          "maximumY": 7.179904810649361e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "axis": 2,
+          "minMeters": 0.45,
+          "maxMeters": 0.52,
+          "mode": "travel",
+          "maximum": 0.4839820916727672
+        }
+      ],
+      "failures": [
+        "Whole-mesh 6x deformation",
+        "Pending independent supine bench/head support or side-paired physical surface contracts"
+      ]
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.2833185431861127e-07,
+      "edgeRatio": 4.978136470848259,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177686755626182
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.90868731616764e-06,
+      "minimumHeadClearance": 0.6525118402572819,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.2833185431861127e-07,
+          "maximumY": 1.2833185431861127e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.176975681169248e-05,
+          "maximumY": 7.176975681169248e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "axis": 0,
+          "minMeters": 0.4,
+          "maxMeters": 0.55,
+          "mode": "travel",
+          "maximum": 0.4330670402415495
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.978106827889958,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177655924419868
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.9480053806177067e-06,
+      "minimumHeadClearance": 0.4622498283550182,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "minRadians": 0.45,
+          "mode": "angle",
+          "maximum": 0.4999999985148994
+        },
+        {
+          "bone": "right_hand",
+          "minRadians": 0.45,
+          "mode": "angle",
+          "maximum": 0.4999999985148994
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "family": "standing-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 7.50227180240648e-08,
+      "edgeRatio": 4.978142457891549,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177692982662128
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 19283,
+        "local": [
+          -0.0900065260958493,
+          0.03522629620966944,
+          0.009860791131807128
+        ],
+        "time": 3.2666666666666666
+      },
+      "maximumGripGap": 1.9066448131641045e-06,
+      "minimumHeadClearance": 0.6790552227535597,
+      "maximumBodyPenetration": 0.0249934739041507,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 8.814853673377865e-08,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 7.50227180240648e-08,
+          "maximumY": 1.826347245138804e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.171608810957811e-05,
+          "maximumY": 7.18248963448749e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Original15mm dumbbell/body penetration"
+      ]
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.978127319036182,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177677236960622
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.9429644107886446e-06,
+      "minimumHeadClearance": 0.804867127929329,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "spine",
+          "minRadians": 0.2,
+          "mode": "angle",
+          "maximum": 0.21999999690234953
+        },
+        {
+          "bone": "chest",
+          "minRadians": 0.1,
+          "mode": "angle",
+          "maximum": 0.3399999925387427
+        },
+        {
+          "bone": "head",
+          "axis": 0,
+          "minMeters": 0.12,
+          "maxMeters": 0.2,
+          "mode": "travel",
+          "maximum": 0.14023432758693646
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "family": "standing-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.1681065683298575e-07,
+      "edgeRatio": 4.978143493122752,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177694059390924
+      },
+      "worstBodyContact": {
+        "side": "right",
+        "vertex": 17652,
+        "local": [
+          0.09005983125581701,
+          0.01797380776611157,
+          0.02435196228718582
+        ],
+        "time": 0.06666666666666667
+      },
+      "maximumGripGap": 1.930789345131606e-06,
+      "minimumHeadClearance": 0.628703944685857,
+      "maximumBodyPenetration": 0.02494016874418299,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.1681065683298575e-07,
+          "maximumY": 1.1681065683298575e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.175898282145779e-05,
+          "maximumY": 7.175898282145779e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Original15mm dumbbell/body penetration"
+      ]
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.978129682771449,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177679695447017
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.835603624329718e-06,
+      "minimumHeadClearance": 0.4910018501794536,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "minRadians": 0.45,
+          "mode": "angle",
+          "maximum": 0.49999999241175014
+        },
+        {
+          "bone": "right_hand",
+          "minRadians": 0.45,
+          "mode": "angle",
+          "maximum": 0.49999999241175014
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "hip-thrust",
+      "family": "shared-bar",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 5.35840251753017e-08,
+      "edgeRatio": 4.9781130540162835,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177662400122574
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 7.756050979246254e-08,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 5.35840251753017e-08,
+          "maximumY": 1.8391030299005906e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.169470941046502e-05,
+          "maximumY": 7.182651239727965e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.2,
+          "maxMeters": 0.24,
+          "mode": "travel",
+          "maximum": 0.20907485485076904
+        }
+      ],
+      "failures": [
+        "Pending independent two-palm/shaft/collar/pad/floor-phase contracts"
+      ]
+    },
+    {
+      "id": "landmine-press",
+      "family": "landmine",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.5192192733513854e-07,
+      "edgeRatio": 5.1218620962138095,
+      "worstEdge": {
+        "vertices": [
+          14806,
+          14808
+        ],
+        "time": 1.7,
+        "restMeters": 0.004291352552957034,
+        "posedMeters": 0.021979715982481
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.5192192733513854e-07,
+          "maximumY": 1.5192192755718315e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.179357485498188e-05,
+          "maximumY": 7.179357485520392e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Pending fixed-pivot/distal-palm/shaft/plate contracts"
+      ]
+    },
+    {
+      "id": "landmine-row",
+      "family": "landmine",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.865229597060314e-07,
+      "edgeRatio": 4.978150517495688,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.0051777013653382265
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": null,
+      "minimumHeadClearance": null,
+      "maximumBodyPenetration": null,
+      "maximumSharedLoadPenetration": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.865229597060314e-07,
+          "maximumY": 1.86522959928076e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.182748745491671e-05,
+          "maximumY": 7.182748745513876e-05
+        }
+      },
+      "authoredGoals": [],
+      "failures": [
+        "Pending fixed-pivot/distal-palm/shaft/plate contracts"
+      ]
+    },
+    {
+      "id": "lying-triceps-extension",
+      "family": "supported-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": 1.5742790094620818e-07,
+      "edgeRatio": 5.23743861281689,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.03925202664173429
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.932723167109157e-06,
+      "minimumHeadClearance": 0.14137481827686676,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.5742790094620818e-07,
+          "maximumY": 1.5742790094620818e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.179904810649361e-05,
+          "maximumY": 7.179904810649361e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_forearm",
+          "minRadians": 1.2,
+          "mode": "angle",
+          "maximum": 1.4600841846569537
+        },
+        {
+          "bone": "right_forearm",
+          "minRadians": 1.2,
+          "mode": "angle",
+          "maximum": 1.4600841846569537
+        },
+        {
+          "bone": "left_upper_arm",
+          "minRadians": 0,
+          "maxRadians": 0.001,
+          "mode": "angle",
+          "maximum": 7.884953353001448e-08
+        },
+        {
+          "bone": "right_upper_arm",
+          "minRadians": 0,
+          "maxRadians": 0.001,
+          "mode": "angle",
+          "maximum": 7.884953353001448e-08
+        }
+      ],
+      "failures": [
+        "Pending independent supine bench/head support or side-paired physical surface contracts"
+      ]
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "family": "standing-dumbbell",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 5.908822267876061,
+      "worstEdge": {
+        "vertices": [
+          12756,
+          12791
+        ],
+        "time": 0,
+        "restMeters": 0.00783234477324937,
+        "posedMeters": 0.046279933205858555
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.9972037705838497e-06,
+      "minimumHeadClearance": 0.1584412381183645,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "sole:right_foot": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_forearm",
+          "minRadians": 1.2,
+          "mode": "angle",
+          "maximum": 1.7035281164312235
+        },
+        {
+          "bone": "right_forearm",
+          "minRadians": 1.2,
+          "mode": "angle",
+          "maximum": 1.7035281164312235
+        },
+        {
+          "bone": "left_upper_arm",
+          "minRadians": 0,
+          "maxRadians": 0.001,
+          "mode": "angle",
+          "maximum": 0.0003145773099861554
+        },
+        {
+          "bone": "right_upper_arm",
+          "minRadians": 0,
+          "maxRadians": 0.001,
+          "mode": "angle",
+          "maximum": 0.0003145773099861554
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "side-lying-dumbbell-external-rotation",
+      "family": "supported-dumbbell",
+      "status": "pending-not-exportable",
+      "minimumSkinY": -0.025665329051716056,
+      "edgeRatio": 4.978109367822854,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177658566166834
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.912247767518055e-06,
+      "minimumHeadClearance": 0.5181589972639984,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 0.005290913661710833,
+          "maximumY": 0.005290913661710833
+        },
+        "sole:right_foot": {
+          "minimumY": 0.13029092687842675,
+          "maximumY": 0.13029092687842675
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "right_upper_arm",
+          "minRadians": 0.9,
+          "mode": "angle",
+          "maximum": 0.9499998882543582
+        },
+        {
+          "bone": "right_hand",
+          "axis": 1,
+          "minMeters": 0.15,
+          "maxMeters": 0.23,
+          "mode": "travel",
+          "maximum": 0.18454109164881205
+        },
+        {
+          "bone": "right_forearm",
+          "axis": 0,
+          "minMeters": 0,
+          "maxMeters": 0.001,
+          "mode": "travel",
+          "maximum": 1.478558259160323e-08
+        },
+        {
+          "bone": "right_forearm",
+          "axis": 1,
+          "minMeters": 0,
+          "maxMeters": 0.001,
+          "mode": "travel",
+          "maximum": 2.399617043957747e-08
+        },
+        {
+          "bone": "right_forearm",
+          "axis": 2,
+          "minMeters": 0,
+          "maxMeters": 0.001,
+          "mode": "travel",
+          "maximum": 2.9060623268286016e-08
+        }
+      ],
+      "failures": [
+        "Whole-skin floor penetration",
+        "Pending independent supine bench/head support or side-paired physical surface contracts"
+      ]
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

@@ -1,0 +1,493 @@
+{
+  "schema": "kimorel.standing-loads/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "809628df4cb9c3edc0d934bec35db1bb1373ea65c034fdc6ee2808e3bb74fac6",
+  "surfaceSha256": "b5afa480a14a39fd51239e1182ac4903578e4dcddb1ca58cfce500b7cfab77f7",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {},
+  "planSha256": "cbde40f63c03476d38d920ca54e8470bb37c659fa771fb38249ff56b19efbfe6",
+  "propsSha256": "1ca0f4986c49d36ca88e0420e1cc8925e638b3b8292979ce148cd89b6700565c",
+  "qaSourceSha256": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "bent-over-dumbbell-row",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/bent-over-dumbbell-row.glb",
+      "v1Sha256": "5aa36f72be74dc5513ad2723eb3d970de180bc3d18a5ce806005a0c19b208764",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "6f7c966f94d90f51b052bad2692ba58ea08ee8dc6fef77857d0477cdf6a2fbcd",
+      "v1File": "assets/exercises/dumbbell-biceps-curl.glb",
+      "v1Sha256": "43689fa4b9db49c039ff129d446abe830657c6ff0a520debdce7696116e3a3fe",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_dumbbell.py",
+      "sourceSha256": "2fd5296269c1b758440daaced6658a3d2f4d97ea0df0d21c06e8efdd13a910e3",
+      "profileSha256": "ca9ed849243f31ebbfba9a49072ca6f274215fe7bae71cda38323b03f6da00be",
+      "v1File": "assets/exercises/dumbbell-reverse-fly.glb",
+      "v1Sha256": "68d61e7741115385ea6def7e3447089333f487a0e7c4df842a6a7ed8cd4247b9",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_upper_quarter.py",
+      "sourceSha256": "e5b484807f6d6188a8470ab8899fc977fdd7c0c9a6a63b3a5aaa072ed2c249f6",
+      "profileSha256": "0db14b20a526b95a6eeb89d08c0e55494660809dee9a5d21beab0709a8e1bc25",
+      "v1File": "assets/exercises/dumbbell-reverse-wrist-curl.glb",
+      "v1Sha256": "18293e37c3ac1b743cdd0932f74e8f27ab62bacfdbee303587bb458979007122",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_dumbbell.py",
+      "sourceSha256": "2fd5296269c1b758440daaced6658a3d2f4d97ea0df0d21c06e8efdd13a910e3",
+      "profileSha256": "514139e45b9ae966cbb38233c99ec7e92cbfe2d6c21109017469cf49494c1b1e",
+      "v1File": "assets/exercises/dumbbell-side-bend.glb",
+      "v1Sha256": "38832eacd12c25d0ff5421c7ce5da7bac749306a0cbabd6d58e3fc0e3eb4ed54",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_upper_quarter.py",
+      "sourceSha256": "e5b484807f6d6188a8470ab8899fc977fdd7c0c9a6a63b3a5aaa072ed2c249f6",
+      "profileSha256": "0db14b20a526b95a6eeb89d08c0e55494660809dee9a5d21beab0709a8e1bc25",
+      "v1File": "assets/exercises/dumbbell-wrist-curl.glb",
+      "v1Sha256": "075caa589efb15b67dc580b66014718ecc120597732d3816e987464a736d4811",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_dumbbell.py",
+      "sourceSha256": "2fd5296269c1b758440daaced6658a3d2f4d97ea0df0d21c06e8efdd13a910e3",
+      "profileSha256": "62567968b82457cfaff8386593e488d71963704c28b615479c15c03b0d85bc79",
+      "v1File": "assets/exercises/overhead-triceps-extension.glb",
+      "v1Sha256": "3ae6523acab213aee6128fdc162cd1d6ff2b9b72799b6e55160488488cf7cea1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "bent-over-dumbbell-row",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/bent-over-dumbbell-row.glb",
+      "v1Sha256": "5aa36f72be74dc5513ad2723eb3d970de180bc3d18a5ce806005a0c19b208764",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "6f7c966f94d90f51b052bad2692ba58ea08ee8dc6fef77857d0477cdf6a2fbcd",
+      "v1File": "assets/exercises/dumbbell-biceps-curl.glb",
+      "v1Sha256": "43689fa4b9db49c039ff129d446abe830657c6ff0a520debdce7696116e3a3fe",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_dumbbell.py",
+      "sourceSha256": "2fd5296269c1b758440daaced6658a3d2f4d97ea0df0d21c06e8efdd13a910e3",
+      "profileSha256": "ca9ed849243f31ebbfba9a49072ca6f274215fe7bae71cda38323b03f6da00be",
+      "v1File": "assets/exercises/dumbbell-reverse-fly.glb",
+      "v1Sha256": "68d61e7741115385ea6def7e3447089333f487a0e7c4df842a6a7ed8cd4247b9",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_upper_quarter.py",
+      "sourceSha256": "e5b484807f6d6188a8470ab8899fc977fdd7c0c9a6a63b3a5aaa072ed2c249f6",
+      "profileSha256": "0db14b20a526b95a6eeb89d08c0e55494660809dee9a5d21beab0709a8e1bc25",
+      "v1File": "assets/exercises/dumbbell-reverse-wrist-curl.glb",
+      "v1Sha256": "18293e37c3ac1b743cdd0932f74e8f27ab62bacfdbee303587bb458979007122",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_dumbbell.py",
+      "sourceSha256": "2fd5296269c1b758440daaced6658a3d2f4d97ea0df0d21c06e8efdd13a910e3",
+      "profileSha256": "514139e45b9ae966cbb38233c99ec7e92cbfe2d6c21109017469cf49494c1b1e",
+      "v1File": "assets/exercises/dumbbell-side-bend.glb",
+      "v1Sha256": "38832eacd12c25d0ff5421c7ce5da7bac749306a0cbabd6d58e3fc0e3eb4ed54",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_upper_quarter.py",
+      "sourceSha256": "e5b484807f6d6188a8470ab8899fc977fdd7c0c9a6a63b3a5aaa072ed2c249f6",
+      "profileSha256": "0db14b20a526b95a6eeb89d08c0e55494660809dee9a5d21beab0709a8e1bc25",
+      "v1File": "assets/exercises/dumbbell-wrist-curl.glb",
+      "v1Sha256": "075caa589efb15b67dc580b66014718ecc120597732d3816e987464a736d4811",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_dumbbell.py",
+      "sourceSha256": "2fd5296269c1b758440daaced6658a3d2f4d97ea0df0d21c06e8efdd13a910e3",
+      "profileSha256": "62567968b82457cfaff8386593e488d71963704c28b615479c15c03b0d85bc79",
+      "v1File": "assets/exercises/overhead-triceps-extension.glb",
+      "v1Sha256": "3ae6523acab213aee6128fdc162cd1d6ff2b9b72799b6e55160488488cf7cea1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "bent-over-dumbbell-row": {
+      "sha256": "3a70880e92e72f2127547d97129d7315a2ddbfda771a80023952562010dfe0df",
+      "bytes": 2142476
+    },
+    "dumbbell-biceps-curl": {
+      "sha256": "1fd6d56b7132c664060f82646165ef8e8931ed53aef99c81be4993999bbbb845",
+      "bytes": 2138160
+    },
+    "dumbbell-reverse-fly": {
+      "sha256": "26d620d31a72832c1b1734e61d5bcbbc604b2e85efdfdb8125a46ab9cf21eb6e",
+      "bytes": 2149564
+    },
+    "dumbbell-reverse-wrist-curl": {
+      "sha256": "8b14b9273c6395bd701f333265021b843c5c27afb40258340fa6f6dc1b6142c2",
+      "bytes": 2138296
+    },
+    "dumbbell-side-bend": {
+      "sha256": "1e99cd1aac6863642da41376248d7da1c59ea4ca9e588c5c139449e0629f2b3a",
+      "bytes": 2138828
+    },
+    "dumbbell-wrist-curl": {
+      "sha256": "02e8e8812d3bd6eef06fa8dd69c2525ab4bcc061cf91d358fc4381efb9ca887b",
+      "bytes": 2138116
+    },
+    "overhead-triceps-extension": {
+      "sha256": "484ec18740cb94004960453dc467b2413f7a8827646410c6d07a6ca8aa5e8459",
+      "bytes": 2141764
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "bent-over-dumbbell-row-comparison.png": {
+      "sha256": "928f2ad91fe2a62e63df4ded6f6f99d99bee557fee047e706da7d585e6265da5",
+      "bytes": 1118892
+    },
+    "bent-over-dumbbell-row-v1-front.png": {
+      "sha256": "1c473f26e2a24db4fcff7983e156ae8b5fd9201c4f12749d1186a76e9e50b66b",
+      "bytes": 210465
+    },
+    "bent-over-dumbbell-row-v1-quarter.png": {
+      "sha256": "cbb43207436eb34513da6b94502e58e3595462201e4ddc27681a03df9666981f",
+      "bytes": 243306
+    },
+    "bent-over-dumbbell-row-v1-side.png": {
+      "sha256": "de1acc7cfd5e00c192dae449afab7f06e809c454db7dfe084f5d56f9d3a123cd",
+      "bytes": 208981
+    },
+    "bent-over-dumbbell-row-v2-front.png": {
+      "sha256": "43687ad595fa1adde4f0ac9b00998f18a02461f590625b2ac2299cbfa0a18d08",
+      "bytes": 211010
+    },
+    "bent-over-dumbbell-row-v2-quarter.png": {
+      "sha256": "105f2d648aba653dfd899c7c7ab4ec1eedd13da1a949c50a5b151024093e5044",
+      "bytes": 243611
+    },
+    "bent-over-dumbbell-row-v2-side.png": {
+      "sha256": "32575349c45d88159fbf533e85697e7d7538873fd5e8ae7f574c5962f13ab17d",
+      "bytes": 209580
+    },
+    "bent-over-dumbbell-row.glb": {
+      "sha256": "3a70880e92e72f2127547d97129d7315a2ddbfda771a80023952562010dfe0df",
+      "bytes": 2142476
+    },
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "dumbbell-biceps-curl-comparison.png": {
+      "sha256": "f773f3b1c4b7f69d3477e5c4d8d2b64e46e68ca1289f6e08461d96c2359f72d3",
+      "bytes": 1082214
+    },
+    "dumbbell-biceps-curl-v1-front.png": {
+      "sha256": "75749bd014dd79868a45bb1dd6517e9716889eb7fb52a2db80294bafa4ed821e",
+      "bytes": 207474
+    },
+    "dumbbell-biceps-curl-v1-quarter.png": {
+      "sha256": "2c3c90fbebe65cd80401c343e9b1823a4f03d4bd0d1521a03757f340b5f1c1a6",
+      "bytes": 232254
+    },
+    "dumbbell-biceps-curl-v1-side.png": {
+      "sha256": "cb2b48557a7059266dcfa4b48a47b7a1b4493072c5178717fb2c9a03f9d67a1e",
+      "bytes": 202140
+    },
+    "dumbbell-biceps-curl-v2-front.png": {
+      "sha256": "82ae282be525176da0b42fec6e3d4fa940684bba1857fbad08fbf2ef36e5bae9",
+      "bytes": 208982
+    },
+    "dumbbell-biceps-curl-v2-quarter.png": {
+      "sha256": "97c236a40775c44e4a12da3dfdba0321a636b280eb0a2e979442364c26796a3a",
+      "bytes": 233760
+    },
+    "dumbbell-biceps-curl-v2-side.png": {
+      "sha256": "485f6ad51870fe47fcc6fc838bda78476904d8ed63d9c962830f6bf6bc333447",
+      "bytes": 204165
+    },
+    "dumbbell-biceps-curl.glb": {
+      "sha256": "1fd6d56b7132c664060f82646165ef8e8931ed53aef99c81be4993999bbbb845",
+      "bytes": 2138160
+    },
+    "dumbbell-reverse-fly-comparison.png": {
+      "sha256": "946117541fafeb4737b19300f4991bc074f2874dca21220430c655251184b9f2",
+      "bytes": 1132656
+    },
+    "dumbbell-reverse-fly-v1-front.png": {
+      "sha256": "16c4972a96a7134c9c5b810feb154b2e0a9a7bd4f6dc1e5e89e307fdcdd3098b",
+      "bytes": 212907
+    },
+    "dumbbell-reverse-fly-v1-quarter.png": {
+      "sha256": "2555fa44ca5f4d302621f9211429d80a3f3f8b3dabfff3517cd06f6ea0fdaa9c",
+      "bytes": 244926
+    },
+    "dumbbell-reverse-fly-v1-side.png": {
+      "sha256": "fd750904115656b637373bc21cdd4e2f06f5171def27aa92b1ba8129ff11b500",
+      "bytes": 206807
+    },
+    "dumbbell-reverse-fly-v2-front.png": {
+      "sha256": "30ce91fa1cd0331b6d30e708c2fb5c8033e69b6938debc523cc282e750f61395",
+      "bytes": 213278
+    },
+    "dumbbell-reverse-fly-v2-quarter.png": {
+      "sha256": "0aca44c2d2cf94db2a2243d608a27db780fa748aa44bd466f9198123a5f235a4",
+      "bytes": 246130
+    },
+    "dumbbell-reverse-fly-v2-side.png": {
+      "sha256": "42c8e2067b70c8a2d8cdf86a21e3f360822adcc040d2c45049f466b2a188d334",
+      "bytes": 207389
+    },
+    "dumbbell-reverse-fly.glb": {
+      "sha256": "26d620d31a72832c1b1734e61d5bcbbc604b2e85efdfdb8125a46ab9cf21eb6e",
+      "bytes": 2149564
+    },
+    "dumbbell-reverse-wrist-curl-comparison.png": {
+      "sha256": "54d15c7e2185354884ba53dfa8f043867979c5b88aaed7a71e9650362a171652",
+      "bytes": 1082312
+    },
+    "dumbbell-reverse-wrist-curl-v1-front.png": {
+      "sha256": "b265aea3c30f397ec9568f384f7fe3303062f63991ff172ecd6a04ec2aaa51e7",
+      "bytes": 208217
+    },
+    "dumbbell-reverse-wrist-curl-v1-quarter.png": {
+      "sha256": "035ecd7814f11a9df43b80448d3ad78251429b76af87f92add3a3b13bad769f3",
+      "bytes": 232770
+    },
+    "dumbbell-reverse-wrist-curl-v1-side.png": {
+      "sha256": "43886d84a93f8c4f3bf17e4651436d3a3608c5f17a0a2ba558e470a0aacc66ca",
+      "bytes": 202765
+    },
+    "dumbbell-reverse-wrist-curl-v2-front.png": {
+      "sha256": "ca57350d806b459795492d8cfdb9342e5c56386a699a626374b32f16fa92e49a",
+      "bytes": 209548
+    },
+    "dumbbell-reverse-wrist-curl-v2-quarter.png": {
+      "sha256": "65a712743ba2539c66f9155a660cb810e9e0796312fbf2d31ea569649d8f02dc",
+      "bytes": 234445
+    },
+    "dumbbell-reverse-wrist-curl-v2-side.png": {
+      "sha256": "3cdc7dfba8eedf2d27a26df426db461928ef0437a73e334906222dc7fc480e52",
+      "bytes": 204238
+    },
+    "dumbbell-reverse-wrist-curl.glb": {
+      "sha256": "8b14b9273c6395bd701f333265021b843c5c27afb40258340fa6f6dc1b6142c2",
+      "bytes": 2138296
+    },
+    "dumbbell-side-bend-comparison.png": {
+      "sha256": "a90436536355fba2d0f332339d091b16344d269708f00abeb88b1314a3dbc3ac",
+      "bytes": 1082886
+    },
+    "dumbbell-side-bend-v1-front.png": {
+      "sha256": "bd8a894b68d48710b81ec2242edd2f5abb8c63f0c16e146afdc2c19c60e36504",
+      "bytes": 208903
+    },
+    "dumbbell-side-bend-v1-quarter.png": {
+      "sha256": "72566b980483bbef1bd32c5af3eea978fb90d6ef31d5e59bd86ec2cd2557b1af",
+      "bytes": 232263
+    },
+    "dumbbell-side-bend-v1-side.png": {
+      "sha256": "c350f10953f3cfae9cbf47ef51f5f268559f64e448c671764f5bf3ce15d5aeca",
+      "bytes": 200574
+    },
+    "dumbbell-side-bend-v2-front.png": {
+      "sha256": "d4d0f82faad2ddc8ac530ced14b5572e90c37c52b4f2afe15c74d91a5284c0d5",
+      "bytes": 211057
+    },
+    "dumbbell-side-bend-v2-quarter.png": {
+      "sha256": "876b674dadb6f1381b8d2b97fcc19bb552e6770da4b4b1c0dbc12bcfcf381f6f",
+      "bytes": 234246
+    },
+    "dumbbell-side-bend-v2-side.png": {
+      "sha256": "68bfc379fe13df9ba33c05eb528e050f3d6bd9857f2e527fa8f566310fc979f9",
+      "bytes": 202148
+    },
+    "dumbbell-side-bend.glb": {
+      "sha256": "1e99cd1aac6863642da41376248d7da1c59ea4ca9e588c5c139449e0629f2b3a",
+      "bytes": 2138828
+    },
+    "dumbbell-wrist-curl-comparison.png": {
+      "sha256": "1e357c746a76a5532e8e5c12d6dbc78bec1940c6ecc7a4b63c34b8e73006b730",
+      "bytes": 1082156
+    },
+    "dumbbell-wrist-curl-v1-front.png": {
+      "sha256": "9891c60b00bfd44a32b018e9d2bca4bca934423933ada5a70bf43593089f04ff",
+      "bytes": 208002
+    },
+    "dumbbell-wrist-curl-v1-quarter.png": {
+      "sha256": "789b7738899829c273b5384db27d0bbe9a6f47a7c9a4a3bcc914284b250025bf",
+      "bytes": 232870
+    },
+    "dumbbell-wrist-curl-v1-side.png": {
+      "sha256": "44cfa4c6f034094875173d1ebb7f839b20167c687070208929904080c8939a6e",
+      "bytes": 202920
+    },
+    "dumbbell-wrist-curl-v2-front.png": {
+      "sha256": "2346630e5a7f8b313e743348ec26a80c7e68f279d3a7a1ceff2af32f370dbdc4",
+      "bytes": 209514
+    },
+    "dumbbell-wrist-curl-v2-quarter.png": {
+      "sha256": "3cb41f471e68ae33844a04f37918f33540c9ad39da481d727d368755b1868341",
+      "bytes": 234322
+    },
+    "dumbbell-wrist-curl-v2-side.png": {
+      "sha256": "f0fd1703eefe2ebfc4820a111b5fc25041053b11578c8c38cfadc357297df958",
+      "bytes": 204391
+    },
+    "dumbbell-wrist-curl.glb": {
+      "sha256": "02e8e8812d3bd6eef06fa8dd69c2525ab4bcc061cf91d358fc4381efb9ca887b",
+      "bytes": 2138116
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "overhead-triceps-extension-comparison.png": {
+      "sha256": "9910e37a8330c8db8f471435f0c2284b580fd7994fc1d59f1c9575446036c22e",
+      "bytes": 1083853
+    },
+    "overhead-triceps-extension-v1-front.png": {
+      "sha256": "40ca0608ad4cef52a7a2dbcbd7c566466e1c8c692bccc8f93fecfda8642a38ee",
+      "bytes": 205962
+    },
+    "overhead-triceps-extension-v1-quarter.png": {
+      "sha256": "485cbb74db8ff0fa97e02882fd13ec37616381dfb69453c9475e3ef74fe7d570",
+      "bytes": 231588
+    },
+    "overhead-triceps-extension-v1-side.png": {
+      "sha256": "bd1256d39affedbcf21a5316f828bc22c3fa8ed8cd430289af937d9d891a554f",
+      "bytes": 203436
+    },
+    "overhead-triceps-extension-v2-front.png": {
+      "sha256": "13a9b11c94bd18e6c5c7ad1b7b33ee6b2677d0f238a8a3ee3719479d6767398d",
+      "bytes": 208136
+    },
+    "overhead-triceps-extension-v2-quarter.png": {
+      "sha256": "e0e7feee69866a64f1fe102c6b4d34b06a188d25ea94fd6220e6cf8c7f415749",
+      "bytes": 233905
+    },
+    "overhead-triceps-extension-v2-side.png": {
+      "sha256": "73df03001d84f99254102a99f921c06cbb22e46a1f7147c8a93486e7d27c3d23",
+      "bytes": 204232
+    },
+    "overhead-triceps-extension.glb": {
+      "sha256": "484ec18740cb94004960453dc467b2413f7a8827646410c6d07a6ca8aa5e8459",
+      "bytes": 2141764
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}
