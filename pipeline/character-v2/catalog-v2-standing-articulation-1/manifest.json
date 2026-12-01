@@ -1,0 +1,363 @@
+{
+  "schema": "kimorel.standing-articulation/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "c8c04b99adc593b31b17a983cd58cad216dd8c8a28dd2a5a09fc8b4a5ffecbbe",
+  "surfaceSha256": "ee5fea6c10bad7b512d03fcd3aa665834f4313077799d021f8f1c4eb1984739b",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {},
+  "qaSourceSha256": "f4ea55f007cbaddd8ccd5ec4a21c1e4506ff2c08236dd6c35b97c9cb79d1f0bc",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "ankle-dorsiflexion-rock",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "2da367b314fd7dfb27d3806c058ae2f065e814101fa4f15d5142576cd06c8235",
+      "v1File": "assets/exercises/ankle-dorsiflexion-rock.glb",
+      "v1Sha256": "a2ec0a05059925ab4ccf354d6a751b1365cc0da8eaa4182a7bb02caee75ed4d5",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "cervical-lateral-flexion",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "fcfef0d7a52e54824ac88dc13929c1a153c1ae9d7cf8bb56d127c4d51570f162",
+      "v1File": "assets/exercises/cervical-lateral-flexion.glb",
+      "v1Sha256": "d7760356b072f8d9367cc43f813352e180be5bc30e18322d59167cf4f528885b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "cervical-rotation",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "32dd366c9a21bff903aa537aa767c2f7c1693a9efe47bf91a9dc5336e80e8924",
+      "v1File": "assets/exercises/cervical-rotation.glb",
+      "v1Sha256": "b97189e111ff33f051a80b5d20778ef306c1b3a3580d929a3bdaec95de76fa9a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "chin-tuck",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "09a8e388c4ab9ad21961493ae134163cdb981808f6d662d8cc1a97d3e308f179",
+      "v1File": "assets/exercises/chin-tuck.glb",
+      "v1Sha256": "68a5d81aeb74159ea3472fa2a7ca6b4752ee18fd535c82e992964a2f29ce8b57",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "scapular-retraction",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "d0c2f66dbaf9072b983c30c41ce2d17da98e110bdaa8560920cc7630ac5d6f64",
+      "v1File": "assets/exercises/scapular-retraction.glb",
+      "v1Sha256": "03ce5c52fc1e5d4e2d02395fe1d4dbc1ec7def5a201748a69f286203971794fc",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "ankle-dorsiflexion-rock",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "2da367b314fd7dfb27d3806c058ae2f065e814101fa4f15d5142576cd06c8235",
+      "v1File": "assets/exercises/ankle-dorsiflexion-rock.glb",
+      "v1Sha256": "a2ec0a05059925ab4ccf354d6a751b1365cc0da8eaa4182a7bb02caee75ed4d5",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "cervical-lateral-flexion",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "fcfef0d7a52e54824ac88dc13929c1a153c1ae9d7cf8bb56d127c4d51570f162",
+      "v1File": "assets/exercises/cervical-lateral-flexion.glb",
+      "v1Sha256": "d7760356b072f8d9367cc43f813352e180be5bc30e18322d59167cf4f528885b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "cervical-rotation",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "32dd366c9a21bff903aa537aa767c2f7c1693a9efe47bf91a9dc5336e80e8924",
+      "v1File": "assets/exercises/cervical-rotation.glb",
+      "v1Sha256": "b97189e111ff33f051a80b5d20778ef306c1b3a3580d929a3bdaec95de76fa9a",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "chin-tuck",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "09a8e388c4ab9ad21961493ae134163cdb981808f6d662d8cc1a97d3e308f179",
+      "v1File": "assets/exercises/chin-tuck.glb",
+      "v1Sha256": "68a5d81aeb74159ea3472fa2a7ca6b4752ee18fd535c82e992964a2f29ce8b57",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "scapular-retraction",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "d0c2f66dbaf9072b983c30c41ce2d17da98e110bdaa8560920cc7630ac5d6f64",
+      "v1File": "assets/exercises/scapular-retraction.glb",
+      "v1Sha256": "03ce5c52fc1e5d4e2d02395fe1d4dbc1ec7def5a201748a69f286203971794fc",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "ankle-dorsiflexion-rock": {
+      "sha256": "88383797d630d6938b8ff7f1aa10912844db25667c7bb7d2aa680d90a701e15d",
+      "bytes": 2133428
+    },
+    "cervical-lateral-flexion": {
+      "sha256": "18565abc1bec377fae9f1c1f7360bfc0bd9f7770f32dcc7535301aac140ac5d7",
+      "bytes": 2120624
+    },
+    "cervical-rotation": {
+      "sha256": "a2f195832c244a984264e09e8c5086981276fc8214e89abcd2a43e5c0b2fffc5",
+      "bytes": 2120624
+    },
+    "chin-tuck": {
+      "sha256": "1cce134850b1e7dad411a57b5f7f4a29088f772445159567f94f8802442c3dc8",
+      "bytes": 2124116
+    },
+    "scapular-retraction": {
+      "sha256": "ece195892af1fbb21dd76910de21221c9236b181f587382e315d5eefc9d0cc33",
+      "bytes": 2121436
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "ankle-dorsiflexion-rock-comparison.png": {
+      "sha256": "038f18729f3ca0566f9f8b7979e7e12bbc8eb0ca3886eb8cd32083d652fc0fd8",
+      "bytes": 1080275
+    },
+    "ankle-dorsiflexion-rock-v1-front.png": {
+      "sha256": "13e0d2079d89047209069f7ef5f09fc919e2ec2fe6751e0ebc9a890358c07aad",
+      "bytes": 204824
+    },
+    "ankle-dorsiflexion-rock-v1-quarter.png": {
+      "sha256": "3f8e8d06fc07da4a137f8bcff9a779aa5723f67a33183f5a37cc4593be90ceca",
+      "bytes": 232168
+    },
+    "ankle-dorsiflexion-rock-v1-side.png": {
+      "sha256": "7ed21d2b02a9474b37fa6f9f460ec5992ebf991db90fcc1e256a9acc0e5dbef7",
+      "bytes": 208261
+    },
+    "ankle-dorsiflexion-rock-v2-front.png": {
+      "sha256": "630e5c019c550b470718f8b4b87e04094efb33556a44e4c70979324ef00a5dbe",
+      "bytes": 208045
+    },
+    "ankle-dorsiflexion-rock-v2-quarter.png": {
+      "sha256": "e3ffdea8ec3b022a09e9993a4df8f9c6df0dda1528997035017224d3586e9f55",
+      "bytes": 234881
+    },
+    "ankle-dorsiflexion-rock-v2-side.png": {
+      "sha256": "dff6f91e598975f267201771d7050db006dafb00e858ce5606131dae7a19c959",
+      "bytes": 209998
+    },
+    "ankle-dorsiflexion-rock.glb": {
+      "sha256": "88383797d630d6938b8ff7f1aa10912844db25667c7bb7d2aa680d90a701e15d",
+      "bytes": 2133428
+    },
+    "cervical-lateral-flexion-comparison.png": {
+      "sha256": "b761c0495e3362d6bbae854c193f6689de79973a14b32b0399f74a395a1ce929",
+      "bytes": 1073206
+    },
+    "cervical-lateral-flexion-v1-front.png": {
+      "sha256": "b7325a50ce598c2fad2817b35024ccc690fb6d3cd0942598ed6a2b549b3cb6d6",
+      "bytes": 203448
+    },
+    "cervical-lateral-flexion-v1-quarter.png": {
+      "sha256": "7d0118a738e2ab2071c0858d03ff408816f0e13307e56e8ba08878748f5e93ee",
+      "bytes": 228980
+    },
+    "cervical-lateral-flexion-v1-side.png": {
+      "sha256": "ee3290e501514195de7d93c1ccd9b3f363c01ea32991f3cd2eecc6045b15f9cb",
+      "bytes": 203167
+    },
+    "cervical-lateral-flexion-v2-front.png": {
+      "sha256": "bbe9c61ee13b5721ce9e56d5ddc485d508a40b2240d4c2c7a6d2f09addb230d6",
+      "bytes": 207254
+    },
+    "cervical-lateral-flexion-v2-quarter.png": {
+      "sha256": "7e5d9c8526ab4b1f2ba49f09459a615c2a0c4c0ac62ca50288c6af1c328f8336",
+      "bytes": 231797
+    },
+    "cervical-lateral-flexion-v2-side.png": {
+      "sha256": "b6fd49e7e65d028e973579253b74804e60ee5b0998378ccf6757c0478cc36467",
+      "bytes": 204952
+    },
+    "cervical-lateral-flexion.glb": {
+      "sha256": "18565abc1bec377fae9f1c1f7360bfc0bd9f7770f32dcc7535301aac140ac5d7",
+      "bytes": 2120624
+    },
+    "cervical-rotation-comparison.png": {
+      "sha256": "ecd6b5d053f3646a7c7ce5473dfd37d4d0dc185e92764fa60466310166dce4a5",
+      "bytes": 1068326
+    },
+    "cervical-rotation-v1-front.png": {
+      "sha256": "d7262a91a5dfecb103627880ca3e000b3fb745f160c5cf361741d90e37ebd6a0",
+      "bytes": 203607
+    },
+    "cervical-rotation-v1-quarter.png": {
+      "sha256": "3b9470edf21c5ad7f4817ae084d312904109aab30245ece061f5e16ea929d682",
+      "bytes": 228775
+    },
+    "cervical-rotation-v1-side.png": {
+      "sha256": "65af3547ade65c75631ce3d99b20b5c14b2a101a5cb26e7411ade46ee88f407b",
+      "bytes": 200784
+    },
+    "cervical-rotation-v2-front.png": {
+      "sha256": "8dbdd9658df610c6d1316b813d0f94d7c7916953546d41f26366b369486f5ad1",
+      "bytes": 207538
+    },
+    "cervical-rotation-v2-quarter.png": {
+      "sha256": "9ddf4a0ceba62e17a7de2eb5a34c9375ade1d17357c5ac7f7497e36d8c46449d",
+      "bytes": 231034
+    },
+    "cervical-rotation-v2-side.png": {
+      "sha256": "57a86acdc21415e4d97b5b78355e230d195eb491309cfe262bc898c6f7fbe236",
+      "bytes": 202167
+    },
+    "cervical-rotation.glb": {
+      "sha256": "a2f195832c244a984264e09e8c5086981276fc8214e89abcd2a43e5c0b2fffc5",
+      "bytes": 2120624
+    },
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "chin-tuck-comparison.png": {
+      "sha256": "34202ee2fc463d91f49fe9a113abef4eae672eb5d15b126630ae76dbf8030c68",
+      "bytes": 1071709
+    },
+    "chin-tuck-v1-front.png": {
+      "sha256": "9eba14af77d4875da286625827f0adb6cf6c838271e1557df1b93d3683960ef5",
+      "bytes": 203607
+    },
+    "chin-tuck-v1-quarter.png": {
+      "sha256": "fa9720a1dbb71bc1743377e08ad786941ebcc9291c105656b39630864595bf8c",
+      "bytes": 227946
+    },
+    "chin-tuck-v1-side.png": {
+      "sha256": "5bace271eb806590b633642b5fdf2612cf0534c3514c7fc8657ea4f75057c2c2",
+      "bytes": 203130
+    },
+    "chin-tuck-v2-front.png": {
+      "sha256": "9d63fa328e436cc09e04bb9c93bf077f24156033f9babe160e34479eeafb198d",
+      "bytes": 206723
+    },
+    "chin-tuck-v2-quarter.png": {
+      "sha256": "b90085d0ab5d955c2aef65bd62a73b7f1ed782fab1cfe34bc85fb9a7c9b82f47",
+      "bytes": 231028
+    },
+    "chin-tuck-v2-side.png": {
+      "sha256": "f7ae9a15a2a75aeb4977014432f495aefa6a52bbbcbb21f02f01940e08290bec",
+      "bytes": 204763
+    },
+    "chin-tuck.glb": {
+      "sha256": "1cce134850b1e7dad411a57b5f7f4a29088f772445159567f94f8802442c3dc8",
+      "bytes": 2124116
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "scapular-retraction-comparison.png": {
+      "sha256": "e005644400eb6abe5393d385f75e684cf7c19f34b5a22fce9724c34294d3c28e",
+      "bytes": 1068579
+    },
+    "scapular-retraction-v1-front.png": {
+      "sha256": "7d7c06da1154a705460c32a778edd5ec4af4eb7cc5cf58c2a859ab3bf002305c",
+      "bytes": 203807
+    },
+    "scapular-retraction-v1-quarter.png": {
+      "sha256": "455784b6011964e6c214e50a2c969deb4f5f731ecdcaf1a8c94c3929e7eeb0f5",
+      "bytes": 228857
+    },
+    "scapular-retraction-v1-side.png": {
+      "sha256": "994fb57e86e42e4ff6f453b20c01291c4866a41678ded60921dcd0af46736756",
+      "bytes": 200670
+    },
+    "scapular-retraction-v2-front.png": {
+      "sha256": "eab8809a0dd202491caf48af7f40629f53588758c608614469ffcaf2a5a94dbd",
+      "bytes": 207480
+    },
+    "scapular-retraction-v2-quarter.png": {
+      "sha256": "658a0c34b5dcfe7ff9cd3422869be0088f53f7a5b1c20d40d28f6e3a32d91dc6",
+      "bytes": 231419
+    },
+    "scapular-retraction-v2-side.png": {
+      "sha256": "6ec281a435971841c858434fba6912f628f0cbe5e0d0b64f6219a7d4f82fbbfd",
+      "bytes": 201660
+    },
+    "scapular-retraction.glb": {
+      "sha256": "ece195892af1fbb21dd76910de21221c9236b181f587382e315d5eefc9d0cc33",
+      "bytes": 2121436
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

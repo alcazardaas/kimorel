@@ -1,0 +1,279 @@
+{
+  "schema": "kimorel.standing-articulation-qa/v1",
+  "results": [
+    {
+      "id": "ankle-dorsiflexion-rock",
+      "sha256": "88383797d630d6938b8ff7f1aa10912844db25667c7bb7d2aa680d90a701e15d",
+      "samples": 121,
+      "source": "assets/exercises/ankle-dorsiflexion-rock.glb",
+      "sourceSha256": "a2ec0a05059925ab4ccf354d6a751b1365cc0da8eaa4182a7bb02caee75ed4d5",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 5.672493560416015e-07,
+      "rotationError": 5.995204332975845e-14,
+      "morphError": 8.463209644204994e-08,
+      "loopErrorMeters": 6.399646809722035e-08,
+      "movementMeters": 0.12211678492065442,
+      "angularMovementRadians": 0.2986000247110869,
+      "edgeRatio": 3.9455584323779314,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          14205,
+          14206
+        ],
+        "time": 1.0333333333333334,
+        "restMeters": 0.007336837053355847,
+        "posedMeters": 0.028947919302851018
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 2,
+          "minMeters": 0.11,
+          "maxMeters": 0.13,
+          "mode": "travel",
+          "maximum": 0.11999998643994364
+        }
+      ],
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 2.7291980930418958e-08,
+          "maximumY": 2.9757755289419596e-07,
+          "driftMeters": 2.70285571963777e-07,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 7.176515615785889e-05,
+          "maximumY": 7.194797605199893e-05,
+          "driftMeters": 1.8281989414004052e-07,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": 2.7291980930418958e-08,
+      "maximumSolePlanarDriftMeters": 3.542128867994876e-07
+    },
+    {
+      "id": "cervical-lateral-flexion",
+      "sha256": "18565abc1bec377fae9f1c1f7360bfc0bd9f7770f32dcc7535301aac140ac5d7",
+      "samples": 121,
+      "source": "assets/exercises/cervical-lateral-flexion.glb",
+      "sourceSha256": "d7760356b072f8d9367cc43f813352e180be5bc30e18322d59167cf4f528885b",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.213850134067379e-07,
+      "rotationError": 4.773959005888173e-15,
+      "morphError": 0,
+      "loopErrorMeters": 0,
+      "movementMeters": 0.029921958567397364,
+      "angularMovementRadians": 0.25000017921688505,
+      "edgeRatio": 2.6287876091220794,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          9105,
+          9119
+        ],
+        "time": 0,
+        "restMeters": 0.011921849566123802,
+        "posedMeters": 0.03134001041724369
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "authoredGoals": [
+        {
+          "bone": "neck",
+          "minRadians": 0.2,
+          "mode": "angle",
+          "maximum": 0.2500001792168833
+        }
+      ],
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 4.428858910148631e-07,
+          "maximumY": 4.428858910148631e-07,
+          "driftMeters": 0,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 7.208449329921054e-05,
+          "maximumY": 7.208449329921054e-05,
+          "driftMeters": 0,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": 4.428858910148631e-07,
+      "maximumSolePlanarDriftMeters": 0
+    },
+    {
+      "id": "cervical-rotation",
+      "sha256": "a2f195832c244a984264e09e8c5086981276fc8214e89abcd2a43e5c0b2fffc5",
+      "samples": 121,
+      "source": "assets/exercises/cervical-rotation.glb",
+      "sourceSha256": "b97189e111ff33f051a80b5d20778ef306c1b3a3580d929a3bdaec95de76fa9a",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.213850134067379e-07,
+      "rotationError": 1.3100631690576847e-14,
+      "morphError": 0,
+      "loopErrorMeters": 0,
+      "movementMeters": 5.500251775389492e-15,
+      "angularMovementRadians": 0.4500002227350316,
+      "edgeRatio": 2.6287876091220794,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          9105,
+          9119
+        ],
+        "time": 0,
+        "restMeters": 0.011921849566123802,
+        "posedMeters": 0.03134001041724369
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "authoredGoals": [
+        {
+          "bone": "neck",
+          "minRadians": 0.4,
+          "mode": "angle",
+          "maximum": 0.4500002227350316
+        }
+      ],
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 4.428858910148631e-07,
+          "maximumY": 4.428858910148631e-07,
+          "driftMeters": 0,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 7.208449329921054e-05,
+          "maximumY": 7.208449329921054e-05,
+          "driftMeters": 0,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": 4.428858910148631e-07,
+      "maximumSolePlanarDriftMeters": 0
+    },
+    {
+      "id": "chin-tuck",
+      "sha256": "1cce134850b1e7dad411a57b5f7f4a29088f772445159567f94f8802442c3dc8",
+      "samples": 121,
+      "source": "assets/exercises/chin-tuck.glb",
+      "sourceSha256": "68a5d81aeb74159ea3472fa2a7ca6b4752ee18fd535c82e992964a2f29ce8b57",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.213850134067379e-07,
+      "rotationError": 7.771561172376096e-16,
+      "morphError": 0,
+      "loopErrorMeters": 0,
+      "movementMeters": 0.04000000170720345,
+      "angularMovementRadians": 0.07999995691658339,
+      "edgeRatio": 2.6287876091220794,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          9105,
+          9119
+        ],
+        "time": 0,
+        "restMeters": 0.011921849566123802,
+        "posedMeters": 0.03134001041724369
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "authoredGoals": [
+        {
+          "bone": "neck",
+          "axis": 2,
+          "minMeters": 0.03,
+          "maxMeters": 0.05,
+          "mode": "translation",
+          "maximum": 0.04000000170720343
+        }
+      ],
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 4.428858910148631e-07,
+          "maximumY": 4.428858910148631e-07,
+          "driftMeters": 0,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 7.208449329921054e-05,
+          "maximumY": 7.208449329921054e-05,
+          "driftMeters": 0,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": 4.428858910148631e-07,
+      "maximumSolePlanarDriftMeters": 0
+    },
+    {
+      "id": "scapular-retraction",
+      "sha256": "ece195892af1fbb21dd76910de21221c9236b181f587382e315d5eefc9d0cc33",
+      "samples": 121,
+      "source": "assets/exercises/scapular-retraction.glb",
+      "sourceSha256": "03ce5c52fc1e5d4e2d02395fe1d4dbc1ec7def5a201748a69f286203971794fc",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.205862690452704e-07,
+      "rotationError": 7.771561172376096e-16,
+      "morphError": 0,
+      "loopErrorMeters": 0,
+      "movementMeters": 0.04500000449302355,
+      "angularMovementRadians": 2.9802322387695312e-08,
+      "edgeRatio": 2.7435252605633105,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [
+          7451,
+          7462
+        ],
+        "time": 2,
+        "restMeters": 0.007372837267477526,
+        "posedMeters": 0.020227565285347165
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false,
+      "authoredGoals": [
+        {
+          "bone": "left_clavicle",
+          "axis": 2,
+          "minMeters": 0.04,
+          "maxMeters": 0.05,
+          "mode": "translation",
+          "maximum": 0.045000004493023535
+        }
+      ],
+      "fixedSoleContacts": {
+        "left_foot": {
+          "minimumY": 4.428858910148631e-07,
+          "maximumY": 4.428858910148631e-07,
+          "driftMeters": 0,
+          "vertices": 573
+        },
+        "right_foot": {
+          "minimumY": 7.208449329921054e-05,
+          "maximumY": 7.208449329921054e-05,
+          "driftMeters": 0,
+          "vertices": 577
+        }
+      },
+      "minimumSkinY": 4.428858910148631e-07,
+      "maximumSolePlanarDriftMeters": 0
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

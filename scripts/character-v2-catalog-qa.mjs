@@ -516,6 +516,7 @@ export async function validateRetargetExercise(
     morphError: 0,
     loopErrorMeters: 0,
     movementMeters: 0,
+    angularMovementRadians: 0,
     edgeRatio: 0,
     testedEdges: edges.length,
     worstEdge: null,
@@ -544,7 +545,8 @@ export async function validateRetargetExercise(
   }
   const contactSamples = { left: [], right: [], leftPalm: [], rightPalm: [] },
     heelSamples = [],
-    first = new Map();
+    first = new Map(),
+    firstRotations = new Map();
   let firstPoints;
   try {
     for (let frame = 0; frame <= 120; frame++) {
@@ -582,7 +584,16 @@ export async function validateRetargetExercise(
               ).dot(sourceBone.getWorldQuaternion(new Quaternion())),
             ),
         );
-        if (frame === 0) first.set(name, world.clone());
+        const currentRotation = target.getWorldQuaternion(new Quaternion());
+        if (frame === 0) {
+          first.set(name, world.clone());
+          firstRotations.set(name, currentRotation.clone());
+        }
+        report.angularMovementRadians = Math.max(
+          report.angularMovementRadians,
+          currentRotation.angleTo(firstRotations.get(name)),
+        );
+
         report.movementMeters = Math.max(
           report.movementMeters,
           world.distanceTo(first.get(name)),
@@ -725,7 +736,9 @@ export async function validateRetargetExercise(
   if (!(report.morphError < 2e-5)) failures.push('pose-derived morph envelope');
   if (!(
     report.loopErrorMeters < 2e-5 &&
-    (kind === 'hold' || report.movementMeters > 0.01)
+    (kind === 'hold' ||
+      report.movementMeters > 0.01 ||
+      report.angularMovementRadians > 0.01)
   ))
     failures.push('loop or frozen movement');
   if (!(report.edgeRatio <= 6))
