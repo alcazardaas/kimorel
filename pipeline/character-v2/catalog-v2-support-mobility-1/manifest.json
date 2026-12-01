@@ -1,0 +1,557 @@
+{
+  "schema": "kimorel.support-mobility/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+  "surfaceSha256": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {},
+  "planSha256": "cfa9930632329ced0c992c7603b9f8ab361e3c6e3e969f428e393a20c671d8a4",
+  "propsSha256": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+  "qaSourceSha256": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "bench-dip",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "2dbfa675a5a86c779691088d527d5eae8271ae5f6c00b600dc9f983a75fd974c",
+      "v1File": "assets/exercises/bench-dip.glb",
+      "v1Sha256": "f3add6f790597a94e93aa87ce15e936a3be6271be5958971a2e06f2671357eef",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "36c6535d20b6a8051143f507dbb1820e61988c0f2529ae7e28156ce472cbd3c8",
+      "v1File": "assets/exercises/bulgarian-split-squat.glb",
+      "v1Sha256": "e8ac5643e4854e2e1187e08a24fb7cff5ae3300ae65ab2db5bc3f3cad8c9e588",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "forearm-wall-slide",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "87f0a2ed372d282bdad0bc7284d3e812a7dc233e1517e582d437585e4fd381dd",
+      "v1File": "assets/exercises/forearm-wall-slide.glb",
+      "v1Sha256": "6f1f3c37ad2c6763717c1d4c8d926314cbdd09947b7e91523be36783d86b20ea",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "seated-calf-raise",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "3498b20b0d64f04e369688b6f6d563e93c59a3da22f4de682a531f73c54e2a6d",
+      "v1File": "assets/exercises/seated-calf-raise.glb",
+      "v1Sha256": "e5a891a322afc73262532b4d6b05c4ec57993f4020139d9a3a7d0a84d48fe08d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "seated-trunk-rotation",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "f3ff105b3cb056c93a3c74032f003396412ee1b4e0f2e57ec11a832b13fae3f4",
+      "v1File": "assets/exercises/seated-trunk-rotation.glb",
+      "v1Sha256": "733c911c11e5634e499887b33c7901283a9ab719099de56630714bef0f424029",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "shoulder-pendulum",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "969ace16961a2a86938d5b5d20d549336c90fe3987da0edc16fb445d82579cc4",
+      "v1File": "assets/exercises/shoulder-pendulum.glb",
+      "v1Sha256": "6f633b763764b9f1446c8a1c6005285a2532c7e74ce3f6a59338d1ab9fc6ca69",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "sit-to-stand",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "371828c40081aaafc55300002d5d56294548b39781f122b9606a0d134ab63bbe",
+      "v1File": "assets/exercises/sit-to-stand.glb",
+      "v1Sha256": "ea72107b5b9014f59e5309b423c2f25eee47f2cf4b510eda0ad07cf98488fc72",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "wall-sit",
+      "batch": "CV2-09ALL-03",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "41b4951ddd9d4af5a17b73761fd1ac32c5284cd93cfc7dc3abfeb70e7ff70227",
+      "v1File": "assets/exercises/wall-sit.glb",
+      "v1Sha256": "d6a2d90ba4cc50a7964cd02046746fb76b72472ba7dd1b7a1bfb2eb6b1b5ef70",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "bench-dip",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "2dbfa675a5a86c779691088d527d5eae8271ae5f6c00b600dc9f983a75fd974c",
+      "v1File": "assets/exercises/bench-dip.glb",
+      "v1Sha256": "f3add6f790597a94e93aa87ce15e936a3be6271be5958971a2e06f2671357eef",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "36c6535d20b6a8051143f507dbb1820e61988c0f2529ae7e28156ce472cbd3c8",
+      "v1File": "assets/exercises/bulgarian-split-squat.glb",
+      "v1Sha256": "e8ac5643e4854e2e1187e08a24fb7cff5ae3300ae65ab2db5bc3f3cad8c9e588",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "forearm-wall-slide",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "87f0a2ed372d282bdad0bc7284d3e812a7dc233e1517e582d437585e4fd381dd",
+      "v1File": "assets/exercises/forearm-wall-slide.glb",
+      "v1Sha256": "6f1f3c37ad2c6763717c1d4c8d926314cbdd09947b7e91523be36783d86b20ea",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "seated-calf-raise",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "3498b20b0d64f04e369688b6f6d563e93c59a3da22f4de682a531f73c54e2a6d",
+      "v1File": "assets/exercises/seated-calf-raise.glb",
+      "v1Sha256": "e5a891a322afc73262532b4d6b05c4ec57993f4020139d9a3a7d0a84d48fe08d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "seated-trunk-rotation",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "f3ff105b3cb056c93a3c74032f003396412ee1b4e0f2e57ec11a832b13fae3f4",
+      "v1File": "assets/exercises/seated-trunk-rotation.glb",
+      "v1Sha256": "733c911c11e5634e499887b33c7901283a9ab719099de56630714bef0f424029",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "shoulder-pendulum",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "969ace16961a2a86938d5b5d20d549336c90fe3987da0edc16fb445d82579cc4",
+      "v1File": "assets/exercises/shoulder-pendulum.glb",
+      "v1Sha256": "6f633b763764b9f1446c8a1c6005285a2532c7e74ce3f6a59338d1ab9fc6ca69",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "sit-to-stand",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "371828c40081aaafc55300002d5d56294548b39781f122b9606a0d134ab63bbe",
+      "v1File": "assets/exercises/sit-to-stand.glb",
+      "v1Sha256": "ea72107b5b9014f59e5309b423c2f25eee47f2cf4b510eda0ad07cf98488fc72",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "wall-sit",
+      "batch": "CV2-09ALL-03",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "41b4951ddd9d4af5a17b73761fd1ac32c5284cd93cfc7dc3abfeb70e7ff70227",
+      "v1File": "assets/exercises/wall-sit.glb",
+      "v1Sha256": "d6a2d90ba4cc50a7964cd02046746fb76b72472ba7dd1b7a1bfb2eb6b1b5ef70",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "bench-dip": {
+      "sha256": "e45dc43005f27aff9bb15c3ffaef487a0fe0511787a73ad80cb59a771d4f69e4",
+      "bytes": 2141912
+    },
+    "bulgarian-split-squat": {
+      "sha256": "2f14b507308416c2e3919690c510d4fbdd34bb061d20c74c9916e08f507244a4",
+      "bytes": 2137168
+    },
+    "forearm-wall-slide": {
+      "sha256": "4bf6ce935d97998c93af11665ad9b75665a189f2fde907dbdf5a5c88a13fbc9c",
+      "bytes": 2132536
+    },
+    "seated-calf-raise": {
+      "sha256": "88a90b731911400077c0ca26d762ffe88b7f8eb1305386d8406ae98c6fd3568a",
+      "bytes": 2128860
+    },
+    "seated-trunk-rotation": {
+      "sha256": "2c4c500e3612fd215ee1db97b57d4d1da451fb875126bb3211bdde5153605666",
+      "bytes": 2131624
+    },
+    "shoulder-pendulum": {
+      "sha256": "0ca3c5dc5a76a56931c3953aef305f6f8b1b2983ef477ee1eab3945a08f1b906",
+      "bytes": 2128944
+    },
+    "sit-to-stand": {
+      "sha256": "9ddb8a5859bf00197b1b45a9b1c16064dd7c84fcae6c11703ffe6bd11306e5ee",
+      "bytes": 2142748
+    },
+    "wall-sit": {
+      "sha256": "d4f7260b9f9330642e3181a9f00051a89b189b578cebf7e26cb62cfc1d5ea314",
+      "bytes": 2119204
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "bench-dip-comparison.png": {
+      "sha256": "788b222dc0a6e9abbf3aca8b2f9b0d53828cd9d49bb9d6910a71ebbc099b8228",
+      "bytes": 1135543
+    },
+    "bench-dip-v1-front.png": {
+      "sha256": "aa9ae2201067dc76594d280e73d99070a4bc0fcf07b5e6f96311509a6b906e3a",
+      "bytes": 213492
+    },
+    "bench-dip-v1-quarter.png": {
+      "sha256": "608b6f2b1ed5274c98a53b95226c65067242cf3ecee50a4a9c3eb667382552bb",
+      "bytes": 246784
+    },
+    "bench-dip-v1-side.png": {
+      "sha256": "1c6723dd62031bb77f7f70a10a65698d8650ed1bf2ebadfcaed16273a301b4fb",
+      "bytes": 212475
+    },
+    "bench-dip-v2-front.png": {
+      "sha256": "8cfc6a7cca40a43a9af28d3ff0d055052b7d52175d4c734244afbc51ca2de160",
+      "bytes": 214876
+    },
+    "bench-dip-v2-quarter.png": {
+      "sha256": "d792862edf58b9ed626524cc0bc0fb0df6016597a9ea28e1dcc2f9a999b7e41e",
+      "bytes": 247744
+    },
+    "bench-dip-v2-side.png": {
+      "sha256": "ebf747e904700a31c4d47dffd7166a90ad1c4a40654e001c3c0926d17a475e47",
+      "bytes": 213633
+    },
+    "bench-dip.glb": {
+      "sha256": "e45dc43005f27aff9bb15c3ffaef487a0fe0511787a73ad80cb59a771d4f69e4",
+      "bytes": 2141912
+    },
+    "bulgarian-split-squat-comparison.png": {
+      "sha256": "ac2ae909d49e524f2caf5131fa20fb5f5fb25a61ea016791eb3799edfa88235a",
+      "bytes": 1102558
+    },
+    "bulgarian-split-squat-v1-front.png": {
+      "sha256": "c7ec19e4fa0fa6ae99b2a876fe8eedfc06437810dba8f5e05efe5571b570a41f",
+      "bytes": 208411
+    },
+    "bulgarian-split-squat-v1-quarter.png": {
+      "sha256": "2e2a09098463cc8b19a16c93e588236e0f460c4bf7e9c3228790ceda58e64e47",
+      "bytes": 237068
+    },
+    "bulgarian-split-squat-v1-side.png": {
+      "sha256": "63be1b2c8702fe6ad941e957aa4ce3a9125cdcb4691c1c94cedff03000a3305b",
+      "bytes": 209370
+    },
+    "bulgarian-split-squat-v2-front.png": {
+      "sha256": "5f4f8cb0ce2e633c7ea0d8bc1ad499d486f41883ed38d89944f1cd421bb7d943",
+      "bytes": 210651
+    },
+    "bulgarian-split-squat-v2-quarter.png": {
+      "sha256": "8ef360d313dd244affad0d3dd56e0d2b2be8dd7d976cd4860c46d9f5a1627216",
+      "bytes": 239005
+    },
+    "bulgarian-split-squat-v2-side.png": {
+      "sha256": "361e6e4277b61458db34099d67ea2555b1ca3d593af9a7625698c1637e5afc78",
+      "bytes": 210609
+    },
+    "bulgarian-split-squat.glb": {
+      "sha256": "2f14b507308416c2e3919690c510d4fbdd34bb061d20c74c9916e08f507244a4",
+      "bytes": 2137168
+    },
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "forearm-wall-slide-comparison.png": {
+      "sha256": "535291e0a55c586ab8af4f51a003069abba851cf1ca8d2e34bb61dc4afe102fc",
+      "bytes": 1068363
+    },
+    "forearm-wall-slide-v1-front.png": {
+      "sha256": "1c1a4f3008489ce7db8a7a56033526b67251f0ea27a44ed44a9e4b260f1f814f",
+      "bytes": 200318
+    },
+    "forearm-wall-slide-v1-quarter.png": {
+      "sha256": "d1b50c8d9784314ee0590322dcdc985c8253e6c970c5d461b59409b363f72964",
+      "bytes": 220156
+    },
+    "forearm-wall-slide-v1-side.png": {
+      "sha256": "6e6960b3270b4caf7eabb1727d33ee23f56c52baff95b9981a79078c077685e1",
+      "bytes": 204871
+    },
+    "forearm-wall-slide-v2-front.png": {
+      "sha256": "f77c766bb658d97139725e517a5e76e39ba02014c38b1bede69f56a6f936c819",
+      "bytes": 195120
+    },
+    "forearm-wall-slide-v2-quarter.png": {
+      "sha256": "833cb9eba344e80b405fc61c0cd1d7b9e63b3056ba23bd51805a05341b3f7954",
+      "bytes": 217553
+    },
+    "forearm-wall-slide-v2-side.png": {
+      "sha256": "d044ded0327a0576cb4eaaedb2f1cb81d75f5b3051095704a030ca2590f1a35d",
+      "bytes": 205729
+    },
+    "forearm-wall-slide.glb": {
+      "sha256": "4bf6ce935d97998c93af11665ad9b75665a189f2fde907dbdf5a5c88a13fbc9c",
+      "bytes": 2132536
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "seated-calf-raise-comparison.png": {
+      "sha256": "9205b6536a357956ce0fda4fa1f4ac7bf37ee7ad8534e03ddcec34d945b97a43",
+      "bytes": 1116117
+    },
+    "seated-calf-raise-v1-front.png": {
+      "sha256": "ca45e5ee7b591bfb8848a947d4bbcbb7b432a918d933517dec3fcb70ef84918d",
+      "bytes": 208769
+    },
+    "seated-calf-raise-v1-quarter.png": {
+      "sha256": "88d77cad711bc4b6eb919d46fb171d73cfe66c4ee7185bdb59cdc787554db220",
+      "bytes": 241785
+    },
+    "seated-calf-raise-v1-side.png": {
+      "sha256": "cbe0c448f63935bc550cc22a6d3a455ea05dc369b631f97258f68c20459dcdfe",
+      "bytes": 210283
+    },
+    "seated-calf-raise-v2-front.png": {
+      "sha256": "1e736960cd914288c46ec7f51c7b583920666516dd6174d831b474bf9827c610",
+      "bytes": 210028
+    },
+    "seated-calf-raise-v2-quarter.png": {
+      "sha256": "e85479edfdbbccfe0fe7c157b96047aae28862e0d4ae5cd0f6b386f5b135ac48",
+      "bytes": 241856
+    },
+    "seated-calf-raise-v2-side.png": {
+      "sha256": "5596dd95416383da44fcee67dede9e968ced3aad4eab3d102b11186f66710fac",
+      "bytes": 210908
+    },
+    "seated-calf-raise.glb": {
+      "sha256": "88a90b731911400077c0ca26d762ffe88b7f8eb1305386d8406ae98c6fd3568a",
+      "bytes": 2128860
+    },
+    "seated-trunk-rotation-comparison.png": {
+      "sha256": "61c8e3bc3595f845162a95e75ba161bd94b2adeb8fdef7b9a6d374fd438c53cd",
+      "bytes": 1109518
+    },
+    "seated-trunk-rotation-v1-front.png": {
+      "sha256": "74db4a61b122fc713dd288025ad3487e1205a86b3979d984fb586b6be6a02aa8",
+      "bytes": 207358
+    },
+    "seated-trunk-rotation-v1-quarter.png": {
+      "sha256": "8c60e56a123bd1e4da79da6aee3391e97181144ebac7a4230e086fd62e687a54",
+      "bytes": 240768
+    },
+    "seated-trunk-rotation-v1-side.png": {
+      "sha256": "932841ef894de1142a741fde69c304584081aba0aa38b229f0e5d7a3be5939e5",
+      "bytes": 209737
+    },
+    "seated-trunk-rotation-v2-front.png": {
+      "sha256": "3d030c06fbe5de99142bfb13fd7aa98250924fe819270317885bc7ba0a25ee59",
+      "bytes": 208032
+    },
+    "seated-trunk-rotation-v2-quarter.png": {
+      "sha256": "a400c4d94432e0de4bc33d544bce66414fb91f00c0d3bb8606704dfc2d782f78",
+      "bytes": 240992
+    },
+    "seated-trunk-rotation-v2-side.png": {
+      "sha256": "cac66741c3093fe1281cc1bd39ceb59e92f911d397a242ed29e516a5476b5f68",
+      "bytes": 210358
+    },
+    "seated-trunk-rotation.glb": {
+      "sha256": "2c4c500e3612fd215ee1db97b57d4d1da451fb875126bb3211bdde5153605666",
+      "bytes": 2131624
+    },
+    "shoulder-pendulum-comparison.png": {
+      "sha256": "224f4bb59e73135400a3c61f6109d8669ef4294f9621950ee63789101ef1a56a",
+      "bytes": 1134170
+    },
+    "shoulder-pendulum-v1-front.png": {
+      "sha256": "5488add8951815ebe65ae8376fa36528e358ee3543065b48de041c981a13854e",
+      "bytes": 215239
+    },
+    "shoulder-pendulum-v1-quarter.png": {
+      "sha256": "bbb62163f2a004fae121402207c31f210cf492afe8a19658e80b4bf3c10ec571",
+      "bytes": 243656
+    },
+    "shoulder-pendulum-v1-side.png": {
+      "sha256": "9ddce1accee475a48a07d7ddf2051b3866bda014ba3080714ac6c53bc88f052c",
+      "bytes": 214509
+    },
+    "shoulder-pendulum-v2-front.png": {
+      "sha256": "c0cddbf0da068cc110750949d076b2aa88b6b7094141e918244c25c703e297d3",
+      "bytes": 216424
+    },
+    "shoulder-pendulum-v2-quarter.png": {
+      "sha256": "5f3ee8b1746ee7ecab1e33af123d756ac541c57334d0cab598493698c650a033",
+      "bytes": 243262
+    },
+    "shoulder-pendulum-v2-side.png": {
+      "sha256": "ff184ba08c1cd2a2f4ed802da655335a2603648e92cc069d3592aa30ab5647d5",
+      "bytes": 215738
+    },
+    "shoulder-pendulum.glb": {
+      "sha256": "0ca3c5dc5a76a56931c3953aef305f6f8b1b2983ef477ee1eab3945a08f1b906",
+      "bytes": 2128944
+    },
+    "sit-to-stand-comparison.png": {
+      "sha256": "751f1ec827ab03fd870e364ad897e471d7b7b991a9b6fe326f5f903736241fef",
+      "bytes": 1089424
+    },
+    "sit-to-stand-v1-front.png": {
+      "sha256": "40bd14e10fc42d07c5fb5696d6bb7e69e7056762cfc86c7210973e993b061699",
+      "bytes": 207903
+    },
+    "sit-to-stand-v1-quarter.png": {
+      "sha256": "2f598e5a6fd21f8e0c51182559994e3e1830e563136c52285c136c6c69acf445",
+      "bytes": 232853
+    },
+    "sit-to-stand-v1-side.png": {
+      "sha256": "4f05771f150a33cb76e4f1b65d8c480baee5f4ba3676ecfe8c249ecaca3aabe5",
+      "bytes": 205164
+    },
+    "sit-to-stand-v2-front.png": {
+      "sha256": "8cb43194e01d2083969e2d30809916fdd54f37a48b635cecc77b4496909f83ad",
+      "bytes": 209354
+    },
+    "sit-to-stand-v2-quarter.png": {
+      "sha256": "8a5aa6d2ae79669d9702cc736840baf03126e79ea07d1ef514a312bcdf98a7aa",
+      "bytes": 234214
+    },
+    "sit-to-stand-v2-side.png": {
+      "sha256": "4e18b05b5c7a20c020ffb343efa7a060719714a96589a9b775645c66c3ad7d2f",
+      "bytes": 205969
+    },
+    "sit-to-stand.glb": {
+      "sha256": "9ddb8a5859bf00197b1b45a9b1c16064dd7c84fcae6c11703ffe6bd11306e5ee",
+      "bytes": 2142748
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    },
+    "wall-sit-comparison.png": {
+      "sha256": "704c64e9d34b4ea49b5c017cecd94af1a0e08c5e24fe8f06e4658f52c6774b8c",
+      "bytes": 1095828
+    },
+    "wall-sit-v1-front.png": {
+      "sha256": "29c77a242e4193a71f852f0c429ca91b7cae35072257f10263b1de75e2367b82",
+      "bytes": 211045
+    },
+    "wall-sit-v1-quarter.png": {
+      "sha256": "dd2a73909d80315e895d45467715427ab1b5a88ba5cffc1a175ccc4c01d1a919",
+      "bytes": 228101
+    },
+    "wall-sit-v1-side.png": {
+      "sha256": "db0603a77074bcdc73397842b1a54f570cea0bb68ba711e35b4bc30001deaf6e",
+      "bytes": 202219
+    },
+    "wall-sit-v2-front.png": {
+      "sha256": "4d330e64711e0b1df3b9af9adb60610bb3f21ef766de51c887bec0675943ca47",
+      "bytes": 210491
+    },
+    "wall-sit-v2-quarter.png": {
+      "sha256": "ea864ca47864d0e223b56e5c93b7f192645966dede1890c6a450bdc0293fb194",
+      "bytes": 227550
+    },
+    "wall-sit-v2-side.png": {
+      "sha256": "d1e6b866772b59c34625e8af3882a1d508c14779da006d533eda7fa26e8ac504",
+      "bytes": 203067
+    },
+    "wall-sit.glb": {
+      "sha256": "d4f7260b9f9330642e3181a9f00051a89b189b578cebf7e26cb62cfc1d5ea314",
+      "bytes": 2119204
+    }
+  }
+}

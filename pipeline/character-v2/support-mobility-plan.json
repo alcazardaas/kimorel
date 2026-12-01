@@ -1,0 +1,1091 @@
+{
+  "schema": "kimorel.support-mobility-preflight/v1",
+  "status": "virtual-evidence-not-exported",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "sources": {
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82"
+  },
+  "results": [
+    {
+      "id": "bulgarian-split-squat",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 8.703203018163574e-08,
+      "edgeRatio": 4.389323616912889,
+      "maximumPropPenetration": 0.0020519452187111042,
+      "maximumGroundPlanarDrift": 6.369129074146329e-08,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 8.703203018163574e-08,
+          "maximum": 1.771368000492296e-07,
+          "maximumGap": 1.771368000492296e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.95,
+            -0.55
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.172128295990232e-05,
+          "maximum": 7.181755259871858e-05,
+          "maximumGap": 7.181755259871858e-05
+        }
+      ],
+      "authoredGoals": [],
+      "failures": []
+    },
+    {
+      "id": "seated-calf-raise",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": -0.004613525791528461,
+      "edgeRatio": 4.3271649028483505,
+      "maximumPropPenetration": 0.014968590410395943,
+      "maximumGroundPlanarDrift": 0.007536016451731187,
+      "supports": [
+        {
+          "patch": "forefoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 211,
+          "minimum": -0.004613525791528461,
+          "maximum": 0.0017220534734109071,
+          "maximumGap": 0.0017220534734109071
+        },
+        {
+          "patch": "forefoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 214,
+          "minimum": -0.004612003813724043,
+          "maximum": 0.0017278273649199028,
+          "maximumGap": 0.0017278273649199028
+        },
+        {
+          "patch": "seat",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.36,
+            0.04000000000000001
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 450,
+          "minimum": 0.02252296200019338,
+          "maximum": 0.02405154072624255,
+          "maximumGap": 0.02405154072624255
+        }
+      ],
+      "authoredGoals": [],
+      "failures": []
+    },
+    {
+      "id": "seated-knee-extension",
+      "status": "infeasible-unchanged-source",
+      "minimumSkinY": 8.424137300754031e-08,
+      "edgeRatio": 4.325135200278858,
+      "maximumPropPenetration": 0.022776047866183424,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.173920951425439e-05,
+          "maximum": 7.173920951425439e-05,
+          "maximumGap": 7.173920951425439e-05
+        },
+        {
+          "patch": "seat",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.36,
+            0.04000000000000001
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 450,
+          "minimum": 0.01629491967644675,
+          "maximum": 0.022522962160207494,
+          "maximumGap": 0.022522962160207494
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [
+        "Original 15mm rigid-prop penetration"
+      ]
+    },
+    {
+      "id": "seated-trunk-rotation",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 9.75816534538182e-08,
+      "edgeRatio": 4.401819734730513,
+      "maximumPropPenetration": 0.014968590410395943,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 9.75816534538182e-08,
+          "maximum": 9.75816534538182e-08,
+          "maximumGap": 9.75816534538182e-08
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.173920951425439e-05,
+          "maximum": 7.173920951425439e-05,
+          "maximumGap": 7.173920951425439e-05
+        },
+        {
+          "patch": "seat",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.36,
+            0.04000000000000001
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 450,
+          "minimum": 0.02252296200019338,
+          "maximum": 0.02252296200019338,
+          "maximumGap": 0.02252296200019338
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "chest",
+          "minRadians": 0.25,
+          "mode": "angle",
+          "maximum": 0.499999975146865
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "sit-to-stand",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 9.602883653363203e-08,
+      "edgeRatio": 4.532190767436491,
+      "maximumPropPenetration": 0.013065957599960265,
+      "maximumGroundPlanarDrift": 5.66569176574383e-08,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 9.602883653363203e-08,
+          "maximum": 1.7462614450812486e-07,
+          "maximumGap": 1.7462614450812486e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.173716239176377e-05,
+          "maximum": 7.181678736961974e-05,
+          "maximumGap": 7.181678736961974e-05
+        },
+        {
+          "patch": "seat",
+          "prop": "bench",
+          "from": 0,
+          "to": 0,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.32,
+            0.08000000000000002
+          ],
+          "plane": 0.45,
+          "samples": 1,
+          "vertices": 450,
+          "minimum": 0.015404363546649813,
+          "maximum": 0.015404363546649813,
+          "maximumGap": 0.015404363546649813
+        },
+        {
+          "patch": "seat",
+          "prop": "bench",
+          "from": 1,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.32,
+            0.08000000000000002
+          ],
+          "plane": 0.45,
+          "samples": 1,
+          "vertices": 450,
+          "minimum": 0.015404362983520159,
+          "maximum": 0.015404362983520159,
+          "maximumGap": 0.015404362983520159
+        }
+      ],
+      "authoredGoals": [],
+      "failures": []
+    },
+    {
+      "id": "step-up",
+      "status": "infeasible-unchanged-source",
+      "minimumSkinY": 1.360799620851033e-07,
+      "edgeRatio": 4.355990997833887,
+      "maximumPropPenetration": 0.0172163790991825,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 0.16666666666666666,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 21,
+          "vertices": 577,
+          "minimum": 7.177857539018145e-05,
+          "maximum": 7.177857539018145e-05,
+          "maximumGap": 7.177857539018145e-05
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0.8333333333333334,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 21,
+          "vertices": 577,
+          "minimum": 7.177857539018145e-05,
+          "maximum": 7.177857539018145e-05,
+          "maximumGap": 7.177857539018145e-05
+        },
+        {
+          "patch": "sole:left_foot",
+          "prop": "box",
+          "from": 0.16666666666666666,
+          "to": 0.8333333333333334,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0,
+            0.25,
+            0.22499999999999998,
+            0.775
+          ],
+          "plane": 0.25,
+          "samples": 81,
+          "vertices": 573,
+          "minimum": 7.101764010197797e-08,
+          "maximum": 1.8923643696489023e-07,
+          "maximumGap": 1.8923643696489023e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "prop": "box",
+          "from": 0.5,
+          "to": 0.5,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0,
+            0.25,
+            0.22499999999999998,
+            0.775
+          ],
+          "plane": 0.25,
+          "samples": 1,
+          "vertices": 577,
+          "minimum": 7.171360275665117e-05,
+          "maximum": 7.171360275665117e-05,
+          "maximumGap": 7.171360275665117e-05
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [
+        "Original 15mm rigid-prop penetration"
+      ]
+    },
+    {
+      "id": "bench-dip",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 6.782081115111471e-08,
+      "edgeRatio": 4.528685080205705,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 8.214241375981146e-08,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 6.782081115111471e-08,
+          "maximum": 2.1410223590388744e-07,
+          "maximumGap": 2.1410223590388744e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.170842158766774e-05,
+          "maximum": 7.185644593749041e-05,
+          "maximumGap": 7.185644593749041e-05
+        },
+        {
+          "patch": "palm:left_hand",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.30000000000000004,
+            0.1
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.004754075645141187,
+          "maximum": 0.005232139221065246,
+          "maximumGap": 0.005232139221065246
+        },
+        {
+          "patch": "palm:right_hand",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -0.30000000000000004,
+            0.1
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.0047546476693518525,
+          "maximum": 0.005227447590554657,
+          "maximumGap": 0.005227447590554657
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.14,
+          "maxMeters": 0.16,
+          "mode": "travel",
+          "maximum": 0.15000000596046448
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "childs-pose",
+      "status": "infeasible-unchanged-source",
+      "minimumSkinY": 0.024887092841976297,
+      "edgeRatio": 5.364907644074053,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 1.1102230246251565e-16,
+      "supports": [
+        {
+          "patch": "dorsalFoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 224,
+          "minimum": 0.05516757224099874,
+          "maximum": 0.05516757224099885,
+          "maximumGap": 0.05516757224099885
+        },
+        {
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 309,
+          "minimum": 0.03161972314318326,
+          "maximum": 0.031619723143183356,
+          "maximumGap": 0.031619723143183356
+        },
+        {
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.03323436014490873,
+          "maximum": 0.033234360144908874,
+          "maximumGap": 0.033234360144908874
+        },
+        {
+          "patch": "dorsalFoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 222,
+          "minimum": 0.05516311899662352,
+          "maximum": 0.05516311899662362,
+          "maximumGap": 0.05516311899662362
+        },
+        {
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 310,
+          "minimum": 0.03161968073702504,
+          "maximum": 0.03161968073702513,
+          "maximumGap": 0.03161968073702513
+        },
+        {
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.033219497822161895,
+          "maximum": 0.03321949782216204,
+          "maximumGap": 0.03321949782216204
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [
+        "Physical support dorsalFoot:left_foot 0..1",
+        "Physical support patella:left_shin 0..1",
+        "Physical support palm:left_hand 0..1",
+        "Physical support dorsalFoot:right_foot 0..1",
+        "Physical support patella:right_shin 0..1",
+        "Physical support palm:right_hand 0..1"
+      ]
+    },
+    {
+      "id": "forearm-wall-slide",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 4.707171772102727,
+      "maximumPropPenetration": 0.006370814569882199,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 1.328640161796929e-07,
+          "maximum": 1.328640161796929e-07,
+          "maximumGap": 1.328640161796929e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.177451737912233e-05,
+          "maximum": 7.177451737912233e-05,
+          "maximumGap": 7.177451737912233e-05
+        },
+        {
+          "patch": "forearm:left_forearm",
+          "prop": "wall",
+          "from": 0,
+          "to": 1,
+          "axis": 2,
+          "face": -1,
+          "tolerance": 0.008,
+          "ground": false,
+          "bounds": [
+            -0.6,
+            0.6,
+            0,
+            2,
+            0.3,
+            0.39999999999999997
+          ],
+          "plane": 0.3,
+          "samples": 121,
+          "vertices": 154,
+          "minimum": -0.10156161805525035,
+          "maximum": -0.0923712981923849,
+          "maximumGap": 0.00081376995470539
+        },
+        {
+          "patch": "forearm:right_forearm",
+          "prop": "wall",
+          "from": 0,
+          "to": 1,
+          "axis": 2,
+          "face": -1,
+          "tolerance": 0.008,
+          "ground": false,
+          "bounds": [
+            -0.6,
+            0.6,
+            0,
+            2,
+            0.3,
+            0.39999999999999997
+          ],
+          "plane": 0.3,
+          "samples": 121,
+          "vertices": 145,
+          "minimum": -0.10194013224300538,
+          "maximum": -0.0936917375034022,
+          "maximumGap": 0.0011020353712813957
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "axis": 1,
+          "minMeters": 0.19,
+          "maxMeters": 0.21,
+          "mode": "travel",
+          "maximum": 0.20000002663362837
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "half-kneeling-hip-flexor-stretch",
+      "status": "infeasible-unchanged-source",
+      "minimumSkinY": 1.390656216241487e-07,
+      "edgeRatio": 4.463424646011019,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 1.390656216241487e-07,
+          "maximum": 1.390656216241487e-07,
+          "maximumGap": 1.390656216241487e-07
+        },
+        {
+          "patch": "dorsalFoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 222,
+          "minimum": 0.05516314519227384,
+          "maximum": 0.05516314519227384,
+          "maximumGap": 0.05516314519227384
+        },
+        {
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 310,
+          "minimum": 0.007592054665448755,
+          "maximum": 0.007592054665448755,
+          "maximumGap": 0.007592054665448755
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [
+        "Physical support dorsalFoot:right_foot 0..1"
+      ]
+    },
+    {
+      "id": "ninety-ninety-hip-rotation",
+      "status": "infeasible-unchanged-source",
+      "minimumSkinY": -0.014276484676438836,
+      "edgeRatio": 4.612885344436202,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 1.0248583802510433e-07,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 5.1575604302980804e-08,
+          "maximum": 2.2378857747820669e-07,
+          "maximumGap": 2.2378857747820669e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.170490319152213e-05,
+          "maximum": 7.187922801092823e-05,
+          "maximumGap": 7.187922801092823e-05
+        },
+        {
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.06458899300311062,
+          "maximum": 0.06458899300311062,
+          "maximumGap": 0.06458899300311062
+        },
+        {
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.06459136686577387,
+          "maximum": 0.06459136686577387,
+          "maximumGap": 0.06459136686577387
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "left_thigh",
+          "minRadians": 0.3,
+          "mode": "angle",
+          "maximum": 1.4218944042817139
+        }
+      ],
+      "failures": [
+        "Whole-skin floor penetration",
+        "Physical support palm:left_hand 0..1",
+        "Physical support palm:right_hand 0..1"
+      ]
+    },
+    {
+      "id": "pike-push-up",
+      "status": "infeasible-unchanged-source",
+      "minimumSkinY": 7.933699471170119e-08,
+      "edgeRatio": 5.609038707625224,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 0.0034931689198886345,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 7.933699471170119e-08,
+          "maximum": 1.7760764320362554e-07,
+          "maximumGap": 1.7760764320362554e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.172129966775617e-05,
+          "maximum": 7.181901394212077e-05,
+          "maximumGap": 7.181901394212077e-05
+        },
+        {
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.03324006347580276,
+          "maximum": 0.033677874439099524,
+          "maximumGap": 0.033677874439099524
+        },
+        {
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.03326220891569106,
+          "maximum": 0.03369559678115827,
+          "maximumGap": 0.03369559678115827
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.11,
+          "maxMeters": 0.13,
+          "mode": "travel",
+          "maximum": 0.12000000476837158
+        }
+      ],
+      "failures": [
+        "Physical support palm:left_hand 0..1",
+        "Physical support palm:right_hand 0..1"
+      ]
+    },
+    {
+      "id": "shoulder-pendulum",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 1.7663921436303354e-07,
+      "edgeRatio": 4.917776942456196,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 1.7663921436303354e-07,
+          "maximum": 1.7663921436303354e-07,
+          "maximumGap": 1.7663921436303354e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.181848073439454e-05,
+          "maximum": 7.181848073439454e-05,
+          "maximumGap": 7.181848073439454e-05
+        },
+        {
+          "patch": "palm:left_hand",
+          "prop": "pendulum-table",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            0.26,
+            0.66,
+            0.87,
+            0.93,
+            0.21999999999999997,
+            0.62
+          ],
+          "plane": 0.93,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.01871366696248944,
+          "maximum": 0.01871366696248944,
+          "maximumGap": 0.01871366696248944
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "right_hand",
+          "axis": 0,
+          "minMeters": 0.05,
+          "maxMeters": 0.07,
+          "mode": "travel",
+          "maximum": 0.05999999227427377
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "wall-sit",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 2.0530223533710146e-07,
+      "edgeRatio": 4.411475032800043,
+      "maximumPropPenetration": 0.006274103389300428,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": 2.0530223533710146e-07,
+          "maximum": 2.0530223533710146e-07,
+          "maximumGap": 2.0530223533710146e-07
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 7.18478298926302e-05,
+          "maximum": 7.18478298926302e-05,
+          "maximumGap": 7.18478298926302e-05
+        },
+        {
+          "patch": "back",
+          "prop": "wall",
+          "from": 0,
+          "to": 1,
+          "axis": 2,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.6,
+            0.6,
+            0,
+            2,
+            -0.29,
+            -0.19
+          ],
+          "plane": -0.19,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.020150302499532702,
+          "maximum": 0.020150302499532702,
+          "maximumGap": 0.020150302499532702
+        }
+      ],
+      "authoredGoals": [],
+      "failures": []
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

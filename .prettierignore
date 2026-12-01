@@ -83,3 +83,11 @@ pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json
 pipeline/character-v2/catalog-v2-standing-articulation-1/manifest.json
 pipeline/character-v2/catalog-v2-standing-articulation-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json
+
+# Preserve exact independent physical-support preflight evidence bytes.
+pipeline/character-v2/support-mobility-plan.json
+
+# Preserve physical-support native and observed evidence serialization.
+pipeline/character-v2/catalog-v2-support-mobility-1/manifest.json
+pipeline/character-v2/catalog-v2-support-mobility-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json
