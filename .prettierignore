@@ -115,3 +115,16 @@ pipeline/character-v2/final-support-plan.json
 pipeline/character-v2/catalog-v2-final-supports-1/manifest.json
 pipeline/character-v2/catalog-v2-final-supports-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json
+
+# Preserve rejected band native attempts and exact normal replay diagnostics.
+pipeline/character-v2/band-plan.json
+pipeline/character-v2/band-attempt-1-sources.json
+pipeline/character-v2/band-native-qa-first-failure.json
+pipeline/character-v2/band-normal-codec-replay-1-failure.json
+pipeline/character-v2/band-normal-codec-replay-2-failure.json
+pipeline/character-v2/band-normal-codec-replay-3-failure.json
+pipeline/character-v2/band-normal-codec-replay-2-diagnostic.json
+pipeline/character-v2/catalog-v2-bands-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-bands-2/native-weight-proof.json
+pipeline/character-v2/catalog-v2-bands-2/manifest.json
+pipeline/character-v2/catalog-v2-bands-2/qa-report.json

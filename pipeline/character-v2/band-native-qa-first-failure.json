@@ -1,0 +1,17 @@
+{
+  "schema": "kimorel.band-native-qa-failure/v1",
+  "status": "rejected-before-physical-measurement",
+  "checkerSha256": "f0ac4b8047039b597589b638af144b0c082ceee75a4a415428cb2db95fad46c4",
+  "manifestSha256": "1442fdb859e2a2449cebfb2f7e68aba1309ff6bfc2f384d6fb9c9e26e49666bf",
+  "error": "Original band normals changed",
+  "stage": "validateBand original normal comparison after raw byte/native body/neutral topology/morph gates",
+  "observedMaximumNormalVectorDifference": 0.00014142135266470554,
+  "exampleSource": [0, 1, 0],
+  "exampleNative": [9.999999747378752e-5, 1, -9.999999747378752e-5],
+  "all72NormalsByteIdenticalToFirstNative": true,
+  "pinnedExporterEvidence": {
+    "primitive_extract.py": "round normals4 decimals; normalize float32; identity skin normal transform; normalize; Y-up basis",
+    "constants.py": "ROUNDING_DIGIT=4"
+  },
+  "continuation": "Exact source-derived pinned native codec replay, not epsilon widening; actual physical acceptance pending"
+}

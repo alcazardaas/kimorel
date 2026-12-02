@@ -1,0 +1,874 @@
+{
+  "schema": "kimorel.bands-rejected-diagnostic/v1",
+  "status": "rejected-normal-proof-not-engineering-validated",
+  "engineeringCandidateCountUnchanged": 52,
+  "pendingCountUnchanged": 48,
+  "pendingBreakdown": {
+    "basic": 14,
+    "support": 6,
+    "loaded": 14,
+    "band": 13,
+    "wheel": 1
+  },
+  "nativeManifestSha256": "1442fdb859e2a2449cebfb2f7e68aba1309ff6bfc2f384d6fb9c9e26e49666bf",
+  "frozenNativeSources": {
+    "source": "40dd8b71c098b58cc3f8ad8416b288e4f849a3fd950484c3eb29d13eae319024",
+    "helper": "56bf9fb789da0880d9d230e1cc304d50ed15531132b71cd335b33ed48a3e2e0c",
+    "action": "bc3addaddd07f9a7efff5c67f82196c393f7da311d4c8cd83a69b84eccc38e56",
+    "plan": "aca6e7e0d01e4645d0cbc51e98ee78f491bfb42a35f5ac7b43e9f4f2eff6607e",
+    "weights": "503f55a4b743af2e296adfa45d2132b3bef455909c27331b60812532435568fd",
+    "qa": "f0ac4b8047039b597589b638af144b0c082ceee75a4a415428cb2db95fad46c4"
+  },
+  "nativeFilesVerified": 57,
+  "firstAttempt": {
+    "snapshotSha256": "3b35903449aee58fa8a80463a67a90353da57f94c7c42239549233a8a0d99fa9",
+    "sourceSnapshotsVerified": 12,
+    "outputFilesVerified": 5
+  },
+  "replayFailures": [
+    {
+      "number": 1,
+      "path": "pipeline/character-v2/band-normal-codec-replay-1-failure.json",
+      "sha256": "6fd38650599827b0a81d1387aa34c104fcd5cef0020255c7c7462ca494eca9c9",
+      "scriptSha256": "6f4a55dd7a60a9827f1de38c233e77df5d8eea963fd14af44b81b062c07c81ad",
+      "status": "rejected-no-certificate-written",
+      "error": "Actual normal bytes do not match exact source codec replay: band-chest-press:2"
+    },
+    {
+      "number": 2,
+      "path": "pipeline/character-v2/band-normal-codec-replay-2-failure.json",
+      "sha256": "70a6bac32746dbbe8a45e6e8ee0259475dfc216d2a765fe80725946b4ce04646",
+      "scriptSha256": "9d2d1cbf26cad91afe1dfd24ec320e86b3e7189eb5e4c79ed741c7ebe61ad9a2",
+      "status": "rejected-before-codec-diagnostic",
+      "error": "NameError: name 'DIAGNOSTIC' is not defined"
+    },
+    {
+      "number": 3,
+      "path": "pipeline/character-v2/band-normal-codec-replay-3-failure.json",
+      "sha256": "0e76e8b784f4d66a4bddfb0b87efe91519b9a824de0255acdab35c2e24ff6075",
+      "scriptSha256": "54a588f6ec53d266ee6dac93117356ec0e2240a531edbf581483ef8d20180fb6",
+      "status": "rejected-full-diagnostic-nonzero-differences",
+      "error": "Exact primary-source replay2 mismatch; firstvertex4 signedzero is not the complete failure class"
+    }
+  ],
+  "normalDiagnostic": {
+    "path": "pipeline/character-v2/band-normal-codec-replay-2-diagnostic.json",
+    "sha256": "6c2351336c39903db72974d955a9b29c689e653e4a0bad4783a3484123dcb822",
+    "status": "rejected",
+    "matmulDtype": "float32",
+    "disprovenEarlierClaim": "Earlier float64 assertion is disproven by observed float32 diagnostic dtype; nonzero terminal-ring discrepancy remains unresolved.",
+    "audit": {
+      "vertices": 432,
+      "words": 1296,
+      "mismatchingVertices": 108,
+      "differingWords": 120,
+      "zeroSignOnlyWords": 96,
+      "nonzeroWords": 24,
+      "nonFiniteWords": 0,
+      "byAsset": {
+        "band-chest-press": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-external-rotation": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-face-pull": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-internal-rotation": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-pull-apart": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-row": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        }
+      },
+      "nonzeroDifferences": [
+        {
+          "id": "band-chest-press",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-chest-press",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-chest-press",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-chest-press",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-row",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-row",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-row",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-row",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        }
+      ]
+    }
+  },
+  "normalCodecEvidence": {
+    "status": "rejected-normal-proof",
+    "certificatePath": "pipeline/character-v2/band-normal-encoding-certificate-2.json",
+    "certificatePresent": false,
+    "certificateSha256": null,
+    "diagnosticSha256": "6c2351336c39903db72974d955a9b29c689e653e4a0bad4783a3484123dcb822",
+    "diagnosticMatmulDtype": "float32",
+    "audit": {
+      "vertices": 432,
+      "words": 1296,
+      "mismatchingVertices": 108,
+      "differingWords": 120,
+      "zeroSignOnlyWords": 96,
+      "nonzeroWords": 24,
+      "nonFiniteWords": 0,
+      "byAsset": {
+        "band-chest-press": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-external-rotation": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-face-pull": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-internal-rotation": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-pull-apart": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        },
+        "band-row": {
+          "vertices": 72,
+          "mismatchingVertices": 18,
+          "differingWords": 20,
+          "zeroSignOnlyWords": 16,
+          "nonzeroWords": 4
+        }
+      },
+      "nonzeroDifferences": [
+        {
+          "id": "band-chest-press",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-chest-press",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-chest-press",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-chest-press",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-external-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-face-pull",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-internal-rotation",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-pull-apart",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        },
+        {
+          "id": "band-row",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f35083b",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7071568369865417
+        },
+        {
+          "id": "band-row",
+          "vertex": 65,
+          "sourceVertex": 65,
+          "component": 2,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-row",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 1,
+          "expectedWord": "0x3f3504f4",
+          "actualWord": "0x3f3501ad",
+          "expectedValue": 0.7071068286895752,
+          "actualValue": 0.7070568203926086
+        },
+        {
+          "id": "band-row",
+          "vertex": 71,
+          "sourceVertex": 71,
+          "component": 2,
+          "expectedWord": "0xbf3504f4",
+          "actualWord": "0xbf35083b",
+          "expectedValue": -0.7071068286895752,
+          "actualValue": -0.7071568369865417
+        }
+      ]
+    },
+    "checkerSha256": "b527727ca408d2e57e1338d4fe722987f0502fcf05fab6e24933a56b6fb2409e",
+    "frozenNormalFailureSha256": "f6fcf4fadadcdc6a8f7ef5030a2730027f04f582db443883fac1b0a425d3c241"
+  },
+  "sources": {
+    "scripts/character-v2-bands-diagnostic.mjs": "eeee753dd2a173b5eec0ded2a87bb1ccac12b5b1142031944df312078a6a4d7f",
+    "scripts/character-v2-band-normal-audit.mjs": "c1586877f0dbf52a3ce11e51aca2cf5c375dbe1cf2fa058f129b55cef8afd8fd",
+    "scripts/character-v2-band-normal-codec.mjs": "b527727ca408d2e57e1338d4fe722987f0502fcf05fab6e24933a56b6fb2409e",
+    "scripts/character-v2-bands-actual-qa.mjs": "998e1bad9ac33c7b0adf494a70315dbd90cde9331f5f831767cc00fb9c01ac7a",
+    "scripts/character-v2-band-raw-qa.mjs": "3d8d474944b545c52d3f750e6ed511a3992bd138c48edf867f5310f889126bc8"
+  },
+  "results": [
+    {
+      "id": "band-chest-press",
+      "status": "rejected-normal-proof-not-promoted",
+      "sha256": "0f97e2ca2aff27a956ffd61e1e9c9653b9dfd2154904acb55d033881c0f121fd",
+      "beforeSha256": "191991676912edd95f94eb62847c731b95615a38e3a57fd08e074bd74c82fb99",
+      "rawDualSkin": "pass-body50-band2",
+      "rawNamedNativeBodyWeights": "pass-26939",
+      "bodyBytePreservation": "pass-all-inactive-and-nonbody-bytes-exact",
+      "bodyByteProof": {
+        "beforeSha256": "191991676912edd95f94eb62847c731b95615a38e3a57fd08e074bd74c82fb99",
+        "afterSha256": "0f97e2ca2aff27a956ffd61e1e9c9653b9dfd2154904acb55d033881c0f121fd",
+        "allNonBodyBytesSha256": "065a1e18af709b12b51e5b433121b1016f8bacdf3a005e87c287e801b0425adb"
+      },
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "beforeNormalGate": "raw dual skins, raw named body weights, exact neutral topology/geometry/morph targets passed",
+      "normalReplay": {
+        "vertices": 72,
+        "mismatchingVertices": 18,
+        "differingWords": 20,
+        "zeroSignOnlyWords": 16,
+        "nonzeroWords": 4
+      },
+      "actualRejection": "Normal proof rejected: 24 nonzero Float32 word mismatches\n\n24 !== 0\n",
+      "actual121FrameBodyAndContactGates": "not-reached",
+      "actualEndpointAnchorAndTubePhysicalGates": "not-reached",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-external-rotation",
+      "status": "rejected-normal-proof-not-promoted",
+      "sha256": "5f8e82b750283157706911beb656f807b7cdc3a03ab476b90c331d7240d7c175",
+      "beforeSha256": "9c804ae65fd1bc9dd8750e81d4b224c91de699864a2432da76b1485091bd6f6d",
+      "rawDualSkin": "pass-body50-band2",
+      "rawNamedNativeBodyWeights": "pass-26939",
+      "bodyBytePreservation": "pass-all-inactive-and-nonbody-bytes-exact",
+      "bodyByteProof": {
+        "beforeSha256": "9c804ae65fd1bc9dd8750e81d4b224c91de699864a2432da76b1485091bd6f6d",
+        "afterSha256": "5f8e82b750283157706911beb656f807b7cdc3a03ab476b90c331d7240d7c175",
+        "allNonBodyBytesSha256": "f192f28a408b9b0b1adb70bd59dd9bf16f8e54d7554c40cb49b3d2916740d270"
+      },
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "beforeNormalGate": "raw dual skins, raw named body weights, exact neutral topology/geometry/morph targets passed",
+      "normalReplay": {
+        "vertices": 72,
+        "mismatchingVertices": 18,
+        "differingWords": 20,
+        "zeroSignOnlyWords": 16,
+        "nonzeroWords": 4
+      },
+      "actualRejection": "Normal proof rejected: 24 nonzero Float32 word mismatches\n\n24 !== 0\n",
+      "actual121FrameBodyAndContactGates": "not-reached",
+      "actualEndpointAnchorAndTubePhysicalGates": "not-reached",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-face-pull",
+      "status": "rejected-normal-proof-not-promoted",
+      "sha256": "f706f5a9052d3b18e045a43dc3993e7c741ac31d9b593105a2e2d257eef907c4",
+      "beforeSha256": "b31e03eb096f4c8ba3343fe29bc2bae25e5858bba7bed8cfe6f57cb6735d3872",
+      "rawDualSkin": "pass-body50-band2",
+      "rawNamedNativeBodyWeights": "pass-26939",
+      "bodyBytePreservation": "pass-all-inactive-and-nonbody-bytes-exact",
+      "bodyByteProof": {
+        "beforeSha256": "b31e03eb096f4c8ba3343fe29bc2bae25e5858bba7bed8cfe6f57cb6735d3872",
+        "afterSha256": "f706f5a9052d3b18e045a43dc3993e7c741ac31d9b593105a2e2d257eef907c4",
+        "allNonBodyBytesSha256": "dd854c4c1a24c71bcd351191229e808e81e154ee69f0ab473ec801f97df69569"
+      },
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "beforeNormalGate": "raw dual skins, raw named body weights, exact neutral topology/geometry/morph targets passed",
+      "normalReplay": {
+        "vertices": 72,
+        "mismatchingVertices": 18,
+        "differingWords": 20,
+        "zeroSignOnlyWords": 16,
+        "nonzeroWords": 4
+      },
+      "actualRejection": "Normal proof rejected: 24 nonzero Float32 word mismatches\n\n24 !== 0\n",
+      "actual121FrameBodyAndContactGates": "not-reached",
+      "actualEndpointAnchorAndTubePhysicalGates": "not-reached",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-internal-rotation",
+      "status": "rejected-normal-proof-not-promoted",
+      "sha256": "f04c3c50e31ec84695ae78dfb26b7a7b69770957845b800d5e12c6a8193c9d6a",
+      "beforeSha256": "8275c9d5130fc93367679eda121e6a8ffc558fc9d8101b8067ba16db44d2f02a",
+      "rawDualSkin": "pass-body50-band2",
+      "rawNamedNativeBodyWeights": "pass-26939",
+      "bodyBytePreservation": "pass-all-inactive-and-nonbody-bytes-exact",
+      "bodyByteProof": {
+        "beforeSha256": "8275c9d5130fc93367679eda121e6a8ffc558fc9d8101b8067ba16db44d2f02a",
+        "afterSha256": "f04c3c50e31ec84695ae78dfb26b7a7b69770957845b800d5e12c6a8193c9d6a",
+        "allNonBodyBytesSha256": "3cb7fa789a77ba697791b1d5809d3b1d6fdaf539089323d5199495dcce3cf760"
+      },
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "beforeNormalGate": "raw dual skins, raw named body weights, exact neutral topology/geometry/morph targets passed",
+      "normalReplay": {
+        "vertices": 72,
+        "mismatchingVertices": 18,
+        "differingWords": 20,
+        "zeroSignOnlyWords": 16,
+        "nonzeroWords": 4
+      },
+      "actualRejection": "Normal proof rejected: 24 nonzero Float32 word mismatches\n\n24 !== 0\n",
+      "actual121FrameBodyAndContactGates": "not-reached",
+      "actualEndpointAnchorAndTubePhysicalGates": "not-reached",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-pull-apart",
+      "status": "rejected-normal-proof-not-promoted",
+      "sha256": "7598b10af07baa4a347809ee7c9371614f2b132898bdd56e19a36c78887f66a5",
+      "beforeSha256": "ce8c197f89b3331d382f9fd05390ebb68729bf9fed312611a90ca1f8af5c029b",
+      "rawDualSkin": "pass-body50-band2",
+      "rawNamedNativeBodyWeights": "pass-26939",
+      "bodyBytePreservation": "pass-all-inactive-and-nonbody-bytes-exact",
+      "bodyByteProof": {
+        "beforeSha256": "ce8c197f89b3331d382f9fd05390ebb68729bf9fed312611a90ca1f8af5c029b",
+        "afterSha256": "7598b10af07baa4a347809ee7c9371614f2b132898bdd56e19a36c78887f66a5",
+        "allNonBodyBytesSha256": "cbbe4ba61a2737fda28431585d192e346ba10031d679918ae3a0ac5dc5b0d920"
+      },
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "beforeNormalGate": "raw dual skins, raw named body weights, exact neutral topology/geometry/morph targets passed",
+      "normalReplay": {
+        "vertices": 72,
+        "mismatchingVertices": 18,
+        "differingWords": 20,
+        "zeroSignOnlyWords": 16,
+        "nonzeroWords": 4
+      },
+      "actualRejection": "Normal proof rejected: 24 nonzero Float32 word mismatches\n\n24 !== 0\n",
+      "actual121FrameBodyAndContactGates": "not-reached",
+      "actualEndpointAnchorAndTubePhysicalGates": "not-reached",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-row",
+      "status": "rejected-normal-proof-not-promoted",
+      "sha256": "213d1629358f783d1c045bd93860aa780a73b5920d0d1f5bc5e1d1e658b608c0",
+      "beforeSha256": "820928dc172deddba51d3b00bdea64a873ec26f92127bc6973c604263d55ad8c",
+      "rawDualSkin": "pass-body50-band2",
+      "rawNamedNativeBodyWeights": "pass-26939",
+      "bodyBytePreservation": "pass-all-inactive-and-nonbody-bytes-exact",
+      "bodyByteProof": {
+        "beforeSha256": "820928dc172deddba51d3b00bdea64a873ec26f92127bc6973c604263d55ad8c",
+        "afterSha256": "213d1629358f783d1c045bd93860aa780a73b5920d0d1f5bc5e1d1e658b608c0",
+        "allNonBodyBytesSha256": "5db8988d9d22f4347b5edde28d87ecd1b6a5d22e16a37c1db751bb72f795ec63"
+      },
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "beforeNormalGate": "raw dual skins, raw named body weights, exact neutral topology/geometry/morph targets passed",
+      "normalReplay": {
+        "vertices": 72,
+        "mismatchingVertices": 18,
+        "differingWords": 20,
+        "zeroSignOnlyWords": 16,
+        "nonzeroWords": 4
+      },
+      "actualRejection": "Normal proof rejected: 24 nonzero Float32 word mismatches\n\n24 !== 0\n",
+      "actual121FrameBodyAndContactGates": "not-reached",
+      "actualEndpointAnchorAndTubePhysicalGates": "not-reached",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    }
+  ],
+  "visualEvidence": {
+    "sampledFrame": 61,
+    "views": [
+      "front",
+      "side",
+      "quarter"
+    ],
+    "sheetsInspected": 6,
+    "scope": "Visible independent band/post and unilateral/paired hand poses only; no temporal/back/hand-close-up/anatomy/device acceptance"
+  },
+  "unmeasuredActualGates": [
+    "121-frame full-body source trajectory/digit matrices",
+    "posed morph envelope and rep loop closure",
+    "all-edge posed/rest ratios and whole-skin/contact floor bounds",
+    "actual fixed endpoint/palm and anchor transforms",
+    "actual full tube/body physical clearance"
+  ],
+  "nextStep": "Codec investigation frozen; no further native replay, output fitting, zero-sign-only bypass, threshold changes or promotion. Resolve normal representation in a separately authorized investigation; seven additional cuff/handle/support band cases and existing basic/support/load/wheel failures remain pending."
+}

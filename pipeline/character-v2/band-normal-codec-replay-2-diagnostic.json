@@ -1,0 +1,6736 @@
+{
+  "schema": "kimorel.band-normal-replay-diagnostic/v1",
+  "sourceSha256": "54a588f6ec53d266ee6dac93117356ec0e2240a531edbf581483ef8d20180fb6",
+  "status": "rejected",
+  "normalTransform": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "matmulDtype": "float32",
+  "primarySourceStep": "primitive_extract.py::apply_mat_to_all np.matmul -> float32 assignment -> normalize",
+  "mismatches": [
+    {
+      "id": "band-chest-press",
+      "vertex": 4,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 8,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 12,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 16,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 20,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 24,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 28,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 32,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 36,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 40,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 44,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 48,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 52,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 56,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 60,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 64,
+      "expectedHex": "17b7d1b80000803f00000080",
+      "actualHex": "17b7d1b80000803f00000000"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 65,
+      "expectedHex": "00000000f404353ff404353f",
+      "actualHex": "000000003b08353fad01353f"
+    },
+    {
+      "id": "band-chest-press",
+      "vertex": 71,
+      "expectedHex": "00000000f404353ff40435bf",
+      "actualHex": "00000000ad01353f3b0835bf"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 4,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 8,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 12,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 16,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 20,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 24,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 28,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 32,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 36,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 40,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 44,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 48,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 52,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 56,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 60,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 64,
+      "expectedHex": "17b7d1b80000803f00000080",
+      "actualHex": "17b7d1b80000803f00000000"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 65,
+      "expectedHex": "00000000f404353ff404353f",
+      "actualHex": "000000003b08353fad01353f"
+    },
+    {
+      "id": "band-external-rotation",
+      "vertex": 71,
+      "expectedHex": "00000000f404353ff40435bf",
+      "actualHex": "00000000ad01353f3b0835bf"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 4,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 8,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 12,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 16,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 20,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 24,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 28,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 32,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 36,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 40,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 44,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 48,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 52,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 56,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 60,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 64,
+      "expectedHex": "17b7d1b80000803f00000080",
+      "actualHex": "17b7d1b80000803f00000000"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 65,
+      "expectedHex": "00000000f404353ff404353f",
+      "actualHex": "000000003b08353fad01353f"
+    },
+    {
+      "id": "band-face-pull",
+      "vertex": 71,
+      "expectedHex": "00000000f404353ff40435bf",
+      "actualHex": "00000000ad01353f3b0835bf"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 4,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 8,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 12,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 16,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 20,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 24,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 28,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 32,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 36,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 40,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 44,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 48,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 52,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 56,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 60,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 64,
+      "expectedHex": "17b7d1b80000803f00000080",
+      "actualHex": "17b7d1b80000803f00000000"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 65,
+      "expectedHex": "00000000f404353ff404353f",
+      "actualHex": "000000003b08353fad01353f"
+    },
+    {
+      "id": "band-internal-rotation",
+      "vertex": 71,
+      "expectedHex": "00000000f404353ff40435bf",
+      "actualHex": "00000000ad01353f3b0835bf"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 4,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 8,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 12,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 16,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 20,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 24,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 28,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 32,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 36,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 40,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 44,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 48,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 52,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 56,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 60,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 64,
+      "expectedHex": "17b7d1b80000803f00000080",
+      "actualHex": "17b7d1b80000803f00000000"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 65,
+      "expectedHex": "00000000f404353ff404353f",
+      "actualHex": "000000003b08353fad01353f"
+    },
+    {
+      "id": "band-pull-apart",
+      "vertex": 71,
+      "expectedHex": "00000000f404353ff40435bf",
+      "actualHex": "00000000ad01353f3b0835bf"
+    },
+    {
+      "id": "band-row",
+      "vertex": 4,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 8,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 12,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 16,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 20,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 24,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 28,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 32,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 36,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 40,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 44,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 48,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 52,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 56,
+      "expectedHex": "000000000000803f00000080",
+      "actualHex": "000000000000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 60,
+      "expectedHex": "00000000000080bf00000080",
+      "actualHex": "00000000000080bf00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 64,
+      "expectedHex": "17b7d1b80000803f00000080",
+      "actualHex": "17b7d1b80000803f00000000"
+    },
+    {
+      "id": "band-row",
+      "vertex": 65,
+      "expectedHex": "00000000f404353ff404353f",
+      "actualHex": "000000003b08353fad01353f"
+    },
+    {
+      "id": "band-row",
+      "vertex": 71,
+      "expectedHex": "00000000f404353ff40435bf",
+      "actualHex": "00000000ad01353f3b0835bf"
+    }
+  ],
+  "assets": {
+    "band-chest-press": [
+      {
+        "vertex": 0,
+        "sourceVertex": 0,
+        "expectedHex": "17b7d1380000803f17b7d1b8",
+        "actualHex": "17b7d1380000803f17b7d1b8",
+        "equal": true,
+        "normalized1Hex": "17b7d13817b7d1380000803f",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          9.999999747378752e-05,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d13817b7d1380000803f"
+      },
+      {
+        "vertex": 1,
+        "sourceVertex": 1,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 2,
+        "sourceVertex": 2,
+        "expectedHex": "17b7d138000000000000803f",
+        "actualHex": "17b7d138000000000000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d138000080bf00000080",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d138000080bf00000000"
+      },
+      {
+        "vertex": 3,
+        "sourceVertex": 3,
+        "expectedHex": "9cb7d138f40435bff404353f",
+        "actualHex": "9cb7d138f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f40435bff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f40435bff40435bf"
+      },
+      {
+        "vertex": 4,
+        "sourceVertex": 4,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 5,
+        "sourceVertex": 5,
+        "expectedHex": "9cb7d138f40435bff40435bf",
+        "actualHex": "9cb7d138f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f404353ff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f404353ff40435bf"
+      },
+      {
+        "vertex": 6,
+        "sourceVertex": 6,
+        "expectedHex": "17b7d13800000000000080bf",
+        "actualHex": "17b7d13800000000000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1380000803f00000000",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d1380000803f00000000"
+      },
+      {
+        "vertex": 7,
+        "sourceVertex": 7,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 8,
+        "sourceVertex": 8,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 9,
+        "sourceVertex": 9,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 10,
+        "sourceVertex": 10,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 11,
+        "sourceVertex": 11,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 12,
+        "sourceVertex": 12,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 13,
+        "sourceVertex": 13,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 14,
+        "sourceVertex": 14,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 15,
+        "sourceVertex": 15,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 16,
+        "sourceVertex": 16,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 17,
+        "sourceVertex": 17,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 18,
+        "sourceVertex": 18,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 19,
+        "sourceVertex": 19,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 20,
+        "sourceVertex": 20,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 21,
+        "sourceVertex": 21,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 22,
+        "sourceVertex": 22,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 23,
+        "sourceVertex": 23,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 24,
+        "sourceVertex": 24,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 25,
+        "sourceVertex": 25,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 26,
+        "sourceVertex": 26,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 27,
+        "sourceVertex": 27,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 28,
+        "sourceVertex": 28,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 29,
+        "sourceVertex": 29,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 30,
+        "sourceVertex": 30,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 31,
+        "sourceVertex": 31,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 32,
+        "sourceVertex": 32,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 33,
+        "sourceVertex": 33,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 34,
+        "sourceVertex": 34,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 35,
+        "sourceVertex": 35,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 36,
+        "sourceVertex": 36,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 37,
+        "sourceVertex": 37,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 38,
+        "sourceVertex": 38,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 39,
+        "sourceVertex": 39,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 40,
+        "sourceVertex": 40,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 41,
+        "sourceVertex": 41,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 42,
+        "sourceVertex": 42,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 43,
+        "sourceVertex": 43,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 44,
+        "sourceVertex": 44,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 45,
+        "sourceVertex": 45,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 46,
+        "sourceVertex": 46,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 47,
+        "sourceVertex": 47,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 48,
+        "sourceVertex": 48,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 49,
+        "sourceVertex": 49,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 50,
+        "sourceVertex": 50,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 51,
+        "sourceVertex": 51,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 52,
+        "sourceVertex": 52,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 53,
+        "sourceVertex": 53,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 54,
+        "sourceVertex": 54,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 55,
+        "sourceVertex": 55,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 56,
+        "sourceVertex": 56,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 57,
+        "sourceVertex": 57,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 58,
+        "sourceVertex": 58,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 59,
+        "sourceVertex": 59,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 60,
+        "sourceVertex": 60,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 61,
+        "sourceVertex": 61,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 62,
+        "sourceVertex": 62,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 63,
+        "sourceVertex": 63,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 64,
+        "sourceVertex": 64,
+        "expectedHex": "17b7d1b80000803f00000080",
+        "actualHex": "17b7d1b80000803f00000000",
+        "equal": false,
+        "normalized1Hex": "17b7d1b8000000000000803f",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d1b8000000000000803f"
+      },
+      {
+        "vertex": 65,
+        "sourceVertex": 65,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "000000003b08353fad01353f",
+        "equal": false,
+        "normalized1Hex": "00000080f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 66,
+        "sourceVertex": 66,
+        "expectedHex": "17b7d1b817b7d1380000803f",
+        "actualHex": "17b7d1b817b7d1380000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d1b8000080bf17b7d138",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          -1.0,
+          9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b8000080bf17b7d138"
+      },
+      {
+        "vertex": 67,
+        "sourceVertex": 67,
+        "expectedHex": "9cb7d1b8f40435bff404353f",
+        "actualHex": "9cb7d1b8f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f40435bff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f40435bff40435bf"
+      },
+      {
+        "vertex": 68,
+        "sourceVertex": 68,
+        "expectedHex": "00000000000080bf17b7d138",
+        "actualHex": "00000000000080bf17b7d138",
+        "equal": true,
+        "normalized1Hex": "0000008017b7d1b8000080bf",
+        "matmulFloat64": [
+          0.0,
+          -9.999999747378752e-05,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000017b7d1b8000080bf"
+      },
+      {
+        "vertex": 69,
+        "sourceVertex": 69,
+        "expectedHex": "9cb7d1b8f40435bff40435bf",
+        "actualHex": "9cb7d1b8f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f404353ff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f404353ff40435bf"
+      },
+      {
+        "vertex": 70,
+        "sourceVertex": 70,
+        "expectedHex": "17b7d1b817b7d1b8000080bf",
+        "actualHex": "17b7d1b817b7d1b8000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1b80000803f17b7d1b8",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          1.0,
+          -9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b80000803f17b7d1b8"
+      },
+      {
+        "vertex": 71,
+        "sourceVertex": 71,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000ad01353f3b0835bf",
+        "equal": false,
+        "normalized1Hex": "00000080f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      }
+    ],
+    "band-external-rotation": [
+      {
+        "vertex": 0,
+        "sourceVertex": 0,
+        "expectedHex": "17b7d1380000803f17b7d1b8",
+        "actualHex": "17b7d1380000803f17b7d1b8",
+        "equal": true,
+        "normalized1Hex": "17b7d13817b7d1380000803f",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          9.999999747378752e-05,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d13817b7d1380000803f"
+      },
+      {
+        "vertex": 1,
+        "sourceVertex": 1,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 2,
+        "sourceVertex": 2,
+        "expectedHex": "17b7d138000000000000803f",
+        "actualHex": "17b7d138000000000000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d138000080bf00000080",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d138000080bf00000000"
+      },
+      {
+        "vertex": 3,
+        "sourceVertex": 3,
+        "expectedHex": "9cb7d138f40435bff404353f",
+        "actualHex": "9cb7d138f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f40435bff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f40435bff40435bf"
+      },
+      {
+        "vertex": 4,
+        "sourceVertex": 4,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 5,
+        "sourceVertex": 5,
+        "expectedHex": "9cb7d138f40435bff40435bf",
+        "actualHex": "9cb7d138f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f404353ff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f404353ff40435bf"
+      },
+      {
+        "vertex": 6,
+        "sourceVertex": 6,
+        "expectedHex": "17b7d13800000000000080bf",
+        "actualHex": "17b7d13800000000000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1380000803f00000000",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d1380000803f00000000"
+      },
+      {
+        "vertex": 7,
+        "sourceVertex": 7,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 8,
+        "sourceVertex": 8,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 9,
+        "sourceVertex": 9,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 10,
+        "sourceVertex": 10,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 11,
+        "sourceVertex": 11,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 12,
+        "sourceVertex": 12,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 13,
+        "sourceVertex": 13,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 14,
+        "sourceVertex": 14,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 15,
+        "sourceVertex": 15,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 16,
+        "sourceVertex": 16,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 17,
+        "sourceVertex": 17,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 18,
+        "sourceVertex": 18,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 19,
+        "sourceVertex": 19,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 20,
+        "sourceVertex": 20,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 21,
+        "sourceVertex": 21,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 22,
+        "sourceVertex": 22,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 23,
+        "sourceVertex": 23,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 24,
+        "sourceVertex": 24,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 25,
+        "sourceVertex": 25,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 26,
+        "sourceVertex": 26,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 27,
+        "sourceVertex": 27,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 28,
+        "sourceVertex": 28,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 29,
+        "sourceVertex": 29,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 30,
+        "sourceVertex": 30,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 31,
+        "sourceVertex": 31,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 32,
+        "sourceVertex": 32,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 33,
+        "sourceVertex": 33,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 34,
+        "sourceVertex": 34,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 35,
+        "sourceVertex": 35,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 36,
+        "sourceVertex": 36,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 37,
+        "sourceVertex": 37,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 38,
+        "sourceVertex": 38,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 39,
+        "sourceVertex": 39,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 40,
+        "sourceVertex": 40,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 41,
+        "sourceVertex": 41,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 42,
+        "sourceVertex": 42,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 43,
+        "sourceVertex": 43,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 44,
+        "sourceVertex": 44,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 45,
+        "sourceVertex": 45,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 46,
+        "sourceVertex": 46,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 47,
+        "sourceVertex": 47,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 48,
+        "sourceVertex": 48,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 49,
+        "sourceVertex": 49,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 50,
+        "sourceVertex": 50,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 51,
+        "sourceVertex": 51,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 52,
+        "sourceVertex": 52,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 53,
+        "sourceVertex": 53,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 54,
+        "sourceVertex": 54,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 55,
+        "sourceVertex": 55,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 56,
+        "sourceVertex": 56,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 57,
+        "sourceVertex": 57,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 58,
+        "sourceVertex": 58,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 59,
+        "sourceVertex": 59,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 60,
+        "sourceVertex": 60,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 61,
+        "sourceVertex": 61,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 62,
+        "sourceVertex": 62,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 63,
+        "sourceVertex": 63,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 64,
+        "sourceVertex": 64,
+        "expectedHex": "17b7d1b80000803f00000080",
+        "actualHex": "17b7d1b80000803f00000000",
+        "equal": false,
+        "normalized1Hex": "17b7d1b8000000000000803f",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d1b8000000000000803f"
+      },
+      {
+        "vertex": 65,
+        "sourceVertex": 65,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "000000003b08353fad01353f",
+        "equal": false,
+        "normalized1Hex": "00000080f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 66,
+        "sourceVertex": 66,
+        "expectedHex": "17b7d1b817b7d1380000803f",
+        "actualHex": "17b7d1b817b7d1380000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d1b8000080bf17b7d138",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          -1.0,
+          9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b8000080bf17b7d138"
+      },
+      {
+        "vertex": 67,
+        "sourceVertex": 67,
+        "expectedHex": "9cb7d1b8f40435bff404353f",
+        "actualHex": "9cb7d1b8f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f40435bff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f40435bff40435bf"
+      },
+      {
+        "vertex": 68,
+        "sourceVertex": 68,
+        "expectedHex": "00000000000080bf17b7d138",
+        "actualHex": "00000000000080bf17b7d138",
+        "equal": true,
+        "normalized1Hex": "0000008017b7d1b8000080bf",
+        "matmulFloat64": [
+          0.0,
+          -9.999999747378752e-05,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000017b7d1b8000080bf"
+      },
+      {
+        "vertex": 69,
+        "sourceVertex": 69,
+        "expectedHex": "9cb7d1b8f40435bff40435bf",
+        "actualHex": "9cb7d1b8f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f404353ff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f404353ff40435bf"
+      },
+      {
+        "vertex": 70,
+        "sourceVertex": 70,
+        "expectedHex": "17b7d1b817b7d1b8000080bf",
+        "actualHex": "17b7d1b817b7d1b8000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1b80000803f17b7d1b8",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          1.0,
+          -9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b80000803f17b7d1b8"
+      },
+      {
+        "vertex": 71,
+        "sourceVertex": 71,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000ad01353f3b0835bf",
+        "equal": false,
+        "normalized1Hex": "00000080f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      }
+    ],
+    "band-face-pull": [
+      {
+        "vertex": 0,
+        "sourceVertex": 0,
+        "expectedHex": "17b7d1380000803f17b7d1b8",
+        "actualHex": "17b7d1380000803f17b7d1b8",
+        "equal": true,
+        "normalized1Hex": "17b7d13817b7d1380000803f",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          9.999999747378752e-05,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d13817b7d1380000803f"
+      },
+      {
+        "vertex": 1,
+        "sourceVertex": 1,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 2,
+        "sourceVertex": 2,
+        "expectedHex": "17b7d138000000000000803f",
+        "actualHex": "17b7d138000000000000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d138000080bf00000080",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d138000080bf00000000"
+      },
+      {
+        "vertex": 3,
+        "sourceVertex": 3,
+        "expectedHex": "9cb7d138f40435bff404353f",
+        "actualHex": "9cb7d138f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f40435bff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f40435bff40435bf"
+      },
+      {
+        "vertex": 4,
+        "sourceVertex": 4,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 5,
+        "sourceVertex": 5,
+        "expectedHex": "9cb7d138f40435bff40435bf",
+        "actualHex": "9cb7d138f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f404353ff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f404353ff40435bf"
+      },
+      {
+        "vertex": 6,
+        "sourceVertex": 6,
+        "expectedHex": "17b7d13800000000000080bf",
+        "actualHex": "17b7d13800000000000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1380000803f00000000",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d1380000803f00000000"
+      },
+      {
+        "vertex": 7,
+        "sourceVertex": 7,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 8,
+        "sourceVertex": 8,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 9,
+        "sourceVertex": 9,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 10,
+        "sourceVertex": 10,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 11,
+        "sourceVertex": 11,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 12,
+        "sourceVertex": 12,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 13,
+        "sourceVertex": 13,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 14,
+        "sourceVertex": 14,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 15,
+        "sourceVertex": 15,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 16,
+        "sourceVertex": 16,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 17,
+        "sourceVertex": 17,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 18,
+        "sourceVertex": 18,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 19,
+        "sourceVertex": 19,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 20,
+        "sourceVertex": 20,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 21,
+        "sourceVertex": 21,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 22,
+        "sourceVertex": 22,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 23,
+        "sourceVertex": 23,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 24,
+        "sourceVertex": 24,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 25,
+        "sourceVertex": 25,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 26,
+        "sourceVertex": 26,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 27,
+        "sourceVertex": 27,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 28,
+        "sourceVertex": 28,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 29,
+        "sourceVertex": 29,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 30,
+        "sourceVertex": 30,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 31,
+        "sourceVertex": 31,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 32,
+        "sourceVertex": 32,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 33,
+        "sourceVertex": 33,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 34,
+        "sourceVertex": 34,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 35,
+        "sourceVertex": 35,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 36,
+        "sourceVertex": 36,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 37,
+        "sourceVertex": 37,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 38,
+        "sourceVertex": 38,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 39,
+        "sourceVertex": 39,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 40,
+        "sourceVertex": 40,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 41,
+        "sourceVertex": 41,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 42,
+        "sourceVertex": 42,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 43,
+        "sourceVertex": 43,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 44,
+        "sourceVertex": 44,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 45,
+        "sourceVertex": 45,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 46,
+        "sourceVertex": 46,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 47,
+        "sourceVertex": 47,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 48,
+        "sourceVertex": 48,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 49,
+        "sourceVertex": 49,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 50,
+        "sourceVertex": 50,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 51,
+        "sourceVertex": 51,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 52,
+        "sourceVertex": 52,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 53,
+        "sourceVertex": 53,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 54,
+        "sourceVertex": 54,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 55,
+        "sourceVertex": 55,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 56,
+        "sourceVertex": 56,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 57,
+        "sourceVertex": 57,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 58,
+        "sourceVertex": 58,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 59,
+        "sourceVertex": 59,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 60,
+        "sourceVertex": 60,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 61,
+        "sourceVertex": 61,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 62,
+        "sourceVertex": 62,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 63,
+        "sourceVertex": 63,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 64,
+        "sourceVertex": 64,
+        "expectedHex": "17b7d1b80000803f00000080",
+        "actualHex": "17b7d1b80000803f00000000",
+        "equal": false,
+        "normalized1Hex": "17b7d1b8000000000000803f",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d1b8000000000000803f"
+      },
+      {
+        "vertex": 65,
+        "sourceVertex": 65,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "000000003b08353fad01353f",
+        "equal": false,
+        "normalized1Hex": "00000080f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 66,
+        "sourceVertex": 66,
+        "expectedHex": "17b7d1b817b7d1380000803f",
+        "actualHex": "17b7d1b817b7d1380000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d1b8000080bf17b7d138",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          -1.0,
+          9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b8000080bf17b7d138"
+      },
+      {
+        "vertex": 67,
+        "sourceVertex": 67,
+        "expectedHex": "9cb7d1b8f40435bff404353f",
+        "actualHex": "9cb7d1b8f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f40435bff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f40435bff40435bf"
+      },
+      {
+        "vertex": 68,
+        "sourceVertex": 68,
+        "expectedHex": "00000000000080bf17b7d138",
+        "actualHex": "00000000000080bf17b7d138",
+        "equal": true,
+        "normalized1Hex": "0000008017b7d1b8000080bf",
+        "matmulFloat64": [
+          0.0,
+          -9.999999747378752e-05,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000017b7d1b8000080bf"
+      },
+      {
+        "vertex": 69,
+        "sourceVertex": 69,
+        "expectedHex": "9cb7d1b8f40435bff40435bf",
+        "actualHex": "9cb7d1b8f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f404353ff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f404353ff40435bf"
+      },
+      {
+        "vertex": 70,
+        "sourceVertex": 70,
+        "expectedHex": "17b7d1b817b7d1b8000080bf",
+        "actualHex": "17b7d1b817b7d1b8000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1b80000803f17b7d1b8",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          1.0,
+          -9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b80000803f17b7d1b8"
+      },
+      {
+        "vertex": 71,
+        "sourceVertex": 71,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000ad01353f3b0835bf",
+        "equal": false,
+        "normalized1Hex": "00000080f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      }
+    ],
+    "band-internal-rotation": [
+      {
+        "vertex": 0,
+        "sourceVertex": 0,
+        "expectedHex": "17b7d1380000803f17b7d1b8",
+        "actualHex": "17b7d1380000803f17b7d1b8",
+        "equal": true,
+        "normalized1Hex": "17b7d13817b7d1380000803f",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          9.999999747378752e-05,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d13817b7d1380000803f"
+      },
+      {
+        "vertex": 1,
+        "sourceVertex": 1,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 2,
+        "sourceVertex": 2,
+        "expectedHex": "17b7d138000000000000803f",
+        "actualHex": "17b7d138000000000000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d138000080bf00000080",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d138000080bf00000000"
+      },
+      {
+        "vertex": 3,
+        "sourceVertex": 3,
+        "expectedHex": "9cb7d138f40435bff404353f",
+        "actualHex": "9cb7d138f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f40435bff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f40435bff40435bf"
+      },
+      {
+        "vertex": 4,
+        "sourceVertex": 4,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 5,
+        "sourceVertex": 5,
+        "expectedHex": "9cb7d138f40435bff40435bf",
+        "actualHex": "9cb7d138f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f404353ff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f404353ff40435bf"
+      },
+      {
+        "vertex": 6,
+        "sourceVertex": 6,
+        "expectedHex": "17b7d13800000000000080bf",
+        "actualHex": "17b7d13800000000000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1380000803f00000000",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d1380000803f00000000"
+      },
+      {
+        "vertex": 7,
+        "sourceVertex": 7,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 8,
+        "sourceVertex": 8,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 9,
+        "sourceVertex": 9,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 10,
+        "sourceVertex": 10,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 11,
+        "sourceVertex": 11,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 12,
+        "sourceVertex": 12,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 13,
+        "sourceVertex": 13,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 14,
+        "sourceVertex": 14,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 15,
+        "sourceVertex": 15,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 16,
+        "sourceVertex": 16,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 17,
+        "sourceVertex": 17,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 18,
+        "sourceVertex": 18,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 19,
+        "sourceVertex": 19,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 20,
+        "sourceVertex": 20,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 21,
+        "sourceVertex": 21,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 22,
+        "sourceVertex": 22,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 23,
+        "sourceVertex": 23,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 24,
+        "sourceVertex": 24,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 25,
+        "sourceVertex": 25,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 26,
+        "sourceVertex": 26,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 27,
+        "sourceVertex": 27,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 28,
+        "sourceVertex": 28,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 29,
+        "sourceVertex": 29,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 30,
+        "sourceVertex": 30,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 31,
+        "sourceVertex": 31,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 32,
+        "sourceVertex": 32,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 33,
+        "sourceVertex": 33,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 34,
+        "sourceVertex": 34,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 35,
+        "sourceVertex": 35,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 36,
+        "sourceVertex": 36,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 37,
+        "sourceVertex": 37,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 38,
+        "sourceVertex": 38,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 39,
+        "sourceVertex": 39,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 40,
+        "sourceVertex": 40,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 41,
+        "sourceVertex": 41,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 42,
+        "sourceVertex": 42,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 43,
+        "sourceVertex": 43,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 44,
+        "sourceVertex": 44,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 45,
+        "sourceVertex": 45,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 46,
+        "sourceVertex": 46,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 47,
+        "sourceVertex": 47,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 48,
+        "sourceVertex": 48,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 49,
+        "sourceVertex": 49,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 50,
+        "sourceVertex": 50,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 51,
+        "sourceVertex": 51,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 52,
+        "sourceVertex": 52,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 53,
+        "sourceVertex": 53,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 54,
+        "sourceVertex": 54,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 55,
+        "sourceVertex": 55,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 56,
+        "sourceVertex": 56,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 57,
+        "sourceVertex": 57,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 58,
+        "sourceVertex": 58,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 59,
+        "sourceVertex": 59,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 60,
+        "sourceVertex": 60,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 61,
+        "sourceVertex": 61,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 62,
+        "sourceVertex": 62,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 63,
+        "sourceVertex": 63,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 64,
+        "sourceVertex": 64,
+        "expectedHex": "17b7d1b80000803f00000080",
+        "actualHex": "17b7d1b80000803f00000000",
+        "equal": false,
+        "normalized1Hex": "17b7d1b8000000000000803f",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d1b8000000000000803f"
+      },
+      {
+        "vertex": 65,
+        "sourceVertex": 65,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "000000003b08353fad01353f",
+        "equal": false,
+        "normalized1Hex": "00000080f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 66,
+        "sourceVertex": 66,
+        "expectedHex": "17b7d1b817b7d1380000803f",
+        "actualHex": "17b7d1b817b7d1380000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d1b8000080bf17b7d138",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          -1.0,
+          9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b8000080bf17b7d138"
+      },
+      {
+        "vertex": 67,
+        "sourceVertex": 67,
+        "expectedHex": "9cb7d1b8f40435bff404353f",
+        "actualHex": "9cb7d1b8f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f40435bff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f40435bff40435bf"
+      },
+      {
+        "vertex": 68,
+        "sourceVertex": 68,
+        "expectedHex": "00000000000080bf17b7d138",
+        "actualHex": "00000000000080bf17b7d138",
+        "equal": true,
+        "normalized1Hex": "0000008017b7d1b8000080bf",
+        "matmulFloat64": [
+          0.0,
+          -9.999999747378752e-05,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000017b7d1b8000080bf"
+      },
+      {
+        "vertex": 69,
+        "sourceVertex": 69,
+        "expectedHex": "9cb7d1b8f40435bff40435bf",
+        "actualHex": "9cb7d1b8f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f404353ff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f404353ff40435bf"
+      },
+      {
+        "vertex": 70,
+        "sourceVertex": 70,
+        "expectedHex": "17b7d1b817b7d1b8000080bf",
+        "actualHex": "17b7d1b817b7d1b8000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1b80000803f17b7d1b8",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          1.0,
+          -9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b80000803f17b7d1b8"
+      },
+      {
+        "vertex": 71,
+        "sourceVertex": 71,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000ad01353f3b0835bf",
+        "equal": false,
+        "normalized1Hex": "00000080f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      }
+    ],
+    "band-pull-apart": [
+      {
+        "vertex": 0,
+        "sourceVertex": 0,
+        "expectedHex": "17b7d1380000803f17b7d1b8",
+        "actualHex": "17b7d1380000803f17b7d1b8",
+        "equal": true,
+        "normalized1Hex": "17b7d13817b7d1380000803f",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          9.999999747378752e-05,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d13817b7d1380000803f"
+      },
+      {
+        "vertex": 1,
+        "sourceVertex": 1,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 2,
+        "sourceVertex": 2,
+        "expectedHex": "17b7d138000000000000803f",
+        "actualHex": "17b7d138000000000000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d138000080bf00000080",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d138000080bf00000000"
+      },
+      {
+        "vertex": 3,
+        "sourceVertex": 3,
+        "expectedHex": "9cb7d138f40435bff404353f",
+        "actualHex": "9cb7d138f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f40435bff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f40435bff40435bf"
+      },
+      {
+        "vertex": 4,
+        "sourceVertex": 4,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 5,
+        "sourceVertex": 5,
+        "expectedHex": "9cb7d138f40435bff40435bf",
+        "actualHex": "9cb7d138f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f404353ff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f404353ff40435bf"
+      },
+      {
+        "vertex": 6,
+        "sourceVertex": 6,
+        "expectedHex": "17b7d13800000000000080bf",
+        "actualHex": "17b7d13800000000000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1380000803f00000000",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d1380000803f00000000"
+      },
+      {
+        "vertex": 7,
+        "sourceVertex": 7,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 8,
+        "sourceVertex": 8,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 9,
+        "sourceVertex": 9,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 10,
+        "sourceVertex": 10,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 11,
+        "sourceVertex": 11,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 12,
+        "sourceVertex": 12,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 13,
+        "sourceVertex": 13,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 14,
+        "sourceVertex": 14,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 15,
+        "sourceVertex": 15,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 16,
+        "sourceVertex": 16,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 17,
+        "sourceVertex": 17,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 18,
+        "sourceVertex": 18,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 19,
+        "sourceVertex": 19,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 20,
+        "sourceVertex": 20,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 21,
+        "sourceVertex": 21,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 22,
+        "sourceVertex": 22,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 23,
+        "sourceVertex": 23,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 24,
+        "sourceVertex": 24,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 25,
+        "sourceVertex": 25,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 26,
+        "sourceVertex": 26,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 27,
+        "sourceVertex": 27,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 28,
+        "sourceVertex": 28,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 29,
+        "sourceVertex": 29,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 30,
+        "sourceVertex": 30,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 31,
+        "sourceVertex": 31,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 32,
+        "sourceVertex": 32,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 33,
+        "sourceVertex": 33,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 34,
+        "sourceVertex": 34,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 35,
+        "sourceVertex": 35,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 36,
+        "sourceVertex": 36,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 37,
+        "sourceVertex": 37,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 38,
+        "sourceVertex": 38,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 39,
+        "sourceVertex": 39,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 40,
+        "sourceVertex": 40,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 41,
+        "sourceVertex": 41,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 42,
+        "sourceVertex": 42,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 43,
+        "sourceVertex": 43,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 44,
+        "sourceVertex": 44,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 45,
+        "sourceVertex": 45,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 46,
+        "sourceVertex": 46,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 47,
+        "sourceVertex": 47,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 48,
+        "sourceVertex": 48,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 49,
+        "sourceVertex": 49,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 50,
+        "sourceVertex": 50,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 51,
+        "sourceVertex": 51,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 52,
+        "sourceVertex": 52,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 53,
+        "sourceVertex": 53,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 54,
+        "sourceVertex": 54,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 55,
+        "sourceVertex": 55,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 56,
+        "sourceVertex": 56,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 57,
+        "sourceVertex": 57,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 58,
+        "sourceVertex": 58,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 59,
+        "sourceVertex": 59,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 60,
+        "sourceVertex": 60,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 61,
+        "sourceVertex": 61,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 62,
+        "sourceVertex": 62,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 63,
+        "sourceVertex": 63,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 64,
+        "sourceVertex": 64,
+        "expectedHex": "17b7d1b80000803f00000080",
+        "actualHex": "17b7d1b80000803f00000000",
+        "equal": false,
+        "normalized1Hex": "17b7d1b8000000000000803f",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d1b8000000000000803f"
+      },
+      {
+        "vertex": 65,
+        "sourceVertex": 65,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "000000003b08353fad01353f",
+        "equal": false,
+        "normalized1Hex": "00000080f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 66,
+        "sourceVertex": 66,
+        "expectedHex": "17b7d1b817b7d1380000803f",
+        "actualHex": "17b7d1b817b7d1380000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d1b8000080bf17b7d138",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          -1.0,
+          9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b8000080bf17b7d138"
+      },
+      {
+        "vertex": 67,
+        "sourceVertex": 67,
+        "expectedHex": "9cb7d1b8f40435bff404353f",
+        "actualHex": "9cb7d1b8f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f40435bff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f40435bff40435bf"
+      },
+      {
+        "vertex": 68,
+        "sourceVertex": 68,
+        "expectedHex": "00000000000080bf17b7d138",
+        "actualHex": "00000000000080bf17b7d138",
+        "equal": true,
+        "normalized1Hex": "0000008017b7d1b8000080bf",
+        "matmulFloat64": [
+          0.0,
+          -9.999999747378752e-05,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000017b7d1b8000080bf"
+      },
+      {
+        "vertex": 69,
+        "sourceVertex": 69,
+        "expectedHex": "9cb7d1b8f40435bff40435bf",
+        "actualHex": "9cb7d1b8f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f404353ff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f404353ff40435bf"
+      },
+      {
+        "vertex": 70,
+        "sourceVertex": 70,
+        "expectedHex": "17b7d1b817b7d1b8000080bf",
+        "actualHex": "17b7d1b817b7d1b8000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1b80000803f17b7d1b8",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          1.0,
+          -9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b80000803f17b7d1b8"
+      },
+      {
+        "vertex": 71,
+        "sourceVertex": 71,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000ad01353f3b0835bf",
+        "equal": false,
+        "normalized1Hex": "00000080f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      }
+    ],
+    "band-row": [
+      {
+        "vertex": 0,
+        "sourceVertex": 0,
+        "expectedHex": "17b7d1380000803f17b7d1b8",
+        "actualHex": "17b7d1380000803f17b7d1b8",
+        "equal": true,
+        "normalized1Hex": "17b7d13817b7d1380000803f",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          9.999999747378752e-05,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d13817b7d1380000803f"
+      },
+      {
+        "vertex": 1,
+        "sourceVertex": 1,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 2,
+        "sourceVertex": 2,
+        "expectedHex": "17b7d138000000000000803f",
+        "actualHex": "17b7d138000000000000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d138000080bf00000080",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d138000080bf00000000"
+      },
+      {
+        "vertex": 3,
+        "sourceVertex": 3,
+        "expectedHex": "9cb7d138f40435bff404353f",
+        "actualHex": "9cb7d138f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f40435bff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f40435bff40435bf"
+      },
+      {
+        "vertex": 4,
+        "sourceVertex": 4,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 5,
+        "sourceVertex": 5,
+        "expectedHex": "9cb7d138f40435bff40435bf",
+        "actualHex": "9cb7d138f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d138f404353ff40435bf",
+        "matmulFloat64": [
+          0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d138f404353ff40435bf"
+      },
+      {
+        "vertex": 6,
+        "sourceVertex": 6,
+        "expectedHex": "17b7d13800000000000080bf",
+        "actualHex": "17b7d13800000000000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1380000803f00000000",
+        "matmulFloat64": [
+          9.999999747378752e-05,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "17b7d1380000803f00000000"
+      },
+      {
+        "vertex": 7,
+        "sourceVertex": 7,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 8,
+        "sourceVertex": 8,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 9,
+        "sourceVertex": 9,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 10,
+        "sourceVertex": 10,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 11,
+        "sourceVertex": 11,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 12,
+        "sourceVertex": 12,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 13,
+        "sourceVertex": 13,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 14,
+        "sourceVertex": 14,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 15,
+        "sourceVertex": 15,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 16,
+        "sourceVertex": 16,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 17,
+        "sourceVertex": 17,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 18,
+        "sourceVertex": 18,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 19,
+        "sourceVertex": 19,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 20,
+        "sourceVertex": 20,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000080000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 21,
+        "sourceVertex": 21,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 22,
+        "sourceVertex": 22,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 23,
+        "sourceVertex": 23,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 24,
+        "sourceVertex": 24,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 25,
+        "sourceVertex": 25,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 26,
+        "sourceVertex": 26,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 27,
+        "sourceVertex": 27,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 28,
+        "sourceVertex": 28,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 29,
+        "sourceVertex": 29,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 30,
+        "sourceVertex": 30,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 31,
+        "sourceVertex": 31,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 32,
+        "sourceVertex": 32,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 33,
+        "sourceVertex": 33,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 34,
+        "sourceVertex": 34,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000080",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 35,
+        "sourceVertex": 35,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 36,
+        "sourceVertex": 36,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 37,
+        "sourceVertex": 37,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 38,
+        "sourceVertex": 38,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 39,
+        "sourceVertex": 39,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 40,
+        "sourceVertex": 40,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 41,
+        "sourceVertex": 41,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 42,
+        "sourceVertex": 42,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 43,
+        "sourceVertex": 43,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 44,
+        "sourceVertex": 44,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 45,
+        "sourceVertex": 45,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 46,
+        "sourceVertex": 46,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 47,
+        "sourceVertex": 47,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 48,
+        "sourceVertex": 48,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000000000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 49,
+        "sourceVertex": 49,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 50,
+        "sourceVertex": 50,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 51,
+        "sourceVertex": 51,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 52,
+        "sourceVertex": 52,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 53,
+        "sourceVertex": 53,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 54,
+        "sourceVertex": 54,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 55,
+        "sourceVertex": 55,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 56,
+        "sourceVertex": 56,
+        "expectedHex": "000000000000803f00000080",
+        "actualHex": "000000000000803f00000000",
+        "equal": false,
+        "normalized1Hex": "00000000000000800000803f",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "00000000000000000000803f"
+      },
+      {
+        "vertex": 57,
+        "sourceVertex": 57,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "00000000f404353ff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 58,
+        "sourceVertex": 58,
+        "expectedHex": "00000000000000000000803f",
+        "actualHex": "00000000000000000000803f",
+        "equal": true,
+        "normalized1Hex": "00000000000080bf00000000",
+        "matmulFloat64": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "00000000000080bf00000000"
+      },
+      {
+        "vertex": 59,
+        "sourceVertex": 59,
+        "expectedHex": "00000000f40435bff404353f",
+        "actualHex": "00000000f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "00000000f40435bff40435bf",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff40435bf"
+      },
+      {
+        "vertex": 60,
+        "sourceVertex": 60,
+        "expectedHex": "00000000000080bf00000080",
+        "actualHex": "00000000000080bf00000000",
+        "equal": false,
+        "normalized1Hex": "0000000000000000000080bf",
+        "matmulFloat64": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000000000000000080bf"
+      },
+      {
+        "vertex": 61,
+        "sourceVertex": 61,
+        "expectedHex": "00000000f40435bff40435bf",
+        "actualHex": "00000000f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff40435bf",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff40435bf"
+      },
+      {
+        "vertex": 62,
+        "sourceVertex": 62,
+        "expectedHex": "0000000000000000000080bf",
+        "actualHex": "0000000000000000000080bf",
+        "equal": true,
+        "normalized1Hex": "000000000000803f00000000",
+        "matmulFloat64": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "assignedFloat32Hex": "000000000000803f00000000"
+      },
+      {
+        "vertex": 63,
+        "sourceVertex": 63,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000f404353ff40435bf",
+        "equal": true,
+        "normalized1Hex": "00000000f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      },
+      {
+        "vertex": 64,
+        "sourceVertex": 64,
+        "expectedHex": "17b7d1b80000803f00000080",
+        "actualHex": "17b7d1b80000803f00000000",
+        "equal": false,
+        "normalized1Hex": "17b7d1b8000000000000803f",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          0.0,
+          1.0
+        ],
+        "assignedFloat32Hex": "17b7d1b8000000000000803f"
+      },
+      {
+        "vertex": 65,
+        "sourceVertex": 65,
+        "expectedHex": "00000000f404353ff404353f",
+        "actualHex": "000000003b08353fad01353f",
+        "equal": false,
+        "normalized1Hex": "00000080f40435bff404353f",
+        "matmulFloat64": [
+          0.0,
+          -0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f40435bff404353f"
+      },
+      {
+        "vertex": 66,
+        "sourceVertex": 66,
+        "expectedHex": "17b7d1b817b7d1380000803f",
+        "actualHex": "17b7d1b817b7d1380000803f",
+        "equal": true,
+        "normalized1Hex": "17b7d1b8000080bf17b7d138",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          -1.0,
+          9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b8000080bf17b7d138"
+      },
+      {
+        "vertex": 67,
+        "sourceVertex": 67,
+        "expectedHex": "9cb7d1b8f40435bff404353f",
+        "actualHex": "9cb7d1b8f40435bff404353f",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f40435bff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          -0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f40435bff40435bf"
+      },
+      {
+        "vertex": 68,
+        "sourceVertex": 68,
+        "expectedHex": "00000000000080bf17b7d138",
+        "actualHex": "00000000000080bf17b7d138",
+        "equal": true,
+        "normalized1Hex": "0000008017b7d1b8000080bf",
+        "matmulFloat64": [
+          0.0,
+          -9.999999747378752e-05,
+          -1.0
+        ],
+        "assignedFloat32Hex": "0000000017b7d1b8000080bf"
+      },
+      {
+        "vertex": 69,
+        "sourceVertex": 69,
+        "expectedHex": "9cb7d1b8f40435bff40435bf",
+        "actualHex": "9cb7d1b8f40435bff40435bf",
+        "equal": true,
+        "normalized1Hex": "9cb7d1b8f404353ff40435bf",
+        "matmulFloat64": [
+          -0.0001000009651761502,
+          0.7071068286895752,
+          -0.7071068286895752
+        ],
+        "assignedFloat32Hex": "9cb7d1b8f404353ff40435bf"
+      },
+      {
+        "vertex": 70,
+        "sourceVertex": 70,
+        "expectedHex": "17b7d1b817b7d1b8000080bf",
+        "actualHex": "17b7d1b817b7d1b8000080bf",
+        "equal": true,
+        "normalized1Hex": "17b7d1b80000803f17b7d1b8",
+        "matmulFloat64": [
+          -9.999999747378752e-05,
+          1.0,
+          -9.999999747378752e-05
+        ],
+        "assignedFloat32Hex": "17b7d1b80000803f17b7d1b8"
+      },
+      {
+        "vertex": 71,
+        "sourceVertex": 71,
+        "expectedHex": "00000000f404353ff40435bf",
+        "actualHex": "00000000ad01353f3b0835bf",
+        "equal": false,
+        "normalized1Hex": "00000080f404353ff404353f",
+        "matmulFloat64": [
+          0.0,
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "assignedFloat32Hex": "00000000f404353ff404353f"
+      }
+    ]
+  }
+}
