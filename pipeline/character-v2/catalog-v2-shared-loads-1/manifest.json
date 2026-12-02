@@ -1,0 +1,381 @@
+{
+  "schema": "kimorel.shared-loads/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "c19621597d3076a0b39c3d2bc74d6519e9b90df07d1c106b25860643ccb874dc",
+  "surfaceSha256": "dbaefe356329f9f46b351ab7a5eb34e86131ff19cd505d1de4e187e34848dd58",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "barbell-bent-over-row": {
+      "rootY": 0
+    },
+    "barbell-conventional-deadlift": {
+      "rootY": 0.00564451632051325
+    },
+    "barbell-front-squat": {
+      "rootY": 0
+    },
+    "landmine-press": {
+      "rootY": 0.005644546280529654
+    },
+    "landmine-row": {
+      "rootY": 0.005644535988654723
+    }
+  },
+  "planSha256": "6be89dd0e15d3e02999be43a7ad22f64002b48dc42bb05ca4ec341bc74c6e661",
+  "propsSha256": "b7e32ac5cef78b1618e431ac77f559a8dae4b4bd37e2b408f19bccea0a67963c",
+  "qaSourceSha256": "25d1deb660f0c4907ef86c8e8516880efce0b2ef95e2be61a006585aa40d012a",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "barbell-bent-over-row",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_barbell.py",
+      "sourceSha256": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+      "profileSha256": "58ef36881a22fc5e2084d5b1c914567800ef72fc4e9b8574e2b48aa2d6c5c221",
+      "v1File": "assets/exercises/barbell-bent-over-row.glb",
+      "v1Sha256": "cd384965daf7f7fbb6af8168cf9ffeb9b96983dd3f74bc31222a7cbf490b5b1f",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_barbell.py",
+      "sourceSha256": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+      "profileSha256": "8bbf2eb71041f371ae1a27ce119b31ed88b1634c19bddf3638da428574d896af",
+      "v1File": "assets/exercises/barbell-conventional-deadlift.glb",
+      "v1Sha256": "6f76f07cce028d93f05e7db033ef9e66f91c5f544d92f79e76ad44df3b43f829",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "barbell-front-squat",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_barbell.py",
+      "sourceSha256": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+      "profileSha256": "87ad9b5f7668b12d44f106410de1ff5984ab5b5f65d45ca1f1cd603cbf99c31a",
+      "v1File": "assets/exercises/barbell-front-squat.glb",
+      "v1Sha256": "b1b0d959ed7414ef0f965a0408e8aeb2705bca66e79b6c787dcda8bb3bc51882",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "landmine-press",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_landmine.py",
+      "sourceSha256": "996e9292719cdfd6bb45382078ba740a5e1b79cdb25f07e4f6a9979ac8afb4de",
+      "profileSha256": "671e8fe502b89b093e3822a002419b885e8cda8c3909ffde2905fac4f85ffdc0",
+      "v1File": "assets/exercises/landmine-press.glb",
+      "v1Sha256": "d15195299afcfa281b307987bedb3ecf2165a17c52c9a9ebec4b18e93d74fa4d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "landmine-row",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_landmine.py",
+      "sourceSha256": "996e9292719cdfd6bb45382078ba740a5e1b79cdb25f07e4f6a9979ac8afb4de",
+      "profileSha256": "bfd32df664a1aa7307562814fa945df96ecb3488054e055153b94c57b7318541",
+      "v1File": "assets/exercises/landmine-row.glb",
+      "v1Sha256": "d95959291c912eead400dee2f795cd49088adad06fafc1070ab18510848afb9d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "barbell-bent-over-row",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_barbell.py",
+      "sourceSha256": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+      "profileSha256": "58ef36881a22fc5e2084d5b1c914567800ef72fc4e9b8574e2b48aa2d6c5c221",
+      "v1File": "assets/exercises/barbell-bent-over-row.glb",
+      "v1Sha256": "cd384965daf7f7fbb6af8168cf9ffeb9b96983dd3f74bc31222a7cbf490b5b1f",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_barbell.py",
+      "sourceSha256": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+      "profileSha256": "8bbf2eb71041f371ae1a27ce119b31ed88b1634c19bddf3638da428574d896af",
+      "v1File": "assets/exercises/barbell-conventional-deadlift.glb",
+      "v1Sha256": "6f76f07cce028d93f05e7db033ef9e66f91c5f544d92f79e76ad44df3b43f829",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "barbell-front-squat",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_barbell.py",
+      "sourceSha256": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+      "profileSha256": "87ad9b5f7668b12d44f106410de1ff5984ab5b5f65d45ca1f1cd603cbf99c31a",
+      "v1File": "assets/exercises/barbell-front-squat.glb",
+      "v1Sha256": "b1b0d959ed7414ef0f965a0408e8aeb2705bca66e79b6c787dcda8bb3bc51882",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "landmine-press",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_landmine.py",
+      "sourceSha256": "996e9292719cdfd6bb45382078ba740a5e1b79cdb25f07e4f6a9979ac8afb4de",
+      "profileSha256": "671e8fe502b89b093e3822a002419b885e8cda8c3909ffde2905fac4f85ffdc0",
+      "v1File": "assets/exercises/landmine-press.glb",
+      "v1Sha256": "d15195299afcfa281b307987bedb3ecf2165a17c52c9a9ebec4b18e93d74fa4d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "landmine-row",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_landmine.py",
+      "sourceSha256": "996e9292719cdfd6bb45382078ba740a5e1b79cdb25f07e4f6a9979ac8afb4de",
+      "profileSha256": "bfd32df664a1aa7307562814fa945df96ecb3488054e055153b94c57b7318541",
+      "v1File": "assets/exercises/landmine-row.glb",
+      "v1Sha256": "d95959291c912eead400dee2f795cd49088adad06fafc1070ab18510848afb9d",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "barbell-bent-over-row": {
+      "sha256": "2bcda09351401f1711b1e89bc3fad70ac863d3bbff29bc690510537adf038353",
+      "bytes": 2142692
+    },
+    "barbell-conventional-deadlift": {
+      "sha256": "c632a7dc8483c5e3c17d30049b201bdd332e524a3e2f6e96aabd49a4a0834958",
+      "bytes": 2158096
+    },
+    "barbell-front-squat": {
+      "sha256": "dccc2cf9929510523be4238728a2670ac7762c7017cd0ed821fd968769338df2",
+      "bytes": 2157780
+    },
+    "landmine-press": {
+      "sha256": "5c0d61bb8e2231e1356990afecfba455ac3a1de1c7a1d317033d0af14c88e16a",
+      "bytes": 2137460
+    },
+    "landmine-row": {
+      "sha256": "c9ae52294fc6773b55105dc62ffac8ce51003d51d2bfd411d89661c311b1f7a2",
+      "bytes": 2138420
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "barbell-bent-over-row-comparison.png": {
+      "sha256": "b0ee404f466245e73a5c2d407e8548db75d9ab625df7d315e0f4a46e53c30cf6",
+      "bytes": 1128702
+    },
+    "barbell-bent-over-row-v1-front.png": {
+      "sha256": "f8b24d2fa38f7767457d03b0c759bf8a3f0ef08f5475fd9ffd3fe9651a6458b9",
+      "bytes": 212077
+    },
+    "barbell-bent-over-row-v1-quarter.png": {
+      "sha256": "c5336deef7a7f9b2fb8806829577502b5eb0b035de45c7b710855ffd55984a68",
+      "bytes": 245096
+    },
+    "barbell-bent-over-row-v1-side.png": {
+      "sha256": "76c2e468321b051f3252c3f0cc9bb1aee4c5b19bb3b28be00e9f464c03598f7c",
+      "bytes": 207798
+    },
+    "barbell-bent-over-row-v2-front.png": {
+      "sha256": "72a14423aa36524178205babbf32dc443ba11f5e0f311a37e72a90d7fccc9ee4",
+      "bytes": 211825
+    },
+    "barbell-bent-over-row-v2-quarter.png": {
+      "sha256": "ba082e12cd2a824781ab5c6793831ad7339e99e7eb22d5cb6b9697b95d9dad76",
+      "bytes": 245432
+    },
+    "barbell-bent-over-row-v2-side.png": {
+      "sha256": "c471819e74268b277114545b48042ca0e9209caa5eb5bff0efa18d1c83065ed3",
+      "bytes": 208075
+    },
+    "barbell-bent-over-row.glb": {
+      "sha256": "2bcda09351401f1711b1e89bc3fad70ac863d3bbff29bc690510537adf038353",
+      "bytes": 2142692
+    },
+    "barbell-conventional-deadlift-comparison.png": {
+      "sha256": "a75990b981762031eba4324a2c41bcb05d651e05b0a6fd13a671e9fe95e38232",
+      "bytes": 1098560
+    },
+    "barbell-conventional-deadlift-v1-front.png": {
+      "sha256": "0d71f81734f3e9ef647b6c871cbb6f3edebcaeeed2ac0bd7a917d87e4e2c3117",
+      "bytes": 210482
+    },
+    "barbell-conventional-deadlift-v1-quarter.png": {
+      "sha256": "b30fda5827124172d7143586b142b92f7eb29bfb91c70a3c9b3e49f5d4c36b28",
+      "bytes": 235565
+    },
+    "barbell-conventional-deadlift-v1-side.png": {
+      "sha256": "91e5680e718697a2e83ff99724ed7565dbb142c10de13b45e2535f791a4255ed",
+      "bytes": 203943
+    },
+    "barbell-conventional-deadlift-v2-front.png": {
+      "sha256": "876365f745e15743f41fd13d47b997034c8c636581a58fb3f5dff5304fade4d2",
+      "bytes": 212208
+    },
+    "barbell-conventional-deadlift-v2-quarter.png": {
+      "sha256": "edaef259662aba9003857e6ec49f4500630ecffd1ce4a8a48295e0471465b9a4",
+      "bytes": 237319
+    },
+    "barbell-conventional-deadlift-v2-side.png": {
+      "sha256": "e43ec7c729cac2aae784710747545a48161c84ebc5db4a6b769ba74e0dea6f41",
+      "bytes": 204521
+    },
+    "barbell-conventional-deadlift.glb": {
+      "sha256": "c632a7dc8483c5e3c17d30049b201bdd332e524a3e2f6e96aabd49a4a0834958",
+      "bytes": 2158096
+    },
+    "barbell-front-squat-comparison.png": {
+      "sha256": "d02159699f3df8473a52eb7f176ca5f8de02662e081e9c2b05a56037d2feecda",
+      "bytes": 1138516
+    },
+    "barbell-front-squat-v1-front.png": {
+      "sha256": "6c82ad2a3db32687f893a879f321d23348beca0ea2be88ca274d11f148870075",
+      "bytes": 213135
+    },
+    "barbell-front-squat-v1-quarter.png": {
+      "sha256": "3592a72335de3fc03b727f007b33def62a52b6bdfdf4f7b5f55eb053a8c31a24",
+      "bytes": 246618
+    },
+    "barbell-front-squat-v1-side.png": {
+      "sha256": "bd89fb9c7cb36034057e70586dbd34e2abbada547364ee52832a0547f240bfeb",
+      "bytes": 213168
+    },
+    "barbell-front-squat-v2-front.png": {
+      "sha256": "efed244ae2d8ae90a0594678ad4b5cfefdbebac80cd1f90163899e3b8a4e1c98",
+      "bytes": 212679
+    },
+    "barbell-front-squat-v2-quarter.png": {
+      "sha256": "3267d06473b06f746dec04634a7d56c8a42388f1874d4776ba4eb201b1ab5c00",
+      "bytes": 246269
+    },
+    "barbell-front-squat-v2-side.png": {
+      "sha256": "c70e1155e968c595c13fec797ad19d12a7a0870eb5831c08591f74ebb5ab9467",
+      "bytes": 211882
+    },
+    "barbell-front-squat.glb": {
+      "sha256": "dccc2cf9929510523be4238728a2670ac7762c7017cd0ed821fd968769338df2",
+      "bytes": 2157780
+    },
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "landmine-press-comparison.png": {
+      "sha256": "bfd79b8e0045040cf528584d903d67236a2e152a5f7e2107c670a50a4ecf652a",
+      "bytes": 1109994
+    },
+    "landmine-press-v1-front.png": {
+      "sha256": "447e5accc0027f423c7a4c4dd0daacb4566f00b1992f1c8ae40b8d19bc3f5caa",
+      "bytes": 209026
+    },
+    "landmine-press-v1-quarter.png": {
+      "sha256": "03d2bd3dcd1b5d07d5f4fb223faa610241efb301d6cb2054f173d0563c1181c7",
+      "bytes": 236955
+    },
+    "landmine-press-v1-side.png": {
+      "sha256": "a08f57b3ba1f2c7a4183bd29dc9da490e837ee6af6f32313e6bbf9a1162ac3a4",
+      "bytes": 209614
+    },
+    "landmine-press-v2-front.png": {
+      "sha256": "ca986e077583e0eb2b123d49c0b2c7f5467b44f3319db96bacd6724d78c6e051",
+      "bytes": 211988
+    },
+    "landmine-press-v2-quarter.png": {
+      "sha256": "f20ab33009aefe7caa15dfb5d3f0a4a6b5b6d96d755db43d86f5e2c6d4ae703c",
+      "bytes": 238391
+    },
+    "landmine-press-v2-side.png": {
+      "sha256": "69345f39b0953fb22ad6e709e0bdf5b9472c0c4e8bff314bff1947ecf4a96fb1",
+      "bytes": 211040
+    },
+    "landmine-press.glb": {
+      "sha256": "5c0d61bb8e2231e1356990afecfba455ac3a1de1c7a1d317033d0af14c88e16a",
+      "bytes": 2137460
+    },
+    "landmine-row-comparison.png": {
+      "sha256": "4353511c1713cb7038c7d66c8173a06e0bba8797663549c1c934db09e9c912f7",
+      "bytes": 1114547
+    },
+    "landmine-row-v1-front.png": {
+      "sha256": "cbe01fe01ae25459b0968cbba8f4881f33f3a568e5342ff390bda32f085cd640",
+      "bytes": 211966
+    },
+    "landmine-row-v1-quarter.png": {
+      "sha256": "f5949fada2a142b7106856c2a78225cb8ff5a4cf86e042df5c59a966136ff5a0",
+      "bytes": 238879
+    },
+    "landmine-row-v1-side.png": {
+      "sha256": "05fc91b64eabe22ae35c061faf0890d79a623305cb3b59bcc6c118680ba5e1fb",
+      "bytes": 209086
+    },
+    "landmine-row-v2-front.png": {
+      "sha256": "387f2065960c0b6f18c013ce127e30b225721dfab37000ae773698422b1d8521",
+      "bytes": 212939
+    },
+    "landmine-row-v2-quarter.png": {
+      "sha256": "ca70083de8deee1addafeade868cca0c428514678a00f109c1f6c4cb8abf83a4",
+      "bytes": 239635
+    },
+    "landmine-row-v2-side.png": {
+      "sha256": "3074c2d67e41a9b4fd4ee62fdf734816e256e61af727d162691c9a32f787eadb",
+      "bytes": 209765
+    },
+    "landmine-row.glb": {
+      "sha256": "c9ae52294fc6773b55105dc62ffac8ce51003d51d2bfd411d89661c311b1f7a2",
+      "bytes": 2138420
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

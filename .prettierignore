@@ -99,3 +99,11 @@ pipeline/character-v2/loaded-plan.json
 pipeline/character-v2/catalog-v2-standing-loads-1/manifest.json
 pipeline/character-v2/catalog-v2-standing-loads-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json
+
+# Preserve exact all-shared-load feasibility and declared-root evidence bytes.
+pipeline/character-v2/shared-load-plan.json
+
+# Preserve shared-load native and observed evidence serialization.
+pipeline/character-v2/catalog-v2-shared-loads-1/manifest.json
+pipeline/character-v2/catalog-v2-shared-loads-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json

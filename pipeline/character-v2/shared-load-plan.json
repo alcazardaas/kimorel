@@ -1,0 +1,1171 @@
+{
+  "schema": "kimorel.shared-load-preflight/v1",
+  "status": "virtual-evidence-not-exported",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "sources": {
+    "assets/equipment/barbell-pad.glb": "bfeaec04eb3b31372635e85bbbc764c8e8ffa4aa4442fe5c6dd10ce4301c516f",
+    "assets/equipment/barbell.glb": "e1c0ea8cdaba2dc4252f31560d367248f64b371ee942505b966896467c5a5263",
+    "assets/equipment/bench.glb": "7ab42ca98cec3383f5c52cfcec454ed14438932e366f5430f6573c74e50138a7",
+    "assets/equipment/flat-bench.glb": "fc259c6279632eddb70a3fbb440a1df717a900d2bd90105293aef1db06120ca7",
+    "assets/equipment/landmine-anchor.glb": "b8c19a67fd7a088411317fc78015c4040df25bbba1f7dc93603731d95788846f",
+    "assets/equipment/landmine-bar.glb": "9f75109626856a3d6139b8dec7866c927d42abd12aa9c3be9a77acfa48929ebf",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character-v2/build_shared_loads.py": "c19621597d3076a0b39c3d2bc74d6519e9b90df07d1c106b25860643ccb874dc",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/shared_load_action.py": "b7e32ac5cef78b1618e431ac77f559a8dae4b4bd37e2b408f19bccea0a67963c",
+    "pipeline/character-v2/shared_loads.py": "dbaefe356329f9f46b351ab7a5eb34e86131ff19cd505d1de4e187e34848dd58",
+    "scripts/barbell-qa.mjs": "f4641982ab3df9f1b46c69a57f6e7cef91e7410f12211a29f4e45b3e3054d484",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-shared-load-physics.mjs": "28eae33dca76a5325212cb00393455e4d3ca079dfb45f5a85017da868bd5d106",
+    "scripts/character-v2-shared-loads-qa.mjs": "25d1deb660f0c4907ef86c8e8516880efce0b2ef95e2be61a006585aa40d012a",
+    "scripts/character-v2-shared-preflight.mjs": "c2cd8b400552cf8585a856447284780d541e791ca0d6edbc02650baa6bfa0619",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/landmine-qa.mjs": "637095f29882e98a72cafccbc65fd22be2b29e74af04e3d3272b9ca109c9fa65"
+  },
+  "initialResults": [
+    {
+      "id": "barbell-back-squat",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000092311992444,
+        "upper": 0.007928179708753515,
+        "feasible": true
+      },
+      "minimumSkinY": 9.231199244418009e-08,
+      "edgeRatio": 4.978097956546883,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177646697466004
+      },
+      "maximumGripDrift": 7.422352967918554e-08,
+      "maximumHandGap": 5.370004899813395e-05,
+      "minimumShaftClearance": 0.020318050843547594,
+      "minimumPlateClearance": 0.19688110417920335,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.04708063620370237,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.9416645384952426,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 7.545102981287855e-08,
+      "supports": {
+        "left": {
+          "minimumY": 9.231199244418009e-08,
+          "maximumY": 1.780731416316239e-07
+        },
+        "right": {
+          "minimumY": 7.173327701606724e-05,
+          "maximumY": 7.182029124648548e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.36000001430511475
+        }
+      ],
+      "failures": [
+        "Bar/pad35mm contact"
+      ]
+    },
+    {
+      "id": "barbell-bench-press",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000157427900946,
+        "upper": 0.007928200951893507,
+        "feasible": true
+      },
+      "minimumSkinY": 1.5742790094620818e-07,
+      "edgeRatio": 4.97809372951732,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177642300994531
+      },
+      "maximumGripDrift": 8.349782278135692e-08,
+      "maximumHandGap": 5.372477092583164e-05,
+      "minimumShaftClearance": 0.019862059356477616,
+      "minimumPlateClearance": 0.11588624426882599,
+      "minimumPadClearance": null,
+      "maximumContactGap": null,
+      "maximumSupportGap": 0.049881975213459495,
+      "maximumPropPenetration": 0.006115782775643841,
+      "minimumLoadGround": 0.5916391230747103,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.5742790094620818e-07,
+          "maximumY": 1.5742790094620818e-07
+        },
+        "right": {
+          "minimumY": 7.179904810649361e-05,
+          "maximumY": 7.179904810649361e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.33,
+          "maxMeters": 0.35,
+          "mode": "travel",
+          "maximum": 0.3400000333786011
+        }
+      ],
+      "failures": [
+        "Bar/pad35mm contact",
+        "Raised anatomical support35mm gap"
+      ]
+    },
+    {
+      "id": "barbell-bent-over-row",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000128331854319,
+        "upper": 0.007928230243188308,
+        "feasible": true
+      },
+      "minimumSkinY": 1.2833185431861127e-07,
+      "edgeRatio": 4.978144197665719,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177694792175734
+      },
+      "maximumGripDrift": 8.119367001603728e-08,
+      "maximumHandGap": 5.368248651271834e-05,
+      "minimumShaftClearance": 0.03440105058317319,
+      "minimumPlateClearance": 0.10842893697468148,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.551639161221683,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.2833185431861127e-07,
+          "maximumY": 1.2833185431861127e-07
+        },
+        "right": {
+          "minimumY": 7.176975681169248e-05,
+          "maximumY": 7.176975681169248e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.31,
+          "maxMeters": 0.33,
+          "mode": "travel",
+          "maximum": 0.31999993324279785
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.003360865600407127,
+        "upper": 0.007928167040619372,
+        "feasible": true
+      },
+      "minimumSkinY": 7.767313597341341e-08,
+      "edgeRatio": 4.978138494691998,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177688860596382
+      },
+      "maximumGripDrift": 6.07059445321396e-08,
+      "maximumHandGap": 5.368612639454658e-05,
+      "minimumShaftClearance": 0.007571281512215453,
+      "minimumPlateClearance": 0.2210243630011809,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.001639134399592873,
+      "maximumFloorPhaseError": 0.008360865600407127,
+      "maximumSolePlanarDrift": 1.0827418611982033e-07,
+      "supports": {
+        "left": {
+          "minimumY": 7.767313597341341e-08,
+          "maximumY": 1.907299396579354e-07
+        },
+        "right": {
+          "minimumY": 7.171859202987838e-05,
+          "maximumY": 7.183295938062786e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.69,
+          "maxMeters": 0.72,
+          "mode": "travel",
+          "maximum": 0.697999969124794
+        }
+      ],
+      "failures": [
+        "Declared plate floor phase5mm error"
+      ]
+    },
+    {
+      "id": "barbell-front-squat",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.00800009451088637,
+        "upper": 0.007928194575188171,
+        "feasible": true
+      },
+      "minimumSkinY": 9.451088637049687e-08,
+      "edgeRatio": 4.978105094222045,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.00517765412125729
+      },
+      "maximumGripDrift": 8.017717115786211e-08,
+      "maximumHandGap": 5.3736461266041397e-05,
+      "minimumShaftClearance": -0.0010974060901265247,
+      "minimumPlateClearance": 0.10187443854134148,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.015028692794313448,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.9397270299121737,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 3.5770381559552256e-08,
+      "supports": {
+        "left": {
+          "minimumY": 9.451088637049687e-08,
+          "maximumY": 1.6358270254167306e-07
+        },
+        "right": {
+          "minimumY": 7.173618946435152e-05,
+          "maximumY": 7.180542481182925e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.40000003576278687
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "barbell-good-morning",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000084104161856,
+        "upper": 0.007928193481354666,
+        "feasible": true
+      },
+      "minimumSkinY": 8.410416185537783e-08,
+      "edgeRatio": 4.978097956546883,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177646697466004
+      },
+      "maximumGripDrift": 8.542036253463323e-08,
+      "maximumHandGap": 5.37334024108202e-05,
+      "minimumShaftClearance": 0.020318050843547594,
+      "minimumPlateClearance": 0.17093955112476883,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.04708064079811618,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 1.1709622956439854,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 6.661092150084258e-08,
+      "supports": {
+        "left": {
+          "minimumY": 8.410416185537783e-08,
+          "maximumY": 1.6449355717471081e-07
+        },
+        "right": {
+          "minimumY": 7.172513084912485e-05,
+          "maximumY": 7.180651864533392e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "chest",
+          "axis": 2,
+          "minMeters": 0.06,
+          "maxMeters": 0.2,
+          "mode": "travel",
+          "maximum": 0.07265551100674433
+        },
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.07,
+          "maxMeters": 0.09,
+          "mode": "travel",
+          "maximum": 0.08000004291534424
+        }
+      ],
+      "failures": [
+        "Bar/pad35mm contact"
+      ]
+    },
+    {
+      "id": "barbell-overhead-press",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.00800013286401618,
+        "upper": 0.007928225482620878,
+        "feasible": true
+      },
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 6.107907971610413,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 2,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.045775766390886236
+      },
+      "maximumGripDrift": 7.635045666061515e-08,
+      "maximumHandGap": 5.3754590138690994e-05,
+      "minimumShaftClearance": 0.02341736511440413,
+      "minimumPlateClearance": 0.08901918682143384,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 1.31163915168494,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "right": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.49,
+          "maxMeters": 0.51,
+          "mode": "travel",
+          "maximum": 0.5
+        }
+      ],
+      "failures": [
+        "Whole-mesh6x deformation"
+      ]
+    },
+    {
+      "id": "hip-thrust",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000053584025175,
+        "upper": 0.00792817348760272,
+        "feasible": true
+      },
+      "minimumSkinY": 5.35840251753017e-08,
+      "edgeRatio": 4.9781130540162835,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177662400122574
+      },
+      "maximumGripDrift": 7.761264437635451e-08,
+      "maximumHandGap": 5.364296194399626e-05,
+      "minimumShaftClearance": 0.03342435711935063,
+      "minimumPlateClearance": 0.1792916637133128,
+      "minimumPadClearance": 0.008433985361481329,
+      "maximumContactGap": 0.026863738281231633,
+      "maximumSupportGap": 0.03960716150829463,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.3738589502498507,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 7.756050979246254e-08,
+      "supports": {
+        "left": {
+          "minimumY": 5.35840251753017e-08,
+          "maximumY": 1.8391030299005906e-07
+        },
+        "right": {
+          "minimumY": 7.169470941046502e-05,
+          "maximumY": 7.182651239727965e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.2,
+          "maxMeters": 0.24,
+          "mode": "travel",
+          "maximum": 0.20907485485076904
+        }
+      ],
+      "failures": [
+        "Raised anatomical support35mm gap"
+      ]
+    },
+    {
+      "id": "landmine-press",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.003360886135914512,
+        "upper": 0.007928206425144796,
+        "feasible": true
+      },
+      "minimumSkinY": 1.5192192733513854e-07,
+      "edgeRatio": 5.1218620962138095,
+      "worstEdge": {
+        "vertices": [
+          14806,
+          14808
+        ],
+        "time": 1.7,
+        "restMeters": 0.004291352552957034,
+        "posedMeters": 0.021979715982481
+      },
+      "maximumGripDrift": 0.008360886135765922,
+      "maximumHandGap": 0.00017292984752287528,
+      "minimumShaftClearance": -0.001109443245059058,
+      "minimumPlateClearance": 0.10767365557796754,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.11174792152677604,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.5192192733513854e-07,
+          "maximumY": 1.5192192755718315e-07
+        },
+        "right": {
+          "minimumY": 7.179357485498188e-05,
+          "maximumY": 7.179357485520392e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "right_hand_landmine_grip",
+          "axis": 1,
+          "minMeters": 0.3,
+          "maxMeters": 0.36,
+          "mode": "travel",
+          "maximum": 0.33639101462116794
+        }
+      ],
+      "failures": [
+        "Physical grip marker5mm drift"
+      ]
+    },
+    {
+      "id": "landmine-row",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.003360899464764586,
+        "upper": 0.007928172512544861,
+        "feasible": true
+      },
+      "minimumSkinY": 1.865229597060314e-07,
+      "edgeRatio": 4.978150517495688,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.0051777013653382265
+      },
+      "maximumGripDrift": 0.008360899464741202,
+      "maximumHandGap": 0.00027000618019554744,
+      "minimumShaftClearance": 0.0261942408374144,
+      "minimumPlateClearance": 0.18378232260734073,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.10897072234426841,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.865229597060314e-07,
+          "maximumY": 1.86522959928076e-07
+        },
+        "right": {
+          "minimumY": 7.182748745491671e-05,
+          "maximumY": 7.182748745513876e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "right_hand_landmine_grip",
+          "axis": 1,
+          "minMeters": 0.3,
+          "maxMeters": 0.36,
+          "mode": "travel",
+          "maximum": 0.34676237564606915
+        }
+      ],
+      "failures": [
+        "Physical grip marker5mm drift"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "barbell-back-squat",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000092311992444,
+        "upper": 0.007928179708753515,
+        "feasible": true
+      },
+      "minimumSkinY": 9.231199244418009e-08,
+      "edgeRatio": 4.978097956546883,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177646697466004
+      },
+      "maximumGripDrift": 7.422352967918554e-08,
+      "maximumHandGap": 5.370004899813395e-05,
+      "minimumShaftClearance": 0.020318050843547594,
+      "minimumPlateClearance": 0.19688110417920335,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.04708063620370237,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.9416645384952426,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 7.545102981287855e-08,
+      "supports": {
+        "left": {
+          "minimumY": 9.231199244418009e-08,
+          "maximumY": 1.780731416316239e-07
+        },
+        "right": {
+          "minimumY": 7.173327701606724e-05,
+          "maximumY": 7.182029124648548e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.36000001430511475
+        }
+      ],
+      "failures": [
+        "Bar/pad35mm contact"
+      ]
+    },
+    {
+      "id": "barbell-bench-press",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000157427900946,
+        "upper": 0.007928200951893507,
+        "feasible": true
+      },
+      "minimumSkinY": 1.5742790094620818e-07,
+      "edgeRatio": 4.97809372951732,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177642300994531
+      },
+      "maximumGripDrift": 8.349782278135692e-08,
+      "maximumHandGap": 5.372477092583164e-05,
+      "minimumShaftClearance": 0.019862059356477616,
+      "minimumPlateClearance": 0.11588624426882599,
+      "minimumPadClearance": null,
+      "maximumContactGap": null,
+      "maximumSupportGap": 0.049881975213459495,
+      "maximumPropPenetration": 0.006115782775643841,
+      "minimumLoadGround": 0.5916391230747103,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.5742790094620818e-07,
+          "maximumY": 1.5742790094620818e-07
+        },
+        "right": {
+          "minimumY": 7.179904810649361e-05,
+          "maximumY": 7.179904810649361e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.33,
+          "maxMeters": 0.35,
+          "mode": "travel",
+          "maximum": 0.3400000333786011
+        }
+      ],
+      "failures": [
+        "Bar/pad35mm contact",
+        "Raised anatomical support35mm gap"
+      ]
+    },
+    {
+      "id": "barbell-bent-over-row",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000128331854319,
+        "upper": 0.007928230243188308,
+        "feasible": true
+      },
+      "minimumSkinY": 1.2833185431861127e-07,
+      "edgeRatio": 4.978144197665719,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177694792175734
+      },
+      "maximumGripDrift": 8.119367001603728e-08,
+      "maximumHandGap": 5.368248651271834e-05,
+      "minimumShaftClearance": 0.03440105058317319,
+      "minimumPlateClearance": 0.10842893697468148,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.551639161221683,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.2833185431861127e-07,
+          "maximumY": 1.2833185431861127e-07
+        },
+        "right": {
+          "minimumY": 7.176975681169248e-05,
+          "maximumY": 7.176975681169248e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.31,
+          "maxMeters": 0.33,
+          "mode": "travel",
+          "maximum": 0.31999993324279785
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.00564451632051325,
+      "rootInterval": {
+        "lower": 0.003360865600407134,
+        "upper": 0.007928167040619372,
+        "feasible": true
+      },
+      "minimumSkinY": 0.0056445939936492235,
+      "edgeRatio": 4.978138494691998,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177688860596382
+      },
+      "maximumGripDrift": 6.07059445321396e-08,
+      "maximumHandGap": 5.368612639454658e-05,
+      "minimumShaftClearance": 0.007571281512215453,
+      "minimumPlateClearance": 0.2210243630011809,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.007283650720106116,
+      "maximumFloorPhaseError": 0.002716349279893884,
+      "maximumSolePlanarDrift": 1.0827418611982033e-07,
+      "supports": {
+        "left": {
+          "minimumY": 0.0056445939936492235,
+          "maximumY": 0.005644707050452908
+        },
+        "right": {
+          "minimumY": 0.0057162349125431285,
+          "maximumY": 0.005716349279893878
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.69,
+          "maxMeters": 0.72,
+          "mode": "travel",
+          "maximum": 0.697999969124794
+        }
+      ],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "method": "midpoint of all121-frame whole-skin, sole and declared grip/plate flat constraints; full nonlinear physical candidate independently checked",
+        "initialFailures": [
+          "Declared plate floor phase5mm error"
+        ],
+        "lower": 0.003360865600407127,
+        "upper": 0.007928167040619372,
+        "marginMeters": 0.0022836507201061227
+      }
+    },
+    {
+      "id": "barbell-front-squat",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.00800009451088637,
+        "upper": 0.007928194575188171,
+        "feasible": true
+      },
+      "minimumSkinY": 9.451088637049687e-08,
+      "edgeRatio": 4.978105094222045,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.00517765412125729
+      },
+      "maximumGripDrift": 8.017717115786211e-08,
+      "maximumHandGap": 5.3736461266041397e-05,
+      "minimumShaftClearance": -0.0010974060901265247,
+      "minimumPlateClearance": 0.10187443854134148,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.015028692794313448,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.9397270299121737,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 3.5770381559552256e-08,
+      "supports": {
+        "left": {
+          "minimumY": 9.451088637049687e-08,
+          "maximumY": 1.6358270254167306e-07
+        },
+        "right": {
+          "minimumY": 7.173618946435152e-05,
+          "maximumY": 7.180542481182925e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.40000003576278687
+        }
+      ],
+      "failures": []
+    },
+    {
+      "id": "barbell-good-morning",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000084104161856,
+        "upper": 0.007928193481354666,
+        "feasible": true
+      },
+      "minimumSkinY": 8.410416185537783e-08,
+      "edgeRatio": 4.978097956546883,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177646697466004
+      },
+      "maximumGripDrift": 8.542036253463323e-08,
+      "maximumHandGap": 5.37334024108202e-05,
+      "minimumShaftClearance": 0.020318050843547594,
+      "minimumPlateClearance": 0.17093955112476883,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.04708064079811618,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 1.1709622956439854,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 6.661092150084258e-08,
+      "supports": {
+        "left": {
+          "minimumY": 8.410416185537783e-08,
+          "maximumY": 1.6449355717471081e-07
+        },
+        "right": {
+          "minimumY": 7.172513084912485e-05,
+          "maximumY": 7.180651864533392e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "chest",
+          "axis": 2,
+          "minMeters": 0.06,
+          "maxMeters": 0.2,
+          "mode": "travel",
+          "maximum": 0.07265551100674433
+        },
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.07,
+          "maxMeters": 0.09,
+          "mode": "travel",
+          "maximum": 0.08000004291534424
+        }
+      ],
+      "failures": [
+        "Bar/pad35mm contact"
+      ]
+    },
+    {
+      "id": "barbell-overhead-press",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.00800013286401618,
+        "upper": 0.007928225482620878,
+        "feasible": true
+      },
+      "minimumSkinY": 1.328640161796929e-07,
+      "edgeRatio": 6.107907971610413,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 2,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.045775766390886236
+      },
+      "maximumGripDrift": 7.635045666061515e-08,
+      "maximumHandGap": 5.3754590138690994e-05,
+      "minimumShaftClearance": 0.02341736511440413,
+      "minimumPlateClearance": 0.08901918682143384,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 1.31163915168494,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 1.328640161796929e-07,
+          "maximumY": 1.328640161796929e-07
+        },
+        "right": {
+          "minimumY": 7.177451737912233e-05,
+          "maximumY": 7.177451737912233e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.49,
+          "maxMeters": 0.51,
+          "mode": "travel",
+          "maximum": 0.5
+        }
+      ],
+      "failures": [
+        "Whole-mesh6x deformation"
+      ]
+    },
+    {
+      "id": "hip-thrust",
+      "status": "pending-not-exportable",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000053584025175,
+        "upper": 0.00792817348760272,
+        "feasible": true
+      },
+      "minimumSkinY": 5.35840251753017e-08,
+      "edgeRatio": 4.9781130540162835,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177662400122574
+      },
+      "maximumGripDrift": 7.761264437635451e-08,
+      "maximumHandGap": 5.364296194399626e-05,
+      "minimumShaftClearance": 0.03342435711935063,
+      "minimumPlateClearance": 0.1792916637133128,
+      "minimumPadClearance": 0.008433985361481329,
+      "maximumContactGap": 0.026863738281231633,
+      "maximumSupportGap": 0.03960716150829463,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.3738589502498507,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 7.756050979246254e-08,
+      "supports": {
+        "left": {
+          "minimumY": 5.35840251753017e-08,
+          "maximumY": 1.8391030299005906e-07
+        },
+        "right": {
+          "minimumY": 7.169470941046502e-05,
+          "maximumY": 7.182651239727965e-05
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.2,
+          "maxMeters": 0.24,
+          "mode": "travel",
+          "maximum": 0.20907485485076904
+        }
+      ],
+      "failures": [
+        "Raised anatomical support35mm gap"
+      ]
+    },
+    {
+      "id": "landmine-press",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.005644546280529654,
+      "rootInterval": {
+        "lower": 0.0033608861359144824,
+        "upper": 0.007928206425144796,
+        "feasible": true
+      },
+      "minimumSkinY": 0.005644698202456989,
+      "edgeRatio": 5.1218620962138095,
+      "worstEdge": {
+        "vertices": [
+          14806,
+          14808
+        ],
+        "time": 1.7,
+        "restMeters": 0.004291352552957034,
+        "posedMeters": 0.021979715982481
+      },
+      "maximumGripDrift": 0.0027163398556955963,
+      "maximumHandGap": 0.00021180334730624452,
+      "minimumShaftClearance": 0.0009344643321569732,
+      "minimumPlateClearance": 0.11101551885296293,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.11174792152677604,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 0.005644698202456989,
+          "maximumY": 0.005644698202457211
+        },
+        "right": {
+          "minimumY": 0.0057163398553846355,
+          "maximumY": 0.0057163398553848575
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "right_hand_landmine_grip",
+          "axis": 1,
+          "minMeters": 0.3,
+          "maxMeters": 0.36,
+          "mode": "travel",
+          "maximum": 0.33639101462116794
+        }
+      ],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "method": "midpoint of all121-frame whole-skin, sole and declared grip/plate flat constraints; full nonlinear physical candidate independently checked",
+        "initialFailures": [
+          "Physical grip marker5mm drift"
+        ],
+        "lower": 0.003360886135914512,
+        "upper": 0.007928206425144796,
+        "marginMeters": 0.002283660144615142
+      }
+    },
+    {
+      "id": "landmine-row",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.005644535988654723,
+      "rootInterval": {
+        "lower": 0.003360899464764534,
+        "upper": 0.007928172512544861,
+        "feasible": true
+      },
+      "minimumSkinY": 0.005644722511614429,
+      "edgeRatio": 4.978150517495688,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.0051777013653382265
+      },
+      "maximumGripDrift": 0.002716363476158712,
+      "maximumHandGap": 0.00029676983802171507,
+      "minimumShaftClearance": 0.027991321082803677,
+      "minimumPlateClearance": 0.18633871735240126,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.10897072234426841,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 0.005644722511614429,
+          "maximumY": 0.005644722511614651
+        },
+        "right": {
+          "minimumY": 0.00571636347610964,
+          "maximumY": 0.005716363476109862
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "right_hand_landmine_grip",
+          "axis": 1,
+          "minMeters": 0.3,
+          "maxMeters": 0.36,
+          "mode": "travel",
+          "maximum": 0.34676237564606915
+        }
+      ],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "method": "midpoint of all121-frame whole-skin, sole and declared grip/plate flat constraints; full nonlinear physical candidate independently checked",
+        "initialFailures": [
+          "Physical grip marker5mm drift"
+        ],
+        "lower": 0.003360899464764586,
+        "upper": 0.007928172512544861,
+        "marginMeters": 0.0022836365238901378
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
