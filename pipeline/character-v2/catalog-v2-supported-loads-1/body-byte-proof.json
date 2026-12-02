@@ -1,0 +1,11 @@
+{
+  "restoredVertices": 13308,
+  "tinyInfluencesPreserved": 735,
+  "allowedByteCount": 266160,
+  "allNativeVertices": 26939,
+  "beforeSha256": "6cf864419a6a99aa5fed11f53b7bb03b72a766faa0bceb3ebf20fc0abed92617",
+  "afterSha256": "92d2767efc72e96e6390ff0a41b0e06f9b46d8b4462a7c7bcb2c682e61087f57",
+  "inactiveBytesSha256": "837efb6c419f9cf966d20120e247fa06265b8cf45071134d24c4b359bfe3e69b",
+  "proofSourceSha256": "99f362dc5516fba2b0521afe24dc9e40c3691dfbda9ad17f4a6465cfe0b39a99",
+  "referenceBodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86"
+}

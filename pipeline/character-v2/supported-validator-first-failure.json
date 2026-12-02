@@ -1,0 +1,9 @@
+{
+  "status": "rejected-validator-proxy-identity",
+  "frozenQa": "scripts/character-v2-supported-loads-qa.mjs",
+  "frozenQaSha256": "81fe813ccc57569142cbb0cc57f1cd8761f943c03b7999737319143bb8414cba",
+  "observed": "Original CLI emitted no JSON. Original actual test ended after102413ms with only file-level test failed, no assertion detail. Initial shell following ls masked node status; never counted PASS.",
+  "causeEvidence": "Frozen checker passes a new proxy object into validateRigidProps. Existing cuboid validator requires object.parent strictly equal to its scene argument. Actual physical bench parent is the real scene, not this proxy. This deterministic mismatch rejects a correct parent. Cyclic assertion formatting is the inferred reason for opaque process failure; no memory/signal instrumentation was available.",
+  "independentCore": "Generic immutable body/source121frame gate independently passed. Neutral positions/normals/index and all morph-target arrays exact. No native export defect inferred.",
+  "resolution": "Preserve original QA/exporter/helper/plan/action/native bytes. Supplemental actual checker replaces only two proxy boundaries, checks exact mesh inventory and true parents, temporarily filters only known load objects, restores method descriptor in finally. Static equivalence and unknown-mesh/wrong-parent regressions."
+}

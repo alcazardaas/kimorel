@@ -128,3 +128,6 @@ pipeline/character-v2/catalog-v2-bands-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-bands-2/native-weight-proof.json
 pipeline/character-v2/catalog-v2-bands-2/manifest.json
 pipeline/character-v2/catalog-v2-bands-2/qa-report.json
+# Preserve supported-load native proof and generated manifest serialization.
+pipeline/character-v2/catalog-v2-supported-loads-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-supported-loads-1/manifest.json
