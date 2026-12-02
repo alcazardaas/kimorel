@@ -1,0 +1,365 @@
+{
+  "schema": "kimorel.final-supports-observed-qa/v1",
+  "status": "actual-engineering-pass",
+  "results": [
+    {
+      "id": "dead-hang",
+      "status": "actual-engineering-pass",
+      "rootY": 0.008360825972383967,
+      "rootInterval": {
+        "lower": 0.006360596981102925,
+        "upper": 0.010360596913051572,
+        "feasible": true
+      },
+      "minimumSkinY": 0.34336120462249853,
+      "edgeRatio": 5.400479784033711,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.040473940036698214
+      },
+      "maximumGripDrift": 4.3422954676770856e-07,
+      "maximumPalmGap": 0.01130996332282337,
+      "minimumShaftClearance": 0.0332361541984412,
+      "minimumSuspendedFootY": 0.34336120462249853,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [],
+      "failures": [],
+      "maximumDigitMatrixError": 6.034974262547621e-07,
+      "maximumEquipmentSourceError": 0,
+      "core": {
+        "id": "dead-hang",
+        "sha256": "97db730f1641b27b274f55e23cef982598e11742d3fab7221e2e14917deb90e7",
+        "samples": 121,
+        "source": "assets/exercises/dead-hang.glb",
+        "sourceSha256": "a3cb9367fcdf796a199a03c5baac15e1cf2a1b802eb53555dade765fe3bfe378",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 1.202203743407513e-06,
+        "rotationError": 4.73614614193707e-09,
+        "morphError": 0,
+        "loopErrorMeters": 0,
+        "movementMeters": 0,
+        "angularMovementRadians": 0.00028311459341783923,
+        "edgeRatio": 5.400479784033711,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12264,
+            13095
+          ],
+          "time": 0,
+          "restMeters": 0.007494508202096729,
+          "posedMeters": 0.040473940036698214
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "hanging-knee-raise",
+      "status": "actual-engineering-pass",
+      "rootY": 0.008360825972383967,
+      "rootInterval": {
+        "lower": 0.006360596981102925,
+        "upper": 0.010360596913051572,
+        "feasible": true
+      },
+      "minimumSkinY": 0.38836098432803107,
+      "edgeRatio": 5.400479784033711,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.040473940036698214
+      },
+      "maximumGripDrift": 4.3422954676770856e-07,
+      "maximumPalmGap": 0.01130996332282337,
+      "minimumShaftClearance": 0.0332361541984412,
+      "minimumSuspendedFootY": 0.38836098432803107,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "left_foot",
+          "axis": 1,
+          "minMeters": 0.48,
+          "maxMeters": 0.52,
+          "mode": "travel",
+          "maximum": 0.5000000793241663
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 6.034974262547621e-07,
+      "maximumEquipmentSourceError": 0,
+      "core": {
+        "id": "hanging-knee-raise",
+        "sha256": "56eeb37d2172b9717524463a99fb6851279a03f10d3677231f830e27e0b3d104",
+        "samples": 121,
+        "source": "assets/exercises/hanging-knee-raise.glb",
+        "sourceSha256": "6d7e4d1e581bd236876ef4c4acdabce56681a1466794ee84ce451e4f6491834b",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 1.202203743407513e-06,
+        "rotationError": 4.73614614193707e-09,
+        "morphError": 8.748914492873183e-08,
+        "loopErrorMeters": 4.7165398224813615e-08,
+        "movementMeters": 0.6726814205672863,
+        "angularMovementRadians": 1.463846970002689,
+        "edgeRatio": 5.400479784033711,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12264,
+            13095
+          ],
+          "time": 0,
+          "restMeters": 0.007494508202096729,
+          "posedMeters": 0.040473940036698214
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "inverted-row",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144527021545866,
+      "rootInterval": {
+        "lower": 0.006361105378597581,
+        "upper": 0.007927649917958274,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144569729065355,
+      "edgeRatio": 4.9780710888807835,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.0051776187528004185
+      },
+      "maximumGripDrift": 0.0012165783647544253,
+      "maximumPalmGap": 0.010227715654318218,
+      "minimumShaftClearance": 0.028163779851427918,
+      "minimumSuspendedFootY": null,
+      "supports": {
+        "sole:left_foot": {
+          "min": 0.007144569729065355,
+          "max": 0.007145230514031186
+        },
+        "sole:right_foot": {
+          "min": 0.007216205782128858,
+          "max": 0.007216877103587592
+        }
+      },
+      "maximumGroundPatchPlanarDrift": 2.490899480012132e-07,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.14,
+          "maxMeters": 0.16,
+          "mode": "travel",
+          "maximum": 0.1499999672174459
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 2.74497357177772e-07,
+      "maximumEquipmentSourceError": 0,
+      "core": {
+        "id": "inverted-row",
+        "sha256": "be9e14c56cd7d691ab5243429d6c51e5b98df1d13d56717b0f4b6502a4687879",
+        "samples": 121,
+        "source": "assets/exercises/inverted-row.glb",
+        "sourceSha256": "c70c3fe9d6cf09a39d3d582810614503a2e5f155d6cd1a1bc46feae85f42e9b6",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 5.524884366750328e-07,
+        "rotationError": 1.619053668910908e-08,
+        "morphError": 8.38029426963871e-08,
+        "loopErrorMeters": 6.099217275076581e-08,
+        "movementMeters": 0.2107442084523756,
+        "angularMovementRadians": 0.7289298857324263,
+        "edgeRatio": 4.9780710888807835,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776187528004185
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    },
+    {
+      "id": "pull-up",
+      "status": "actual-engineering-pass",
+      "rootY": 0.00836087208596505,
+      "rootInterval": {
+        "lower": 0.006360795813014434,
+        "upper": 0.010360478539357058,
+        "feasible": true
+      },
+      "minimumSkinY": 0.3433612341755401,
+      "edgeRatio": 5.434488965989402,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.23333333333333334,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04072882212981174
+      },
+      "maximumGripDrift": 5.624353283238392e-07,
+      "maximumPalmGap": 0.011310113489433846,
+      "minimumShaftClearance": 0.026340250159395878,
+      "minimumSuspendedFootY": 0.3433612341755401,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.33,
+          "maxMeters": 0.37,
+          "mode": "travel",
+          "maximum": 0.3500001221895124
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 6.034974262547621e-07,
+      "maximumEquipmentSourceError": 0,
+      "core": {
+        "id": "pull-up",
+        "sha256": "5583e72233dcda06619aba44447a3ae42921bf8abfbfe8b8bb4dc3890ea4afa6",
+        "samples": 121,
+        "source": "assets/exercises/pull-up.glb",
+        "sourceSha256": "5ad309d6c374b2652223e8692d9b30059fb7d8f171c093bb707a6193e76b0bc7",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 1.326052127788254e-06,
+        "rotationError": 3.4386319680557165e-08,
+        "morphError": 0,
+        "loopErrorMeters": 7.736632693807738e-08,
+        "movementMeters": 0.3500001221895136,
+        "angularMovementRadians": 1.3784779477686073,
+        "edgeRatio": 5.434488965989402,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12264,
+            13095
+          ],
+          "time": 0.23333333333333334,
+          "restMeters": 0.007494508202096729,
+          "posedMeters": 0.04072882212981174
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      }
+    }
+  ],
+  "actualQaSource": {
+    "file": "scripts/character-v2-final-supports-actual-qa.mjs",
+    "sha256": "12d106551bdfa10b4b7a15de01468cb5876a7c96b7fdf5971014d8a074b87e8a"
+  },
+  "nativeBoundQaDiagnostic": "Frozen checker omitted top-level canonical clip/kind; correct hold was expected rep. Preserved unchanged. First successor profile-only attempt retained failure; corrected top-level options verified against shared core API.",
+  "views": {
+    "sampleFrame": 61,
+    "ids": [
+      "dead-hang",
+      "hanging-knee-raise",
+      "inverted-row",
+      "pull-up"
+    ],
+    "views": [
+      "front",
+      "side",
+      "quarter"
+    ],
+    "temporalReview": false,
+    "gripCloseupReview": false
+  },
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "nonGripFrameCertificate": {
+    "method": "At121 actual frames all body vertices and therefore all body triangles lie inside measured body AABB; exact native-frame post/base cuboid AABBs transformed by actual frame matrix have strictly positive AABB separation. Main grip bar separately covered by full triangle/capsule QA.",
+    "negativeFixture": "Intersecting AABBs return zero and fail strict-positive certificate",
+    "results": [
+      {
+        "id": "dead-hang",
+        "samples": 121,
+        "minimumNonGripFrameAabbSeparationMeters": 0.44399249380244754
+      },
+      {
+        "id": "hanging-knee-raise",
+        "samples": 121,
+        "minimumNonGripFrameAabbSeparationMeters": 0.4720770139590097
+      },
+      {
+        "id": "inverted-row",
+        "samples": 121,
+        "minimumNonGripFrameAabbSeparationMeters": 0.25160786890104125
+      },
+      {
+        "id": "pull-up",
+        "samples": 121,
+        "minimumNonGripFrameAabbSeparationMeters": 0.34826010057897705
+      }
+    ]
+  },
+  "verification": {
+    "actualRegressionTests": 12,
+    "vitestTests": 142,
+    "nodeTests": 217,
+    "pythonTests": 135,
+    "checks": [
+      "lint",
+      "typecheck",
+      "build",
+      "character:check",
+      "validate:preview",
+      "format:check",
+      "git diff --check"
+    ],
+    "status": "pass",
+    "nativeReview": "explicitly-unreviewed"
+  }
+}

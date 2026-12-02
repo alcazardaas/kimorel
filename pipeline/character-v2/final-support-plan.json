@@ -1,0 +1,873 @@
+{
+  "schema": "kimorel.final-support-plan/v1",
+  "status": "four-rigid-candidates-source-ready-not-exported",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "sources": {
+    "assets/equipment/barbell-pad.glb": "bfeaec04eb3b31372635e85bbbc764c8e8ffa4aa4442fe5c6dd10ce4301c516f",
+    "assets/equipment/barbell.glb": "e1c0ea8cdaba2dc4252f31560d367248f64b371ee942505b966896467c5a5263",
+    "assets/equipment/bench.glb": "7ab42ca98cec3383f5c52cfcec454ed14438932e366f5430f6573c74e50138a7",
+    "assets/equipment/flat-bench.glb": "fc259c6279632eddb70a3fbb440a1df717a900d2bd90105293aef1db06120ca7",
+    "assets/equipment/landmine-anchor.glb": "b8c19a67fd7a088411317fc78015c4040df25bbba1f7dc93603731d95788846f",
+    "assets/equipment/landmine-bar.glb": "9f75109626856a3d6139b8dec7866c927d42abd12aa9c3be9a77acfa48929ebf",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character-v2/build_shared_loads.py": "c19621597d3076a0b39c3d2bc74d6519e9b90df07d1c106b25860643ccb874dc",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/shared_load_action.py": "b7e32ac5cef78b1618e431ac77f559a8dae4b4bd37e2b408f19bccea0a67963c",
+    "pipeline/character-v2/shared_loads.py": "dbaefe356329f9f46b351ab7a5eb34e86131ff19cd505d1de4e187e34848dd58",
+    "scripts/barbell-qa.mjs": "f4641982ab3df9f1b46c69a57f6e7cef91e7410f12211a29f4e45b3e3054d484",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-shared-load-physics.mjs": "28eae33dca76a5325212cb00393455e4d3ca079dfb45f5a85017da868bd5d106",
+    "scripts/character-v2-shared-loads-qa.mjs": "25d1deb660f0c4907ef86c8e8516880efce0b2ef95e2be61a006585aa40d012a",
+    "scripts/character-v2-shared-preflight.mjs": "c2cd8b400552cf8585a856447284780d541e791ca0d6edbc02650baa6bfa0619",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/landmine-qa.mjs": "637095f29882e98a72cafccbc65fd22be2b29e74af04e3d3272b9ca109c9fa65",
+    "pipeline/character-v2/build_final_support.py": "2470653e4e4dc30f1a58d1e61827604db0f3bcb65e612e86953f115c19b0aa46",
+    "pipeline/character-v2/final_support.py": "14a2a4cea6a1ea7bc141fed8a713227cd8aed7dc69fb10097264e5be047a24c8",
+    "pipeline/character-v2/final_support_action.py": "cafc1dee3067ffd568bbf1dbd644189c4c659e9a22e0ca4ab4c7a3695d662ddc",
+    "scripts/character-v2-final-support-preflight.mjs": "ade661295effdb3c6c0b6d1e93171c5da8e837301524efe203a70c5535ca6395",
+    "scripts/character-v2-final-supports-qa.mjs": "0e175bc21d99e3252e03b3e1d14f8cc8a6bc4caee198d1233d2b6f47eeea08b6",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/final-motion-qa.mjs": "74e573a77991b3441dc806e7bbad07493e62e33fe6e02dca956d385b905fec3c",
+    "pipeline/character/motion_final.py": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+    "assets/equipment/hanging-frame.glb": "b8da1bc43e481fb9e3e88c2140bec55ffb15ab2dc6a79265520e49ba780bbb4d",
+    "assets/equipment/low-frame.glb": "7fcf09bdcedb909c1862101cff9cbf6a83841fae27fcc7552161293635bc2e55",
+    "assets/equipment/ab-wheel.glb": "0385ab34c615c037b0259dbe8e0d1bb2ff4c99468dc07cadd827cdbe9f04fba9"
+  },
+  "initialResults": [
+    {
+      "id": "ab-wheel-rollout",
+      "status": "preflight-rejected",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.0063609474000423695,
+        "upper": -0.04716764054001256,
+        "feasible": false
+      },
+      "minimumSkinY": 0.0031958204206442437,
+      "edgeRatio": 4.97810353731005,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177652501935951
+      },
+      "maximumGripDrift": 0.008360947399645383,
+      "maximumPalmGap": 0.007531682415242924,
+      "minimumShaftClearance": 0.02792567903432742,
+      "minimumSuspendedFootY": null,
+      "supports": {
+        "patella:left_shin": {
+          "min": 0.0032001072288797353,
+          "max": 0.01968915747193672
+        },
+        "patella:right_shin": {
+          "min": 0.0031958204206442437,
+          "max": 0.019689135396249318
+        },
+        "dorsalFoot:left_foot": {
+          "min": 0.05516747939065215,
+          "max": 0.05516764054001256
+        },
+        "dorsalFoot:right_foot": {
+          "min": 0.055163026146446394,
+          "max": 0.05516318729546044
+        }
+      },
+      "maximumGroundPatchPlanarDrift": 0.003848772120120414,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0.0002842493502484117,
+      "minimumWheelGround": 0,
+      "maximumWheelGround": 0.00609903743961282,
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "axis": 2,
+          "minMeters": 0.43,
+          "maxMeters": 0.45,
+          "mode": "travel",
+          "maximum": 0.4400000225567794
+        }
+      ],
+      "failures": [
+        "fixed physical grip 2mm",
+        "fixed floor patch patella:left_shin",
+        "fixed floor patch patella:right_shin",
+        "fixed floor patch dorsalFoot:left_foot",
+        "fixed floor patch dorsalFoot:right_foot"
+      ]
+    },
+    {
+      "id": "dead-hang",
+      "status": "preflight-rejected",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.006360825972389754,
+        "upper": 0.01036082597237818,
+        "feasible": true
+      },
+      "minimumSkinY": 0.3350001900844752,
+      "edgeRatio": 5.400476662468116,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.6333333333333333,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04047391664209926
+      },
+      "maximumGripDrift": 0.008360825972385352,
+      "maximumPalmGap": 0.004083980036912763,
+      "minimumShaftClearance": 0.04159574780515925,
+      "minimumSuspendedFootY": 0.3350001900844752,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [],
+      "failures": [
+        "fixed physical grip 2mm"
+      ]
+    },
+    {
+      "id": "hanging-knee-raise",
+      "status": "preflight-rejected",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.006360825972389754,
+        "upper": 0.01036082597237818,
+        "feasible": true
+      },
+      "minimumSkinY": 0.38000019027831466,
+      "edgeRatio": 5.400476662468116,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.6333333333333333,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04047391664209926
+      },
+      "maximumGripDrift": 0.008360825972385352,
+      "maximumPalmGap": 0.004083980036912763,
+      "minimumShaftClearance": 0.04159574780515925,
+      "minimumSuspendedFootY": 0.38000019027831466,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "left_foot",
+          "axis": 1,
+          "minMeters": 0.48,
+          "maxMeters": 0.52,
+          "mode": "travel",
+          "maximum": 0.5000000034552714
+        }
+      ],
+      "failures": [
+        "fixed physical grip 2mm"
+      ]
+    },
+    {
+      "id": "inverted-row",
+      "status": "preflight-rejected",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.006360890207631899,
+        "upper": 0.007928163835459833,
+        "feasible": true
+      },
+      "minimumSkinY": 5.743545935382732e-08,
+      "edgeRatio": 4.978077393388084,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177625310026027
+      },
+      "maximumGripDrift": 0.008360890207615403,
+      "maximumPalmGap": 0.00408408778937547,
+      "minimumShaftClearance": 0.035299563115804955,
+      "minimumSuspendedFootY": null,
+      "supports": {
+        "sole:left_foot": {
+          "min": 5.743545935382732e-08,
+          "max": 1.936870457006079e-07
+        },
+        "sole:right_foot": {
+          "min": 7.169793255130952e-05,
+          "max": 7.183616454016668e-05
+        }
+      },
+      "maximumGroundPatchPlanarDrift": 8.371033632936786e-08,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.14,
+          "maxMeters": 0.16,
+          "mode": "travel",
+          "maximum": 0.15000000596046448
+        }
+      ],
+      "failures": [
+        "fixed physical grip 2mm"
+      ]
+    },
+    {
+      "id": "pull-up",
+      "status": "preflight-rejected",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.0063609342788986285,
+        "upper": 0.01036080989303147,
+        "feasible": true
+      },
+      "minimumSkinY": 0.3350001900844752,
+      "edgeRatio": 5.434487001549119,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.23333333333333334,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04072880740729793
+      },
+      "maximumGripDrift": 0.00836093427889642,
+      "maximumPalmGap": 0.004084034166051677,
+      "minimumShaftClearance": 0.03467895158113156,
+      "minimumSuspendedFootY": 0.3350001900844752,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.33,
+          "maxMeters": 0.37,
+          "mode": "travel",
+          "maximum": 0.34999990463256836
+        }
+      ],
+      "failures": [
+        "fixed physical grip 2mm"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "ab-wheel-rollout",
+      "status": "preflight-rejected",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": 0.0063609474000423695,
+        "upper": -0.04716764054001256,
+        "feasible": false
+      },
+      "minimumSkinY": 0.0031958204206442437,
+      "edgeRatio": 4.97810353731005,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177652501935951
+      },
+      "maximumGripDrift": 0.008360947399645383,
+      "maximumPalmGap": 0.007531682415242924,
+      "minimumShaftClearance": 0.02792567903432742,
+      "minimumSuspendedFootY": null,
+      "supports": {
+        "patella:left_shin": {
+          "min": 0.0032001072288797353,
+          "max": 0.01968915747193672
+        },
+        "patella:right_shin": {
+          "min": 0.0031958204206442437,
+          "max": 0.019689135396249318
+        },
+        "dorsalFoot:left_foot": {
+          "min": 0.05516747939065215,
+          "max": 0.05516764054001256
+        },
+        "dorsalFoot:right_foot": {
+          "min": 0.055163026146446394,
+          "max": 0.05516318729546044
+        }
+      },
+      "maximumGroundPatchPlanarDrift": 0.003848772120120414,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0.0002842493502484117,
+      "minimumWheelGround": 0,
+      "maximumWheelGround": 0.00609903743961282,
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "axis": 2,
+          "minMeters": 0.43,
+          "maxMeters": 0.45,
+          "mode": "travel",
+          "maximum": 0.4400000225567794
+        }
+      ],
+      "failures": [
+        "fixed physical grip 2mm",
+        "fixed floor patch patella:left_shin",
+        "fixed floor patch patella:right_shin",
+        "fixed floor patch dorsalFoot:left_foot",
+        "fixed floor patch dorsalFoot:right_foot"
+      ]
+    },
+    {
+      "id": "dead-hang",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.008360825972383967,
+      "rootInterval": {
+        "lower": 0.006360825972389754,
+        "upper": 0.01036082597237818,
+        "feasible": true
+      },
+      "minimumSkinY": 0.34336101605685915,
+      "edgeRatio": 5.400476662468116,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.6333333333333333,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04047391664209926
+      },
+      "maximumGripDrift": 4.8110337839368515e-09,
+      "maximumPalmGap": 0.011308767467336013,
+      "minimumShaftClearance": 0.033237355057286214,
+      "minimumSuspendedFootY": 0.34336101605685915,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "lower": 0.006360825972389754,
+        "upper": 0.01036082597237818,
+        "feasible": true,
+        "method": "midpoint-of-all121-frame-fixed-grip-floor-and-suspended-foot-intersection",
+        "marginMeters": 0.001999999999994213
+      }
+    },
+    {
+      "id": "hanging-knee-raise",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.008360825972383967,
+      "rootInterval": {
+        "lower": 0.006360825972389754,
+        "upper": 0.01036082597237818,
+        "feasible": true
+      },
+      "minimumSkinY": 0.38836101625069863,
+      "edgeRatio": 5.400476662468116,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.6333333333333333,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04047391664209926
+      },
+      "maximumGripDrift": 4.8110337839368515e-09,
+      "maximumPalmGap": 0.011308767467336013,
+      "minimumShaftClearance": 0.033237355057286214,
+      "minimumSuspendedFootY": 0.38836101625069863,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "left_foot",
+          "axis": 1,
+          "minMeters": 0.48,
+          "maxMeters": 0.52,
+          "mode": "travel",
+          "maximum": 0.5000000034552714
+        }
+      ],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "lower": 0.006360825972389754,
+        "upper": 0.01036082597237818,
+        "feasible": true,
+        "method": "midpoint-of-all121-frame-fixed-grip-floor-and-suspended-foot-intersection",
+        "marginMeters": 0.001999999999994213
+      }
+    },
+    {
+      "id": "inverted-row",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.007144527021545866,
+      "rootInterval": {
+        "lower": 0.006360890207631988,
+        "upper": 0.007928163835459833,
+        "feasible": true
+      },
+      "minimumSkinY": 0.00714458445700522,
+      "edgeRatio": 4.978077393388084,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177625310026027
+      },
+      "maximumGripDrift": 0.0012163631861000907,
+      "maximumPalmGap": 0.010227630056571768,
+      "minimumShaftClearance": 0.028163746837806456,
+      "minimumSuspendedFootY": null,
+      "supports": {
+        "sole:left_foot": {
+          "min": 0.00714458445700522,
+          "max": 0.007144720708591567
+        },
+        "sole:right_foot": {
+          "min": 0.007216224954097176,
+          "max": 0.007216363186086033
+        }
+      },
+      "maximumGroundPatchPlanarDrift": 8.371033632936786e-08,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.14,
+          "maxMeters": 0.16,
+          "mode": "travel",
+          "maximum": 0.15000000596046448
+        }
+      ],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "lower": 0.006360890207631899,
+        "upper": 0.007928163835459833,
+        "feasible": true,
+        "method": "midpoint-of-all121-frame-fixed-grip-floor-and-suspended-foot-intersection",
+        "marginMeters": 0.0007836368139139674
+      }
+    },
+    {
+      "id": "pull-up",
+      "status": "virtual-preflight-pass-not-exported",
+      "rootY": 0.00836087208596505,
+      "rootInterval": {
+        "lower": 0.006360934278898757,
+        "upper": 0.010360809893031599,
+        "feasible": true
+      },
+      "minimumSkinY": 0.3433610621704402,
+      "edgeRatio": 5.434487001549119,
+      "worstEdge": {
+        "vertices": [
+          12264,
+          13095
+        ],
+        "time": 0.23333333333333334,
+        "restMeters": 0.007494508202096729,
+        "posedMeters": 0.04072880740729793
+      },
+      "maximumGripDrift": 7.312154381247956e-08,
+      "maximumPalmGap": 0.011308874311120922,
+      "minimumShaftClearance": 0.02634133956942924,
+      "minimumSuspendedFootY": 0.3433610621704402,
+      "supports": {},
+      "maximumGroundPatchPlanarDrift": 0,
+      "maximumWheelPenetration": 0,
+      "maximumRollingError": 0,
+      "minimumWheelGround": null,
+      "maximumWheelGround": null,
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.33,
+          "maxMeters": 0.37,
+          "mode": "travel",
+          "maximum": 0.34999990463256836
+        }
+      ],
+      "failures": [],
+      "rootCorrectionDerivation": {
+        "lower": 0.0063609342788986285,
+        "upper": 0.01036080989303147,
+        "feasible": true,
+        "method": "midpoint-of-all121-frame-fixed-grip-floor-and-suspended-foot-intersection",
+        "marginMeters": 0.001999937807066421
+      }
+    }
+  ],
+  "elasticInventory": [
+    {
+      "id": "band-row",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [],
+      "anchor": [
+        -0.4,
+        1.17,
+        1.35
+      ]
+    },
+    {
+      "id": "band-chest-press",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [],
+      "anchor": [
+        -1.1,
+        1.28,
+        -1.0
+      ]
+    },
+    {
+      "id": "band-pull-apart",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [],
+      "anchor": null
+    },
+    {
+      "id": "band-face-pull",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [],
+      "anchor": [
+        -0.44,
+        1.45,
+        1.35
+      ]
+    },
+    {
+      "id": "band-external-rotation",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [],
+      "anchor": [
+        0.7,
+        1.15,
+        0.35
+      ]
+    },
+    {
+      "id": "band-internal-rotation",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_hand",
+          "local": [
+            -0.02,
+            -0.055,
+            0.005
+          ],
+          "skinBounds": [
+            -0.52,
+            -0.39,
+            0.78,
+            1.015,
+            -0.1,
+            0.1
+          ]
+        }
+      ],
+      "anchor": [
+        -1.1,
+        1.15,
+        0.35
+      ]
+    },
+    {
+      "id": "band-pallof-press",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "left_hand",
+          "local": [
+            0.02,
+            -0.055,
+            0.005
+          ],
+          "skinBounds": [
+            0.39,
+            0.52,
+            0.78,
+            1.015,
+            -0.1,
+            0.1
+          ]
+        },
+        {
+          "bone": "right_hand",
+          "local": [
+            -0.02,
+            -0.055,
+            0.005
+          ],
+          "skinBounds": [
+            -0.52,
+            -0.39,
+            0.78,
+            1.015,
+            -0.1,
+            0.1
+          ]
+        }
+      ],
+      "anchor": [
+        1.0,
+        1.25,
+        0.22
+      ]
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_hand",
+          "local": [
+            -0.02,
+            -0.055,
+            0.005
+          ],
+          "skinBounds": [
+            -0.52,
+            -0.39,
+            0.78,
+            1.015,
+            -0.1,
+            0.1
+          ]
+        }
+      ],
+      "anchor": [
+        -0.32,
+        1.45,
+        0.45
+      ]
+    },
+    {
+      "id": "seated-band-hamstring-curl",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_shin",
+          "local": [
+            -0.085,
+            -0.32,
+            0.016
+          ],
+          "skinBounds": [
+            -0.23,
+            -0.06,
+            0.14,
+            0.25,
+            -0.12,
+            0.12
+          ],
+          "strap": {
+            "id": "band-shin-strap",
+            "center": [
+              0,
+              -0.32,
+              0.016
+            ]
+          }
+        }
+      ],
+      "anchor": [
+        -0.4,
+        0.22,
+        1.3
+      ]
+    },
+    {
+      "id": "band-terminal-knee-extension",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_shin",
+          "local": [
+            0,
+            -0.035,
+            0.1
+          ],
+          "skinBounds": [
+            -0.25,
+            -0.04,
+            0.44,
+            0.55,
+            -0.12,
+            0.15
+          ],
+          "strap": {
+            "id": "band-knee-strap",
+            "center": [
+              0,
+              -0.035,
+              0
+            ]
+          }
+        }
+      ],
+      "anchor": [
+        -0.145,
+        0.52,
+        1.0
+      ]
+    },
+    {
+      "id": "band-hip-adduction",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_shin",
+          "local": [
+            -0.085,
+            -0.32,
+            0.016
+          ],
+          "skinBounds": [
+            -0.23,
+            -0.06,
+            0.14,
+            0.25,
+            -0.12,
+            0.12
+          ],
+          "strap": {
+            "id": "band-shin-strap",
+            "center": [
+              0,
+              -0.32,
+              0.016
+            ]
+          }
+        }
+      ],
+      "anchor": [
+        -1.05,
+        0.22,
+        0.15
+      ]
+    },
+    {
+      "id": "band-ankle-dorsiflexion",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_foot",
+          "local": [
+            0,
+            0.034,
+            0.3
+          ],
+          "skinBounds": [
+            -0.23,
+            -0.06,
+            0.015,
+            0.12,
+            0.15,
+            0.3
+          ],
+          "strap": {
+            "id": "band-foot-strap",
+            "center": [
+              0,
+              -0.035,
+              0.145
+            ]
+          }
+        }
+      ],
+      "anchor": [
+        -0.145,
+        0.2,
+        1.2
+      ]
+    },
+    {
+      "id": "band-ankle-plantarflexion",
+      "status": "pending-targeted-multi-skin-adapter-and-complete-attachment-contract",
+      "attachments": [
+        {
+          "bone": "right_foot",
+          "local": [
+            0,
+            0.034,
+            0.3
+          ],
+          "skinBounds": [
+            -0.23,
+            -0.06,
+            0.015,
+            0.12,
+            0.15,
+            0.3
+          ],
+          "strap": {
+            "id": "band-foot-strap",
+            "center": [
+              0,
+              -0.035,
+              0.145
+            ]
+          }
+        }
+      ],
+      "anchor": [
+        -0.55,
+        0.75,
+        0.6
+      ]
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

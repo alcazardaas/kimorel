@@ -107,3 +107,11 @@ pipeline/character-v2/shared-load-plan.json
 pipeline/character-v2/catalog-v2-shared-loads-1/manifest.json
 pipeline/character-v2/catalog-v2-shared-loads-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json
+
+# Preserve exact fixed-frame and rolling-wheel feasibility evidence.
+pipeline/character-v2/final-support-plan.json
+
+# Preserve fixed-frame native and observed evidence serialization.
+pipeline/character-v2/catalog-v2-final-supports-1/manifest.json
+pipeline/character-v2/catalog-v2-final-supports-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json

@@ -1,0 +1,314 @@
+{
+  "schema": "kimorel.final-supports/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "2470653e4e4dc30f1a58d1e61827604db0f3bcb65e612e86953f115c19b0aa46",
+  "surfaceSha256": "14a2a4cea6a1ea7bc141fed8a713227cd8aed7dc69fb10097264e5be047a24c8",
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "dead-hang": {
+      "rootY": 0.008360825972383967
+    },
+    "hanging-knee-raise": {
+      "rootY": 0.008360825972383967
+    },
+    "inverted-row": {
+      "rootY": 0.007144527021545866
+    },
+    "pull-up": {
+      "rootY": 0.00836087208596505
+    }
+  },
+  "planSha256": "c14caf2d9003b31bd8b1e50d184735cc4f4f62c4883ccf1d4421be7d48677bcd",
+  "propsSha256": "cafc1dee3067ffd568bbf1dbd644189c4c659e9a22e0ca4ab4c7a3695d662ddc",
+  "qaSourceSha256": "0e175bc21d99e3252e03b3e1d14f8cc8a6bc4caee198d1233d2b6f47eeea08b6",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "dead-hang",
+      "batch": "CV2-09ALL-05",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "9e9efae6e8ef787d5f6a61dd89431214d39bb8713fd973d18404ec9f21df4c36",
+      "v1File": "assets/exercises/dead-hang.glb",
+      "v1Sha256": "a3cb9367fcdf796a199a03c5baac15e1cf2a1b802eb53555dade765fe3bfe378",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "hanging-knee-raise",
+      "batch": "CV2-09ALL-05",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "06235e6f0c8f3829c9dc4167b7d30acfdf293d71bf43b0545f151d73087a571d",
+      "v1File": "assets/exercises/hanging-knee-raise.glb",
+      "v1Sha256": "6d7e4d1e581bd236876ef4c4acdabce56681a1466794ee84ce451e4f6491834b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "inverted-row",
+      "batch": "CV2-09ALL-05",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "a890cf9e577b82b4fff73ae52dbd453037f6bf4a9fb6df8bfe733d35c0bfa19b",
+      "v1File": "assets/exercises/inverted-row.glb",
+      "v1Sha256": "c70c3fe9d6cf09a39d3d582810614503a2e5f155d6cd1a1bc46feae85f42e9b6",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "pull-up",
+      "batch": "CV2-09ALL-05",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "1ddc629f9bee3e6117e09d393ab7dd0ff3d18730a3ba09d45cedd24c7dd7fddd",
+      "v1File": "assets/exercises/pull-up.glb",
+      "v1Sha256": "5ad309d6c374b2652223e8692d9b30059fb7d8f171c093bb707a6193e76b0bc7",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "dead-hang",
+      "batch": "CV2-09ALL-05",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "9e9efae6e8ef787d5f6a61dd89431214d39bb8713fd973d18404ec9f21df4c36",
+      "v1File": "assets/exercises/dead-hang.glb",
+      "v1Sha256": "a3cb9367fcdf796a199a03c5baac15e1cf2a1b802eb53555dade765fe3bfe378",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "hanging-knee-raise",
+      "batch": "CV2-09ALL-05",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "06235e6f0c8f3829c9dc4167b7d30acfdf293d71bf43b0545f151d73087a571d",
+      "v1File": "assets/exercises/hanging-knee-raise.glb",
+      "v1Sha256": "6d7e4d1e581bd236876ef4c4acdabce56681a1466794ee84ce451e4f6491834b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "inverted-row",
+      "batch": "CV2-09ALL-05",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "a890cf9e577b82b4fff73ae52dbd453037f6bf4a9fb6df8bfe733d35c0bfa19b",
+      "v1File": "assets/exercises/inverted-row.glb",
+      "v1Sha256": "c70c3fe9d6cf09a39d3d582810614503a2e5f155d6cd1a1bc46feae85f42e9b6",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "pull-up",
+      "batch": "CV2-09ALL-05",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "1ddc629f9bee3e6117e09d393ab7dd0ff3d18730a3ba09d45cedd24c7dd7fddd",
+      "v1File": "assets/exercises/pull-up.glb",
+      "v1Sha256": "5ad309d6c374b2652223e8692d9b30059fb7d8f171c093bb707a6193e76b0bc7",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "dead-hang": {
+      "sha256": "97db730f1641b27b274f55e23cef982598e11742d3fab7221e2e14917deb90e7",
+      "bytes": 2124628
+    },
+    "hanging-knee-raise": {
+      "sha256": "56eeb37d2172b9717524463a99fb6851279a03f10d3677231f830e27e0b3d104",
+      "bytes": 2131664
+    },
+    "inverted-row": {
+      "sha256": "be9e14c56cd7d691ab5243429d6c51e5b98df1d13d56717b0f4b6502a4687879",
+      "bytes": 2153084
+    },
+    "pull-up": {
+      "sha256": "5583e72233dcda06619aba44447a3ae42921bf8abfbfe8b8bb4dc3890ea4afa6",
+      "bytes": 2138148
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "dead-hang-comparison.png": {
+      "sha256": "8d31a54bb516a9a3bab19a05e54f793b813dcff23c9cb345212632c874c6b571",
+      "bytes": 1110204
+    },
+    "dead-hang-v1-front.png": {
+      "sha256": "64d3037bc40a7056493cce0edf6792dae669358fd48954762a66097637364890",
+      "bytes": 212420
+    },
+    "dead-hang-v1-quarter.png": {
+      "sha256": "46243e585dbc4d12d6963f39f71deea8520ecaad8001492c3c7cc5514f80fb8b",
+      "bytes": 231361
+    },
+    "dead-hang-v1-side.png": {
+      "sha256": "843215e0fe53fcfe028a42301d70ef248d6e418662aa722942bdf439161f3d7b",
+      "bytes": 202536
+    },
+    "dead-hang-v2-front.png": {
+      "sha256": "9d361103dae1692badbff2e9aad1c9ce12bf64ad0c27392f9e949589f0aaca55",
+      "bytes": 213657
+    },
+    "dead-hang-v2-quarter.png": {
+      "sha256": "3ce116d8874b50b8315fc935db4f99b4ba24785fe80e641af47ea25803095bc0",
+      "bytes": 232819
+    },
+    "dead-hang-v2-side.png": {
+      "sha256": "a644b84368b1470c4fd4600a9f01abf366478de98390edf6e5ca973e66f23c68",
+      "bytes": 203771
+    },
+    "dead-hang.glb": {
+      "sha256": "97db730f1641b27b274f55e23cef982598e11742d3fab7221e2e14917deb90e7",
+      "bytes": 2124628
+    },
+    "hanging-knee-raise-comparison.png": {
+      "sha256": "0059148b08c55059ef515c482bdee01eb63f0a0d765597520a5e067deae14944",
+      "bytes": 1107710
+    },
+    "hanging-knee-raise-v1-front.png": {
+      "sha256": "c0b0c347b75d9ed5be9fe045ced7110db8d7942b80819a00bf6190b2d3c1b71b",
+      "bytes": 211609
+    },
+    "hanging-knee-raise-v1-quarter.png": {
+      "sha256": "d5a65a38fbfa222b17abd42d8c9602341f02b0d0be638ca70a617da569499462",
+      "bytes": 232386
+    },
+    "hanging-knee-raise-v1-side.png": {
+      "sha256": "11c3c4dcba85e7a40badc43dded1ef1a14f5d5d5a75c5b39ec05503fe993c43f",
+      "bytes": 203505
+    },
+    "hanging-knee-raise-v2-front.png": {
+      "sha256": "bf068609eb8e963d6d6f54152ed3ca4d719e6465b5bd0b36b831e0d1f7a9a11d",
+      "bytes": 211848
+    },
+    "hanging-knee-raise-v2-quarter.png": {
+      "sha256": "de4102a7e8a224a65ee4669fe212053828732f461fb11b8ad9df0abbec139d56",
+      "bytes": 233381
+    },
+    "hanging-knee-raise-v2-side.png": {
+      "sha256": "df1076ffe5631cbba849574f6c1c83d0e4aba0438c5de50411ba7ea6a8e3b256",
+      "bytes": 204405
+    },
+    "hanging-knee-raise.glb": {
+      "sha256": "56eeb37d2172b9717524463a99fb6851279a03f10d3677231f830e27e0b3d104",
+      "bytes": 2131664
+    },
+    "inverted-row-comparison.png": {
+      "sha256": "ad7aad73c1e7645f17690b82897bf41e05c35a69811a36139b05e56c5bcde09e",
+      "bytes": 1157958
+    },
+    "inverted-row-v1-front.png": {
+      "sha256": "39cd8308d3db63e4c40cf875d113f6d03d0e4b40d204ccb43fdbde256b09f7db",
+      "bytes": 220796
+    },
+    "inverted-row-v1-quarter.png": {
+      "sha256": "d657e9088e2206fb769f4cf75f480527ac95e095639f52d11f5b96d487677788",
+      "bytes": 246485
+    },
+    "inverted-row-v1-side.png": {
+      "sha256": "e2540edb2396b6631c96d56e48c8f26103173eb7b93e9e72ca1fbd6843cadf5f",
+      "bytes": 215735
+    },
+    "inverted-row-v2-front.png": {
+      "sha256": "df34c01932ebe3b8f09cf2f4df8bfa48557751db53769a98fc97fe5398e4e499",
+      "bytes": 220242
+    },
+    "inverted-row-v2-quarter.png": {
+      "sha256": "623689c8eea59e619731f9a23dee6b3c2148981c68741338ba5bd32678bf0356",
+      "bytes": 247090
+    },
+    "inverted-row-v2-side.png": {
+      "sha256": "2b2b996ad8f31eb4c2a457f05657174cb497e41a448bb9b0827a38b4db009fdf",
+      "bytes": 216559
+    },
+    "inverted-row.glb": {
+      "sha256": "be9e14c56cd7d691ab5243429d6c51e5b98df1d13d56717b0f4b6502a4687879",
+      "bytes": 2153084
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "pull-up-comparison.png": {
+      "sha256": "d0c0b2a86a529ef6e1949410f78d2ab54855f981e562f763538f699880a774c7",
+      "bytes": 1091683
+    },
+    "pull-up-v1-front.png": {
+      "sha256": "f5e99d6bc36c0c997efd8f4f6a5a629f13e4734db4c6911095a1e33a7f9cc3c2",
+      "bytes": 208888
+    },
+    "pull-up-v1-quarter.png": {
+      "sha256": "8c65e7b3f6db748aed61051e660c09f37b7a540c18bac967ae1728f21f27929e",
+      "bytes": 227713
+    },
+    "pull-up-v1-side.png": {
+      "sha256": "2535597dab09ec3a7516871566b3379e05f1d12773e738e97e973e23466b17f8",
+      "bytes": 201491
+    },
+    "pull-up-v2-front.png": {
+      "sha256": "2a32d5fbee163e337f780a94e4cfdcdf37242f71d3ed90e468194d52dc4a63f2",
+      "bytes": 209542
+    },
+    "pull-up-v2-quarter.png": {
+      "sha256": "9c831c2ce99e68f54c4df96bd0687b8580cdd1ca6429376867394321f05b7be3",
+      "bytes": 229649
+    },
+    "pull-up-v2-side.png": {
+      "sha256": "ea77d3b0c3d5f10e865d6bfdd400dd4d586b22f2ded8ff1e607296e17fd5006a",
+      "bytes": 202852
+    },
+    "pull-up.glb": {
+      "sha256": "5583e72233dcda06619aba44447a3ae42921bf8abfbfe8b8bb4dc3890ea4afa6",
+      "bytes": 2138148
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}
