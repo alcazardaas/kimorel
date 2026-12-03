@@ -1,0 +1,386 @@
+{
+  "schema": "kimorel.load-stance/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "d3836d66ebe272bb6d5820f90774cf5c0547302e0ef20a4e9419533c7cf24a88",
+  "surfaceSha256": "fd6eadcc9df30619e05b51951d6dc596b5a1228119d6b99feb30ac7f0b912424",
+  "sources": {
+    "assets/equipment/dumbbell.glb": "0d9cc87183a1aa14dd4ad212e016c9247e6649e91ea6471930bb7e3e96b8028b",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character-v2/build_standing_loads.py": "809628df4cb9c3edc0d934bec35db1bb1373ea65c034fdc6ee2808e3bb74fac6",
+    "pipeline/character-v2/exercise-pilot/dumbbell-shoulder-press.glb": "1013c7f16017c34e50df2288291b4458f9d91f171d62cd6649f4434dcc614c42",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/standing_load_action.py": "1ca0f4986c49d36ca88e0420e1cc8925e638b3b8292979ce148cd89b6700565c",
+    "pipeline/character-v2/standing_loads.py": "b5afa480a14a39fd51239e1182ac4903578e4dcddb1ca58cfce500b7cfab77f7",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-preflight.mjs": "98dbe883c2ab5780474accbeaf7e491a4c3e4eb009edb735c59927c588732e7b",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/character-v2-load-stance.mjs": "fb577da568b35e8fcac9f9f44835fca4468b6d9f007b9554eab92c6333d3bfd2",
+    "scripts/character-v2-load-stance-preflight.mjs": "1f2adedfd5ca3ab37ec87cdd4a1bbd471fa27ab807d88c97f91274eb762c4d5b",
+    "pipeline/character/motions.py": "a0cdb6b3adbb4a6266d46c9805ef80ee1a66f7825f907a384708e6291e7b823b",
+    "pipeline/character/motion_legacy.py": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+    "pipeline/character/motion_strength.py": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "pipeline/character-v2/build_load_stance.py": "d3836d66ebe272bb6d5820f90774cf5c0547302e0ef20a4e9419533c7cf24a88",
+    "pipeline/character-v2/load_stance.py": "fd6eadcc9df30619e05b51951d6dc596b5a1228119d6b99feb30ac7f0b912424",
+    "pipeline/character-v2/load-stance-plan-3.json": "5b5c343a8d9b1832ae5b63c81a2062821f9cf8a506542a1d4800abc9eb7b0e1c",
+    "scripts/character-v2-load-stance-qa.mjs": "36b3605249409c8d700cc54c9dd1c398dc501e9cca7db16a26cf35c7af244b87",
+    "scripts/character-v2-load-stance-core-qa.mjs": "faad6b67de145fd0e21d4d21a3581f458d926da0c42b2cdac247bad1a071d152",
+    "scripts/character-v2-standing-loads-physical-qa.mjs": "dc59e7a779e62decd8ce889cc4d5e005d4b4732fbad35ef736f606bb3f3e62f8",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495"
+  },
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "dumbbell-front-raise": {
+      "outwardWorldZRadians": 0.5034541117642006,
+      "originalWorldHandOrientation": true,
+      "originalMorphEnvelopes": true
+    },
+    "dumbbell-lateral-raise": {
+      "outwardWorldZRadians": 0.1758806401115225,
+      "originalWorldHandOrientation": true,
+      "originalMorphEnvelopes": true
+    },
+    "dumbbell-romanian-deadlift": {
+      "outwardWorldZRadians": 0.5057454539107409,
+      "originalWorldHandOrientation": true,
+      "originalMorphEnvelopes": true
+    },
+    "dumbbell-triceps-kickback": {
+      "outwardWorldZRadians": 0.6334014948199156,
+      "originalWorldHandOrientation": true,
+      "originalMorphEnvelopes": true
+    }
+  },
+  "planSha256": "5b5c343a8d9b1832ae5b63c81a2062821f9cf8a506542a1d4800abc9eb7b0e1c",
+  "propsSha256": "1ca0f4986c49d36ca88e0420e1cc8925e638b3b8292979ce148cd89b6700565c",
+  "qaSourceSha256": "36b3605249409c8d700cc54c9dd1c398dc501e9cca7db16a26cf35c7af244b87",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "dumbbell-front-raise",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-front-raise.glb",
+      "v1Sha256": "5f7e45f5e0b635fadbfeec8907b51eb73a86c343326f3e5cb0c0e02fccde06d5",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-lateral-raise.glb",
+      "v1Sha256": "c0d862eb2b9942b4d55ff283d8fd94410d726ef8886761d7188c7a13edf62b5b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-romanian-deadlift.glb",
+      "v1Sha256": "5109a49a3b666b2628a4c9aee0b922c370ce5625679e68a67f598e4fd8ec0447",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-triceps-kickback.glb",
+      "v1Sha256": "e6aecfbdc5c770a013e439b42597f9c1d9b76d79fbfe4f7455f998b91ffc485c",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "dumbbell-front-raise",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-front-raise.glb",
+      "v1Sha256": "5f7e45f5e0b635fadbfeec8907b51eb73a86c343326f3e5cb0c0e02fccde06d5",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-lateral-raise.glb",
+      "v1Sha256": "c0d862eb2b9942b4d55ff283d8fd94410d726ef8886761d7188c7a13edf62b5b",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_legacy.py",
+      "sourceSha256": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-romanian-deadlift.glb",
+      "v1Sha256": "5109a49a3b666b2628a4c9aee0b922c370ce5625679e68a67f598e4fd8ec0447",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "8b36bff93f0252e2ab138093d15018580eb27466a4e8ff900f1e6ea590b7b97e",
+      "v1File": "assets/exercises/dumbbell-triceps-kickback.glb",
+      "v1Sha256": "e6aecfbdc5c770a013e439b42597f9c1d9b76d79fbfe4f7455f998b91ffc485c",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "dumbbell-front-raise": {
+      "sha256": "d001ccba2e4aa366869aa538d79251a8d54b69c429fe49cfcb78b9e783ac2a30",
+      "bytes": 2146636
+    },
+    "dumbbell-lateral-raise": {
+      "sha256": "ed6edc2d8380e20bd2b81edc154db7b472d8755cb5023edb206cd5b286d4627a",
+      "bytes": 2139172
+    },
+    "dumbbell-romanian-deadlift": {
+      "sha256": "38147fffc27b8fd7ce96c0ed862c49389883b4e42eea7013b30e77248f5e57a8",
+      "bytes": 2150468
+    },
+    "dumbbell-triceps-kickback": {
+      "sha256": "12ef1c868f5d6dd85d1fa2b123c8074ff82d259222c8550cfd6e4052506365a7",
+      "bytes": 2141732
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "dumbbell-front-raise-comparison.png": {
+      "sha256": "291177d4e7cae98189bb42ce5e83955b741ba8ff27a69d24000d548ad0d541b6",
+      "bytes": 1080579
+    },
+    "dumbbell-front-raise-native-weights.json": {
+      "sha256": "3623782b2cf5b4c435af49df21acf75593f3e8a9be919fe94ed4ef7b6b7578c8",
+      "bytes": 159
+    },
+    "dumbbell-front-raise-prepatch.glb": {
+      "sha256": "9d49ea56ffa91cdebb24595bab93fe8be6cb01f4c7dd133f729583b4a27b3a17",
+      "bytes": 2146636
+    },
+    "dumbbell-front-raise-v1-front.png": {
+      "sha256": "1064818d4cc5a7022ed87d088c3875d554c489cd29a4a89263ebe08c416c1ec3",
+      "bytes": 206119
+    },
+    "dumbbell-front-raise-v1-quarter.png": {
+      "sha256": "ddc8aedbd6207c8b56c2dfdc595d12f134961d777ab47487338462fc7d495a49",
+      "bytes": 232800
+    },
+    "dumbbell-front-raise-v1-side.png": {
+      "sha256": "b6f6f755f13d679c63b2d741a034e2579d26e26aecd01fd81d7ce5eff232296b",
+      "bytes": 203621
+    },
+    "dumbbell-front-raise-v2-front.png": {
+      "sha256": "394acc3b509b3025874900a145f7af8847f207cb51c710c52456132d93b9569f",
+      "bytes": 207672
+    },
+    "dumbbell-front-raise-v2-quarter.png": {
+      "sha256": "529458167fbb1678b150c83845edc4205b88dc39d68192b08cf140f227ea24f3",
+      "bytes": 233283
+    },
+    "dumbbell-front-raise-v2-side.png": {
+      "sha256": "543aa909de3c2001d1c6cf5996341d6c4ef08f5983a37511fd181368f50cba4c",
+      "bytes": 204263
+    },
+    "dumbbell-front-raise.glb": {
+      "sha256": "d001ccba2e4aa366869aa538d79251a8d54b69c429fe49cfcb78b9e783ac2a30",
+      "bytes": 2146636
+    },
+    "dumbbell-lateral-raise-comparison.png": {
+      "sha256": "091035748bd426101fbd817e25cfeb588bec469fe563cc4f2bdab295169ae280",
+      "bytes": 1092064
+    },
+    "dumbbell-lateral-raise-native-weights.json": {
+      "sha256": "ea041023066616b6f6e41a4d655f17a20ecc4f4c9ed9264b4dae1540c049886e",
+      "bytes": 159
+    },
+    "dumbbell-lateral-raise-prepatch.glb": {
+      "sha256": "d638ea60adf5f07bb35b38fcbf0d332c0f14f99bd82ad0126abcf19bc9810597",
+      "bytes": 2139172
+    },
+    "dumbbell-lateral-raise-v1-front.png": {
+      "sha256": "6d9115ccee8195d9cd6f22e794a82633bd6582038b3d00edc5299caf11c9168c",
+      "bytes": 208852
+    },
+    "dumbbell-lateral-raise-v1-quarter.png": {
+      "sha256": "bf31ccf1d8b9987e85dcddf13d37e664dda3846b51ab70bffa24db52f3178e81",
+      "bytes": 233944
+    },
+    "dumbbell-lateral-raise-v1-side.png": {
+      "sha256": "43b51278c4813b432c085b537a0c0a1d312803d909a9f7103661c5092862ddac",
+      "bytes": 201175
+    },
+    "dumbbell-lateral-raise-v2-front.png": {
+      "sha256": "33ee025201e25f49bfb15c2d482d16ac1df2ba354692fe8f098dd994c0a4b1c0",
+      "bytes": 209368
+    },
+    "dumbbell-lateral-raise-v2-quarter.png": {
+      "sha256": "5fb9d3de1f9230b016a2da878441455d0c34a47401cfa6c2e4a837c01ea21a43",
+      "bytes": 234538
+    },
+    "dumbbell-lateral-raise-v2-side.png": {
+      "sha256": "e8add2672718bd77a6a9f7854109c4c21efba6972df304a2321e46dfa79c0c85",
+      "bytes": 202432
+    },
+    "dumbbell-lateral-raise.glb": {
+      "sha256": "ed6edc2d8380e20bd2b81edc154db7b472d8755cb5023edb206cd5b286d4627a",
+      "bytes": 2139172
+    },
+    "dumbbell-romanian-deadlift-comparison.png": {
+      "sha256": "201a73e9e7f9d6a4804fe57f6e9231cb7292d29780fca97465f41ee96de71bb8",
+      "bytes": 1120038
+    },
+    "dumbbell-romanian-deadlift-native-weights.json": {
+      "sha256": "ef2ba7a740af671a11516b90f2b52cfbf4c86dc45ce9adff9ef6c515632160f7",
+      "bytes": 159
+    },
+    "dumbbell-romanian-deadlift-prepatch.glb": {
+      "sha256": "b35e2d1a0d99ec8785321e94bec630d42de14e4747fd3056f30fbba6d707be92",
+      "bytes": 2150468
+    },
+    "dumbbell-romanian-deadlift-v1-front.png": {
+      "sha256": "795825b9e25bea082e86a9f1b92e0dcffd1ee2d65b2e25164f9b1f411f264ca5",
+      "bytes": 209522
+    },
+    "dumbbell-romanian-deadlift-v1-quarter.png": {
+      "sha256": "475f72f7927a8a1a5903f48df9e85edbcb5edf39451a3f698adc42060156f3ac",
+      "bytes": 242961
+    },
+    "dumbbell-romanian-deadlift-v1-side.png": {
+      "sha256": "6befced313e2fe4f3e1c2d8c9dd2441c80c546128bfcb7a67cd932107b78a56e",
+      "bytes": 207785
+    },
+    "dumbbell-romanian-deadlift-v2-front.png": {
+      "sha256": "d46a5bc8652af6506c6c1961766327f6a3f2b6879e4d2b1407551d9bae66a30b",
+      "bytes": 214104
+    },
+    "dumbbell-romanian-deadlift-v2-quarter.png": {
+      "sha256": "7766007975e85bdf8f448a793ea2777506b0974d82ecb62174ff6f590d25cb12",
+      "bytes": 245138
+    },
+    "dumbbell-romanian-deadlift-v2-side.png": {
+      "sha256": "bcc03e14f70f7304c1e7f8b209a4dad01eff441b0db35e01b0c2253682f9b964",
+      "bytes": 207157
+    },
+    "dumbbell-romanian-deadlift.glb": {
+      "sha256": "38147fffc27b8fd7ce96c0ed862c49389883b4e42eea7013b30e77248f5e57a8",
+      "bytes": 2150468
+    },
+    "dumbbell-triceps-kickback-comparison.png": {
+      "sha256": "39375ab5b94809b48ec85f3fb22095031a05534587a3dfccf0c99099e86b9d88",
+      "bytes": 1099657
+    },
+    "dumbbell-triceps-kickback-native-weights.json": {
+      "sha256": "aec574ad75e1bafef6a54cef16f1c58270f53dded9d2cf15871f93f1808e170c",
+      "bytes": 159
+    },
+    "dumbbell-triceps-kickback-prepatch.glb": {
+      "sha256": "95d856699f2c9c434f231d03d44465c8addc80a8ec1baaa733852f08c779fda7",
+      "bytes": 2141732
+    },
+    "dumbbell-triceps-kickback-v1-front.png": {
+      "sha256": "571378105f506f6331f2725f86a6912fccd275198057b91189980fa070f9b890",
+      "bytes": 206143
+    },
+    "dumbbell-triceps-kickback-v1-quarter.png": {
+      "sha256": "b2315218ef3149d2b82973ee396eb55a61f82f2358023af85caa2ed53e2c2ebe",
+      "bytes": 239533
+    },
+    "dumbbell-triceps-kickback-v1-side.png": {
+      "sha256": "7e67082e2bb99b654fefe12f23a61d61163332c79cc6ee77bd03dd5a3c6d3c07",
+      "bytes": 207786
+    },
+    "dumbbell-triceps-kickback-v2-front.png": {
+      "sha256": "633a7ec94077c700b3bf727461ec156398a64918710ae57abaeb953fce1f2f78",
+      "bytes": 207474
+    },
+    "dumbbell-triceps-kickback-v2-quarter.png": {
+      "sha256": "5a4a3177394b4f2dec9b27cab189293c5a6b3581009aa724fdbdbc3b5aa88e2e",
+      "bytes": 241024
+    },
+    "dumbbell-triceps-kickback-v2-side.png": {
+      "sha256": "a5a16841d63c40bdd12289dfa11829b150fe18b513fe38a583e65af32f84847c",
+      "bytes": 208487
+    },
+    "dumbbell-triceps-kickback.glb": {
+      "sha256": "12ef1c868f5d6dd85d1fa2b123c8074ff82d259222c8550cfd6e4052506365a7",
+      "bytes": 2141732
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "kimorel.load-stance-source-proof/v1",
+  "status": "source-ready-virtual-only-not-exported",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sources": {
+    "pipeline/character-v2/build_load_stance.py": "d3836d66ebe272bb6d5820f90774cf5c0547302e0ef20a4e9419533c7cf24a88",
+    "pipeline/character-v2/load_stance.py": "fd6eadcc9df30619e05b51951d6dc596b5a1228119d6b99feb30ac7f0b912424",
+    "pipeline/character-v2/load-stance-plan-3.json": "5b5c343a8d9b1832ae5b63c81a2062821f9cf8a506542a1d4800abc9eb7b0e1c",
+    "pipeline/character-v2/standing_load_action.py": "1ca0f4986c49d36ca88e0420e1cc8925e638b3b8292979ce148cd89b6700565c",
+    "scripts/character-v2-load-stance-qa.mjs": "36b3605249409c8d700cc54c9dd1c398dc501e9cca7db16a26cf35c7af244b87",
+    "scripts/character-v2-load-stance-core-qa.mjs": "faad6b67de145fd0e21d4d21a3581f458d926da0c42b2cdac247bad1a071d152",
+    "scripts/character-v2-load-stance.mjs": "fb577da568b35e8fcac9f9f44835fca4468b6d9f007b9554eab92c6333d3bfd2",
+    "scripts/character-v2-load-stance.test.mjs": "40095041436ec77bb9796bbe66d82d91773e6a7b3af4c5df81eb37b680e6e1bf",
+    "pipeline/tests/test_load_stance.py": "90c65e52527bf9ce6108cbde294f801476355ffbe18b5c2e7ade9179db299c49"
+  },
+  "ids": [
+    "dumbbell-front-raise",
+    "dumbbell-lateral-raise",
+    "dumbbell-romanian-deadlift",
+    "dumbbell-triceps-kickback"
+  ],
+  "samplesPerId": 121,
+  "skinVertices": 26939,
+  "eligibleEdges": 78222,
+  "equipmentLocalModelPointsCompared": 26076952,
+  "sourceSamplingOrders": ["forward", "reverse", "permutation (37*i)%121"],
+  "maximumEquipmentRelativeAffineResidualMeters": 1.2113412559536245e-8,
+  "analyticReserveMeters": 2e-5,
+  "analyticDepthLimitMeters": 0.01498,
+  "unchangedActualBodyDepthLimitMeters": 0.015,
+  "maximumPythonJsJointPositionErrorMeters": 8.920952741129447e-8,
+  "maximumPythonJsQuaternionOneMinusAbsoluteDot": 2.220446049250313e-15,
+  "maximumPythonJsEquipmentPositionErrorMeters": 7.112252989074269e-8,
+  "checks": [
+    {
+      "command": "node --test scripts/character-v2-load-stance.test.mjs",
+      "result": "8 PASS in 70.185689416 seconds"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest pipeline/tests/test_load_stance.py",
+      "result": "4 PASS in 0.690 seconds"
+    },
+    {
+      "command": "eslint . --max-warnings 0",
+      "result": "PASS"
+    },
+    {
+      "command": "prettier . --check",
+      "result": "PASS before this new generated report/task-only update"
+    },
+    {
+      "command": "Python AST parse four new Python files",
+      "result": "PASS"
+    }
+  ],
+  "pending": [
+    "Parent approved fresh native export",
+    "All four actual source/raw/native-weight/body-only non-target byte proofs",
+    "Actual physical/source/morph/loop/edge/contact/corruption checks",
+    "Actual reimported views",
+    "Full pnpm/Python/typecheck/build/preservation/preview closure",
+    "Parent independent verification and work-unit commit"
+  ],
+  "nativeForecast": {
+    "output": "pipeline/character-v2/catalog-v2-load-stance-1",
+    "files": 44,
+    "runtimeSeconds": [60, 120],
+    "sizeMiB": [20, 35]
+  }
+}

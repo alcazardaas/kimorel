@@ -1,0 +1,44 @@
+{
+  "schema": "kimorel.load-stance-body-byte-proof/v1",
+  "proofSource": "pipeline/character-v2/supported_load_proof.py",
+  "proofSourceSha256": "99f362dc5516fba2b0521afe24dc9e40c3691dfbda9ad17f4a6465cfe0b39a99",
+  "status": "all-four-native-and-every-non-target-byte-pass",
+  "reports": {
+    "dumbbell-front-raise": {
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "allNativeVertices": 26939,
+      "beforeSha256": "9d49ea56ffa91cdebb24595bab93fe8be6cb01f4c7dd133f729583b4a27b3a17",
+      "afterSha256": "d001ccba2e4aa366869aa538d79251a8d54b69c429fe49cfcb78b9e783ac2a30",
+      "inactiveBytesSha256": "76ad8d677530a14b85ce2f25d6c419b63249ab0e8fed8cba2c812dfe0798fe54"
+    },
+    "dumbbell-lateral-raise": {
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "allNativeVertices": 26939,
+      "beforeSha256": "d638ea60adf5f07bb35b38fcbf0d332c0f14f99bd82ad0126abcf19bc9810597",
+      "afterSha256": "ed6edc2d8380e20bd2b81edc154db7b472d8755cb5023edb206cd5b286d4627a",
+      "inactiveBytesSha256": "3bf56b6da728cb0ebf81476a1baa9f1b1052a125fe0b902c5dd1c9f13596f64d"
+    },
+    "dumbbell-romanian-deadlift": {
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "allNativeVertices": 26939,
+      "beforeSha256": "b35e2d1a0d99ec8785321e94bec630d42de14e4747fd3056f30fbba6d707be92",
+      "afterSha256": "38147fffc27b8fd7ce96c0ed862c49389883b4e42eea7013b30e77248f5e57a8",
+      "inactiveBytesSha256": "2d6958128e9d4845cdfd0c4317ca1c63b6d1bb222f4b7830f179f78b8bc5b0a9"
+    },
+    "dumbbell-triceps-kickback": {
+      "restoredVertices": 13308,
+      "tinyInfluencesPreserved": 735,
+      "allowedByteCount": 266160,
+      "allNativeVertices": 26939,
+      "beforeSha256": "95d856699f2c9c434f231d03d44465c8addc80a8ec1baaa733852f08c779fda7",
+      "afterSha256": "12ef1c868f5d6dd85d1fa2b123c8074ff82d259222c8550cfd6e4052506365a7",
+      "inactiveBytesSha256": "9d567e0c0e010225d552d7ea3f81bf584e8cefc0be0edf5c62da35d3f4096202"
+    }
+  }
+}

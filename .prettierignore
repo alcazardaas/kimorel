@@ -137,3 +137,12 @@ pipeline/character-v2/catalog-v2-support-roots-1/manifest.json
 
 # Preserve exact failed v4 native normal replay evidence.
 pipeline/character-v2/band-normal-codec-replay-4-diagnostic.json
+
+# Preserve failed standing-stance analytic sources/evidence and native serialization.
+scripts/character-v2-load-stance-initial-failed.mjs.txt
+scripts/character-v2-load-stance-preflight-initial-failed.mjs.txt
+pipeline/character-v2/load-stance-plan.json
+pipeline/character-v2/catalog-v2-load-stance-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-load-stance-1/manifest.json
+scripts/character-v2-load-stance-preflight-plan-2.mjs.txt
+pipeline/character-v2/load-stance-plan-2.json

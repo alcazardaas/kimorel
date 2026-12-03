@@ -1,0 +1,344 @@
+{
+  "schema": "kimorel.load-stance-actual-qa/v1",
+  "status": "four-actual-engineering-pass-pending-parent-verification-and-commit",
+  "nativeProcessExitObserved": false,
+  "nativeArtifactInventoryVerified": 44,
+  "sourceBindingsVerified": 30,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "reports": [
+    {
+      "id": "dumbbell-front-raise",
+      "family": "standing-dumbbell",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": 4.428858910148631e-7,
+      "edgeRatio": 4.978130119877831,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177680150074956
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 13497,
+        "local": [
+          -0.07285863606447374, 0.0660274872160177, -0.0012593448442503596
+        ],
+        "time": 4
+      },
+      "maximumGripGap": 1.7709826069453594e-6,
+      "minimumHeadClearance": 0.5521251745294111,
+      "maximumBodyPenetration": 0.0035112102632683397,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 4.428858910148631e-7,
+          "maximumY": 4.428858910148631e-7
+        },
+        "sole:right_foot": {
+          "minimumY": 7.208449329921054e-5,
+          "maximumY": 7.208449329921054e-5
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "maximumDigitMatrixError": 3.1493389551773276e-7,
+      "maximumEquipmentSourceError": 4.471987516962983e-7,
+      "core": {
+        "id": "dumbbell-front-raise",
+        "sha256": "d001ccba2e4aa366869aa538d79251a8d54b69c429fe49cfcb78b9e783ac2a30",
+        "samples": 121,
+        "source": "assets/exercises/dumbbell-front-raise.glb",
+        "sourceSha256": "5f7e45f5e0b635fadbfeec8907b51eb73a86c343326f3e5cb0c0e02fccde06d5",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 8.974487626585123e-7,
+        "rotationError": 1.4478033438791726e-8,
+        "morphError": 9.733270966982843e-8,
+        "loopErrorMeters": 8.967903962987369e-9,
+        "movementMeters": 0.625763201070653,
+        "angularMovementRadians": 1.2839131836711406,
+        "edgeRatio": 4.978130119877831,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [1112, 1129],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177680150074956
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "actualPhysicalVolumes": {
+        "samples": 121,
+        "actualLoadNames": ["left_hand_dumbbell", "right_hand_dumbbell"],
+        "maximumActualHandGap": 1.711922986719766e-6,
+        "minimumActualHeadClearance": 0.5521250872713491,
+        "maximumActualNonGripPenetration": 0.003511222617157689
+      }
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "family": "standing-dumbbell",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": 4.428858910148631e-7,
+      "edgeRatio": 4.978105149473263,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177654178723273
+      },
+      "worstBodyContact": null,
+      "maximumGripGap": 1.7172419437411213e-6,
+      "minimumHeadClearance": 0.6977294255422604,
+      "maximumBodyPenetration": 0,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 4.428858910148631e-7,
+          "maximumY": 4.428858910148631e-7
+        },
+        "sole:right_foot": {
+          "minimumY": 7.208449329921054e-5,
+          "maximumY": 7.208449329921054e-5
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "maximumDigitMatrixError": 2.384186603698879e-7,
+      "maximumEquipmentSourceError": 3.8655644940543965e-7,
+      "core": {
+        "id": "dumbbell-lateral-raise",
+        "sha256": "ed6edc2d8380e20bd2b81edc154db7b472d8755cb5023edb206cd5b286d4627a",
+        "samples": 121,
+        "source": "assets/exercises/dumbbell-lateral-raise.glb",
+        "sourceSha256": "c0d862eb2b9942b4d55ff283d8fd94410d726ef8886761d7188c7a13edf62b5b",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 8.304887012653937e-7,
+        "rotationError": 6.991305312453733e-10,
+        "morphError": 8.271284546168545e-8,
+        "loopErrorMeters": 4.1261803593223385e-8,
+        "movementMeters": 0.6268883067581906,
+        "angularMovementRadians": 1.2500001854772718,
+        "edgeRatio": 4.978105149473263,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [1112, 1129],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177654178723273
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "actualPhysicalVolumes": {
+        "samples": 121,
+        "actualLoadNames": ["left_hand_dumbbell", "right_hand_dumbbell"],
+        "maximumActualHandGap": 1.6395781113516528e-6,
+        "minimumActualHeadClearance": 0.6977293921236603,
+        "maximumActualNonGripPenetration": 0
+      }
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "family": "standing-dumbbell",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": 1.4776613800962513e-7,
+      "edgeRatio": 4.978127482725033,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177677407210995
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 13497,
+        "local": [
+          -0.07275944189452563, 0.06593786231390086, 0.00013392873999051522
+        ],
+        "time": 0.13333333333333333
+      },
+      "maximumGripGap": 1.5225635338206311e-6,
+      "minimumHeadClearance": 0.6926490212072879,
+      "maximumBodyPenetration": 0.003889060392349149,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 3.885400274294959e-7,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.4776613800962513e-7,
+          "maximumY": 4.381495391728857e-7
+        },
+        "sole:right_foot": {
+          "minimumY": 7.178767623060474e-5,
+          "maximumY": 7.208309167468924e-5
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "maximumDigitMatrixError": 3.0934561978668285e-7,
+      "maximumEquipmentSourceError": 8.775043890130174e-8,
+      "core": {
+        "id": "dumbbell-romanian-deadlift",
+        "sha256": "38147fffc27b8fd7ce96c0ed862c49389883b4e42eea7013b30e77248f5e57a8",
+        "samples": 121,
+        "source": "assets/exercises/dumbbell-romanian-deadlift.glb",
+        "sourceSha256": "5109a49a3b666b2628a4c9aee0b922c370ce5625679e68a67f598e4fd8ec0447",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 7.029059731889658e-7,
+        "rotationError": 1.9978574350432154e-11,
+        "morphError": 1.2397017101761776e-7,
+        "loopErrorMeters": 7.414213449946892e-8,
+        "movementMeters": 0.36766970828702467,
+        "angularMovementRadians": 0.7800000959983391,
+        "edgeRatio": 4.978127482725033,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [1112, 1129],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177677407210995
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "actualPhysicalVolumes": {
+        "samples": 121,
+        "actualLoadNames": ["left_hand_dumbbell", "right_hand_dumbbell"],
+        "maximumActualHandGap": 1.4768166911940939e-6,
+        "minimumActualHeadClearance": 0.6926490493625179,
+        "maximumActualNonGripPenetration": 0.003889022108013669
+      }
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "family": "standing-dumbbell",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": 1.912553625003227e-7,
+      "edgeRatio": 4.978133998526092,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177684184200145
+      },
+      "worstBodyContact": {
+        "side": "left",
+        "vertex": 13497,
+        "local": [
+          -0.072912782170059, 0.06445256721094073, -0.0020878147406435676
+        ],
+        "time": 3.533333333333333
+      },
+      "maximumGripGap": 2.253989788484484e-6,
+      "minimumHeadClearance": 0.6314320397660849,
+      "maximumBodyPenetration": 0.0048180423830308265,
+      "maximumSharedLoadPenetration": null,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "sole:left_foot": {
+          "minimumY": 1.912553625003227e-7,
+          "maximumY": 1.912553625003227e-7
+        },
+        "sole:right_foot": {
+          "minimumY": 7.183568475608443e-5,
+          "maximumY": 7.183568475608443e-5
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "maximumDigitMatrixError": 2.965290538670118e-7,
+      "maximumEquipmentSourceError": 6.450494806076179e-7,
+      "core": {
+        "id": "dumbbell-triceps-kickback",
+        "sha256": "12ef1c868f5d6dd85d1fa2b123c8074ff82d259222c8550cfd6e4052506365a7",
+        "samples": 121,
+        "source": "assets/exercises/dumbbell-triceps-kickback.glb",
+        "sourceSha256": "e6aecfbdc5c770a013e439b42597f9c1d9b76d79fbfe4f7455f998b91ffc485c",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.307359580086576e-7,
+        "rotationError": 2.486885253283333e-8,
+        "morphError": 3.1357901164597024e-8,
+        "loopErrorMeters": 2.7591352523801656e-8,
+        "movementMeters": 0.2813338900481045,
+        "angularMovementRadians": 1.2558918621840165,
+        "edgeRatio": 4.978133998526092,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [1112, 1129],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177684184200145
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "actualPhysicalVolumes": {
+        "samples": 121,
+        "actualLoadNames": ["left_hand_dumbbell", "right_hand_dumbbell"],
+        "maximumActualHandGap": 2.2012480955825586e-6,
+        "minimumActualHeadClearance": 0.6314320408900259,
+        "maximumActualNonGripPenetration": 0.004818091002066993
+      }
+    }
+  ],
+  "views": {
+    "sampleFrame": 61,
+    "inspected": ["front", "side", "quarter"],
+    "evidence": [
+      "dumbbell-front-raise-comparison.png",
+      "dumbbell-lateral-raise-comparison.png",
+      "dumbbell-romanian-deadlift-comparison.png",
+      "dumbbell-triceps-kickback-comparison.png"
+    ],
+    "observations": "Outward spatial-plane correction visible; original raised/hinged/backward-extension phases retained. Existing angular draft shoulders remain.",
+    "notInspected": [
+      "back",
+      "grip closeups",
+      "foot closeups",
+      "temporal sequence"
+    ]
+  },
+  "pending": ["Parent independent verification/work-unit commit"],
+  "checks": {
+    "pnpm test": "142 Vitest + 276 Node PASS; final independent node --test scripts/*.test.mjs current full set 278 PASS in120.787126083 seconds",
+    "actualNodeFixtures": "12 PASS in 29.344279875 seconds",
+    "actualPythonRawFixtures": "2 PASS in 1.971 seconds",
+    "independentActualCanonicalFixtures": "2 PASS in 1.367278958 seconds",
+    "fullPython": "176 PASS in 69.304 seconds",
+    "typecheck": "PASS",
+    "build": "PASS; existing >500kB chunk warning",
+    "lint": "PASS",
+    "format": "PASS",
+    "character:check": "100 v1 / 420 artifacts PASS",
+    "validate:preview": "100 exercises / 220 records and exact review hashes PASS",
+    "finalAllNode": "278 PASS in120.787126083 seconds"
+  },
+  "scopeInventory": {
+    "priorAcceptedIds": 61,
+    "newIds": 4,
+    "overlapIds": [],
+    "actualEngineeringCandidateUnion": 65,
+    "pending": 35,
+    "pendingBreakdown": {
+      "basic": 14,
+      "support": 4,
+      "loaded": 9,
+      "bands": 7,
+      "wheel": 1
+    },
+    "basis": "Unique IDs in independently retained accepted actual QA reports, excluding rejected entries; current canonical100-ID inventory subtraction. Parent independent verification/commit pending; not runtime activation."
+  }
+}

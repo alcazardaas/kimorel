@@ -1,0 +1,323 @@
+{
+  "schema": "kimorel.load-stance-preflight/v1",
+  "status": "virtual-only-not-exported",
+  "sources": {
+    "scripts/character-v2-load-stance.mjs": "fb577da568b35e8fcac9f9f44835fca4468b6d9f007b9554eab92c6333d3bfd2",
+    "scripts/character-v2-load-stance-preflight.mjs": "c43ea2de7efef0dc15db9bd5c16aa444474b91bff615532b0d1af15e12378910",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-loaded-preflight.mjs": "98dbe883c2ab5780474accbeaf7e491a4c3e4eb009edb735c59927c588732e7b",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "pipeline/character/motions.py": "a0cdb6b3adbb4a6266d46c9805ef80ee1a66f7825f907a384708e6291e7b823b",
+    "pipeline/character/motion_legacy.py": "0c582317879ba48ad67f4f8b666e37ca403babed21d47ad45cc84cf069018d5f",
+    "pipeline/character/motion_strength.py": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073"
+  },
+  "results": [
+    {
+      "id": "dumbbell-front-raise",
+      "status": "virtual-preflight-pass-not-exported",
+      "angle": 0.5035851095209692,
+      "maximum": 1.3033933542293346,
+      "limiting": {
+        "frame": 60,
+        "side": "left",
+        "segment": "upper_arm",
+        "direction": [
+          0.017685980614781854,
+          -0.06455581133473132,
+          0.28761041933943937
+        ]
+      },
+      "bodyForbidden": [
+        [
+          0,
+          0.16692212827697817
+        ],
+        [
+          0.8402480907649603,
+          1.3033933542293346
+        ]
+      ],
+      "floorForbidden": [],
+      "allowed": [
+        [
+          0.16692212827697817,
+          0.8402480907649603
+        ]
+      ],
+      "selection": "midpoint of first complete body/floor-feasible component in source downward-segment domain; one nonlinear candidate only",
+      "constraints": 5553779,
+      "measured": {
+        "id": "dumbbell-front-raise",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 1.328640161796929e-07,
+        "edgeRatio": 4.978143767873226,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0.23333333333333334,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177694345154864
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 13497,
+          "local": [
+            -0.07285869437845789,
+            0.06602221146101507,
+            -0.001259774069392955
+          ],
+          "time": 4
+        },
+        "maximumGripGap": 1.9095733463855846e-06,
+        "minimumHeadClearance": 0.5521211630850323,
+        "maximumBodyPenetration": 0.003516195159637011,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 1.328640161796929e-07,
+            "maximumY": 1.328640161796929e-07
+          },
+          "sole:right_foot": {
+            "minimumY": 7.177451737912233e-05,
+            "maximumY": 7.177451737912233e-05
+          }
+        },
+        "authoredGoals": [],
+        "failures": []
+      },
+      "failures": []
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "status": "virtual-preflight-pass-not-exported",
+      "angle": 0.17586013774726594,
+      "maximum": 0.2207963422302188,
+      "limiting": {
+        "frame": 60,
+        "side": "left",
+        "segment": "forearm",
+        "direction": [
+          0.2345798042455416,
+          -0.05265278225181147,
+          0
+        ]
+      },
+      "bodyForbidden": [
+        [
+          0,
+          0.13092393326431306
+        ]
+      ],
+      "floorForbidden": [],
+      "allowed": [
+        [
+          0.13092393326431306,
+          0.2207963422302188
+        ]
+      ],
+      "selection": "midpoint of first complete body/floor-feasible component in source downward-segment domain; one nonlinear candidate only",
+      "constraints": 5553779,
+      "measured": {
+        "id": "dumbbell-lateral-raise",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 1.328640161796929e-07,
+        "edgeRatio": 4.978141439286262,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177691923225704
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 1.9059859983697192e-06,
+        "minimumHeadClearance": 0.6977341845660074,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 1.328640161796929e-07,
+            "maximumY": 1.328640161796929e-07
+          },
+          "sole:right_foot": {
+            "minimumY": 7.177451737912233e-05,
+            "maximumY": 7.177451737912233e-05
+          }
+        },
+        "authoredGoals": [],
+        "failures": []
+      },
+      "failures": []
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "status": "virtual-preflight-pass-not-exported",
+      "angle": 0.5071162448090465,
+      "maximum": 1.510868139647556,
+      "limiting": {
+        "frame": 57,
+        "side": "left",
+        "segment": "forearm",
+        "direction": [
+          0.014399090961546374,
+          -0.23998472080158417,
+          3.4570283302670646e-09
+        ]
+      },
+      "bodyForbidden": [
+        [
+          0,
+          0.1791642624181473
+        ],
+        [
+          0.8350682271999457,
+          1.510868139647556
+        ]
+      ],
+      "floorForbidden": [],
+      "allowed": [
+        [
+          0.1791642624181473,
+          0.8350682271999457
+        ]
+      ],
+      "selection": "midpoint of first complete body/floor-feasible component in source downward-segment domain; one nonlinear candidate only",
+      "constraints": 5553779,
+      "measured": {
+        "id": "dumbbell-romanian-deadlift",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 7.50227180240648e-08,
+        "edgeRatio": 4.978143276250227,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177693833824991
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 13497,
+          "local": [
+            -0.07276082000261266,
+            0.06588762562294592,
+            0.0001339822931283657
+          ],
+          "time": 0
+        },
+        "maximumGripGap": 1.9037815399101932e-06,
+        "minimumHeadClearance": 0.6926177696580817,
+        "maximumBodyPenetration": 0.003937571448997831,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 8.814853673377865e-08,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 7.50227180240648e-08,
+            "maximumY": 1.826347245138804e-07
+          },
+          "sole:right_foot": {
+            "minimumY": 7.171608810957811e-05,
+            "maximumY": 7.18248963448749e-05
+          }
+        },
+        "authoredGoals": [],
+        "failures": []
+      },
+      "failures": []
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "status": "virtual-preflight-pass-not-exported",
+      "angle": 0.6335080698114538,
+      "maximum": 1.570796281372934,
+      "limiting": {
+        "frame": 55,
+        "side": "left",
+        "segment": "forearm",
+        "direction": [
+          3.6632754329968265e-09,
+          -0.08064987114846356,
+          -0.22648531738215694
+        ]
+      },
+      "bodyForbidden": [
+        [
+          0,
+          0.32263449775191266
+        ],
+        [
+          0.9443816418709949,
+          1.570796281372934
+        ]
+      ],
+      "floorForbidden": [],
+      "allowed": [
+        [
+          0.32263449775191266,
+          0.9443816418709949
+        ]
+      ],
+      "selection": "midpoint of first complete body/floor-feasible component in source downward-segment domain; one nonlinear candidate only",
+      "constraints": 5553779,
+      "measured": {
+        "id": "dumbbell-triceps-kickback",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 1.1681065683298575e-07,
+        "edgeRatio": 4.978145151470179,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177695784213769
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 13497,
+          "local": [
+            -0.07291293801323401,
+            0.0644491090699505,
+            -0.002087384528241143
+          ],
+          "time": 0.4666666666666667
+        },
+        "maximumGripGap": 1.925411660431281e-06,
+        "minimumHeadClearance": 0.6314293189832626,
+        "maximumBodyPenetration": 0.00482149403788743,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 1.1681065683298575e-07,
+            "maximumY": 1.1681065683298575e-07
+          },
+          "sole:right_foot": {
+            "minimumY": 7.175898282145779e-05,
+            "maximumY": 7.175898282145779e-05
+          }
+        },
+        "authoredGoals": [],
+        "failures": []
+      },
+      "failures": []
+    }
+  ]
+}

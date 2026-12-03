@@ -1,0 +1,22 @@
+{
+  "schema": "kimorel.load-stance-invalid-initial/v1",
+  "status": "invalid-preflight-not-source-ready",
+  "cause": "Source wrist/constant channels were modified across samples; initial trigonometric model inputs were not independent. Subsequent reset-to-file-rest regression also failed because PropertyMixer unchanged-channel caching requires previous uncorrected sampled TRS.",
+  "plan": "pipeline/character-v2/load-stance-plan.json",
+  "planSha256": "18ffd0b0ddf845b4eb152f8eb24ce0245133366949a4b2ff07b2bc1152d5c70b",
+  "sourceSnapshots": {
+    "scripts/character-v2-load-stance-initial-failed.mjs.txt": "ca98d4003adb569c6b89d425d71355f83b6ae84f6d6526b1d12b12daf27250a1",
+    "scripts/character-v2-load-stance-preflight-initial-failed.mjs.txt": "3427c6cda44273e412c758b8acdea6be531e5c9ecda7329decf494e45753a2ee"
+  },
+  "initialNonlinearMaximumBodyPenetration": {
+    "dumbbell-front-raise": 0.024997600483377416,
+    "dumbbell-lateral-raise": null,
+    "dumbbell-romanian-deadlift": 0.024998002135330988,
+    "dumbbell-triceps-kickback": null
+  },
+  "initialClaimsInvalid": true,
+  "exported": false,
+  "approved": false,
+  "obsoleteTest": "Cancelled stale test session76067 after failure; exact bounded failure was source segment-length invariant, not a native job. No giant assertion arrays retained.",
+  "fixedProof": "All121x4 segment/worldhand/untouched-joint checks and forward/reverse/permutation deterministic source+fullskin+morph proof pass with previous uncorrected sampled TRS restoration."
+}

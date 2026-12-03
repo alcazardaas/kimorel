@@ -1,0 +1,68 @@
+{
+  "schema": "kimorel.load-stance-actual-source/v1",
+  "status": "actual-canonical-source-pass",
+  "referenceBodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "proofSourceSha256": "a0e09b5adfd859b96cd87a68035f1d3a893d3b908ed22bd711c7a1d2ba481c3b",
+  "reports": [
+    {
+      "id": "dumbbell-front-raise",
+      "sha256": "d001ccba2e4aa366869aa538d79251a8d54b69c429fe49cfcb78b9e783ac2a30",
+      "samples": 121,
+      "maximumDeclaredJointErrorMeters": 9.011495216556364e-7,
+      "maximumOriginalHandQuaternionError": 3.4638958368304884e-14,
+      "maximumDeclaredQuaternionError": 4.218847493575595e-14,
+      "maximumOriginalSegmentLengthErrorMeters": 1.862598575375074e-7,
+      "maximumOriginalElbowChordErrorMeters": 3.1385115439874767e-7,
+      "maximumOriginalMorphError": 1.7052160855568488e-7,
+      "maximumEquipmentCenterErrorMeters": 1.6215933864309396e-7,
+      "maximumEquipmentOrientationError": 2.930988785010413e-14,
+      "maximumUnchangedJointErrorMeters": 4.89797505432018e-7,
+      "maximumAngularAmountDotError": 1.3568696932697577e-7
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "sha256": "ed6edc2d8380e20bd2b81edc154db7b472d8755cb5023edb206cd5b286d4627a",
+      "samples": 121,
+      "maximumDeclaredJointErrorMeters": 8.359736649151604e-7,
+      "maximumOriginalHandQuaternionError": 3.108624468950438e-14,
+      "maximumDeclaredQuaternionError": 3.108624468950438e-14,
+      "maximumOriginalSegmentLengthErrorMeters": 1.0956517573768032e-7,
+      "maximumOriginalElbowChordErrorMeters": 1.0516222748169213e-7,
+      "maximumOriginalMorphError": 1.3839934337456228e-7,
+      "maximumEquipmentCenterErrorMeters": 1.2637454510489866e-7,
+      "maximumEquipmentOrientationError": 3.3084646133829665e-14,
+      "maximumUnchangedJointErrorMeters": 4.89797505432018e-7,
+      "maximumAngularAmountDotError": 1.0495121183229372e-7
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "sha256": "38147fffc27b8fd7ce96c0ed862c49389883b4e42eea7013b30e77248f5e57a8",
+      "samples": 121,
+      "maximumDeclaredJointErrorMeters": 7.119515953792992e-7,
+      "maximumOriginalHandQuaternionError": 1.6764367671839864e-14,
+      "maximumDeclaredQuaternionError": 3.963496197911809e-14,
+      "maximumOriginalSegmentLengthErrorMeters": 1.278801481374714e-7,
+      "maximumOriginalElbowChordErrorMeters": 1.4989120467046035e-7,
+      "maximumOriginalMorphError": 2.964978024211362e-7,
+      "maximumEquipmentCenterErrorMeters": 8.442519613297562e-8,
+      "maximumEquipmentOrientationError": 1.1102230246251565e-16,
+      "maximumUnchangedJointErrorMeters": 4.910194708206348e-7,
+      "maximumAngularAmountDotError": 1.7208456881689926e-14
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "sha256": "12ef1c868f5d6dd85d1fa2b123c8074ff82d259222c8550cfd6e4052506365a7",
+      "samples": 121,
+      "maximumDeclaredJointErrorMeters": 4.3184217011532334e-7,
+      "maximumOriginalHandQuaternionError": 5.0182080713057076e-14,
+      "maximumDeclaredQuaternionError": 5.0182080713057076e-14,
+      "maximumOriginalSegmentLengthErrorMeters": 1.0686012014149426e-7,
+      "maximumOriginalElbowChordErrorMeters": 1.1571638924845473e-7,
+      "maximumOriginalMorphError": 1.3946402643849609e-8,
+      "maximumEquipmentCenterErrorMeters": 1.1923493610399778e-7,
+      "maximumEquipmentOrientationError": 6.328271240363392e-14,
+      "maximumUnchangedJointErrorMeters": 2.8007388727799813e-7,
+      "maximumAngularAmountDotError": 5.0259704287292095e-8
+    }
+  ]
+}
