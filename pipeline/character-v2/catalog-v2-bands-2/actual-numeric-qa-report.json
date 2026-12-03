@@ -1,0 +1,407 @@
+{
+  "schema": "kimorel.bands-numeric-actual-qa/v1",
+  "status": "six-actual-engineering-pass",
+  "normalContract": "exact-finite-float32-values-pass-not-byte-identity",
+  "normalCertificateSha256": "70470053853809943556210c2f0d14ab0860b1bd4b56a838624b1f5deeed784c",
+  "checkerSha256": "d959ccb53f203dc2e219e8fc5c48f66b176f134ecabf07cc751ef120f80ef9fc",
+  "numericProofCheckerSha256": "03b08ffbf1391c8710657e7d53b3b921a6dc957bf5d90adec439b816c22e9984",
+  "frozenPhysicalValidatorSha256": "f0ac4b8047039b597589b638af144b0c082ceee75a4a415428cb2db95fad46c4",
+  "manifestSha256": "1442fdb859e2a2449cebfb2f7e68aba1309ff6bfc2f384d6fb9c9e26e49666bf",
+  "previousScopedEngineeringCandidates": 55,
+  "passedIds": [
+    "band-chest-press",
+    "band-external-rotation",
+    "band-face-pull",
+    "band-internal-rotation",
+    "band-pull-apart",
+    "band-row"
+  ],
+  "engineeringCandidateCount": 61,
+  "pendingCount": 39,
+  "results": [
+    {
+      "id": "band-chest-press",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144542224904431,
+      "physicalContractComplete": true,
+      "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+      "rootInterval": {
+        "lower": 0.006360858967188066,
+        "upper": 0.007928096596234741,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144804021261495,
+      "edgeRatio": 4.978083699485261,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177631868905243
+      },
+      "maximumGripDrift": 0.001216316742328569,
+      "minimumBandClearance": 0.006970410006545974,
+      "worstClearance": {
+        "vertices": [18011, 18010, 18008],
+        "time": 3.1666666666666665,
+        "hand": null
+      },
+      "maximumPalmGap": 0.00013444429642660467,
+      "minimumBandY": 1.2709999717772005,
+      "minimumAnchorSeparation": 0.7803967124687597,
+      "bandLengthRange": [1.3569451128338605, 1.6611140732593488],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144804021261495,
+          "max": 0.007144804021261495,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216445628669691,
+          "max": 0.007216445628669691,
+          "drift": 0
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "191991676912edd95f94eb62847c731b95615a38e3a57fd08e074bd74c82fb99",
+        "afterSha256": "0f97e2ca2aff27a956ffd61e1e9c9653b9dfd2154904acb55d033881c0f121fd",
+        "allNonBodyBytesSha256": "065a1e18af709b12b51e5b433121b1016f8bacdf3a005e87c287e801b0425adb"
+      },
+      "maximumBodyError": 8.62291092494643e-7,
+      "maximumPropMatrixError": 2.3841857821338408e-8,
+      "minimumActualBandY": 1.270999853104353,
+      "maximumBandError": 1.7203621463834132e-7,
+      "maximumJointMatrixError": 8.799085322586109e-7,
+      "maximumMarkerError": 3.682038346408632e-7,
+      "maximumEndpointError": 1.6858739404357614e-7,
+      "loopError": 1.2315611573272191e-8,
+      "sha256": "0f97e2ca2aff27a956ffd61e1e9c9653b9dfd2154904acb55d033881c0f121fd",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-external-rotation",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144583735976371,
+      "physicalContractComplete": true,
+      "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+      "rootInterval": {
+        "lower": 0.006360941989331974,
+        "upper": 0.007928048234601514,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144893893966662,
+      "edgeRatio": 4.978070180971031,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 4,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177617808496796
+      },
+      "maximumGripDrift": 0.001216358253361799,
+      "minimumBandClearance": 0.011144008889980914,
+      "worstClearance": {
+        "vertices": [18143, 18142, 18189],
+        "time": 2,
+        "hand": null
+      },
+      "maximumPalmGap": 0.0002948391941773494,
+      "minimumBandY": 1.1338966233700094,
+      "minimumAnchorSeparation": 0.18656901614786936,
+      "bandLengthRange": [0.9848636643758938, 1.179197982340643],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144893893966662,
+          "max": 0.007144893893966662,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216535501374858,
+          "max": 0.007216535501374858,
+          "drift": 0
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "right_upper_arm",
+          "minRadians": 0.75,
+          "maxRadians": 0.85,
+          "mode": "angle",
+          "maximum": 0.7999999914974161
+        }
+      ],
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "9c804ae65fd1bc9dd8750e81d4b224c91de699864a2432da76b1485091bd6f6d",
+        "afterSha256": "5f8e82b750283157706911beb656f807b7cdc3a03ab476b90c331d7240d7c175",
+        "allNonBodyBytesSha256": "f192f28a408b9b0b1adb70bd59dd9bf16f8e54d7554c40cb49b3d2916740d270"
+      },
+      "maximumBodyError": 7.290299359388321e-7,
+      "maximumPropMatrixError": 1.1920928910669204e-8,
+      "minimumActualBandY": 1.1338966241167727,
+      "maximumBandError": 1.0975357172088339e-7,
+      "maximumJointMatrixError": 0.000001110991537878192,
+      "maximumMarkerError": 5.719786769895108e-7,
+      "maximumEndpointError": 1.0745380149674383e-7,
+      "loopError": 3.631338158958161e-8,
+      "sha256": "5f8e82b750283157706911beb656f807b7cdc3a03ab476b90c331d7240d7c175",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-face-pull",
+      "status": "actual-engineering-pass",
+      "rootY": 0.00714458199296919,
+      "physicalContractComplete": true,
+      "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+      "rootInterval": {
+        "lower": 0.006360938503317502,
+        "upper": 0.007928046491594332,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144893893966662,
+      "edgeRatio": 4.978107883761098,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.00517765702261596
+      },
+      "maximumGripDrift": 0.0012163565104060096,
+      "minimumBandClearance": 0.04241315854130629,
+      "worstClearance": {
+        "vertices": [18234, 26918, 26907],
+        "time": 2,
+        "hand": null
+      },
+      "maximumPalmGap": 0.0002158154600604631,
+      "minimumBandY": 1.441000048071146,
+      "minimumAnchorSeparation": 0.6739120768196711,
+      "bandLengthRange": [0.8800000250339508, 1.1820744658018683],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144893893966662,
+          "max": 0.007144893893966662,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216535501374858,
+          "max": 0.007216535501374858,
+          "drift": 0
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "b31e03eb096f4c8ba3343fe29bc2bae25e5858bba7bed8cfe6f57cb6735d3872",
+        "afterSha256": "f706f5a9052d3b18e045a43dc3993e7c741ac31d9b593105a2e2d257eef907c4",
+        "allNonBodyBytesSha256": "dd854c4c1a24c71bcd351191229e808e81e154ee69f0ab473ec801f97df69569"
+      },
+      "maximumBodyError": 0.0000012795768119766273,
+      "maximumPropMatrixError": 2.3841857821338408e-8,
+      "minimumActualBandY": 1.4410000486075876,
+      "maximumBandError": 1.7132261288843991e-7,
+      "maximumJointMatrixError": 0.0000014617451897791511,
+      "maximumMarkerError": 4.4245599680659696e-7,
+      "maximumEndpointError": 1.6858739404357614e-7,
+      "loopError": 6.426061830877129e-8,
+      "sha256": "f706f5a9052d3b18e045a43dc3993e7c741ac31d9b593105a2e2d257eef907c4",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-internal-rotation",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144583735976371,
+      "physicalContractComplete": true,
+      "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+      "rootInterval": {
+        "lower": 0.006360941989331974,
+        "upper": 0.007928048234601514,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144893893966662,
+      "edgeRatio": 4.978096316580591,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.0051776449917611085
+      },
+      "maximumGripDrift": 0.001216358253361799,
+      "minimumBandClearance": 0.04375971893671836,
+      "worstClearance": {
+        "vertices": [309, 299, 1949],
+        "time": 1.2333333333333334,
+        "hand": "right"
+      },
+      "maximumPalmGap": 0.0002492460149381981,
+      "minimumBandY": 1.1336365443218135,
+      "minimumAnchorSeparation": 0.40834568460541976,
+      "bandLengthRange": [0.6615109137626531, 0.8193270778171956],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144893893966662,
+          "max": 0.007144893893966662,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216535501374858,
+          "max": 0.007216535501374858,
+          "drift": 0
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "8275c9d5130fc93367679eda121e6a8ffc558fc9d8101b8067ba16db44d2f02a",
+        "afterSha256": "f04c3c50e31ec84695ae78dfb26b7a7b69770957845b800d5e12c6a8193c9d6a",
+        "allNonBodyBytesSha256": "3cb7fa789a77ba697791b1d5809d3b1d6fdaf539089323d5199495dcce3cf760"
+      },
+      "maximumBodyError": 8.761433146650206e-7,
+      "maximumPropMatrixError": 2.3841857821338408e-8,
+      "minimumActualBandY": 1.1336365448587609,
+      "maximumBandError": 1.0847825748082408e-7,
+      "maximumJointMatrixError": 0.0000011903929325596252,
+      "maximumMarkerError": 4.714913858201442e-7,
+      "maximumEndpointError": 1.0745380149674383e-7,
+      "loopError": 5.922134269552193e-8,
+      "sha256": "f04c3c50e31ec84695ae78dfb26b7a7b69770957845b800d5e12c6a8193c9d6a",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-pull-apart",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144549700759013,
+      "physicalContractComplete": true,
+      "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+      "rootInterval": {
+        "lower": 0.006360873918897212,
+        "upper": 0.007928044152110621,
+        "feasible": true
+      },
+      "minimumSkinY": 0.0071448639412401965,
+      "edgeRatio": 4.97809640163101,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177645080220803
+      },
+      "maximumGripDrift": 0.0012163242181753814,
+      "minimumBandClearance": 0.034116690497286314,
+      "worstClearance": {
+        "vertices": [13555, 13508, 13554],
+        "time": 2,
+        "hand": null
+      },
+      "maximumPalmGap": 0.00003840431924204135,
+      "minimumBandY": 1.3909999765455723,
+      "minimumAnchorSeparation": null,
+      "bandLengthRange": [0.47999998927116394, 1.440000057220459],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.0071448639412401965,
+          "max": 0.0071448639412401965,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216505548648392,
+          "max": 0.007216505548648392,
+          "drift": 0
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "ce8c197f89b3331d382f9fd05390ebb68729bf9fed312611a90ca1f8af5c029b",
+        "afterSha256": "7598b10af07baa4a347809ee7c9371614f2b132898bdd56e19a36c78887f66a5",
+        "allNonBodyBytesSha256": "cbbe4ba61a2737fda28431585d192e346ba10031d679918ae3a0ac5dc5b0d920"
+      },
+      "maximumBodyError": 0.0000010532340750693267,
+      "maximumPropMatrixError": 0,
+      "minimumActualBandY": 1.390999977082014,
+      "maximumBandError": 1.3429977425219906e-7,
+      "maximumJointMatrixError": 0.0000011154926184975267,
+      "maximumMarkerError": 4.547397010145124e-7,
+      "maximumEndpointError": 1.3328003749250113e-7,
+      "loopError": 7.133401910186798e-8,
+      "sha256": "7598b10af07baa4a347809ee7c9371614f2b132898bdd56e19a36c78887f66a5",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-row",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144535141761205,
+      "physicalContractComplete": true,
+      "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+      "rootInterval": {
+        "lower": 0.006360844800901572,
+        "upper": 0.007928119143017914,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144774391335094,
+      "edgeRatio": 4.97808318086985,
+      "worstEdge": {
+        "vertices": [1112, 1129],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177631329500958
+      },
+      "maximumGripDrift": 0.0012163096591991226,
+      "minimumBandClearance": 0.04441539186384416,
+      "worstClearance": {
+        "vertices": [18168, 18172, 18165],
+        "time": 2,
+        "hand": null
+      },
+      "maximumPalmGap": 0.0001922047794056126,
+      "minimumBandY": 1.1609999574720857,
+      "minimumAnchorSeparation": 0.6639123915982434,
+      "bandLengthRange": [0.870000034570694, 1.2100000232458115],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144774391335094,
+          "max": 0.007144774391335094,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.00721641599874329,
+          "max": 0.00721641599874329,
+          "drift": 0
+        }
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "820928dc172deddba51d3b00bdea64a873ec26f92127bc6973c604263d55ad8c",
+        "afterSha256": "213d1629358f783d1c045bd93860aa780a73b5920d0d1f5bc5e1d1e658b608c0",
+        "allNonBodyBytesSha256": "5db8988d9d22f4347b5edde28d87ecd1b6a5d22e16a37c1db751bb72f795ec63"
+      },
+      "maximumBodyError": 8.125836399832361e-7,
+      "maximumPropMatrixError": 2.3841857821338408e-8,
+      "minimumActualBandY": 1.1609999580085275,
+      "maximumBandError": 1.6940290569620893e-7,
+      "maximumJointMatrixError": 7.651346094483813e-7,
+      "maximumMarkerError": 4.154094688761886e-7,
+      "maximumEndpointError": 1.6858739420058537e-7,
+      "loopError": 3.30862930193732e-8,
+      "sha256": "213d1629358f783d1c045bd93860aa780a73b5920d0d1f5bc5e1d1e658b608c0",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "gpuBitIdentityClaim": false
+}

@@ -134,3 +134,6 @@ pipeline/character-v2/catalog-v2-supported-loads-1/manifest.json
 # Preserve source-ready support-root native proof and generated manifest bytes.
 pipeline/character-v2/catalog-v2-support-roots-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-support-roots-1/manifest.json
+
+# Preserve exact failed v4 native normal replay evidence.
+pipeline/character-v2/band-normal-codec-replay-4-diagnostic.json

@@ -1,0 +1,54 @@
+{
+  "schema": "kimorel.band-normal-replay-failure/v1",
+  "status": "rejected-no-certificate",
+  "sourceSha256": "732713cc60c084730b130b132aa3b405fff7b6a35c4b370550c27e877f7fc100",
+  "diagnosticSha256": "ea0bddb782c84be30a970405590c341bc0a4b6b23b6bd95805ebb8dceaf6e3b2",
+  "manifestSha256": "1442fdb859e2a2449cebfb2f7e68aba1309ff6bfc2f384d6fb9c9e26e49666bf",
+  "actualAssetSha256": {
+    "band-chest-press": "0f97e2ca2aff27a956ffd61e1e9c9653b9dfd2154904acb55d033881c0f121fd",
+    "band-external-rotation": "5f8e82b750283157706911beb656f807b7cdc3a03ab476b90c331d7240d7c175",
+    "band-face-pull": "f706f5a9052d3b18e045a43dc3993e7c741ac31d9b593105a2e2d257eef907c4",
+    "band-internal-rotation": "f04c3c50e31ec84695ae78dfb26b7a7b69770957845b800d5e12c6a8193c9d6a",
+    "band-pull-apart": "7598b10af07baa4a347809ee7c9371614f2b132898bdd56e19a36c78887f66a5",
+    "band-row": "213d1629358f783d1c045bd93860aa780a73b5920d0d1f5bc5e1d1e658b608c0"
+  },
+  "observed": {
+    "mismatchingVertices": 96,
+    "signedZeroWords": 96,
+    "positionMismatches": 0,
+    "normalVertices": 432,
+    "normalWords": 1296,
+    "nonzeroWords": 0
+  },
+  "perAsset": {
+    "band-chest-press": {
+      "mismatchingVertices": 16,
+      "signedZeroWords": 16
+    },
+    "band-external-rotation": {
+      "mismatchingVertices": 16,
+      "signedZeroWords": 16
+    },
+    "band-face-pull": {
+      "mismatchingVertices": 16,
+      "signedZeroWords": 16
+    },
+    "band-internal-rotation": {
+      "mismatchingVertices": 16,
+      "signedZeroWords": 16
+    },
+    "band-pull-apart": {
+      "mismatchingVertices": 16,
+      "signedZeroWords": 16
+    },
+    "band-row": {
+      "mismatchingVertices": 16,
+      "signedZeroWords": 16
+    }
+  },
+  "engineeringCandidates": 55,
+  "pending": 45,
+  "physicalGatesReached": false,
+  "certificateExists": false,
+  "conclusion": "Source construction omissions were real but do not explain all codec differences. Exact signed-zero mismatches remain; source-faithful byte proof FAILS. No further fitting or native codec jobs authorized."
+}
