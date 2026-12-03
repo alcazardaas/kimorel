@@ -1,0 +1,21 @@
+{
+  "seated-knee-extension": {
+    "restoredVertices": 13308,
+    "tinyInfluencesPreserved": 735,
+    "allowedByteCount": 266160,
+    "allNativeVertices": 26939,
+    "beforeSha256": "71715b6ef87eb54a2cc9d9413bf8765781835d5f93b0da2f90fd82ea3153846b",
+    "afterSha256": "356b9c9ac28af3a0dbf81718548f035abc835cc62915c0b13433e91d278ca10f",
+    "inactiveBytesSha256": "68d2abb46baeaf3ea3bfe52eeda2a66c6ad868464f3aaf618c13a2693fffa422"
+  },
+  "step-up": {
+    "restoredVertices": 13308,
+    "tinyInfluencesPreserved": 735,
+    "allowedByteCount": 266160,
+    "allNativeVertices": 26939,
+    "beforeSha256": "e25b58f559c2ebcf944979bc29db1bda763ff5f8949bc9d4895a565e8d34b212",
+    "afterSha256": "5178fe1f97bad6e734b0cf0d8ba225bf6ecbafb644095d10216aa95de9f08529",
+    "inactiveBytesSha256": "c6e171d4146cdb5dba89280e3357638018d3aa01d1e5025f90d69e6dddb7eaa5"
+  },
+  "proofSourceSha256": "99f362dc5516fba2b0521afe24dc9e40c3691dfbda9ad17f4a6465cfe0b39a99"
+}

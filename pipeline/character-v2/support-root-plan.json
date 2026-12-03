@@ -1,0 +1,720 @@
+{
+  "schema": "kimorel.support-root-preflight/v1",
+  "status": "virtual-diagnostics-not-exports",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "sources": {
+    "assets/exercises/seated-knee-extension.glb": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+    "assets/exercises/step-up.glb": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "pipeline/character-v2/support_roots.py": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-support-root-intervals.mjs": "ffc900daed86f9c7f579d3db58e19cea85f55f364aa8ef36cf47a0d35511f0c2",
+    "scripts/character-v2-support-root-plan.mjs": "fb2e487c86aa3e69f1cbaedb0194dcefa59540ecb95ef4c3da8ef96224625fd7",
+    "scripts/character-v2-support-root-preflight.mjs": "1c8b56a96bd3fe3416bbcedf240b696ba1bac0f7503a134451a8f6bf656e66d1",
+    "scripts/character-v2-support-root-qa.mjs": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+    "scripts/character-v2-support-root-virtual.mjs": "1b3e343756add2f70a4f5fcc7215f775bc2ab508a0b4c6a6ddcea7191fe926e5",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be"
+  },
+  "results": [
+    {
+      "rootY": 0.01090547485723338,
+      "pinRight": true,
+      "construction": {
+        "mode": "root-with-stationary-right-foot-IK",
+        "lower": 0.00933391187467425,
+        "upper": 0.01247703783979251,
+        "lowerEvidence": "Top boundary of exact all-frame15mm prop forbidden union",
+        "upperEvidence": "Original35mm seat bound minus worst original finite-face seat gap",
+        "selection": "Midpoint of analytic constructive interval; exactly one full-skin candidate evaluated"
+      },
+      "analysis": {
+        "id": "seated-knee-extension",
+        "samples": 121,
+        "minimumSkinY": 8.424137300754031e-8,
+        "supportAllowed": [[-0.008000084241373008, 0.007928260790485746]],
+        "allowed": [],
+        "rootY": null,
+        "feasible": false,
+        "forbiddenCount": 105905,
+        "limitingForbidden": [
+          {
+            "interval": [-0.07314057366620114, -0.003140573666201185],
+            "vertex": 18493,
+            "frame": 0,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.13525161831834118, 0.4381405736662012, 0.013799560426403755
+            ]
+          },
+          {
+            "interval": [-0.07154000439870817, -0.0015400043987082168],
+            "vertex": 18872,
+            "frame": 0,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.09012324118060085, 0.4365400043987082, 0.006805491011359667
+            ]
+          },
+          {
+            "interval": [-0.07009770101664708, -0.00009770101664713371],
+            "vertex": 18873,
+            "frame": 0,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43509770101664713, 0.021817997417565724
+            ]
+          },
+          {
+            "interval": [-0.07003140958960402, -0.00003140958960407003],
+            "vertex": 20164,
+            "frame": 0,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              -0.11516484664631157, 0.43503140958960407, 0.007119482787949757
+            ]
+          },
+          {
+            "interval": [-0.07002345087426232, -0.00002345087426236514],
+            "vertex": 18873,
+            "frame": 4,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43502345087426236, 0.021765225852267228
+            ]
+          },
+          {
+            "interval": [-0.069981376657198, 0.000018623342801948883],
+            "vertex": 18873,
+            "frame": 5,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43498137665719805, 0.021735780736609096
+            ]
+          },
+          {
+            "interval": [-0.06992965815791391, 0.00007034184208604133],
+            "vertex": 18873,
+            "frame": 6,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43492965815791396, 0.02170003400773947
+            ]
+          },
+          {
+            "interval": [-0.06986812506788054, 0.00013187493211941348],
+            "vertex": 18873,
+            "frame": 7,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4348681250678806, 0.02165813827595295
+            ]
+          },
+          {
+            "interval": [-0.06979658562379887, 0.00020341437620108316],
+            "vertex": 18873,
+            "frame": 8,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4347965856237989, 0.021610283039375816
+            ]
+          },
+          {
+            "interval": [-0.06971482775815568, 0.00028517224184426704],
+            "vertex": 18873,
+            "frame": 9,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43471482775815573, 0.021556696412594605
+            ]
+          },
+          {
+            "interval": [-0.06962262682036602, 0.000377373179633933],
+            "vertex": 18873,
+            "frame": 10,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43462262682036606, 0.021497650641634232
+            ]
+          },
+          {
+            "interval": [-0.06951974997879568, 0.00048025002120427596],
+            "vertex": 18873,
+            "frame": 11,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4345197499787957, 0.021433464658802755
+            ]
+          },
+          {
+            "interval": [-0.06940596486015305, 0.0005940351398469046],
+            "vertex": 18873,
+            "frame": 12,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4344059648601531, 0.021364509650892136
+            ]
+          },
+          {
+            "interval": [-0.06928104845953598, 0.0007189515404639746],
+            "vertex": 18873,
+            "frame": 13,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.434281048459536, 0.021291212415554733
+            ]
+          },
+          {
+            "interval": [-0.0691447957059027, 0.0008552042940972449],
+            "vertex": 18873,
+            "frame": 14,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43414479570590275, 0.021214057712898554
+            ]
+          },
+          {
+            "interval": [-0.06899703314988781, 0.0010029668501121414],
+            "vertex": 18873,
+            "frame": 15,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43399703314988786, 0.02113359314305853
+            ]
+          },
+          {
+            "interval": [-0.06883762917854064, 0.0011623708214593131],
+            "vertex": 18873,
+            "frame": 16,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4338376291785407, 0.02105042771255526
+            ]
+          },
+          {
+            "interval": [-0.0686665107725577, 0.0013334892274422527],
+            "vertex": 18873,
+            "frame": 17,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43366651077255775, 0.02096523513506557
+            ]
+          },
+          {
+            "interval": [-0.06848367572301278, 0.0015163242769871688],
+            "vertex": 18873,
+            "frame": 18,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43348367572301283, 0.020878748617387345
+            ]
+          },
+          {
+            "interval": [-0.0682892069788198, 0.001710793021180157],
+            "vertex": 18873,
+            "frame": 19,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43328920697881984, 0.020791757079434772
+            ]
+          },
+          {
+            "interval": [-0.06808329156857296, 0.0019167084314269944],
+            "vertex": 18873,
+            "frame": 20,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.433083291568573, 0.02070510006883916
+            ]
+          },
+          {
+            "interval": [-0.06786622864507408, 0.002133771354925873],
+            "vertex": 18873,
+            "frame": 21,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4328662286450741, 0.02061965417631907
+            ]
+          },
+          {
+            "interval": [-0.06763844739187935, 0.0023615526081205984],
+            "vertex": 18873,
+            "frame": 22,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4326384473918794, 0.020536322711078706
+            ]
+          },
+          {
+            "interval": [-0.06740051181198259, 0.0025994881880173626],
+            "vertex": 18873,
+            "frame": 23,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43240051181198264, 0.020456017580117357
+            ]
+          },
+          {
+            "interval": [-0.06715313067550499, 0.0028468693244949606],
+            "vertex": 18873,
+            "frame": 24,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43215313067550504, 0.02037964133876847
+            ]
+          },
+          {
+            "interval": [-0.06689715646493577, 0.0031028435350641814],
+            "vertex": 18873,
+            "frame": 25,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4318971564649358, 0.020308065550766127
+            ]
+          },
+          {
+            "interval": [-0.06663358451648416, 0.0033664154835157944],
+            "vertex": 18873,
+            "frame": 26,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4316335845164842, 0.02024210871382076
+            ]
+          },
+          {
+            "interval": [-0.06636354226054109, 0.003636457739458865],
+            "vertex": 18873,
+            "frame": 27,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.43136354226054113, 0.02018251364882495
+            ]
+          },
+          {
+            "interval": [-0.06608827809732737, 0.0039117219026725825],
+            "vertex": 18873,
+            "frame": 28,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4310882780973274, 0.02012992573330237
+            ]
+          },
+          {
+            "interval": [-0.06580913822310835, 0.004190861776891597],
+            "vertex": 18873,
+            "frame": 29,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4308091382231084, 0.020084873434726126
+            ]
+          },
+          {
+            "interval": [-0.06552754671791028, 0.004472453282089672],
+            "vertex": 18873,
+            "frame": 30,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4305275467179103, 0.02004775242999457
+            ]
+          },
+          {
+            "interval": [-0.06524497309677946, 0.004755026903220494],
+            "vertex": 18873,
+            "frame": 31,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4302449730967795, 0.020018813245621644
+            ]
+          },
+          {
+            "interval": [-0.06496290875887428, 0.0050370912411256685],
+            "vertex": 18873,
+            "frame": 32,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42996290875887433, 0.019998156195481065
+            ]
+          },
+          {
+            "interval": [-0.0646828283140865, 0.005317171685913447],
+            "vertex": 18873,
+            "frame": 33,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42968282831408655, 0.019985728491073898
+            ]
+          },
+          {
+            "interval": [-0.06440616829971979, 0.005593831700280161],
+            "vertex": 18873,
+            "frame": 34,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42940616829971984, 0.019981331271424985
+            ]
+          },
+          {
+            "interval": [-0.06413429480067823, 0.005865705199321725],
+            "vertex": 18873,
+            "frame": 35,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4291342948006783, 0.019984627903209616
+            ]
+          },
+          {
+            "interval": [-0.06386848224934277, 0.006131517750657178],
+            "vertex": 18873,
+            "frame": 36,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4288684822493428, 0.019995158953758196
+            ]
+          },
+          {
+            "interval": [-0.06360989068515965, 0.006390109314840298],
+            "vertex": 18873,
+            "frame": 37,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4286098906851597, 0.02001235997714612
+            ]
+          },
+          {
+            "interval": [-0.06335955765500528, 0.006640442344994668],
+            "vertex": 18873,
+            "frame": 38,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42835955765500533, 0.02003558103505592
+            ]
+          },
+          {
+            "interval": [-0.06311838589677382, 0.00688161410322613],
+            "vertex": 18873,
+            "frame": 39,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42811838589677387, 0.020064108211822335
+            ]
+          },
+          {
+            "interval": [-0.06288714197170964, 0.007112858028290314],
+            "vertex": 18873,
+            "frame": 40,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4278871419717097, 0.020097184451036032
+            ]
+          },
+          {
+            "interval": [-0.0626664544874056, 0.007333545512594353],
+            "vertex": 18873,
+            "frame": 41,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42766645448740565, 0.020134029278710476
+            ]
+          },
+          {
+            "interval": [-0.06245682429829941, 0.007543175701700544],
+            "vertex": 18873,
+            "frame": 42,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42745682429829945, 0.020173857475630053
+            ]
+          },
+          {
+            "interval": [-0.06225863010906585, 0.007741369890934102],
+            "vertex": 18873,
+            "frame": 43,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.4272586301090659, 0.020215893571368687
+            ]
+          },
+          {
+            "interval": [-0.06207214092630009, 0.007927859073699861],
+            "vertex": 18873,
+            "frame": 44,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42707214092630014, 0.020259386818475958
+            ]
+          },
+          {
+            "interval": [-0.06189752625792899, 0.00810247374207096],
+            "vertex": 18873,
+            "frame": 45,
+            "prop": "bench",
+            "box": 0,
+            "point": [
+              0.0989189857743998, 0.42689752625792904, 0.020303620997324807
+            ]
+          }
+        ],
+        "forbiddenUnion": [[-0.14999946246749046, 0.00933391187467425]]
+      },
+      "id": "seated-knee-extension",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 0.00007173920951349978,
+      "edgeRatio": 4.3251351448226085,
+      "maximumPropPenetration": 0.013428436880327965,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 0.00007173920951349978,
+          "maximum": 0.00007173920951349978,
+          "maximumGap": 0.00007173920951349978
+        },
+        {
+          "patch": "seat",
+          "prop": "bench",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [
+            -0.325, 0.325, 0.35000000000000003, 0.45, -0.36, 0.04000000000000001
+          ],
+          "plane": 0.45,
+          "samples": 121,
+          "vertices": 450,
+          "minimum": 0.02720039446766276,
+          "maximum": 0.0332233434782821,
+          "maximumGap": 0.0332233434782821
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [],
+      "samples": 121,
+      "edges": 78222,
+      "maximumPhasePlanarDrift": 0.0003731746510592382,
+      "minimumReachMargin": 0.03736595662103959
+    },
+    {
+      "rootY": 0.005644182530079929,
+      "pinRight": false,
+      "construction": null,
+      "analysis": {
+        "id": "step-up",
+        "samples": 121,
+        "minimumSkinY": 1.360799620851033e-7,
+        "supportAllowed": [[-0.008000136079962085, 0.007928221424609819]],
+        "allowed": [[0.003360143635550039, 0.007928221424609819]],
+        "rootY": 0.005644182530079929,
+        "feasible": true,
+        "forbiddenCount": 74686,
+        "limitingForbidden": [
+          {
+            "interval": [-0.22641880416336663, -0.006418804163366654],
+            "vertex": 26072,
+            "frame": 34,
+            "prop": "box",
+            "box": 0,
+            "point": [
+              -0.15428559899330138, 0.24141880416336664, 0.24084212172873334
+            ]
+          },
+          {
+            "interval": [-0.22212296381702556, -0.0021229638170255916],
+            "vertex": 26079,
+            "frame": 34,
+            "prop": "box",
+            "box": 0,
+            "point": [
+              -0.14846256792545318, 0.23712296381702558, 0.24104212512950482
+            ]
+          },
+          {
+            "interval": [-0.21861735472131316, 0.0013826452786868115],
+            "vertex": 26055,
+            "frame": 35,
+            "prop": "box",
+            "box": 0,
+            "point": [
+              -0.15689388334751128, 0.23361735472131318, 0.24182629844354964
+            ]
+          },
+          {
+            "interval": [-0.2181453008790022, 0.0018546991209977826],
+            "vertex": 26056,
+            "frame": 35,
+            "prop": "box",
+            "box": 0,
+            "point": [
+              -0.1526133757829666, 0.2331453008790022, 0.24255505335996486
+            ]
+          },
+          {
+            "interval": [-0.2166399075516442, 0.003360092448355806],
+            "vertex": 26059,
+            "frame": 35,
+            "prop": "box",
+            "box": 0,
+            "point": [
+              -0.1471507143974304, 0.23163990755164418, 0.24099563482459602
+            ]
+          },
+          {
+            "interval": [-0.21663985636444993, 0.003360143635550039],
+            "vertex": 26059,
+            "frame": 85,
+            "prop": "box",
+            "box": 0,
+            "point": [
+              -0.14715071439743038, 0.23163985636444995, 0.24099556316508775
+            ]
+          }
+        ],
+        "forbiddenUnion": [[-0.29997793189278454, 0.003360143635550039]]
+      },
+      "id": "step-up",
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": 0.005644318610041896,
+      "edgeRatio": 4.355991005763826,
+      "maximumPropPenetration": 0.013323116426436687,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 0.16666666666666666,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 21,
+          "vertices": 577,
+          "minimum": 0.00571596110547027,
+          "maximum": 0.00571596110547027,
+          "maximumGap": 0.00571596110547027
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0.8333333333333334,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 21,
+          "vertices": 577,
+          "minimum": 0.00571596110547027,
+          "maximum": 0.00571596110547027,
+          "maximumGap": 0.00571596110547027
+        },
+        {
+          "patch": "sole:left_foot",
+          "prop": "box",
+          "from": 0.16666666666666666,
+          "to": 0.8333333333333334,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [-0.325, 0.325, 0, 0.25, 0.22499999999999998, 0.775],
+          "plane": 0.25,
+          "samples": 81,
+          "vertices": 573,
+          "minimum": 0.0056442535477200795,
+          "maximum": 0.005644371766516776,
+          "maximumGap": 0.005644371766516776
+        },
+        {
+          "patch": "sole:right_foot",
+          "prop": "box",
+          "from": 0.5,
+          "to": 0.5,
+          "axis": 1,
+          "face": 1,
+          "tolerance": 0.035,
+          "ground": false,
+          "bounds": [-0.325, 0.325, 0, 0.25, 0.22499999999999998, 0.775],
+          "plane": 0.25,
+          "samples": 1,
+          "vertices": 577,
+          "minimum": 0.005715896132836851,
+          "maximum": 0.005715896132836851,
+          "maximumGap": 0.005715896132836851
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [],
+      "samples": 121,
+      "edges": 78222,
+      "maximumPhasePlanarDrift": 5.132825481313219e-8,
+      "minimumReachMargin": null
+    }
+  ]
+}

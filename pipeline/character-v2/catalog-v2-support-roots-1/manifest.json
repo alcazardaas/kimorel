@@ -1,0 +1,227 @@
+{
+  "schema": "kimorel.support-roots/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "c9e8bf6b46cba926e9c4b277ec91c5933d3536699ab81a34b6f866628ce42eaf",
+  "surfaceSha256": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+  "sources": {
+    "assets/exercises/seated-knee-extension.glb": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+    "assets/exercises/step-up.glb": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "pipeline/character-v2/support_roots.py": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-support-root-intervals.mjs": "ffc900daed86f9c7f579d3db58e19cea85f55f364aa8ef36cf47a0d35511f0c2",
+    "scripts/character-v2-support-root-plan.mjs": "fb2e487c86aa3e69f1cbaedb0194dcefa59540ecb95ef4c3da8ef96224625fd7",
+    "scripts/character-v2-support-root-preflight.mjs": "1c8b56a96bd3fe3416bbcedf240b696ba1bac0f7503a134451a8f6bf656e66d1",
+    "scripts/character-v2-support-root-qa.mjs": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+    "scripts/character-v2-support-root-virtual.mjs": "1b3e343756add2f70a4f5fcc7215f775bc2ab508a0b4c6a6ddcea7191fe926e5",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "pipeline/character-v2/build_support_roots.py": "c9e8bf6b46cba926e9c4b277ec91c5933d3536699ab81a34b6f866628ce42eaf",
+    "pipeline/character-v2/support-root-plan.json": "e33bc6be957f9db0c01c1a6ec1aa21eee9cd8fdf7f68e2c1aaa4b2f6280acc9f"
+  },
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "seated-knee-extension": {
+      "rootY": 0.01090547485723338,
+      "pinRight": true
+    },
+    "step-up": {
+      "rootY": 0.005644182530079929,
+      "pinRight": false
+    }
+  },
+  "planSha256": "e33bc6be957f9db0c01c1a6ec1aa21eee9cd8fdf7f68e2c1aaa4b2f6280acc9f",
+  "propsSha256": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+  "qaSourceSha256": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "seated-knee-extension",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "8ab01b5a3dd71a42ccb871907399d432f8cf9d675cadca6ba20f92a8fd8bd936",
+      "v1File": "assets/exercises/seated-knee-extension.glb",
+      "v1Sha256": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "step-up",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "1a39e3f0342b44e91cf2f07abf6ea4c96b0a470eadb22229efa85559ca9d7893",
+      "v1File": "assets/exercises/step-up.glb",
+      "v1Sha256": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "seated-knee-extension",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "8ab01b5a3dd71a42ccb871907399d432f8cf9d675cadca6ba20f92a8fd8bd936",
+      "v1File": "assets/exercises/seated-knee-extension.glb",
+      "v1Sha256": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    },
+    {
+      "id": "step-up",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_seated.py",
+      "sourceSha256": "6610dc510dd38f94baa87cf7a999beef3e23246e3ef2f09ebb68c54bfa1495e7",
+      "profileSha256": "1a39e3f0342b44e91cf2f07abf6ea4c96b0a470eadb22229efa85559ca9d7893",
+      "v1File": "assets/exercises/step-up.glb",
+      "v1Sha256": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "seated-knee-extension": {
+      "sha256": "356b9c9ac28af3a0dbf81718548f035abc835cc62915c0b13433e91d278ca10f",
+      "bytes": 2127128
+    },
+    "step-up": {
+      "sha256": "5178fe1f97bad6e734b0cf0d8ba225bf6ecbafb644095d10216aa95de9f08529",
+      "bytes": 2134552
+    }
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "seated-knee-extension-comparison.png": {
+      "sha256": "f9b068e11b11f38969c1da56f081c68e3ddc4cf90d3290115db37825b62e6aa1",
+      "bytes": 1111073
+    },
+    "seated-knee-extension-native-weights.json": {
+      "sha256": "27b93ab44346a27ab7fb1525f48a95d89bfeb7acfb58fb63d2e4f55940348a9c",
+      "bytes": 159
+    },
+    "seated-knee-extension-prepatch.glb": {
+      "sha256": "71715b6ef87eb54a2cc9d9413bf8765781835d5f93b0da2f90fd82ea3153846b",
+      "bytes": 2127128
+    },
+    "seated-knee-extension-v1-front.png": {
+      "sha256": "b5e2cdf68f625bd05d95ed4b4163d6a211cdb802cfbb2986d9b05f5e7de1d8d0",
+      "bytes": 208626
+    },
+    "seated-knee-extension-v1-quarter.png": {
+      "sha256": "fbf9d8ab4d99f1ce9558119383b4ae72ecdb4521b7f0c92f99200a84ddee1d9a",
+      "bytes": 240579
+    },
+    "seated-knee-extension-v1-side.png": {
+      "sha256": "836627c8efc6ab30b4a8f309b4bb8464c6b8bfce5999e2713a11b4344ed78910",
+      "bytes": 212597
+    },
+    "seated-knee-extension-v2-front.png": {
+      "sha256": "ccb611549ba0538921f211a5d1990b8d04822187b70802e073586dc237dbea22",
+      "bytes": 210364
+    },
+    "seated-knee-extension-v2-quarter.png": {
+      "sha256": "f72819499ee40901b3c15ba630dd1f3311b8ed2d4d188b7061d06d1605e8b1a0",
+      "bytes": 241159
+    },
+    "seated-knee-extension-v2-side.png": {
+      "sha256": "492ca0d8c00c0a0581db685a7f558468fce92684a6942b0209943647c59f0691",
+      "bytes": 212763
+    },
+    "seated-knee-extension.glb": {
+      "sha256": "356b9c9ac28af3a0dbf81718548f035abc835cc62915c0b13433e91d278ca10f",
+      "bytes": 2127128
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    },
+    "step-up-comparison.png": {
+      "sha256": "4f1f8f0b195d0bc5bda502c3e4e3131e93595183cdb0e8c841daefd01dfa5385",
+      "bytes": 1062041
+    },
+    "step-up-native-weights.json": {
+      "sha256": "fa7ed994b8e9066642820ac71347be1bf13ddc306523fa294dc78865ce6beb31",
+      "bytes": 159
+    },
+    "step-up-prepatch.glb": {
+      "sha256": "e25b58f559c2ebcf944979bc29db1bda763ff5f8949bc9d4895a565e8d34b212",
+      "bytes": 2134552
+    },
+    "step-up-v1-front.png": {
+      "sha256": "c093832f3d260cc7bfc8fc836dc559d28d742628af140e83d6f9bd2a0bb18bff",
+      "bytes": 201654
+    },
+    "step-up-v1-quarter.png": {
+      "sha256": "0ed0e7f340d2cdf207332252a8c2fe39e96efa7e2c431f3c27bdd6a57e695f6a",
+      "bytes": 226588
+    },
+    "step-up-v1-side.png": {
+      "sha256": "e097b6bb209b539c076ee43778d078c5de4b7c778b3c22a55632f9cb4fa21b8b",
+      "bytes": 201626
+    },
+    "step-up-v2-front.png": {
+      "sha256": "628046933802be911d75167f12b9bec1630577921c67b6bd61a280747f62064d",
+      "bytes": 203945
+    },
+    "step-up-v2-quarter.png": {
+      "sha256": "a985b15638dbb633e7baa870a996fe4816d43d4670af2bbb100026163cc8a2d2",
+      "bytes": 228219
+    },
+    "step-up-v2-side.png": {
+      "sha256": "d9dff662ab2ff345425e4f81df24a23e66c9dcd240cb4554b78b6cdbec364608",
+      "bytes": 202987
+    },
+    "step-up.glb": {
+      "sha256": "5178fe1f97bad6e734b0cf0d8ba225bf6ecbafb644095d10216aa95de9f08529",
+      "bytes": 2134552
+    }
+  }
+}
