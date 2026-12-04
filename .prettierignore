@@ -163,3 +163,14 @@ pipeline/character-v2/shoulder-scalar-rejected/**
 
 # Preserve frozen shoulder necessary-proof serialization and failed-entry bindings.
 pipeline/character-v2/shoulder-regions-1/edge-feasibility.json
+
+# Preserve exact selected-candidate and physical proof serialization.
+pipeline/character-v2/shoulder-candidate-1/selection.json
+pipeline/character-v2/shoulder-candidate-1/necessary-physical.json
+pipeline/character-v2/shoulder-candidate-1/phase-probe.json
+pipeline/character-v2/shoulder-candidate-1/phase-physical.json
+pipeline/character-v2/shoulder-candidate-1/phase-physical-2.json
+pipeline/character-v2/shoulder-candidate-1/native-bindings.json
+# Preserve approved native candidate proof/manifest bytes after parent export.
+pipeline/character-v2/shoulder-candidate-native-1/native-weight-proof.json
+pipeline/character-v2/shoulder-candidate-native-1/manifest.json

@@ -1,0 +1,16 @@
+{
+  "schema": "kimorel.shoulder-candidate-selection/v1",
+  "selectionRule": "exact-single-mathematical-witness-no-search",
+  "strengths": [
+    0.6546403754259351,
+    0.42061284152130207
+  ],
+  "candidateCount": 1,
+  "contractSha256": "8f900ea92e96715f3ab133b0497f7aee85207d2561f9948f85bbb8fb01a5fb83",
+  "necessaryProofSha256": "25591d2b55174431e2d7204db2baaf67a5a16656c44d09ee95f3636276f8ecc0",
+  "inMemoryNeutralCandidateSha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+  "bodyWritten": false,
+  "nativeExported": false,
+  "physicalAcceptance": false,
+  "humanApproval": false
+}

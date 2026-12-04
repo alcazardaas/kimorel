@@ -1,0 +1,93 @@
+{
+  "schema": "kimorel.shoulder-candidate-native-closure/v1",
+  "status": "actual-neutral-native-proof-complete-pending-parent-independent-verification-and-commit",
+  "nativeProcessExitObservedBy": "parent",
+  "nativeProcessExitCode": 0,
+  "nativeManifestSha256": "44b4b4f11840f762e0770ee52d5c8e9cdb13c8a56cdaf0cb5783c01895254b22",
+  "nativeFiles": 5,
+  "nativeManifestFileBindings": 4,
+  "frozenSourceBindings": 357,
+  "actualReportSha256": "07243c147b384b133a01750d240e906a03e0566cdfc5466d667f32022be9a172",
+  "actualSupplementSha256": "e45211a7628a9c863438e4cc12c2ff9b6c82e0f662e5cd87e1039a26e4c2610d",
+  "sourceHashes": {
+    "scripts/character-v2-shoulder-candidate-native-qa.mjs": "e6bb5d72becb6673d5c1a5351cb61494c5a78f1818e7373164405c75acc53d71",
+    "scripts/character-v2-shoulder-candidate-native.test.mjs": "6678e8834936107a36c264def368d08eec28cbdeef192823e232fe9f7b3a473d",
+    "scripts/character-v2-shoulder-candidate-native-proof.mjs": "977d87660d1e192d89248bda102236400652b97de820476df025e6c03495178d",
+    "scripts/character-v2-shoulder-candidate-native-proof.test.mjs": "09d3d62ab40e5090bd1852ae73134bd162da74548b687f8a6630741fb5dfcc15"
+  },
+  "nativeArtifacts": {
+    "actual-qa-report.json": {
+      "sha256": "07243c147b384b133a01750d240e906a03e0566cdfc5466d667f32022be9a172",
+      "bytes": 686
+    },
+    "actual-supplement.json": {
+      "sha256": "e45211a7628a9c863438e4cc12c2ff9b6c82e0f662e5cd87e1039a26e4c2610d",
+      "bytes": 645
+    },
+    "character.glb": {
+      "sha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+      "bytes": 2086164
+    },
+    "manifest.json": {
+      "sha256": "44b4b4f11840f762e0770ee52d5c8e9cdb13c8a56cdaf0cb5783c01895254b22",
+      "bytes": 46395
+    },
+    "native-weight-proof.json": {
+      "sha256": "d7068756051b93838dcd6c32d81b38351119abd6183ba9640a2124be3a54fa11",
+      "bytes": 10896273
+    },
+    "neutral-prepatch.glb": {
+      "sha256": "405d82b776d23122261b60c1e98d790df5e82ca3bc39fe31b915b2004bbeaba3",
+      "bytes": 2086164
+    },
+    "source.blend": {
+      "sha256": "14041a729dcfca3f68265bf301afa0c9e8df1ab615e354e88d0860914d0a4c9a",
+      "bytes": 2577122
+    }
+  },
+  "physicalProof": "prior exact in-memory75-trajectory/9075-frame proof now has byte-exact actual neutral body; no new animated GLB exported",
+  "actualNativeGroups": {
+    "records": 26545,
+    "changed": 1114,
+    "exactExterior": 25431,
+    "splitVertices": 26939,
+    "eligibleRestorationBytes": 266160,
+    "exactEntireNeutralGlbSha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802"
+  },
+  "scope": {
+    "engineeringCandidates": 72,
+    "pendingExerciseExports": 28,
+    "newExerciseExports": 0,
+    "runtimeActivation": false
+  },
+  "checks": {
+    "frozenActualChecker": "PASS",
+    "postNativeSupplement": "PASS",
+    "exactSavedReportReproduction": "PASS both reports",
+    "focusedActualNode": "PASS5groups/0skip",
+    "fullNodeAfterNative": "PASS142Vitest +331Node;337total6SKIP historical failed band checks only;182.629624709s",
+    "fullPython": "PASS196tests81.610s; source unchanged after native job",
+    "typecheck": "PASS",
+    "build": "PASS; existing Vite chunk/native-config warnings retained",
+    "lint": "PASS full prior and focused supplement",
+    "format": "PASS;2exact native serialization ignore entries added to preserve manifest/proof bytes",
+    "character:check": "PASS100v1/420artifacts/34source inputs",
+    "validate:preview": "PASS100examples/220records/exactreviewhashes"
+  },
+  "sourceCacheProof": "exact .blend file hash bound to recorded native groups; no separate Blender reopen",
+  "views": {
+    "newNeutralRenders": false,
+    "newPoseOrTemporalViews": false,
+    "reason": "this unit proves exact neutral geometry/native bytes, not human or deformation-view acceptance"
+  },
+  "pending": [
+    "Parent independent verification",
+    "Parent work-unit commit",
+    "Actual pullover and overhead exercise exports with full source/raw/physical/view proof",
+    "Separate dead-bug floor/contact corrective",
+    "Remaining catalog tasks and runtime all100 gate"
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

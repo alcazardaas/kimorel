@@ -1,0 +1,16 @@
+{
+  "schema": "kimorel.shoulder-candidate-native-supplement/v1",
+  "status": "exact-neutral-native-candidate-byte-and-record-proof-only",
+  "nativeRecords": 26545,
+  "changedNativeRecords": 1114,
+  "exactExteriorRecords": 25431,
+  "activeSplitVertices": 1114,
+  "exactEntireGlbSha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+  "eligibleRestorationBytes": 266160,
+  "sourceBlendProof": "exact cache hash bound to recorded native groups; no separate Blender reopen",
+  "exerciseExports": 0,
+  "scopedEngineeringCount": 72,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

@@ -1,0 +1,2199 @@
+{
+  "schema": "kimorel.shoulder-candidate-necessary-physical/v1",
+  "status": "necessary-only-passed-phase-specific-predicates-pending",
+  "selectionSha256": "c03a852e75ac667c0a0dd349a6f4dc24b8b2d8fe6148b1833ed6421082b7b335",
+  "candidateCount": 1,
+  "bodyWritten": false,
+  "nativeExported": false,
+  "fullPhysicalAcceptance": false,
+  "frames": 9075,
+  "eligibleEdgesPerFrame": 78222,
+  "maximumIndependentCpuErrorMeters": 0,
+  "candidateNewFailureIds": [],
+  "results": [
+    {
+      "id": "bodyweight-squat",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 5.1223674656097895e-8,
+        "maximumEdgeRatio": 4.616387385726607,
+        "minimumVertex": 24361,
+        "floorFrame": 70,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 5.1223674656097895e-8,
+        "maximumEdgeRatio": 4.506594162013387,
+        "minimumVertex": 24361,
+        "floorFrame": 70,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "push-up",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.0022065217048629565,
+        "maximumEdgeRatio": 4.851955766541806,
+        "minimumVertex": 13705,
+        "floorFrame": 60,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.0022065217048629565,
+        "maximumEdgeRatio": 4.468713221056024,
+        "minimumVertex": 13705,
+        "floorFrame": 60,
+        "worstEdge": [
+          12915,
+          13102
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 5.8429809925665195,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 5.591430346441514,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12269,
+          13103
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "reverse-lunge",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.0041425654340463e-7,
+        "maximumEdgeRatio": 4.279122578262883,
+        "minimumVertex": 24361,
+        "floorFrame": 45,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 1.0041425654340463e-7,
+        "maximumEdgeRatio": 4.279122578262883,
+        "minimumVertex": 24361,
+        "floorFrame": 45,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "standing-calf-raise",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.004613308219289916,
+        "maximumEdgeRatio": 1.5443722441471182,
+        "minimumVertex": 24630,
+        "floorFrame": 60,
+        "worstEdge": [
+          12560,
+          12580
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.004613308219289916,
+        "maximumEdgeRatio": 1.507761366042508,
+        "minimumVertex": 24630,
+        "floorFrame": 60,
+        "worstEdge": [
+          15704,
+          15705
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "lateral-lunge",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 5.563724573536682e-7,
+        "maximumEdgeRatio": 3.3087195219962804,
+        "minimumVertex": 24361,
+        "floorFrame": 76,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 5.563724573536682e-7,
+        "maximumEdgeRatio": 3.3087195219962804,
+        "minimumVertex": 24361,
+        "floorFrame": 76,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "forearm-plank",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.00010718633732359137,
+        "maximumEdgeRatio": 4.416324048963759,
+        "minimumVertex": 18081,
+        "floorFrame": 0,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.00010718633732359137,
+        "maximumEdgeRatio": 4.083749446546506,
+        "minimumVertex": 18081,
+        "floorFrame": 0,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "supine-serratus-punch",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.007640847275598377,
+        "maximumEdgeRatio": 5.426441640361819,
+        "minimumVertex": 14166,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": -0.007640847275598377,
+        "maximumEdgeRatio": 5.289487443395162,
+        "minimumVertex": 14166,
+        "floorFrame": 0,
+        "worstEdge": [
+          12634,
+          12658
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 3.6283974384071493e-7,
+        "maximumEdgeRatio": 4.403586504479907,
+        "minimumVertex": 24361,
+        "floorFrame": 62,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 3.6283974384071493e-7,
+        "maximumEdgeRatio": 4.403586504479907,
+        "minimumVertex": 24361,
+        "floorFrame": 62,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "split-squat",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -9.437355992687746e-8,
+        "maximumEdgeRatio": 4.411669058856486,
+        "minimumVertex": 24361,
+        "floorFrame": 72,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": -9.437355992687746e-8,
+        "maximumEdgeRatio": 4.411669058856486,
+        "minimumVertex": 24361,
+        "floorFrame": 72,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.83002910597885e-7,
+        "maximumEdgeRatio": 4.069848822182048,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.83002910597885e-7,
+        "maximumEdgeRatio": 4.069848822182048,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "standing-hip-abduction",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumEdgeRatio": 2.620755744348226,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumEdgeRatio": 2.620755744348226,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "standing-hip-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumEdgeRatio": 1.7853127164695333,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          24917,
+          24918
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumEdgeRatio": 1.7853127164695333,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          24917,
+          24918
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "standing-hip-flexion",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumEdgeRatio": 4.374647960493091,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumEdgeRatio": 4.374647960493091,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "side-plank",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.004709216935588845,
+        "maximumEdgeRatio": 4.213938779374035,
+        "minimumVertex": 24462,
+        "floorFrame": 0,
+        "worstEdge": [
+          13070,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.004709216935588845,
+        "maximumEdgeRatio": 4.151565972132799,
+        "minimumVertex": 24462,
+        "floorFrame": 0,
+        "worstEdge": [
+          12269,
+          13103
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "bird-dog",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.004663564566499645,
+        "maximumEdgeRatio": 5.699895022996013,
+        "minimumVertex": 21642,
+        "floorFrame": 55,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 21
+      },
+      "candidate": {
+        "minimumSkinY": -0.004663564566499645,
+        "maximumEdgeRatio": 5.325735822337786,
+        "minimumVertex": 21642,
+        "floorFrame": 55,
+        "worstEdge": [
+          12269,
+          13103
+        ],
+        "edgeFrame": 38
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "cat-cow",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.0035706660829682778,
+        "maximumEdgeRatio": 5.291193012070981,
+        "minimumVertex": 19934,
+        "floorFrame": 30,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 90
+      },
+      "candidate": {
+        "minimumSkinY": -0.0035706660829682778,
+        "maximumEdgeRatio": 4.846198821981229,
+        "minimumVertex": 19934,
+        "floorFrame": 30,
+        "worstEdge": [
+          12915,
+          13102
+        ],
+        "edgeFrame": 90
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "fire-hydrant",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.003995868281792542,
+        "maximumEdgeRatio": 5.094378669828331,
+        "minimumVertex": 19934,
+        "floorFrame": 0,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.003995868281792542,
+        "maximumEdgeRatio": 4.657060224539038,
+        "minimumVertex": 19934,
+        "floorFrame": 0,
+        "worstEdge": [
+          12915,
+          13102
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.004530077458131741,
+        "maximumEdgeRatio": 5.094378651927142,
+        "minimumVertex": 21642,
+        "floorFrame": 12,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.004530077458131741,
+        "maximumEdgeRatio": 4.657060154299311,
+        "minimumVertex": 21642,
+        "floorFrame": 12,
+        "worstEdge": [
+          12915,
+          13102
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.004060301044762552,
+        "maximumEdgeRatio": 5.653019609660455,
+        "minimumVertex": 19934,
+        "floorFrame": 0,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": -0.004060301044762552,
+        "maximumEdgeRatio": 5.212450250915372,
+        "minimumVertex": 19934,
+        "floorFrame": 0,
+        "worstEdge": [
+          15677,
+          15848
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "hollow-body-hold",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.0045723090677437924,
+        "maximumEdgeRatio": 5.239752758437064,
+        "minimumVertex": 17238,
+        "floorFrame": 0,
+        "worstEdge": [
+          14806,
+          14808
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.0045723090677437924,
+        "maximumEdgeRatio": 4.983515888527263,
+        "minimumVertex": 17238,
+        "floorFrame": 0,
+        "worstEdge": [
+          12774,
+          12807
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.007541375535404601,
+        "maximumEdgeRatio": 2.5973668926692994,
+        "minimumVertex": 7115,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.007541375535404601,
+        "maximumEdgeRatio": 2.5973668926692994,
+        "minimumVertex": 7115,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "prone-hip-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.007351832779846998,
+        "maximumEdgeRatio": 2.638900917983028,
+        "minimumVertex": 7115,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": -0.007351832779846998,
+        "maximumEdgeRatio": 2.638900917983028,
+        "minimumVertex": 7115,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "ankle-dorsiflexion-rock",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 2.7291980930418958e-8,
+        "maximumEdgeRatio": 3.9455584323779314,
+        "minimumVertex": 24361,
+        "floorFrame": 102,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 31
+      },
+      "candidate": {
+        "minimumSkinY": 2.7291980930418958e-8,
+        "maximumEdgeRatio": 3.9455584323779314,
+        "minimumVertex": 24361,
+        "floorFrame": 102,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 31
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "cervical-lateral-flexion",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.62878760912208,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.62878760912208,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "cervical-rotation",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.62878760912208,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.62878760912208,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "chin-tuck",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.62878760912208,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.62878760912208,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "scapular-retraction",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.74352526056331,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          7451,
+          7462
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 2.74352526056331,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          7451,
+          7462
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "bench-dip",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -3.2291391210449716e-7,
+        "maximumEdgeRatio": 4.528685888639867,
+        "minimumVertex": 24361,
+        "floorFrame": 54,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": -3.2291391210449716e-7,
+        "maximumEdgeRatio": 4.528685888639867,
+        "minimumVertex": 24361,
+        "floorFrame": 54,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -1.0597371268364353e-7,
+        "maximumEdgeRatio": 4.389326645809483,
+        "minimumVertex": 24361,
+        "floorFrame": 64,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": -1.0597371268364353e-7,
+        "maximumEdgeRatio": 4.389326645809483,
+        "minimumVertex": 24361,
+        "floorFrame": 64,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "forearm-wall-slide",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.70717551633422,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14806,
+          14808
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.5169825296717425,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12634,
+          12658
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "seated-calf-raise",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.0046132587971870614,
+        "maximumEdgeRatio": 4.327163767793243,
+        "minimumVertex": 24630,
+        "floorFrame": 60,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 47
+      },
+      "candidate": {
+        "minimumSkinY": -0.0046132587971870614,
+        "maximumEdgeRatio": 4.327163767793243,
+        "minimumVertex": 24630,
+        "floorFrame": 60,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 47
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "seated-trunk-rotation",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.819638611298915e-7,
+        "maximumEdgeRatio": 4.401818891327964,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 30
+      },
+      "candidate": {
+        "minimumSkinY": 4.819638611298915e-7,
+        "maximumEdgeRatio": 4.401818891327964,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 30
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "shoulder-pendulum",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.298698569622089e-7,
+        "maximumEdgeRatio": 4.917775638704857,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.298698569622089e-7,
+        "maximumEdgeRatio": 4.73507507221515,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12915,
+          13102
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "sit-to-stand",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.0640212025868345e-7,
+        "maximumEdgeRatio": 4.532194979286644,
+        "minimumVertex": 24361,
+        "floorFrame": 117,
+        "worstEdge": [
+          14806,
+          14808
+        ],
+        "edgeFrame": 30
+      },
+      "candidate": {
+        "minimumSkinY": 1.0640212025868345e-7,
+        "maximumEdgeRatio": 4.395536613686503,
+        "minimumVertex": 24361,
+        "floorFrame": 117,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 9
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "wall-sit",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -7.495709133768791e-8,
+        "maximumEdgeRatio": 4.411476028652885,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -7.495709133768791e-8,
+        "maximumEdgeRatio": 4.411476028652885,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "bent-over-dumbbell-row",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 5.284488313293811e-7,
+        "maximumEdgeRatio": 4.978154928048918,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 5.284488313293811e-7,
+        "maximumEdgeRatio": 4.978154928048918,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978137818739787,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 7
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978137818739787,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 7
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.877265500601025e-7,
+        "maximumEdgeRatio": 4.978171981009014,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 4.877265500601025e-7,
+        "maximumEdgeRatio": 4.978171981009014,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978094147121622,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978094147121622,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978138038994562,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978138038994562,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978141310749553,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978141310749553,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 5.908823251090545,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12756,
+          12791
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 5.867182403365597,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12756,
+          12791
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "barbell-bent-over-row",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.877265500601025e-7,
+        "maximumEdgeRatio": 4.978165610033099,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 4.877265500601025e-7,
+        "maximumEdgeRatio": 4.978165610033099,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.005644527047278506,
+        "maximumEdgeRatio": 4.9781411579766175,
+        "minimumVertex": 24361,
+        "floorFrame": 120,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.005644527047278506,
+        "maximumEdgeRatio": 4.9781411579766175,
+        "minimumVertex": 24361,
+        "floorFrame": 120,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "barbell-front-squat",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.4623034039207283e-7,
+        "maximumEdgeRatio": 4.9780884248763275,
+        "minimumVertex": 24361,
+        "floorFrame": 47,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 1.4623034039207283e-7,
+        "maximumEdgeRatio": 4.9780884248763275,
+        "minimumVertex": 24361,
+        "floorFrame": 47,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "landmine-press",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.005644839621577323,
+        "maximumEdgeRatio": 5.121866069142392,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14806,
+          14808
+        ],
+        "edgeFrame": 51
+      },
+      "candidate": {
+        "minimumSkinY": 0.005644839621577323,
+        "maximumEdgeRatio": 5.106589712349909,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          15678,
+          15849
+        ],
+        "edgeFrame": 43
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "landmine-row",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.005644882468238292,
+        "maximumEdgeRatio": 4.978144006444614,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.005644882468238292,
+        "maximumEdgeRatio": 4.978144006444614,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dead-hang",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.34336120462249853,
+        "maximumEdgeRatio": 5.400479784033711,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 0.34336120462249853,
+        "maximumEdgeRatio": 5.065056533452135,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12269,
+          13103
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "hanging-knee-raise",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.38836098432803107,
+        "maximumEdgeRatio": 5.400479784033711,
+        "minimumVertex": 24361,
+        "floorFrame": 120,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 0.38836098432803107,
+        "maximumEdgeRatio": 5.065056533452135,
+        "minimumVertex": 24361,
+        "floorFrame": 120,
+        "worstEdge": [
+          12269,
+          13103
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "inverted-row",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144569729065355,
+        "maximumEdgeRatio": 4.9780710888807835,
+        "minimumVertex": 24361,
+        "floorFrame": 8,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144569729065355,
+        "maximumEdgeRatio": 4.9780710888807835,
+        "minimumVertex": 24361,
+        "floorFrame": 8,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "pull-up",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.3433612341755401,
+        "maximumEdgeRatio": 5.434488965989401,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 7
+      },
+      "candidate": {
+        "minimumSkinY": 0.3433612341755401,
+        "maximumEdgeRatio": 5.167214385827674,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12269,
+          13103
+        ],
+        "edgeFrame": 15
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "lying-triceps-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 5.138078120019152e-7,
+        "maximumEdgeRatio": 5.237438662501675,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 5.138078120019152e-7,
+        "maximumEdgeRatio": 4.988233260600694,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12634,
+          12658
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "seated-knee-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.00007196941336135368,
+        "maximumEdgeRatio": 4.325137398019385,
+        "minimumVertex": 25841,
+        "floorFrame": 0,
+        "worstEdge": [
+          14806,
+          14808
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 0.00007196941336135368,
+        "maximumEdgeRatio": 4.309073355535546,
+        "minimumVertex": 25841,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "step-up",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.0056442921109563365,
+        "maximumEdgeRatio": 4.355991898864421,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 14
+      },
+      "candidate": {
+        "minimumSkinY": 0.0056442921109563365,
+        "maximumEdgeRatio": 4.355991898864421,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 14
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-chest-press",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144804021261495,
+        "maximumEdgeRatio": 4.978083699485261,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144804021261495,
+        "maximumEdgeRatio": 4.978083699485261,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-external-rotation",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144893893966662,
+        "maximumEdgeRatio": 4.978070180971031,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144893893966662,
+        "maximumEdgeRatio": 4.978070180971031,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-face-pull",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144893893966662,
+        "maximumEdgeRatio": 4.978107883761098,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144893893966662,
+        "maximumEdgeRatio": 4.978107883761098,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-internal-rotation",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144893893966662,
+        "maximumEdgeRatio": 4.978096316580591,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144893893966662,
+        "maximumEdgeRatio": 4.978096316580591,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-pull-apart",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.0071448639412401965,
+        "maximumEdgeRatio": 4.978096401631011,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.0071448639412401965,
+        "maximumEdgeRatio": 4.978096401631011,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-row",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144774391335094,
+        "maximumEdgeRatio": 4.97808318086985,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144774391335094,
+        "maximumEdgeRatio": 4.97808318086985,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978130119877831,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978130119877831,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978105149473263,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumEdgeRatio": 4.978105149473263,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.4776613800962513e-7,
+        "maximumEdgeRatio": 4.978127482725034,
+        "minimumVertex": 24361,
+        "floorFrame": 69,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 1.4776613800962513e-7,
+        "maximumEdgeRatio": 4.978127482725034,
+        "minimumVertex": 24361,
+        "floorFrame": 69,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.912553625003227e-7,
+        "maximumEdgeRatio": 4.978133998526092,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 1.912553625003227e-7,
+        "maximumEdgeRatio": 4.978133998526092,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-ankle-dorsiflexion",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007180908265372741,
+        "maximumEdgeRatio": 4.378346272041127,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 0.007180908265372741,
+        "maximumEdgeRatio": 4.378346272041127,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          17183,
+          17339
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-ankle-plantarflexion",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007180908265372741,
+        "maximumEdgeRatio": 4.496418474912435,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.007180908265372741,
+        "maximumEdgeRatio": 4.496418474912435,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          20160,
+          20161
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-hip-adduction",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007180656286968066,
+        "maximumEdgeRatio": 2.6287874332066754,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 0.007180656286968066,
+        "maximumEdgeRatio": 2.6287874332066754,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-pallof-press",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.007144863958926937,
+        "maximumEdgeRatio": 4.9780999850601795,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "candidate": {
+        "minimumSkinY": 0.007144863958926937,
+        "maximumEdgeRatio": 4.9780999850601795,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 120
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-terminal-knee-extension",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.00714455751591044,
+        "maximumEdgeRatio": 2.6287874378500637,
+        "minimumVertex": 24361,
+        "floorFrame": 52,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": 0.00714455751591044,
+        "maximumEdgeRatio": 2.6287874378500637,
+        "minimumVertex": 24361,
+        "floorFrame": 52,
+        "worstEdge": [
+          9105,
+          9119
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 0.00714489387627981,
+        "maximumEdgeRatio": 4.978138105831387,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 0.00714489387627981,
+        "maximumEdgeRatio": 4.978138105831387,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          1112,
+          1129
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "half-kneeling-hip-flexor-stretch",
+      "trajectory": "actual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.0016035813234452773,
+        "maximumEdgeRatio": 4.463426030715797,
+        "minimumVertex": 25353,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "candidate": {
+        "minimumSkinY": -0.0016035813234452773,
+        "maximumEdgeRatio": 4.463426030715797,
+        "minimumVertex": 25353,
+        "floorFrame": 0,
+        "worstEdge": [
+          14205,
+          14206
+        ],
+        "edgeFrame": 0
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "dead-bug",
+      "trajectory": "original-source-virtual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": -0.013195672542137498,
+        "maximumEdgeRatio": 6.004443852040106,
+        "minimumVertex": 17249,
+        "floorFrame": 84,
+        "worstEdge": [
+          13071,
+          13096
+        ],
+        "edgeFrame": 73
+      },
+      "candidate": {
+        "minimumSkinY": -0.013195672542137498,
+        "maximumEdgeRatio": 5.749003440158777,
+        "minimumVertex": 17249,
+        "floorFrame": 84,
+        "worstEdge": [
+          12788,
+          12791
+        ],
+        "edgeFrame": 74
+      },
+      "failures": [
+        {
+          "gate": "all-skin-floor-8mm",
+          "causality": "preexisting-baseline-failure"
+        }
+      ],
+      "status": "preexisting-pending-case-necessary-failure"
+    },
+    {
+      "id": "dumbbell-pullover",
+      "trajectory": "original-source-virtual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.5742790094620818e-7,
+        "maximumEdgeRatio": 6.019357244630433,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 27
+      },
+      "candidate": {
+        "minimumSkinY": 1.5742790094620818e-7,
+        "maximumEdgeRatio": 5.785702973897647,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12756,
+          12791
+        ],
+        "edgeFrame": 32
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    },
+    {
+      "id": "barbell-overhead-press",
+      "trajectory": "original-source-virtual",
+      "frames": 121,
+      "baseline": {
+        "minimumSkinY": 1.328640161796929e-7,
+        "maximumEdgeRatio": 6.107907971610413,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12264,
+          13095
+        ],
+        "edgeFrame": 60
+      },
+      "candidate": {
+        "minimumSkinY": 1.328640161796929e-7,
+        "maximumEdgeRatio": 5.754053569837457,
+        "minimumVertex": 24361,
+        "floorFrame": 0,
+        "worstEdge": [
+          12915,
+          13102
+        ],
+        "edgeFrame": 60
+      },
+      "failures": [],
+      "status": "passed-necessary-physical-only"
+    }
+  ],
+  "elapsedSeconds": 48.276113334,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

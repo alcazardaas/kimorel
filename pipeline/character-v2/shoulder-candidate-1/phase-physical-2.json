@@ -1,0 +1,4432 @@
+{
+  "schema": "kimorel.shoulder-candidate-phase-physical/v1",
+  "status": "all72-phase-physical-pass-pending-case-results-separated-no-native",
+  "candidateCount": 1,
+  "bodyWritten": false,
+  "nativeExported": false,
+  "fullPhysicalAcceptance": false,
+  "scopedEngineeringCount": 72,
+  "selectedIds": [
+    "bodyweight-squat",
+    "push-up",
+    "dumbbell-shoulder-press",
+    "reverse-lunge",
+    "standing-calf-raise",
+    "lateral-lunge",
+    "forearm-plank",
+    "supine-serratus-punch",
+    "single-leg-romanian-deadlift",
+    "split-squat",
+    "standing-hamstring-stretch",
+    "standing-hip-abduction",
+    "standing-hip-extension",
+    "standing-hip-flexion",
+    "side-plank",
+    "bird-dog",
+    "cat-cow",
+    "fire-hydrant",
+    "quadruped-hip-extension",
+    "quadruped-thoracic-rotation",
+    "hollow-body-hold",
+    "prone-hamstring-curl",
+    "prone-hip-extension",
+    "ankle-dorsiflexion-rock",
+    "cervical-lateral-flexion",
+    "cervical-rotation",
+    "chin-tuck",
+    "scapular-retraction",
+    "bench-dip",
+    "bulgarian-split-squat",
+    "forearm-wall-slide",
+    "seated-calf-raise",
+    "seated-trunk-rotation",
+    "shoulder-pendulum",
+    "sit-to-stand",
+    "wall-sit",
+    "bent-over-dumbbell-row",
+    "dumbbell-biceps-curl",
+    "dumbbell-reverse-fly",
+    "dumbbell-reverse-wrist-curl",
+    "dumbbell-side-bend",
+    "dumbbell-wrist-curl",
+    "overhead-triceps-extension",
+    "barbell-bent-over-row",
+    "barbell-conventional-deadlift",
+    "barbell-front-squat",
+    "landmine-press",
+    "landmine-row",
+    "dead-hang",
+    "hanging-knee-raise",
+    "inverted-row",
+    "pull-up",
+    "lying-triceps-extension",
+    "seated-knee-extension",
+    "step-up",
+    "band-chest-press",
+    "band-external-rotation",
+    "band-face-pull",
+    "band-internal-rotation",
+    "band-pull-apart",
+    "band-row",
+    "dumbbell-front-raise",
+    "dumbbell-lateral-raise",
+    "dumbbell-romanian-deadlift",
+    "dumbbell-triceps-kickback",
+    "band-ankle-dorsiflexion",
+    "band-ankle-plantarflexion",
+    "band-hip-adduction",
+    "band-pallof-press",
+    "band-terminal-knee-extension",
+    "band-triceps-pushdown",
+    "half-kneeling-hip-flexor-stretch",
+    "dead-bug",
+    "dumbbell-pullover",
+    "barbell-overhead-press"
+  ],
+  "results": [
+    {
+      "id": "bodyweight-squat",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "id": "bodyweight-squat",
+        "sha256": "14ad291ad8a034baf27a466f310f94ed97fd887e5aa2f8fbe481a5833889d254",
+        "samples": 121,
+        "source": "pipeline/character-v2/exercise-pilot/bodyweight-squat.glb",
+        "sourceSha256": "aa4d75481e1681078b6ba0122d2962937dc1b8515653091f4650c3f58f3b89c4",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 0,
+        "rotationError": 4.7913689682488325e-9,
+        "morphError": 0,
+        "loopErrorMeters": 7.414213449946892e-8,
+        "movementMeters": 0.4642274342949514,
+        "angularMovementRadians": 1.3750169592933696,
+        "edgeRatio": 4.506594162013387,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            17183,
+            17339
+          ],
+          "time": 2,
+          "restMeters": 0.005053719983005689,
+          "posedMeters": 0.022775064971863834
+        },
+        "contacts": {
+          "left": {
+            "minimumY": 5.1223674656097895e-8,
+            "maximumY": 4.3066196083949015e-7,
+            "driftMeters": 3.7943828618339226e-7
+          },
+          "right": {
+            "minimumY": 0.00007169095134022287,
+            "maximumY": 0.00007207179083843981,
+            "driftMeters": 3.8083949821694774e-7
+          }
+        },
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false,
+        "frames": 121,
+        "failures": []
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "push-up",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "id": "push-up",
+        "sha256": "5b1e9b53bc6153dbfb53d2468bafac904c44fb6e1ab63ef036eb75cce5d288e5",
+        "samples": 121,
+        "source": "pipeline/character-v2/exercise-pilot/push-up.glb",
+        "sourceSha256": "96b075f4a9868b8ea6e1d74cd2db347138f1363363d4953f98107d6f48170484",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 0,
+        "rotationError": 7.199538210045375e-8,
+        "morphError": 0,
+        "loopErrorMeters": 3.8140387123272666e-8,
+        "movementMeters": 0.2477989114311765,
+        "angularMovementRadians": 0.5852011186680662,
+        "edgeRatio": 4.468713221056023,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12915,
+            13102
+          ],
+          "time": 0,
+          "restMeters": 0.006621884315775571,
+          "posedMeters": 0.029591301990209814
+        },
+        "contacts": {
+          "left": {
+            "minimumY": 1.7532440915388192e-7,
+            "maximumY": 8.450948298967254e-7,
+            "driftMeters": 6.697704207428434e-7
+          },
+          "right": {
+            "minimumY": 0.00007181724842679309,
+            "maximumY": 0.0000724860639419924,
+            "driftMeters": 6.688155151993169e-7
+          },
+          "leftPalm": {
+            "minimumY": 0.002039842509450347,
+            "maximumY": 0.0023753390948253734,
+            "driftMeters": 0.00033549658537502646
+          },
+          "rightPalm": {
+            "minimumY": 0.002058653240782545,
+            "maximumY": 0.0023784206685139825,
+            "driftMeters": 0.0003197674277314374
+          }
+        },
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false,
+        "frames": 121,
+        "failures": []
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "id": "dumbbell-shoulder-press",
+        "sha256": "5c8eede1bad9da4d76cc1f2a6ddf91f2d7ac296516f48b2f0371de8e50494731",
+        "samples": 121,
+        "source": "pipeline/character-v2/exercise-pilot/dumbbell-shoulder-press.glb",
+        "sourceSha256": "1013c7f16017c34e50df2288291b4458f9d91f171d62cd6649f4434dcc614c42",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 0,
+        "rotationError": 1.1010224920671163e-7,
+        "morphError": 0,
+        "loopErrorMeters": 2.6028693087379587e-9,
+        "movementMeters": 0.4224041980376619,
+        "angularMovementRadians": 1.405487146892449,
+        "edgeRatio": 5.5914303464415145,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12269,
+            13103
+          ],
+          "time": 2,
+          "restMeters": 0.005764741193701594,
+          "posedMeters": 0.03223314884984457
+        },
+        "contacts": {
+          "left": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7,
+            "driftMeters": 0
+          },
+          "right": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054,
+            "driftMeters": 0
+          }
+        },
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false,
+        "frames": 121,
+        "failures": []
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "reverse-lunge",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "id": "reverse-lunge",
+        "sha256": "3d9e52e9ba38886c4a8f79c570621c7148941f57a9cdd18e3a8eb372076eb244",
+        "samples": 121,
+        "source": "assets/exercises/reverse-lunge.glb",
+        "sourceSha256": "37d660a3ce2a27733b77dfe348873eca6a2121fa6bfaa32f3dc8f9f78141637a",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 6.477960872005716e-7,
+        "rotationError": 7.4495964952348e-14,
+        "morphError": 7.81839204766488e-8,
+        "loopErrorMeters": 1.0533983227904545e-7,
+        "movementMeters": 0.6700001909391172,
+        "angularMovementRadians": 1.2703255814311283,
+        "edgeRatio": 4.279122578262883,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            14205,
+            14206
+          ],
+          "time": 2,
+          "restMeters": 0.007336837053355847,
+          "posedMeters": 0.031395225088050725
+        },
+        "contacts": {
+          "left": {
+            "minimumY": 1.0041425654340463e-7,
+            "maximumY": 4.100455764238786e-7,
+            "driftMeters": 3.09631319880474e-7
+          }
+        },
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false,
+        "frames": 121,
+        "failures": []
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "standing-calf-raise",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "id": "standing-calf-raise",
+        "sha256": "504e07abe1693e8fe331a9e82d73c675389a4b0b2644157719b7f2010a5233b6",
+        "samples": 121,
+        "source": "assets/exercises/standing-calf-raise.glb",
+        "sourceSha256": "c9b41a083fdb1244d24e865fadd5e19224a1b3319dde52903ca5357ad6357ab7",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 6.994165753512653e-7,
+        "rotationError": 3.3306690738754696e-15,
+        "morphError": 0,
+        "loopErrorMeters": 1.8173863673388768e-8,
+        "movementMeters": 0.050026909321161654,
+        "angularMovementRadians": 0.32000003862361304,
+        "edgeRatio": 1.507761366042508,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            15704,
+            15705
+          ],
+          "time": 0,
+          "restMeters": 0.006993339787276939,
+          "posedMeters": 0.0105442875508641
+        },
+        "contacts": {
+          "left": {
+            "minimumY": -0.004613308219289916,
+            "maximumY": 0.0017223039220047517,
+            "driftMeters": 0.006335612141294668
+          },
+          "right": {
+            "minimumY": -0.0046117862419301076,
+            "maximumY": 0.0017280777909021022,
+            "driftMeters": 0.00633986403283221
+          }
+        },
+        "heelRiseMeters": 0.0504998656055441,
+        "anatomicalValidation": false,
+        "humanApproval": false,
+        "frames": 121,
+        "failures": []
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "lateral-lunge",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "id": "lateral-lunge",
+        "sha256": "4e89b0f83a68c2947d1f30276d3e728d72b1ceb0dcf70a57dc58c8aed0080dc3",
+        "samples": 121,
+        "source": "assets/exercises/lateral-lunge.glb",
+        "sourceSha256": "6dbb983b29ddeedac1d2897b11918c9a97c2b2481cb3075b617be20e44df3111",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 6.594161364292936e-7,
+        "rotationError": 7.142275659788311e-10,
+        "morphError": 1.2637559354544692e-7,
+        "loopErrorMeters": 1.0533982687112665e-7,
+        "movementMeters": 0.3740473790708737,
+        "angularMovementRadians": 0.5946366682084636,
+        "edgeRatio": 3.30871952199628,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            14205,
+            14206
+          ],
+          "time": 2,
+          "restMeters": 0.007336837053355847,
+          "posedMeters": 0.024275535988144154
+        },
+        "contacts": {
+          "left": {
+            "minimumY": 5.563724573536682e-7,
+            "maximumY": 6.977200180252607e-7,
+            "driftMeters": 1.413475606715925e-7
+          },
+          "right": {
+            "minimumY": 0.00007219950334266985,
+            "maximumY": 0.00007246693289851211,
+            "driftMeters": 2.674295558422607e-7
+          }
+        },
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false,
+        "frames": 121,
+        "failures": []
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "forearm-plank",
+      "family": "catalog-v2-basic-repair-1",
+      "candidate": {
+        "anatomicalPatchContacts": {
+          "leftForearm": {
+            "minimumY": 0.000041288994077493067,
+            "maximumY": 0.000041288994077493067
+          },
+          "rightForearm": {
+            "minimumY": -0.00010718633732359137,
+            "maximumY": -0.00010718633732359137
+          }
+        },
+        "minimumSkinY": -0.00010718633732359137,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "supine-serratus-punch",
+      "family": "catalog-v2-serratus-contact-1",
+      "candidate": {
+        "anatomicalPatchContacts": {
+          "back": {
+            "minimumY": 0.007629166488501832,
+            "maximumY": 0.007629166488501832
+          },
+          "sacrum": {
+            "minimumY": -0.004307888317003543,
+            "maximumY": -0.004307888317003543
+          },
+          "leftSole": {
+            "minimumY": 3.5003834332469896e-7,
+            "maximumY": 3.5003834332469896e-7
+          },
+          "rightSole": {
+            "minimumY": 0.00007199371570069425,
+            "maximumY": 0.00007199371570069425
+          }
+        },
+        "minimumSkinY": -0.007640847275598377,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "family": "catalog-v2-basic-standing-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 3.6283974384071493e-7,
+            "maximumY": 6.296106981745764e-7,
+            "driftMeters": 2.6677095433386144e-7,
+            "vertices": 573
+          }
+        },
+        "minimumSkinY": 3.6283974384071493e-7,
+        "maximumSolePlanarDriftMeters": 6.444212167020259e-7,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "split-squat",
+      "family": "catalog-v2-basic-standing-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": -9.437355992687746e-8,
+            "maximumY": 2.9900393710285966e-7,
+            "driftMeters": 3.933774970297371e-7,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007147481055577373,
+            "maximumY": 0.00007180009262563666,
+            "driftMeters": 3.2528206986293107e-7,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": -9.437355992687746e-8,
+        "maximumSolePlanarDriftMeters": 3.7608179231929384e-7,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "family": "catalog-v2-basic-standing-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 4.83002910597885e-7,
+            "maximumY": 4.83002910597885e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007201183584958082,
+            "maximumY": 0.00007201183584958082,
+            "driftMeters": 0,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": 4.83002910597885e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "standing-hip-abduction",
+      "family": "catalog-v2-basic-standing-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 6.288915603662459e-7,
+            "maximumY": 6.288915603662459e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          }
+        },
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "standing-hip-extension",
+      "family": "catalog-v2-basic-standing-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 6.288915603662459e-7,
+            "maximumY": 6.288915603662459e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          }
+        },
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "standing-hip-flexion",
+      "family": "catalog-v2-basic-standing-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 6.288915603662459e-7,
+            "maximumY": 6.288915603662459e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          }
+        },
+        "minimumSkinY": 6.288915603662459e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "side-plank",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "side-plank",
+        "family": "side-support",
+        "supports": [
+          {
+            "bone": "left_foot",
+            "patch": "sideFoot:left_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 262,
+            "samples": 121,
+            "minimumY": -0.004709216935588845,
+            "maximumY": -0.004709216935588845,
+            "driftMeters": 0
+          },
+          {
+            "bone": "right_foot",
+            "patch": "sideFoot:right_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 262,
+            "samples": 121,
+            "minimumY": -0.004709141532137973,
+            "maximumY": -0.004709141532137973,
+            "driftMeters": 0
+          },
+          {
+            "bone": "left_forearm",
+            "patch": "forearm:left_forearm",
+            "from": 0,
+            "to": 1,
+            "vertices": 154,
+            "samples": 121,
+            "minimumY": -0.0003173833361949088,
+            "maximumY": -0.0003173833361949088,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.004709216935588845,
+        "rootInterval": {
+          "lower": -0.0032907830644111555,
+          "upper": 0.00831738333619491,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "bird-dog",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "bird-dog",
+        "family": "quadruped",
+        "supports": [
+          {
+            "bone": "right_hand",
+            "patch": "palm:right_hand",
+            "from": 0,
+            "to": 0.5,
+            "vertices": 15,
+            "samples": 61,
+            "minimumY": 0.004663531226337603,
+            "maximumY": 0.004663545438448345,
+            "driftMeters": 1.4212110742602146e-8
+          },
+          {
+            "bone": "left_shin",
+            "patch": "patella:left_shin",
+            "from": 0,
+            "to": 0.5,
+            "vertices": 309,
+            "samples": 61,
+            "minimumY": -0.003328161697778484,
+            "maximumY": -0.0033281428586889998,
+            "driftMeters": 1.8839089484159327e-8
+          },
+          {
+            "bone": "left_hand",
+            "patch": "palm:left_hand",
+            "from": 0.5,
+            "to": 1,
+            "vertices": 16,
+            "samples": 61,
+            "minimumY": 0.004647824475566433,
+            "maximumY": 0.004647824475566433,
+            "driftMeters": 0
+          },
+          {
+            "bone": "right_shin",
+            "patch": "patella:right_shin",
+            "from": 0.5,
+            "to": 1,
+            "vertices": 310,
+            "samples": 61,
+            "minimumY": -0.003324115216216091,
+            "maximumY": -0.003324115216216091,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.004663564566499645,
+        "rootInterval": {
+          "lower": -0.003336435433500355,
+          "upper": 0.003336454561551655,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 3.214180508002142e-8,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "cat-cow",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "cat-cow",
+        "family": "quadruped",
+        "supports": [
+          {
+            "bone": "left_hand",
+            "patch": "palm:left_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 16,
+            "samples": 121,
+            "minimumY": 0.0035109725349857564,
+            "maximumY": 0.0035555215555296044,
+            "driftMeters": 0.00004454902054384794
+          },
+          {
+            "bone": "right_hand",
+            "patch": "palm:right_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 15,
+            "samples": 121,
+            "minimumY": 0.003526602805055737,
+            "maximumY": 0.0035707867615280353,
+            "driftMeters": 0.00004418395647229822
+          },
+          {
+            "bone": "left_shin",
+            "patch": "patella:left_shin",
+            "from": 0,
+            "to": 1,
+            "vertices": 309,
+            "samples": 121,
+            "minimumY": -0.0035706660829682778,
+            "maximumY": -0.0014895712224620703,
+            "driftMeters": 0.0020810948605062074
+          },
+          {
+            "bone": "right_shin",
+            "patch": "patella:right_shin",
+            "from": 0,
+            "to": 1,
+            "vertices": 310,
+            "samples": 121,
+            "minimumY": -0.003544241229286241,
+            "maximumY": -0.001484566824592761,
+            "driftMeters": 0.00205967440469348
+          },
+          {
+            "bone": "left_foot",
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 573,
+            "samples": 121,
+            "minimumY": 0.00038376813720599097,
+            "maximumY": 0.0003840995515437713,
+            "driftMeters": 3.3141433778034746e-7
+          },
+          {
+            "bone": "right_foot",
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 577,
+            "samples": 121,
+            "minimumY": 0.00045541317612782933,
+            "maximumY": 0.0004557359254929831,
+            "driftMeters": 3.227493651537794e-7
+          }
+        ],
+        "minimumSkinY": -0.0035706660829682778,
+        "rootInterval": {
+          "lower": -0.004429333917031722,
+          "upper": 0.004429213238471965,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0.00021910545885036223,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {
+          "spine": 0.2800000856636401,
+          "chest": 0.12000011634863714
+        },
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "fire-hydrant",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "fire-hydrant",
+        "family": "quadruped",
+        "supports": [
+          {
+            "bone": "left_hand",
+            "patch": "palm:left_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 16,
+            "samples": 121,
+            "minimumY": 0.003980169352222154,
+            "maximumY": 0.003980169352222154,
+            "driftMeters": 0
+          },
+          {
+            "bone": "right_hand",
+            "patch": "palm:right_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 15,
+            "samples": 121,
+            "minimumY": 0.003995876116165063,
+            "maximumY": 0.003995876116165063,
+            "driftMeters": 0
+          },
+          {
+            "bone": "left_shin",
+            "patch": "patella:left_shin",
+            "from": 0,
+            "to": 1,
+            "vertices": 309,
+            "samples": 121,
+            "minimumY": -0.003995868281792542,
+            "maximumY": -0.003995868281792542,
+            "driftMeters": 0
+          },
+          {
+            "bone": "left_foot",
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 573,
+            "samples": 121,
+            "minimumY": 0.000870163414647112,
+            "maximumY": 0.000870163414647112,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.003995868281792542,
+        "rootInterval": {
+          "lower": -0.004004131718207458,
+          "upper": 0.004004123883834938,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "quadruped-hip-extension",
+        "family": "quadruped",
+        "supports": [
+          {
+            "bone": "left_hand",
+            "patch": "palm:left_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 16,
+            "samples": 121,
+            "minimumY": 0.004514329220172746,
+            "maximumY": 0.004514329220172746,
+            "driftMeters": 0
+          },
+          {
+            "bone": "right_hand",
+            "patch": "palm:right_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 15,
+            "samples": 121,
+            "minimumY": 0.00453003597607771,
+            "maximumY": 0.00453003597607771,
+            "driftMeters": 0
+          },
+          {
+            "bone": "left_shin",
+            "patch": "patella:left_shin",
+            "from": 0,
+            "to": 1,
+            "vertices": 309,
+            "samples": 121,
+            "minimumY": -0.0034616503632513163,
+            "maximumY": -0.0034616503632513163,
+            "driftMeters": 0
+          },
+          {
+            "bone": "left_foot",
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 573,
+            "samples": 121,
+            "minimumY": 0.0014043719946781295,
+            "maximumY": 0.0014043719946781295,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.004530077458131741,
+        "rootInterval": {
+          "lower": -0.003469922541868259,
+          "upper": 0.0034699640239222902,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "quadruped-thoracic-rotation",
+        "family": "quadruped",
+        "supports": [
+          {
+            "bone": "left_hand",
+            "patch": "palm:left_hand",
+            "from": 0,
+            "to": 1,
+            "vertices": 16,
+            "samples": 121,
+            "minimumY": 0.0039145590438426645,
+            "maximumY": 0.0040603067194365,
+            "driftMeters": 0.0001457476755938351
+          },
+          {
+            "bone": "left_shin",
+            "patch": "patella:left_shin",
+            "from": 0,
+            "to": 1,
+            "vertices": 309,
+            "samples": 121,
+            "minimumY": -0.004060301044762552,
+            "maximumY": -0.004060301044762552,
+            "driftMeters": 0
+          },
+          {
+            "bone": "right_shin",
+            "patch": "patella:right_shin",
+            "from": 0,
+            "to": 1,
+            "vertices": 310,
+            "samples": 121,
+            "minimumY": -0.004056254605446672,
+            "maximumY": -0.004056254605446672,
+            "driftMeters": 0
+          },
+          {
+            "bone": "left_foot",
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 573,
+            "samples": 121,
+            "minimumY": 0.0008057291672937776,
+            "maximumY": 0.0008057291672937776,
+            "driftMeters": 0
+          },
+          {
+            "bone": "right_foot",
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "vertices": 577,
+            "samples": 121,
+            "minimumY": 0.0008773708950227804,
+            "maximumY": 0.0008773708950227804,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.004060301044762552,
+        "rootInterval": {
+          "lower": -0.003939698955237448,
+          "upper": 0.003939693280563501,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0.0014857979363404892,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {
+          "chest": 0.4500002227350316
+        },
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "hollow-body-hold",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "hollow-body-hold",
+        "family": "supine",
+        "supports": [
+          {
+            "bone": "pelvis",
+            "patch": "sacrum",
+            "from": 0,
+            "to": 1,
+            "vertices": 126,
+            "samples": 121,
+            "minimumY": 0.004572211146507809,
+            "maximumY": 0.004572211146507809,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.0045723090677437924,
+        "rootInterval": {
+          "lower": -0.0034276909322562077,
+          "upper": 0.003427788853492191,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "prone-hamstring-curl",
+        "family": "prone",
+        "supports": [
+          {
+            "bone": "pelvis",
+            "patch": "pelvisFront",
+            "from": 0,
+            "to": 1,
+            "vertices": 72,
+            "samples": 121,
+            "minimumY": 0.007541336665129952,
+            "maximumY": 0.007541336665129952,
+            "driftMeters": 0
+          },
+          {
+            "bone": "chest",
+            "patch": "chestFront",
+            "from": 0,
+            "to": 1,
+            "vertices": 11,
+            "samples": 121,
+            "minimumY": -0.007419529487272955,
+            "maximumY": -0.007419529487272955,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.007541375535404601,
+        "rootInterval": {
+          "lower": -0.00045862446459539897,
+          "upper": 0.00045866333487004814,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "prone-hip-extension",
+      "family": "catalog-v2-floor-root-1",
+      "candidate": {
+        "id": "prone-hip-extension",
+        "family": "prone",
+        "supports": [
+          {
+            "bone": "pelvis",
+            "patch": "pelvisFront",
+            "from": 0,
+            "to": 1,
+            "vertices": 72,
+            "samples": 121,
+            "minimumY": 0.006477513734084856,
+            "maximumY": 0.007351804787208008,
+            "driftMeters": 0.0008742910531231518
+          },
+          {
+            "bone": "chest",
+            "patch": "chestFront",
+            "from": 0,
+            "to": 1,
+            "vertices": 11,
+            "samples": 121,
+            "minimumY": -0.007229986725360435,
+            "maximumY": -0.007229986725360435,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.007351832779846998,
+        "rootInterval": {
+          "lower": -0.0006481672201530024,
+          "upper": 0.0006481952127919922,
+          "rootY": 0,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "ankle-dorsiflexion-rock",
+      "family": "catalog-v2-standing-articulation-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 2.7291980930418958e-8,
+            "maximumY": 2.9757755289419596e-7,
+            "driftMeters": 2.70285571963777e-7,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007176515615785889,
+            "maximumY": 0.00007194797605199893,
+            "driftMeters": 1.8281989414004052e-7,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": 2.7291980930418958e-8,
+        "maximumSolePlanarDriftMeters": 3.542128867994876e-7,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "cervical-lateral-flexion",
+      "family": "catalog-v2-standing-articulation-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054,
+            "driftMeters": 0,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "cervical-rotation",
+      "family": "catalog-v2-standing-articulation-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054,
+            "driftMeters": 0,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "chin-tuck",
+      "family": "catalog-v2-standing-articulation-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054,
+            "driftMeters": 0,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "scapular-retraction",
+      "family": "catalog-v2-standing-articulation-1",
+      "candidate": {
+        "fixedSoleContacts": {
+          "left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7,
+            "driftMeters": 0,
+            "vertices": 573
+          },
+          "right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054,
+            "driftMeters": 0,
+            "vertices": 577
+          }
+        },
+        "minimumSkinY": 4.428858910148631e-7,
+        "maximumSolePlanarDriftMeters": 0,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "bench-dip",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "bench-dip",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": -3.2291391210449716e-7,
+        "edgeRatio": 4.528685888639867,
+        "maximumPropPenetration": 0,
+        "maximumGroundPlanarDrift": 3.069502920727274e-7,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": -3.2291391210449716e-7,
+            "maximum": 3.3222469527152687e-7,
+            "maximumGap": 3.3222469527152687e-7
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007131176411790709,
+            "maximum": 0.00007197689637828894,
+            "maximumGap": 0.00007197689637828894
+          },
+          {
+            "patch": "palm:left_hand",
+            "prop": "bench",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.30000000000000004,
+              0.1
+            ],
+            "plane": 0.45,
+            "samples": 121,
+            "vertices": 16,
+            "minimum": 0.0047541288582714225,
+            "maximum": 0.005232294536467064,
+            "maximumGap": 0.005232294536467064
+          },
+          {
+            "patch": "palm:right_hand",
+            "prop": "bench",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.30000000000000004,
+              0.1
+            ],
+            "plane": 0.45,
+            "samples": 121,
+            "vertices": 15,
+            "minimum": 0.004754700878711882,
+            "maximum": 0.00522760288655949,
+            "maximumGap": 0.00522760288655949
+          }
+        ],
+        "authoredGoals": [
+          {
+            "bone": "pelvis",
+            "axis": 1,
+            "minMeters": 0.14,
+            "maxMeters": 0.16,
+            "mode": "travel",
+            "maximum": 0.15000008642673118
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "bulgarian-split-squat",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": -1.0597371268364353e-7,
+        "edgeRatio": 4.389326645809483,
+        "maximumPropPenetration": 0.0020519415903262894,
+        "maximumGroundPlanarDrift": 3.631217784239027e-7,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": -1.0597371268364353e-7,
+            "maximum": 3.964701520853958e-7,
+            "maximumGap": 3.964701520853958e-7
+          },
+          {
+            "patch": "sole:right_foot",
+            "prop": "bench",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.95,
+              -0.55
+            ],
+            "plane": 0.45,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007158268388091082,
+            "maximum": 0.0000719978543750055,
+            "maximumGap": 0.0000719978543750055
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "forearm-wall-slide",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "forearm-wall-slide",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.5169825296717425,
+        "maximumPropPenetration": 0.006370849285477154,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": 4.428858910148631e-7,
+            "maximum": 4.428858910148631e-7,
+            "maximumGap": 4.428858910148631e-7
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007208449329921054,
+            "maximum": 0.00007208449329921054,
+            "maximumGap": 0.00007208449329921054
+          },
+          {
+            "patch": "forearm:left_forearm",
+            "prop": "wall",
+            "from": 0,
+            "to": 1,
+            "axis": 2,
+            "face": -1,
+            "tolerance": 0.008,
+            "ground": false,
+            "bounds": [
+              -0.6,
+              0.6,
+              0,
+              2,
+              0.3,
+              0.39999999999999997
+            ],
+            "plane": 0.3,
+            "samples": 121,
+            "vertices": 154,
+            "minimum": -0.10156156396029453,
+            "maximum": -0.09237116893270389,
+            "maximumGap": 0.000813715416618066
+          },
+          {
+            "patch": "forearm:right_forearm",
+            "prop": "wall",
+            "from": 0,
+            "to": 1,
+            "axis": 2,
+            "face": -1,
+            "tolerance": 0.008,
+            "ground": false,
+            "bounds": [
+              -0.6,
+              0.6,
+              0,
+              2,
+              0.3,
+              0.39999999999999997
+            ],
+            "plane": 0.3,
+            "samples": 121,
+            "vertices": 145,
+            "minimum": -0.10194004488300973,
+            "maximum": -0.09369160838340351,
+            "maximumGap": 0.0011019710643327962
+          }
+        ],
+        "authoredGoals": [
+          {
+            "bone": "left_hand",
+            "axis": 1,
+            "minMeters": 0.19,
+            "maxMeters": 0.21,
+            "mode": "travel",
+            "maximum": 0.20000035709136155
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "seated-calf-raise",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "seated-calf-raise",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": -0.0046132587971870614,
+        "edgeRatio": 4.327163767793243,
+        "maximumPropPenetration": 0.014968343317105726,
+        "maximumGroundPlanarDrift": 0.007535786587896998,
+        "supports": [
+          {
+            "patch": "forefoot:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 211,
+            "minimum": -0.0046132587971870614,
+            "maximum": 0.0017225564914637621,
+            "maximumGap": 0.0017225564914637621
+          },
+          {
+            "patch": "forefoot:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 214,
+            "minimum": -0.004611736822913187,
+            "maximum": 0.0017283302518181307,
+            "maximumGap": 0.0017283302518181307
+          },
+          {
+            "patch": "seat",
+            "prop": "bench",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.36,
+              0.04000000000000001
+            ],
+            "plane": 0.45,
+            "samples": 121,
+            "vertices": 450,
+            "minimum": 0.022523199145582817,
+            "maximum": 0.024051795393137176,
+            "maximumGap": 0.024051795393137176
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "seated-trunk-rotation",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "seated-trunk-rotation",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.819638611298915e-7,
+        "edgeRatio": 4.401818891327965,
+        "maximumPropPenetration": 0.014968343317105726,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": 4.819638611298915e-7,
+            "maximum": 4.819638611298915e-7,
+            "maximumGap": 4.819638611298915e-7
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007212637623919306,
+            "maximum": 0.00007212637623919306,
+            "maximumGap": 0.00007212637623919306
+          },
+          {
+            "patch": "seat",
+            "prop": "bench",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.36,
+              0.04000000000000001
+            ],
+            "plane": 0.45,
+            "samples": 121,
+            "vertices": 450,
+            "minimum": 0.022523199145582817,
+            "maximum": 0.022523199145582817,
+            "maximumGap": 0.022523199145582817
+          }
+        ],
+        "authoredGoals": [
+          {
+            "bone": "chest",
+            "minRadians": 0.25,
+            "mode": "angle",
+            "maximum": 0.49999996746414727
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "shoulder-pendulum",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "shoulder-pendulum",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.298698569622089e-7,
+        "edgeRatio": 4.73507507221515,
+        "maximumPropPenetration": 0,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": 4.298698569622089e-7,
+            "maximum": 4.298698569622089e-7,
+            "maximumGap": 4.298698569622089e-7
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007207618261997548,
+            "maximum": 0.00007207618261997548,
+            "maximumGap": 0.00007207618261997548
+          },
+          {
+            "patch": "palm:left_hand",
+            "prop": "pendulum-table",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              0.26,
+              0.66,
+              0.87,
+              0.93,
+              0.21999999999999997,
+              0.62
+            ],
+            "plane": 0.93,
+            "samples": 121,
+            "vertices": 16,
+            "minimum": 0.01871356146860992,
+            "maximum": 0.01871356146860992,
+            "maximumGap": 0.01871356146860992
+          }
+        ],
+        "authoredGoals": [
+          {
+            "bone": "right_hand",
+            "axis": 0,
+            "minMeters": 0.05,
+            "maxMeters": 0.07,
+            "mode": "travel",
+            "maximum": 0.06000009001957596
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "sit-to-stand",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "sit-to-stand",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 1.0640212025868345e-7,
+        "edgeRatio": 4.395536613686503,
+        "maximumPropPenetration": 0.013065803857656377,
+        "maximumGroundPlanarDrift": 3.623332269220292e-7,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": 1.0640212025868345e-7,
+            "maximum": 6.42850351419838e-7,
+            "maximumGap": 6.42850351419838e-7
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007174360656397177,
+            "maximum": 0.00007228534670330675,
+            "maximumGap": 0.00007228534670330675
+          },
+          {
+            "patch": "seat",
+            "prop": "bench",
+            "from": 0,
+            "to": 0,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.32,
+              0.08000000000000002
+            ],
+            "plane": 0.45,
+            "samples": 1,
+            "vertices": 450,
+            "minimum": 0.015404577369080241,
+            "maximum": 0.015404577369080241,
+            "maximumGap": 0.015404577369080241
+          },
+          {
+            "patch": "seat",
+            "prop": "bench",
+            "from": 1,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.32,
+              0.08000000000000002
+            ],
+            "plane": 0.45,
+            "samples": 1,
+            "vertices": 450,
+            "minimum": 0.015404574967113172,
+            "maximum": 0.015404574967113172,
+            "maximumGap": 0.015404574967113172
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "wall-sit",
+      "family": "catalog-v2-support-mobility-1",
+      "candidate": {
+        "id": "wall-sit",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": -7.495709133768791e-8,
+        "edgeRatio": 4.411476028652885,
+        "maximumPropPenetration": 0.006274157951362019,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": -7.495709133768791e-8,
+            "maximum": -7.495709133768791e-8,
+            "maximumGap": 7.495709133768791e-8
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007156732062564043,
+            "maximum": 0.00007156732062564043,
+            "maximumGap": 0.00007156732062564043
+          },
+          {
+            "patch": "back",
+            "prop": "wall",
+            "from": 0,
+            "to": 1,
+            "axis": 2,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.6,
+              0.6,
+              0,
+              2,
+              -0.29,
+              -0.19
+            ],
+            "plane": -0.19,
+            "samples": 121,
+            "vertices": 15,
+            "minimum": 0.020150216737468862,
+            "maximum": 0.020150216737468862,
+            "maximumGap": 0.020150216737468862
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "bent-over-dumbbell-row",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "bent-over-dumbbell-row",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 5.284488313293811e-7,
+        "edgeRatio": 4.978154928048918,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177705952689974
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 14541,
+          "local": [
+            -0.11228068498187205,
+            0.011063975790147285,
+            -0.06391439626526536
+          ],
+          "time": 1.9333333333333333
+        },
+        "maximumGripGap": 0.0000018965258360703618,
+        "minimumHeadClearance": 0.4949396489972795,
+        "maximumBodyPenetration": 0.0027193150181279574,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 5.284488313293811e-7,
+            "maximumY": 5.284488313293811e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007217427994724024,
+            "maximumY": 0.00007217427994724024
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000018598953868721735,
+          "minimumActualHeadClearance": 0.49493968200282173,
+          "maximumActualNonGripPenetration": 0.0027193221227644476
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "dumbbell-biceps-curl",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.978137818739787,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0.23333333333333334,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776881575483985
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000011861158475366673,
+        "minimumHeadClearance": 0.4663965189709022,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000012653931980993738,
+          "minimumActualHeadClearance": 0.4663965047403985,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "dumbbell-reverse-fly",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.877265500601025e-7,
+        "edgeRatio": 4.978171981009014,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177723689223746
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000017251365303887212,
+        "minimumHeadClearance": 0.6525116691936824,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.877265500601025e-7,
+            "maximumY": 4.877265500601025e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007213348845802256,
+            "maximumY": 0.00007213348845802256
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "left_hand",
+            "axis": 0,
+            "minMeters": 0.4,
+            "maxMeters": 0.55,
+            "mode": "travel",
+            "maximum": 0.4330670606810886
+          }
+        ],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000016749910361039955,
+          "minimumActualHeadClearance": 0.6525116726853534,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "dumbbell-reverse-wrist-curl",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.978094147121622,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177642735338643
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000024757002484131208,
+        "minimumHeadClearance": 0.46225029089795144,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "left_hand",
+            "minRadians": 0.45,
+            "mode": "angle",
+            "maximum": 0.49999973201144365
+          },
+          {
+            "bone": "right_hand",
+            "minRadians": 0.45,
+            "mode": "angle",
+            "maximum": 0.49999973201144365
+          }
+        ],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.000002589044604935087,
+          "minimumActualHeadClearance": 0.4622502789079807,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "dumbbell-side-bend",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.978138038994562,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.00517768838663216
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000015028456403394508,
+        "minimumHeadClearance": 0.8048675056619053,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "spine",
+            "minRadians": 0.2,
+            "mode": "angle",
+            "maximum": 0.2200000463120328
+          },
+          {
+            "bone": "chest",
+            "minRadians": 0.1,
+            "mode": "angle",
+            "maximum": 0.34000006597741456
+          },
+          {
+            "bone": "head",
+            "axis": 0,
+            "minMeters": 0.12,
+            "maxMeters": 0.2,
+            "mode": "travel",
+            "maximum": 0.14023443190419502
+          }
+        ],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000014667991127641222,
+          "minimumActualHeadClearance": 0.8048674823071933,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "dumbbell-wrist-curl",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.978141310749553,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776917895365576
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000019277807485826304,
+        "minimumHeadClearance": 0.49100230590092786,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "left_hand",
+            "minRadians": 0.45,
+            "mode": "angle",
+            "maximum": 0.4999997683240945
+          },
+          {
+            "bone": "right_hand",
+            "minRadians": 0.45,
+            "mode": "angle",
+            "maximum": 0.4999997683240945
+          }
+        ],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000019880588347231942,
+          "minimumActualHeadClearance": 0.49100226189497326,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "family": "catalog-v2-standing-loads-1",
+      "candidate": {
+        "id": "overhead-triceps-extension",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 5.867182403365597,
+        "worstEdge": {
+          "vertices": [
+            12756,
+            12791
+          ],
+          "time": 0,
+          "restMeters": 0.00783234477324937,
+          "posedMeters": 0.04595379543070121
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000028889539107380957,
+        "minimumHeadClearance": 0.1584408426947744,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "left_forearm",
+            "minRadians": 1.2,
+            "mode": "angle",
+            "maximum": 1.7035285258319153
+          },
+          {
+            "bone": "right_forearm",
+            "minRadians": 1.2,
+            "mode": "angle",
+            "maximum": 1.7035285258319153
+          },
+          {
+            "bone": "left_upper_arm",
+            "minRadians": 0,
+            "maxRadians": 0.001,
+            "mode": "angle",
+            "maximum": 0.00032370002640625165
+          },
+          {
+            "bone": "right_upper_arm",
+            "minRadians": 0,
+            "maxRadians": 0.001,
+            "mode": "angle",
+            "maximum": 0.00032370002640625165
+          }
+        ],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000029353618651722924,
+          "minimumActualHeadClearance": 0.15844089604670575,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "barbell-bent-over-row",
+      "family": "catalog-v2-shared-loads-1",
+      "candidate": {
+        "id": "barbell-bent-over-row",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0,
+        "rootInterval": {
+          "lower": -0.00800048772655006,
+          "upper": 0.007927866511541978,
+          "feasible": true
+        },
+        "minimumSkinY": 4.877265500601025e-7,
+        "edgeRatio": 4.978165610033098,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051777170628651056
+        },
+        "maximumGripDrift": 3.0380280768887773e-7,
+        "maximumHandGap": 0.00005356014620345323,
+        "minimumShaftClearance": 0.03440113192888533,
+        "minimumPlateClearance": 0.10842893368098527,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 0.5516391062736511,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "left": {
+            "minimumY": 4.877265500601025e-7,
+            "maximumY": 4.877265500601025e-7
+          },
+          "right": {
+            "minimumY": 0.00007213348845802256,
+            "maximumY": 0.00007213348845802256
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "barbell",
+            "axis": 1,
+            "minMeters": 0.31,
+            "maxMeters": 0.33,
+            "mode": "travel",
+            "maximum": 0.3199999928474426
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "family": "catalog-v2-shared-loads-1",
+      "candidate": {
+        "id": "barbell-conventional-deadlift",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.00564451632051325,
+        "rootInterval": {
+          "lower": 0.0033608472064003995,
+          "upper": 0.007927699737319518,
+          "feasible": true
+        },
+        "minimumSkinY": 0.005644527047278506,
+        "edgeRatio": 4.9781411579766175,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177691630639667
+        },
+        "maximumGripDrift": 3.0736907916005177e-7,
+        "maximumHandGap": 0.000054215989756585536,
+        "minimumShaftClearance": 0.007571244810580097,
+        "minimumPlateClearance": 0.22102431897519537,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 0.007283669114112851,
+        "maximumFloorPhaseError": 0.0027163308858871495,
+        "maximumSolePlanarDrift": 8.577831945677184e-7,
+        "supports": {
+          "left": {
+            "minimumY": 0.005644527047278506,
+            "maximumY": 0.005645173148888813
+          },
+          "right": {
+            "minimumY": 0.00571616090007602,
+            "maximumY": 0.0057168165831937325
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "barbell",
+            "axis": 1,
+            "minMeters": 0.69,
+            "maxMeters": 0.72,
+            "mode": "travel",
+            "maximum": 0.6979999989271164
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "barbell-front-squat",
+      "family": "catalog-v2-shared-loads-1",
+      "candidate": {
+        "id": "barbell-front-squat",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0,
+        "rootInterval": {
+          "lower": -0.008000146230340392,
+          "upper": 0.007927968478048927,
+          "feasible": true
+        },
+        "minimumSkinY": 1.4623034039207283e-7,
+        "edgeRatio": 4.9780884248763275,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177636783715209
+        },
+        "maximumGripDrift": 4.6755896647215273e-7,
+        "maximumHandGap": 0.00005361015564335665,
+        "minimumShaftClearance": -0.0010979672709509909,
+        "minimumPlateClearance": 0.1018746987323732,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0.01502801268897214,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 0.9397270345687866,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 3.180994957024952e-7,
+        "supports": {
+          "left": {
+            "minimumY": 1.4623034039207283e-7,
+            "maximumY": 3.9285942841742194e-7
+          },
+          "right": {
+            "minimumY": 0.00007178771519896279,
+            "maximumY": 0.00007203152195107282
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "pelvis",
+            "axis": 1,
+            "minMeters": 0.32,
+            "maxMeters": 0.42,
+            "mode": "travel",
+            "maximum": 0.4000000756329929
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "landmine-press",
+      "family": "catalog-v2-shared-loads-1",
+      "candidate": {
+        "id": "landmine-press",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.005644546280529654,
+        "rootInterval": {
+          "lower": 0.0033609878205565534,
+          "upper": 0.007928065077302197,
+          "feasible": true
+        },
+        "minimumSkinY": 0.005644839621577323,
+        "edgeRatio": 5.10658971234991,
+        "worstEdge": {
+          "vertices": [
+            15678,
+            15849
+          ],
+          "time": 1.4333333333333333,
+          "restMeters": 0.007472714854145985,
+          "posedMeters": 0.03816008879750624
+        },
+        "maximumGripDrift": 0.0027164415484047535,
+        "maximumHandGap": 0.00021175816530367812,
+        "minimumShaftClearance": 0.000934514943284101,
+        "minimumPlateClearance": 0.11101593182827002,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 0.11174801093710872,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "left": {
+            "minimumY": 0.005644839621577323,
+            "maximumY": 0.005644839621577323
+          },
+          "right": {
+            "minimumY": 0.005716481203227456,
+            "maximumY": 0.005716481203227456
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "right_hand_landmine_grip",
+            "axis": 1,
+            "minMeters": 0.3,
+            "maxMeters": 0.36,
+            "mode": "travel",
+            "maximum": 0.33639108658828687
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "landmine-row",
+      "family": "catalog-v2-shared-loads-1",
+      "candidate": {
+        "id": "landmine-row",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.005644535988654723,
+        "rootInterval": {
+          "lower": 0.0033614990253317076,
+          "upper": 0.007928008557600192,
+          "feasible": true
+        },
+        "minimumSkinY": 0.005644882468238292,
+        "edgeRatio": 4.978144006444614,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177694593289467
+        },
+        "maximumGripDrift": 0.00271696303863915,
+        "maximumHandGap": 0.0002966841606860081,
+        "minimumShaftClearance": 0.027991420658504265,
+        "minimumPlateClearance": 0.1863387913315126,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 0.10897085677484342,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "left": {
+            "minimumY": 0.005644882468238292,
+            "maximumY": 0.005644882468238292
+          },
+          "right": {
+            "minimumY": 0.005716527431054531,
+            "maximumY": 0.005716527431054531
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "right_hand_landmine_grip",
+            "axis": 1,
+            "minMeters": 0.3,
+            "maxMeters": 0.36,
+            "mode": "travel",
+            "maximum": 0.34676239801797215
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dead-hang",
+      "family": "catalog-v2-final-supports-1",
+      "candidate": {
+        "id": "dead-hang",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.008360825972383967,
+        "rootInterval": {
+          "lower": 0.006360596981102925,
+          "upper": 0.010360596913051572,
+          "feasible": true
+        },
+        "minimumSkinY": 0.34336120462249853,
+        "edgeRatio": 5.065056533452135,
+        "worstEdge": {
+          "vertices": [
+            12269,
+            13103
+          ],
+          "time": 0,
+          "restMeters": 0.005764741193701594,
+          "posedMeters": 0.02919874004681892
+        },
+        "maximumGripDrift": 4.3422954676770856e-7,
+        "maximumPalmGap": 0.01130996332282337,
+        "minimumShaftClearance": 0.0332361541984412,
+        "minimumSuspendedFootY": 0.34336120462249853,
+        "supports": {},
+        "maximumGroundPatchPlanarDrift": 0,
+        "maximumWheelPenetration": 0,
+        "maximumRollingError": 0,
+        "minimumWheelGround": null,
+        "maximumWheelGround": null,
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "hanging-knee-raise",
+      "family": "catalog-v2-final-supports-1",
+      "candidate": {
+        "id": "hanging-knee-raise",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.008360825972383967,
+        "rootInterval": {
+          "lower": 0.006360596981102925,
+          "upper": 0.010360596913051572,
+          "feasible": true
+        },
+        "minimumSkinY": 0.38836098432803107,
+        "edgeRatio": 5.065056533452135,
+        "worstEdge": {
+          "vertices": [
+            12269,
+            13103
+          ],
+          "time": 0,
+          "restMeters": 0.005764741193701594,
+          "posedMeters": 0.02919874004681892
+        },
+        "maximumGripDrift": 4.3422954676770856e-7,
+        "maximumPalmGap": 0.01130996332282337,
+        "minimumShaftClearance": 0.0332361541984412,
+        "minimumSuspendedFootY": 0.38836098432803107,
+        "supports": {},
+        "maximumGroundPatchPlanarDrift": 0,
+        "maximumWheelPenetration": 0,
+        "maximumRollingError": 0,
+        "minimumWheelGround": null,
+        "maximumWheelGround": null,
+        "authoredGoals": [
+          {
+            "bone": "left_foot",
+            "axis": 1,
+            "minMeters": 0.48,
+            "maxMeters": 0.52,
+            "mode": "travel",
+            "maximum": 0.5000000793241663
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "inverted-row",
+      "family": "catalog-v2-final-supports-1",
+      "candidate": {
+        "id": "inverted-row",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.007144527021545866,
+        "rootInterval": {
+          "lower": 0.006361105378597581,
+          "upper": 0.007927649917958274,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144569729065355,
+        "edgeRatio": 4.9780710888807835,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776187528004185
+        },
+        "maximumGripDrift": 0.0012165783647544253,
+        "maximumPalmGap": 0.010227715654318218,
+        "minimumShaftClearance": 0.028163779851427918,
+        "minimumSuspendedFootY": null,
+        "supports": {
+          "sole:left_foot": {
+            "min": 0.007144569729065355,
+            "max": 0.007145230514031186
+          },
+          "sole:right_foot": {
+            "min": 0.007216205782128858,
+            "max": 0.007216877103587592
+          }
+        },
+        "maximumGroundPatchPlanarDrift": 2.490899480012132e-7,
+        "maximumWheelPenetration": 0,
+        "maximumRollingError": 0,
+        "minimumWheelGround": null,
+        "maximumWheelGround": null,
+        "authoredGoals": [
+          {
+            "bone": "pelvis",
+            "axis": 1,
+            "minMeters": 0.14,
+            "maxMeters": 0.16,
+            "mode": "travel",
+            "maximum": 0.1499999672174459
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "pull-up",
+      "family": "catalog-v2-final-supports-1",
+      "candidate": {
+        "id": "pull-up",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.00836087208596505,
+        "rootInterval": {
+          "lower": 0.006360795813014434,
+          "upper": 0.010360478539357058,
+          "feasible": true
+        },
+        "minimumSkinY": 0.3433612341755401,
+        "edgeRatio": 5.167214385827675,
+        "worstEdge": {
+          "vertices": [
+            12269,
+            13103
+          ],
+          "time": 0.5,
+          "restMeters": 0.005764741193701594,
+          "posedMeters": 0.02978765362666828
+        },
+        "maximumGripDrift": 5.624353283238392e-7,
+        "maximumPalmGap": 0.011310113489433846,
+        "minimumShaftClearance": 0.026340250159395878,
+        "minimumSuspendedFootY": 0.3433612341755401,
+        "supports": {},
+        "maximumGroundPatchPlanarDrift": 0,
+        "maximumWheelPenetration": 0,
+        "maximumRollingError": 0,
+        "minimumWheelGround": null,
+        "maximumWheelGround": null,
+        "authoredGoals": [
+          {
+            "bone": "pelvis",
+            "axis": 1,
+            "minMeters": 0.33,
+            "maxMeters": 0.37,
+            "mode": "travel",
+            "maximum": 0.3500001221895124
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "lying-triceps-extension",
+      "family": "catalog-v2-supported-loads-1",
+      "candidate": {
+        "id": "lying-triceps-extension",
+        "status": "virtual-preflight-pass-not-exported",
+        "samples": 121,
+        "edges": 78222,
+        "minimumSkinY": 5.138078120019152e-7,
+        "edgeRatio": 4.988233260600694,
+        "worstEdge": {
+          "vertices": [
+            12634,
+            12658
+          ],
+          "time": 0,
+          "restMeters": 0.0047965275832865814,
+          "posedMeters": 0.02392619842633879
+        },
+        "maximumGripGap": 0.0000022031227139215903,
+        "minimumHeadClearance": 0.14137491614136646,
+        "maximumBodyPenetration": 0,
+        "worstBodyContact": null,
+        "maximumPropPenetration": 0.006115770372172646,
+        "maximumSupportOverhang": 0,
+        "maximumPairedBoneError": 0,
+        "maximumPairedSurfaceGap": 0,
+        "maximumPairedSurfaceDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "plane": 0,
+            "tolerance": 0.008,
+            "from": 0,
+            "to": 1,
+            "min": 5.138078120019152e-7,
+            "max": 5.138078120019152e-7,
+            "planarDrift": 0,
+            "vertices": 573
+          },
+          {
+            "patch": "sole:right_foot",
+            "plane": 0,
+            "tolerance": 0.008,
+            "from": 0,
+            "to": 1,
+            "min": 0.00007215758093074599,
+            "max": 0.00007215758093074599,
+            "planarDrift": 0,
+            "vertices": 577
+          },
+          {
+            "patch": "sacrum",
+            "plane": 0.45,
+            "tolerance": 0.035,
+            "from": 0,
+            "to": 1,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -1.3,
+              0.19999999999999996
+            ],
+            "min": 0.4488704481969618,
+            "max": 0.4488704481969618,
+            "planarDrift": 5.364336092018247e-18,
+            "vertices": 126
+          },
+          {
+            "patch": "back",
+            "plane": 0.45,
+            "tolerance": 0.035,
+            "from": 0,
+            "to": 1,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -1.3,
+              0.19999999999999996
+            ],
+            "min": 0.47210339134264934,
+            "max": 0.47210339134264934,
+            "planarDrift": 0,
+            "vertices": 15
+          },
+          {
+            "patch": "headBack",
+            "plane": 0.5,
+            "tolerance": 0.035,
+            "from": 0,
+            "to": 1,
+            "bounds": [
+              -0.15,
+              0.15,
+              0.44999999999999996,
+              0.5,
+              -0.85,
+              -0.63
+            ],
+            "min": 0.4954726657765938,
+            "max": 0.4954726657765938,
+            "planarDrift": 0,
+            "vertices": 96
+          }
+        ],
+        "rootInterval": {
+          "lower": -0.008000513807812002,
+          "upper": 0.007927842419069254,
+          "feasible": true
+        },
+        "authoredGoals": [
+          {
+            "bone": "left_forearm",
+            "minRadians": 1.2,
+            "mode": "angle",
+            "maximum": 1.4600841021940463
+          },
+          {
+            "bone": "right_forearm",
+            "minRadians": 1.2,
+            "mode": "angle",
+            "maximum": 1.4600841021940463
+          },
+          {
+            "bone": "left_upper_arm",
+            "minRadians": 0,
+            "maxRadians": 0.001,
+            "mode": "angle",
+            "maximum": 5.16191365590357e-8
+          },
+          {
+            "bone": "right_upper_arm",
+            "minRadians": 0,
+            "maxRadians": 0.001,
+            "mode": "angle",
+            "maximum": 5.16191365590357e-8
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "seated-knee-extension",
+      "family": "catalog-v2-support-roots-1",
+      "candidate": {
+        "id": "seated-knee-extension",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 0.00007196941336135368,
+        "edgeRatio": 4.309073355535546,
+        "maximumPropPenetration": 0.013428200230434617,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 577,
+            "minimum": 0.00007196941336135368,
+            "maximum": 0.00007196941336135368,
+            "maximumGap": 0.00007196941336135368
+          },
+          {
+            "patch": "seat",
+            "prop": "bench",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -0.36,
+              0.04000000000000001
+            ],
+            "plane": 0.45,
+            "samples": 121,
+            "vertices": 450,
+            "minimum": 0.02720060445484046,
+            "maximum": 0.03322356668894,
+            "maximumGap": 0.03322356668894
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "samples": 121,
+        "edges": 78222,
+        "maximumPhasePlanarDrift": 0.00037317436643549695,
+        "minimumReachMargin": null,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "step-up",
+      "family": "catalog-v2-support-roots-1",
+      "candidate": {
+        "id": "step-up",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 0.0056442921109563365,
+        "edgeRatio": 4.355991898864421,
+        "maximumPropPenetration": 0.013323198022136329,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:right_foot",
+            "from": 0,
+            "to": 0.16666666666666666,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 21,
+            "vertices": 577,
+            "minimum": 0.00571570247347869,
+            "maximum": 0.00571570247347869,
+            "maximumGap": 0.00571570247347869
+          },
+          {
+            "patch": "sole:right_foot",
+            "from": 0.8333333333333334,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 21,
+            "vertices": 577,
+            "minimum": 0.00571570247347869,
+            "maximum": 0.00571570247347869,
+            "maximumGap": 0.00571570247347869
+          },
+          {
+            "patch": "sole:left_foot",
+            "prop": "box",
+            "from": 0.16666666666666666,
+            "to": 0.8333333333333334,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0,
+              0.25,
+              0.22499999999999998,
+              0.775
+            ],
+            "plane": 0.25,
+            "samples": 81,
+            "vertices": 573,
+            "minimum": 0.005644206319830036,
+            "maximum": 0.005644499212167642,
+            "maximumGap": 0.005644499212167642
+          },
+          {
+            "patch": "sole:right_foot",
+            "prop": "box",
+            "from": 0.5,
+            "to": 0.5,
+            "axis": 1,
+            "face": 1,
+            "tolerance": 0.035,
+            "ground": false,
+            "bounds": [
+              -0.325,
+              0.325,
+              0,
+              0.25,
+              0.22499999999999998,
+              0.775
+            ],
+            "plane": 0.25,
+            "samples": 1,
+            "vertices": 577,
+            "minimum": 0.005715833829040007,
+            "maximum": 0.005715833829040007,
+            "maximumGap": 0.005715833829040007
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "samples": 121,
+        "edges": 78222,
+        "maximumPhasePlanarDrift": 3.3748354122398183e-7,
+        "minimumReachMargin": null,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-chest-press",
+      "family": "catalog-v2-bands-2",
+      "candidate": {
+        "id": "band-chest-press",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.007144542224904431,
+        "physicalContractComplete": true,
+        "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+        "rootInterval": {
+          "lower": 0.006360858967188066,
+          "upper": 0.007928096596234741,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144804021261495,
+        "edgeRatio": 4.978083699485261,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177631868905243
+        },
+        "maximumGripDrift": 0.001216316742328569,
+        "minimumBandClearance": 0.006970410006545974,
+        "worstClearance": {
+          "vertices": [
+            18011,
+            18010,
+            18008
+          ],
+          "time": 3.1666666666666665,
+          "hand": null
+        },
+        "maximumPalmGap": 0.00013444429642660467,
+        "minimumBandY": 1.2709999717772005,
+        "minimumAnchorSeparation": 0.7803967124687597,
+        "bandLengthRange": [
+          1.3569451128338605,
+          1.6611140732593488
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007144804021261495,
+            "max": 0.007144804021261495,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216445628669691,
+            "max": 0.007216445628669691,
+            "drift": 0
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-external-rotation",
+      "family": "catalog-v2-bands-2",
+      "candidate": {
+        "id": "band-external-rotation",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.007144583735976371,
+        "physicalContractComplete": true,
+        "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+        "rootInterval": {
+          "lower": 0.006360941989331974,
+          "upper": 0.007928048234601514,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144893893966662,
+        "edgeRatio": 4.978070180971031,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177617808496796
+        },
+        "maximumGripDrift": 0.001216358253361799,
+        "minimumBandClearance": 0.011144008889980914,
+        "worstClearance": {
+          "vertices": [
+            18143,
+            18142,
+            18189
+          ],
+          "time": 2,
+          "hand": null
+        },
+        "maximumPalmGap": 0.0002948391941773494,
+        "minimumBandY": 1.1338966233700094,
+        "minimumAnchorSeparation": 0.18656901614786936,
+        "bandLengthRange": [
+          0.9848636643758938,
+          1.179197982340643
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007144893893966662,
+            "max": 0.007144893893966662,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216535501374858,
+            "max": 0.007216535501374858,
+            "drift": 0
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "right_upper_arm",
+            "minRadians": 0.75,
+            "maxRadians": 0.85,
+            "mode": "angle",
+            "maximum": 0.7999999914974161
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-face-pull",
+      "family": "catalog-v2-bands-2",
+      "candidate": {
+        "id": "band-face-pull",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.00714458199296919,
+        "physicalContractComplete": true,
+        "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+        "rootInterval": {
+          "lower": 0.006360938503317502,
+          "upper": 0.007928046491594332,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144893893966662,
+        "edgeRatio": 4.978107883761098,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.00517765702261596
+        },
+        "maximumGripDrift": 0.0012163565104060096,
+        "minimumBandClearance": 0.04241315854130629,
+        "worstClearance": {
+          "vertices": [
+            18234,
+            26918,
+            26907
+          ],
+          "time": 2,
+          "hand": null
+        },
+        "maximumPalmGap": 0.0002158154600604631,
+        "minimumBandY": 1.441000048071146,
+        "minimumAnchorSeparation": 0.6739120768196711,
+        "bandLengthRange": [
+          0.8800000250339508,
+          1.1820744658018683
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007144893893966662,
+            "max": 0.007144893893966662,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216535501374858,
+            "max": 0.007216535501374858,
+            "drift": 0
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-internal-rotation",
+      "family": "catalog-v2-bands-2",
+      "candidate": {
+        "id": "band-internal-rotation",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.007144583735976371,
+        "physicalContractComplete": true,
+        "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+        "rootInterval": {
+          "lower": 0.006360941989331974,
+          "upper": 0.007928048234601514,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144893893966662,
+        "edgeRatio": 4.978096316580591,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776449917611085
+        },
+        "maximumGripDrift": 0.001216358253361799,
+        "minimumBandClearance": 0.04375971893671836,
+        "worstClearance": {
+          "vertices": [
+            309,
+            299,
+            1949
+          ],
+          "time": 1.2333333333333334,
+          "hand": "right"
+        },
+        "maximumPalmGap": 0.0002492460149381981,
+        "minimumBandY": 1.1336365443218135,
+        "minimumAnchorSeparation": 0.40834568460541976,
+        "bandLengthRange": [
+          0.6615109137626531,
+          0.8193270778171956
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007144893893966662,
+            "max": 0.007144893893966662,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216535501374858,
+            "max": 0.007216535501374858,
+            "drift": 0
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-pull-apart",
+      "family": "catalog-v2-bands-2",
+      "candidate": {
+        "id": "band-pull-apart",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.007144549700759013,
+        "physicalContractComplete": true,
+        "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+        "rootInterval": {
+          "lower": 0.006360873918897212,
+          "upper": 0.007928044152110621,
+          "feasible": true
+        },
+        "minimumSkinY": 0.0071448639412401965,
+        "edgeRatio": 4.97809640163101,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177645080220803
+        },
+        "maximumGripDrift": 0.0012163242181753814,
+        "minimumBandClearance": 0.034116690497286314,
+        "worstClearance": {
+          "vertices": [
+            13555,
+            13508,
+            13554
+          ],
+          "time": 2,
+          "hand": null
+        },
+        "maximumPalmGap": 0.00003840431924204135,
+        "minimumBandY": 1.3909999765455723,
+        "minimumAnchorSeparation": null,
+        "bandLengthRange": [
+          0.47999998927116394,
+          1.440000057220459
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.0071448639412401965,
+            "max": 0.0071448639412401965,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216505548648392,
+            "max": 0.007216505548648392,
+            "drift": 0
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-row",
+      "family": "catalog-v2-bands-2",
+      "candidate": {
+        "id": "band-row",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0.007144535141761205,
+        "physicalContractComplete": true,
+        "rootConstraintScope": "whole-skin+declared-soles+fixed-source-endpoint-spheres",
+        "rootInterval": {
+          "lower": 0.006360844800901572,
+          "upper": 0.007928119143017914,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144774391335094,
+        "edgeRatio": 4.97808318086985,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177631329500958
+        },
+        "maximumGripDrift": 0.0012163096591991226,
+        "minimumBandClearance": 0.04441539186384416,
+        "worstClearance": {
+          "vertices": [
+            18168,
+            18172,
+            18165
+          ],
+          "time": 2,
+          "hand": null
+        },
+        "maximumPalmGap": 0.0001922047794056126,
+        "minimumBandY": 1.1609999574720857,
+        "minimumAnchorSeparation": 0.6639123915982434,
+        "bandLengthRange": [
+          0.870000034570694,
+          1.2100000232458115
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007144774391335094,
+            "max": 0.007144774391335094,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.00721641599874329,
+            "max": 0.00721641599874329,
+            "drift": 0
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "family": "catalog-v2-load-stance-1",
+      "candidate": {
+        "id": "dumbbell-front-raise",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.978130119877831,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177680150074956
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 13497,
+          "local": [
+            -0.07285863606447374,
+            0.0660274872160177,
+            -0.0012593448442503596
+          ],
+          "time": 4
+        },
+        "maximumGripGap": 0.0000017709826069453594,
+        "minimumHeadClearance": 0.5521251745294111,
+        "maximumBodyPenetration": 0.0035112102632683397,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.000001711922986719766,
+          "minimumActualHeadClearance": 0.5521250872713491,
+          "maximumActualNonGripPenetration": 0.003511222617157689
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "family": "catalog-v2-load-stance-1",
+      "candidate": {
+        "id": "dumbbell-lateral-raise",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 4.428858910148631e-7,
+        "edgeRatio": 4.978105149473263,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177654178723273
+        },
+        "worstBodyContact": null,
+        "maximumGripGap": 0.0000017172419437411213,
+        "minimumHeadClearance": 0.6977294255422604,
+        "maximumBodyPenetration": 0,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 4.428858910148631e-7,
+            "maximumY": 4.428858910148631e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007208449329921054,
+            "maximumY": 0.00007208449329921054
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000016395781113516528,
+          "minimumActualHeadClearance": 0.6977293921236603,
+          "maximumActualNonGripPenetration": 0
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "family": "catalog-v2-load-stance-1",
+      "candidate": {
+        "id": "dumbbell-romanian-deadlift",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 1.4776613800962513e-7,
+        "edgeRatio": 4.978127482725033,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177677407210995
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 13497,
+          "local": [
+            -0.07275944189452563,
+            0.06593786231390086,
+            0.00013392873999051522
+          ],
+          "time": 0.13333333333333333
+        },
+        "maximumGripGap": 0.0000015225635338206311,
+        "minimumHeadClearance": 0.6926490212072879,
+        "maximumBodyPenetration": 0.003889060392349149,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 3.885400274294959e-7,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 1.4776613800962513e-7,
+            "maximumY": 4.381495391728857e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007178767623060474,
+            "maximumY": 0.00007208309167468924
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000014768166911940939,
+          "minimumActualHeadClearance": 0.6926490493625179,
+          "maximumActualNonGripPenetration": 0.003889022108013669
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "family": "catalog-v2-load-stance-1",
+      "candidate": {
+        "id": "dumbbell-triceps-kickback",
+        "family": "standing-dumbbell",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": 1.912553625003227e-7,
+        "edgeRatio": 4.978133998526092,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177684184200145
+        },
+        "worstBodyContact": {
+          "side": "left",
+          "vertex": 13497,
+          "local": [
+            -0.072912782170059,
+            0.06445256721094073,
+            -0.0020878147406435676
+          ],
+          "time": 3.533333333333333
+        },
+        "maximumGripGap": 0.000002253989788484484,
+        "minimumHeadClearance": 0.6314320397660849,
+        "maximumBodyPenetration": 0.0048180423830308265,
+        "maximumSharedLoadPenetration": null,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "sole:left_foot": {
+            "minimumY": 1.912553625003227e-7,
+            "maximumY": 1.912553625003227e-7
+          },
+          "sole:right_foot": {
+            "minimumY": 0.00007183568475608443,
+            "maximumY": 0.00007183568475608443
+          }
+        },
+        "authoredGoals": [],
+        "failures": [],
+        "frames": 121,
+        "actualVolumes": {
+          "samples": 121,
+          "actualLoadNames": [
+            "left_hand_dumbbell",
+            "right_hand_dumbbell"
+          ],
+          "maximumActualHandGap": 0.0000022012480955825586,
+          "minimumActualHeadClearance": 0.6314320408900259,
+          "maximumActualNonGripPenetration": 0.004818091002066993
+        }
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-ankle-dorsiflexion",
+      "family": "catalog-v2-band-attachments-2",
+      "candidate": {
+        "id": "band-ankle-dorsiflexion",
+        "status": "virtual-pass-not-exported",
+        "rootY": 0.007180404043092478,
+        "physical": true,
+        "rootInterval": {
+          "lower": 0.006360951834584546,
+          "upper": 0.007999495777719738,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007180908265372741,
+        "maximumEdgeRatio": 4.378346272041128,
+        "maximumEndpointDrift": 0.0011805477916567893,
+        "maximumCuffGap": 0.0002571503956834906,
+        "cuffPatchIntersectionPresent": true,
+        "maximumCuffPenetration": 0,
+        "minimumBandClearance": 0.1113837240444391,
+        "maximumHandleGrip": 0,
+        "maximumPalmSurfaceGap": 0,
+        "minimumHandleClearance": null,
+        "minimumAnchorClearance": 0.2579146719825339,
+        "maximumPropPenetration": 0.007721592508505071,
+        "maximumSeatGap": 0.029703651547011156,
+        "minimumBandY": 0.19134624771134806,
+        "bandLengthRange": [
+          0.3263372935937105,
+          0.42500339864628833
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007180908265372741,
+            "max": 0.007180908265372741,
+            "drift": 0
+          }
+        },
+        "worst": {
+          "cuffGap": {
+            "frame": 22,
+            "attachment": 0
+          }
+        },
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-ankle-plantarflexion",
+      "family": "catalog-v2-band-attachments-2",
+      "candidate": {
+        "id": "band-ankle-plantarflexion",
+        "status": "virtual-pass-not-exported",
+        "rootY": 0.0071804043526477145,
+        "physical": true,
+        "rootInterval": {
+          "lower": 0.006361105988529009,
+          "upper": 0.007999496087274974,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007180908265372741,
+        "maximumEdgeRatio": 4.496418474912434,
+        "maximumEndpointDrift": 0.0011807016485607422,
+        "maximumCuffGap": 0.00025715039568362935,
+        "cuffPatchIntersectionPresent": true,
+        "maximumCuffPenetration": 0,
+        "minimumBandClearance": 0.0030019719865043547,
+        "maximumHandleGrip": 0,
+        "maximumPalmSurfaceGap": 0,
+        "minimumHandleClearance": null,
+        "minimumAnchorClearance": 0.1822079961906508,
+        "maximumPropPenetration": 0.007721592508505071,
+        "maximumSeatGap": 0.029703651547011156,
+        "minimumBandY": 0.11079554423842919,
+        "bandLengthRange": [
+          0.6918244313789503,
+          0.7958313024591038
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007180908265372741,
+            "max": 0.007180908265372741,
+            "drift": 0
+          }
+        },
+        "worst": {
+          "cuffGap": {
+            "frame": 61,
+            "attachment": 0
+          }
+        },
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-hip-adduction",
+      "family": "catalog-v2-band-attachments-2",
+      "candidate": {
+        "id": "band-hip-adduction",
+        "status": "virtual-pass-not-exported",
+        "rootY": 0.007180373980494195,
+        "physical": true,
+        "rootInterval": {
+          "lower": 0.006360812354263197,
+          "upper": 0.007999717693526129,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007180656286968066,
+        "maximumEdgeRatio": 2.628787433206675,
+        "maximumEndpointDrift": 0.001180438388581339,
+        "maximumCuffGap": 0.02440642963058444,
+        "cuffPatchIntersectionPresent": true,
+        "maximumCuffPenetration": 0,
+        "minimumBandClearance": 0.04386450399586926,
+        "maximumHandleGrip": 0,
+        "maximumPalmSurfaceGap": 0,
+        "minimumHandleClearance": null,
+        "minimumAnchorClearance": 0.45804192760449597,
+        "maximumPropPenetration": 0,
+        "maximumSeatGap": 0,
+        "minimumBandY": 0.21100001776511387,
+        "bandLengthRange": [
+          0.6347455283835935,
+          0.8961320035001733
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007180656286968066,
+            "max": 0.007180656286968066,
+            "drift": 0
+          }
+        },
+        "worst": {
+          "cuffGap": {
+            "frame": 32,
+            "attachment": 0
+          }
+        },
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-pallof-press",
+      "family": "catalog-v2-band-attachments-2",
+      "candidate": {
+        "id": "band-pallof-press",
+        "status": "virtual-pass-not-exported",
+        "rootY": 0.007144555847061539,
+        "physical": true,
+        "rootInterval": {
+          "lower": 0.006361000295151402,
+          "upper": 0.007928050280726406,
+          "feasible": true
+        },
+        "minimumSkinY": 0.007144863958926937,
+        "maximumEdgeRatio": 4.9780999850601795,
+        "maximumEndpointDrift": 0.0012164444486341395,
+        "maximumCuffGap": 0,
+        "cuffPatchIntersectionPresent": true,
+        "maximumCuffPenetration": 0,
+        "minimumBandClearance": 0.003000515966688275,
+        "maximumHandleGrip": 0.0012164444487307124,
+        "maximumPalmSurfaceGap": 0.000011736756834565543,
+        "minimumHandleClearance": 0.020409804638818134,
+        "minimumAnchorClearance": 0.5893123546068207,
+        "maximumPropPenetration": 0,
+        "maximumSeatGap": 0,
+        "minimumBandY": 1.2410000009238717,
+        "bandLengthRange": [
+          1,
+          1.0307764064044151
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.007144863958926937,
+            "max": 0.007144863958926937,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216505566335133,
+            "max": 0.007216505566335133,
+            "drift": 0
+          }
+        },
+        "worst": {},
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-terminal-knee-extension",
+      "family": "catalog-v2-band-attachments-2",
+      "candidate": {
+        "id": "band-terminal-knee-extension",
+        "status": "virtual-pass-not-exported",
+        "rootY": 0.007144549324430599,
+        "physical": true,
+        "rootInterval": {
+          "lower": 0.006360775730678787,
+          "upper": 0.007928263688324597,
+          "feasible": true
+        },
+        "minimumSkinY": 0.00714455751591044,
+        "maximumEdgeRatio": 2.6287874378500637,
+        "maximumEndpointDrift": 0.0012162264087222203,
+        "maximumCuffGap": 0.012872246329231327,
+        "cuffPatchIntersectionPresent": true,
+        "maximumCuffPenetration": 0,
+        "minimumBandClearance": 0.01051033220627732,
+        "maximumHandleGrip": 0,
+        "maximumPalmSurfaceGap": 0,
+        "minimumHandleClearance": null,
+        "minimumAnchorClearance": 0.5720787293849589,
+        "maximumPropPenetration": 0,
+        "maximumSeatGap": 0,
+        "minimumBandY": 0.421069338016876,
+        "bandLengthRange": [
+          0.7749057791771782,
+          0.880894733963144
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.00714455751591044,
+            "max": 0.007144644144174074,
+            "drift": 2.1484377192571014e-7
+          },
+          "sole:right_foot": {
+            "min": 0.00721619907699886,
+            "max": 0.007216285636106002,
+            "drift": 2.1487497495198404e-7
+          }
+        },
+        "worst": {
+          "cuffGap": {
+            "frame": 0,
+            "attachment": 0
+          }
+        },
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "family": "catalog-v2-band-attachments-2",
+      "candidate": {
+        "id": "band-triceps-pushdown",
+        "status": "virtual-pass-not-exported",
+        "rootY": 0.007144579274794824,
+        "physical": true,
+        "rootInterval": {
+          "lower": 0.006360509092573744,
+          "upper": 0.007928043791106818,
+          "feasible": true
+        },
+        "minimumSkinY": 0.00714489387627981,
+        "maximumEdgeRatio": 4.978138105831388,
+        "maximumEndpointDrift": 0.0012159298188831086,
+        "maximumCuffGap": 0,
+        "cuffPatchIntersectionPresent": true,
+        "maximumCuffPenetration": 0,
+        "minimumBandClearance": 0.0030273777246751198,
+        "maximumHandleGrip": 0,
+        "maximumPalmSurfaceGap": 0.0010585521827160063,
+        "minimumHandleClearance": null,
+        "minimumAnchorClearance": 0.022160102062291298,
+        "maximumPropPenetration": 0,
+        "maximumSeatGap": 0,
+        "minimumBandY": 0.8465595235639094,
+        "bandLengthRange": [
+          0.36204771705206834,
+          0.6957654489547811
+        ],
+        "contacts": {
+          "sole:left_foot": {
+            "min": 0.00714489387627981,
+            "max": 0.00714489387627981,
+            "drift": 0
+          },
+          "sole:right_foot": {
+            "min": 0.007216535483688006,
+            "max": 0.007216535483688006,
+            "drift": 0
+          }
+        },
+        "worst": {},
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "half-kneeling-hip-flexor-stretch",
+      "family": "catalog-v2-support-coupled-1",
+      "candidate": {
+        "id": "half-kneeling-hip-flexor-stretch",
+        "status": "virtual-preflight-pass-not-exported",
+        "minimumSkinY": -0.0016035813234452773,
+        "edgeRatio": 4.463426030715798,
+        "maximumPropPenetration": 0,
+        "maximumGroundPlanarDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 573,
+            "minimum": -1.2646100538450666e-7,
+            "maximum": -1.2646100538450666e-7,
+            "maximumGap": 1.2646100538450666e-7
+          },
+          {
+            "patch": "dorsalFoot:right_foot",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 222,
+            "minimum": 0.004112261112356588,
+            "maximum": 0.004112261112356588,
+            "maximumGap": 0.004112261112356588
+          },
+          {
+            "patch": "patella:right_shin",
+            "from": 0,
+            "to": 1,
+            "axis": 1,
+            "plane": 0,
+            "tolerance": 0.008,
+            "ground": true,
+            "samples": 121,
+            "vertices": 310,
+            "minimum": 0.007647946854956665,
+            "maximum": 0.007647946854956665,
+            "maximumGap": 0.007647946854956665
+          }
+        ],
+        "authoredGoals": [],
+        "failures": [],
+        "samples": 121,
+        "edges": 78222,
+        "maximumPhasePlanarDrift": 0,
+        "minimumReachMargin": null,
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "dead-bug",
+      "family": "pending-original-source-virtual",
+      "candidate": {
+        "id": "dead-bug",
+        "family": "supine",
+        "supports": [
+          {
+            "bone": "chest",
+            "patch": "back",
+            "from": 0,
+            "to": 1,
+            "vertices": 15,
+            "samples": 121,
+            "minimumY": 0.0221034903764682,
+            "maximumY": 0.0221034903764682,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.013195672542137498,
+        "rootInterval": {
+          "lower": 0.005195672542137498,
+          "upper": -0.0141034903764682,
+          "rootY": null,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [
+          "No constant-root whole-skin/support feasibility interval"
+        ],
+        "frames": 121
+      },
+      "failures": [
+        "No constant-root whole-skin/support feasibility interval"
+      ],
+      "baseline": {
+        "id": "dead-bug",
+        "family": "supine",
+        "supports": [
+          {
+            "bone": "chest",
+            "patch": "back",
+            "from": 0,
+            "to": 1,
+            "vertices": 15,
+            "samples": 121,
+            "minimumY": 0.0221034903764682,
+            "maximumY": 0.0221034903764682,
+            "driftMeters": 0
+          }
+        ],
+        "minimumSkinY": -0.013195672542137498,
+        "rootInterval": {
+          "lower": 0.005195672542137498,
+          "upper": -0.0141034903764682,
+          "rootY": null,
+          "budgetMeters": 0.08
+        },
+        "maximumPinnedPlanarDriftMeters": 0,
+        "maximumPairedBoneErrorMeters": 0,
+        "maximumSlidingBoneErrorMeters": 0,
+        "maximumSlidingSkinErrorMeters": 0,
+        "articulations": {},
+        "elevatedPairedBones": [],
+        "failures": [
+          "No constant-root whole-skin/support feasibility interval"
+        ],
+        "frames": 121
+      },
+      "causality": "preexisting-pending-case-failure"
+    },
+    {
+      "id": "dumbbell-pullover",
+      "family": "pending-original-source-virtual",
+      "candidate": {
+        "id": "dumbbell-pullover",
+        "status": "virtual-preflight-pass-not-exported",
+        "samples": 121,
+        "edges": 78222,
+        "minimumSkinY": 1.5742790094620818e-7,
+        "edgeRatio": 5.7857029738976475,
+        "worstEdge": {
+          "vertices": [
+            12756,
+            12791
+          ],
+          "time": 1.0666666666666667,
+          "restMeters": 0.00783234477324937,
+          "posedMeters": 0.04531562044718058
+        },
+        "maximumGripGap": 0.0000019804531156998595,
+        "minimumHeadClearance": 0.14823282318504313,
+        "maximumBodyPenetration": 0,
+        "worstBodyContact": null,
+        "maximumPropPenetration": 0.006115782775643841,
+        "maximumSupportOverhang": 0,
+        "maximumPairedBoneError": 0,
+        "maximumPairedSurfaceGap": 0,
+        "maximumPairedSurfaceDrift": 0,
+        "supports": [
+          {
+            "patch": "sole:left_foot",
+            "plane": 0,
+            "tolerance": 0.008,
+            "from": 0,
+            "to": 1,
+            "min": 1.5742790094620818e-7,
+            "max": 1.5742790094620818e-7,
+            "planarDrift": 0,
+            "vertices": 573
+          },
+          {
+            "patch": "sole:right_foot",
+            "plane": 0,
+            "tolerance": 0.008,
+            "from": 0,
+            "to": 1,
+            "min": 0.00007179904810649361,
+            "max": 0.00007179904810649361,
+            "planarDrift": 0,
+            "vertices": 577
+          },
+          {
+            "patch": "sacrum",
+            "plane": 0.45,
+            "tolerance": 0.035,
+            "from": 0,
+            "to": 1,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -1.3,
+              0.19999999999999996
+            ],
+            "min": 0.448870426414894,
+            "max": 0.448870426414894,
+            "planarDrift": 0,
+            "vertices": 126
+          },
+          {
+            "patch": "back",
+            "plane": 0.45,
+            "tolerance": 0.035,
+            "from": 0,
+            "to": 1,
+            "bounds": [
+              -0.325,
+              0.325,
+              0.35000000000000003,
+              0.45,
+              -1.3,
+              0.19999999999999996
+            ],
+            "min": 0.47210350825786157,
+            "max": 0.47210350825786157,
+            "planarDrift": 0,
+            "vertices": 15
+          },
+          {
+            "patch": "headBack",
+            "plane": 0.5,
+            "tolerance": 0.035,
+            "from": 0,
+            "to": 1,
+            "bounds": [
+              -0.15,
+              0.15,
+              0.44999999999999996,
+              0.5,
+              -0.85,
+              -0.63
+            ],
+            "min": 0.49547291396531795,
+            "max": 0.49547291396531795,
+            "planarDrift": 0,
+            "vertices": 96
+          }
+        ],
+        "rootInterval": {
+          "lower": -0.008000157427900946,
+          "upper": 0.007928200951893507,
+          "feasible": true
+        },
+        "authoredGoals": [
+          {
+            "bone": "left_hand",
+            "axis": 2,
+            "minMeters": 0.45,
+            "maxMeters": 0.52,
+            "mode": "travel",
+            "maximum": 0.48398213949219493
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    },
+    {
+      "id": "barbell-overhead-press",
+      "family": "pending-original-source-virtual",
+      "candidate": {
+        "id": "barbell-overhead-press",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0,
+        "rootInterval": {
+          "lower": -0.00800013286401618,
+          "upper": 0.007928225482620878,
+          "feasible": true
+        },
+        "minimumSkinY": 1.328640161796929e-7,
+        "edgeRatio": 5.754053569837457,
+        "worstEdge": {
+          "vertices": [
+            12915,
+            13102
+          ],
+          "time": 2,
+          "restMeters": 0.006621884315775571,
+          "posedMeters": 0.038102677086239094
+        },
+        "maximumGripDrift": 7.635045666061515e-8,
+        "maximumHandGap": 0.000053754590138690994,
+        "minimumShaftClearance": 0.02341736511440413,
+        "minimumPlateClearance": 0.08901918682143384,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 1.31163915168494,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 0,
+        "supports": {
+          "left": {
+            "minimumY": 1.328640161796929e-7,
+            "maximumY": 1.328640161796929e-7
+          },
+          "right": {
+            "minimumY": 0.00007177451737912233,
+            "maximumY": 0.00007177451737912233
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "barbell",
+            "axis": 1,
+            "minMeters": 0.49,
+            "maxMeters": 0.51,
+            "mode": "travel",
+            "maximum": 0.5
+          }
+        ],
+        "failures": [],
+        "frames": 121
+      },
+      "failures": [],
+      "causality": "no-failure"
+    }
+  ],
+  "elapsedSeconds": 233.86063925000002,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

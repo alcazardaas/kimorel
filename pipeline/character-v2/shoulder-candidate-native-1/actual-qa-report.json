@@ -1,0 +1,19 @@
+{
+  "schema": "kimorel.shoulder-candidate-native-qa/v1",
+  "status": "neutral-native-body-proof-only",
+  "nativeVertexRecords": 26545,
+  "activeSplitVertices": 1114,
+  "changedNativeVertices": 1114,
+  "rawSplitVertices": 26939,
+  "byteBoundary": {
+    "eligibleBytes": 266160,
+    "beforeSha256": "405d82b776d23122261b60c1e98d790df5e82ca3bc39fe31b915b2004bbeaba3",
+    "afterSha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802"
+  },
+  "exerciseCount": 0,
+  "scopedEngineeringCount": 72,
+  "physicalTrajectoryProof": "in-memory-prediction-only-no-new-exercise-export",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

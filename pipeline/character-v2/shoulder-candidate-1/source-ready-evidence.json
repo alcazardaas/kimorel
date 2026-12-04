@@ -1,0 +1,71 @@
+{
+  "schema": "kimorel.shoulder-candidate-source-ready/v1",
+  "status": "single-quantized-candidate-virtual-physical-pass-native-neutral-pending-parent",
+  "candidateCount": 1,
+  "bodyWritten": false,
+  "nativeExported": false,
+  "exerciseExports": 0,
+  "scopedEngineeringCount": 72,
+  "pendingMigrationIds": 28,
+  "proofFiles": {
+    "selection.json": "c03a852e75ac667c0a0dd349a6f4dc24b8b2d8fe6148b1833ed6421082b7b335",
+    "necessary-physical.json": "ec28d9f832f22f387eb8f43e83cc2cc9b3e61f67022f10a4b54bce76e11fc91e",
+    "phase-probe.json": "98fca4230f1002aad6fb55edaf0dc8b7cde73dba755e18a0b5e820ea09ae061a",
+    "phase-physical.json": "395c3fb763e344c2d982aa0813381e76c5527e45b6c7064e26c0e9ea2cfd91d9",
+    "phase-physical-2.json": "ae36353d5aa0a34419ddcf0a31623ced2db8bcffa857700d1eaf79a020446f34",
+    "phase-adapter-attempt-1.mjs.txt": "a0d279c3fd47cd80489c6fef72410662ddca6e30091318f6c25485d974cfff4f",
+    "native-bindings.json": "9e2eb73ae73b2f239c9bf4e11590d21b11834d34b4bd5d6e2df20454f24269fc"
+  },
+  "checks": {
+    "fullNode": "PASS142Vitest +326Node;334Node total/8SKIP (6historical failed band checks+2future neutral-native checks),199.507616083s",
+    "fullPython": "PASS196tests81.610s",
+    "focusedNode": "PASS12tests+2future-nativeSKIP before final report-metadata fixture; finalfullNode includes new fixture",
+    "fullPhysicalReplay": "PASS75x121 necessary and phase reports exact reproduction, ignoring elapsedSeconds only",
+    "fullMainNativeBoundaryDouble": "PASS3Python, real ownership/model but native APIs doubled; NOT Blender proof",
+    "independentCandidateQuantization": "PASS1114native/restored/loader Float32 records against Python and actual Three loader;98tiny retained",
+    "staticPhysicalPredicateEquivalence": "PASS4original core/floor/anatomical/standing mechanical-equivalence groups",
+    "physicalMutant": "PASS fixed baseline sole domain virtual20mm shift reaches original8mm physical rejection",
+    "candidateByteAuthorityMutant": "PASS nonweight byte mutation rejects at new exact native reference authority",
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "build": "PASS; existingVite>500kBchunk/native-config warnings retained",
+    "format": "PASS",
+    "character:check": "PASS100v1/420artifacts/34sourceinputs",
+    "validate:preview": "PASS100examples/220records/exactreviewhashes"
+  },
+  "candidateSurface": {
+    "activeSplitVertices": 1114,
+    "eligibleWeightBytes": 17824,
+    "tinySlotsPreserved": 98,
+    "JOINTSBytesChanged": 0,
+    "nonWeightBytesChanged": 0
+  },
+  "physical": {
+    "actualTrajectoryCount": 72,
+    "pendingVirtualTrajectoryCount": 3,
+    "samplesPerTrajectory": 121,
+    "allEligibleEdgesPerSample": 78222,
+    "candidateNewFailureIds": [],
+    "pulloverVirtualEdgeRatio": 5.785702973897647,
+    "overheadVirtualEdgeRatio": 5.754053569837457,
+    "deadBugVirtualEdgeRatio": 5.749003440158777,
+    "deadBugRemainingFailure": "unchanged -13.195673mm fullskin floor/root-support infeasibility; not a new export"
+  },
+  "limitations": [
+    "No actual neutral-native job or exercise export yet",
+    "No new reimported/temporal/anatomical/device views or approvals",
+    "Native review remains UNREVIEWED per explicit refusal",
+    "Engineering count stays72 until actual exercise exports pass"
+  ],
+  "nextParentJob": {
+    "commandFile": "/tmp/kimorel-shoulder-candidate-native-command.txt",
+    "freshDestination": "pipeline/character-v2/shoulder-candidate-native-1",
+    "scope": "one new neutral source cache/native proof/GLB only; no exercises",
+    "forecastSeconds": [30, 90],
+    "forecastMiB": [20, 35],
+    "forecastFiles": 5
+  },
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
