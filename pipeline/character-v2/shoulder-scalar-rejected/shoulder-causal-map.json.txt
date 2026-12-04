@@ -1,0 +1,675 @@
+{
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "fieldHelperSha256": "4f4228464a38d5f2a1f60aaaf2ab881d4d7e04597a6068f8c24d8e1b89478210",
+  "activeVertices": 951,
+  "allEdges": 80023,
+  "eligibleEdges": 78222,
+  "boundaryEdges": 426,
+  "worstVertices": {
+    "12264": {
+      "restPosition": [
+        0.1552734375,
+        1.2484934329986572,
+        -0.0040068053640425205
+      ],
+      "originalNativeWeights": {
+        "chest": 0.9790666699409485,
+        "neck": 0.0013932069996371865,
+        "pelvis": 0.007371488492935896,
+        "spine": 0.012168641202151775
+      },
+      "currentRawNamedWeights": {
+        "chest": 0.9793580770492554,
+        "neck": 0.0013738115085288882,
+        "pelvis": 0.007268866524100304,
+        "spine": 0.011999235488474369
+      },
+      "supportCoefficientWithoutAlpha": 0.046404945374240406,
+      "currentBlendAmount": 0.013921483612272122,
+      "nativeProofRecord": {
+        "position": [
+          0.1552734375,
+          1.2484934329986572,
+          -0.0040068053640425205
+        ],
+        "original": {
+          "chest": 0.9790666699409485,
+          "neck": 0.0013932069996371865,
+          "pelvis": 0.007371488492935896,
+          "spine": 0.012168641202151775
+        },
+        "weights": {
+          "chest": 0.9793580770492554,
+          "neck": 0.0013738115085288882,
+          "pelvis": 0.007268866524100304,
+          "spine": 0.011999235488474369
+        }
+      },
+      "neighbors": [
+        {
+          "vertex": 12263,
+          "restPosition": [
+            0.15083849430084229,
+            1.2437784671783447,
+            -0.005473736673593521
+          ],
+          "coefficient": 0.028754990746956352,
+          "active951": true,
+          "restLength": 0.006637131257810969,
+          "nativeWeights": {
+            "chest": 0.8961216807365417,
+            "neck": 0.006233307998627424,
+            "pelvis": 0.037237755954265594,
+            "spine": 0.06040723994374275
+          },
+          "currentWeights": {
+            "chest": 0.897017776966095,
+            "neck": 0.00617953622713685,
+            "pelvis": 0.036916524171829224,
+            "spine": 0.0598861388862133
+          }
+        },
+        {
+          "vertex": 12265,
+          "restPosition": [
+            0.15551909804344177,
+            1.2462583780288696,
+            -0.007821541279554367
+          ],
+          "coefficient": 0.06564049094014825,
+          "active951": true,
+          "restLength": 0.004428095519032121,
+          "nativeWeights": {
+            "chest": 0.9775069355964661,
+            "neck": 0.00146855553612113,
+            "pelvis": 0.008036850951611996,
+            "spine": 0.0129876509308815
+          },
+          "currentWeights": {
+            "chest": 0.977949857711792,
+            "neck": 0.0014396365731954575,
+            "pelvis": 0.007878588512539864,
+            "spine": 0.01273189578205347
+          }
+        },
+        {
+          "vertex": 12266,
+          "restPosition": [
+            0.16050946712493896,
+            1.2517578601837158,
+            -0.00856869574636221
+          ],
+          "coefficient": 0.10861778561911622,
+          "active951": true,
+          "restLength": 0.007673547741435439,
+          "nativeWeights": {
+            "chest": 0.9359284043312073,
+            "left_upper_arm": 0.06407158821821213
+          },
+          "currentWeights": {
+            "chest": 0.9380161762237549,
+            "left_upper_arm": 0.06198379397392273
+          }
+        },
+        {
+          "vertex": 13092,
+          "restPosition": [
+            0.1540183126926422,
+            1.2509198188781738,
+            0.010897055268287659
+          ],
+          "coefficient": 0.002152039218705797,
+          "active951": true,
+          "restLength": 0.01515215326170785,
+          "nativeWeights": {
+            "chest": 0.9711174368858337,
+            "neck": 0.0019515722524374723,
+            "pelvis": 0.009993784129619598,
+            "spine": 0.01693718507885933
+          },
+          "currentWeights": {
+            "chest": 0.9711360931396484,
+            "neck": 0.0019503122894093394,
+            "pelvis": 0.009987331926822662,
+            "spine": 0.016926249489188194
+          }
+        },
+        {
+          "vertex": 13093,
+          "restPosition": [
+            0.14996163547039032,
+            1.245388388633728,
+            0.0002811153244692832
+          ],
+          "coefficient": 0.013653198094986227,
+          "active951": true,
+          "restLength": 0.007499520327388388,
+          "nativeWeights": {
+            "chest": 0.8812581896781921,
+            "neck": 0.0071634831838309765,
+            "pelvis": 0.042034074664115906,
+            "spine": 0.06954427063465118
+          },
+          "currentWeights": {
+            "chest": 0.8817445635795593,
+            "neck": 0.007134141866117716,
+            "pelvis": 0.04186190664768219,
+            "spine": 0.06925942003726959
+          }
+        },
+        {
+          "vertex": 13095,
+          "restPosition": [
+            0.1607077270746231,
+            1.253641128540039,
+            -0.003636156441643834
+          ],
+          "coefficient": 0.07240654720353504,
+          "active951": true,
+          "restLength": 0.007494508202096729,
+          "nativeWeights": {
+            "chest": 0.9100658893585205,
+            "left_upper_arm": 0.0899340957403183
+          },
+          "currentWeights": {
+            "chest": 0.9120194315910339,
+            "left_upper_arm": 0.08798055350780487
+          }
+        }
+      ],
+      "boundaryEdgesTouching": []
+    },
+    "13071": {
+      "restPosition": [
+        0.15879479050636292,
+        1.2702877521514893,
+        0.03742211312055588
+      ],
+      "originalNativeWeights": {
+        "chest": 0.9051990509033203,
+        "left_upper_arm": 0.09480097144842148
+      },
+      "currentRawNamedWeights": {
+        "chest": 0.9051990509033203,
+        "left_upper_arm": 0.09480097144842148
+      },
+      "supportCoefficientWithoutAlpha": 0.0,
+      "currentBlendAmount": 0.0,
+      "nativeProofRecord": null,
+      "neighbors": [
+        {
+          "vertex": 13064,
+          "restPosition": [
+            0.1413346827030182,
+            1.253067135810852,
+            0.03394900634884834
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.024768275319519552,
+          "nativeWeights": {
+            "chest": 0.7007654905319214,
+            "neck": 0.018542135134339333,
+            "pelvis": 0.0992446094751358,
+            "spine": 0.18144778907299042
+          },
+          "currentWeights": {
+            "chest": 0.7007654905319214,
+            "neck": 0.018542135134339333,
+            "pelvis": 0.0992446094751358,
+            "spine": 0.18144778907299042
+          }
+        },
+        {
+          "vertex": 13068,
+          "restPosition": [
+            0.1536172330379486,
+            1.269268274307251,
+            0.04157542064785957
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.006715385307633734,
+          "nativeWeights": {
+            "chest": 0.9385274648666382,
+            "left_upper_arm": 0.061472538858652115
+          },
+          "currentWeights": {
+            "chest": 0.9385274648666382,
+            "left_upper_arm": 0.061472538858652115
+          }
+        },
+        {
+          "vertex": 13069,
+          "restPosition": [
+            0.14424754679203033,
+            1.2526904344558716,
+            0.029821578413248062
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.02406358280891851,
+          "nativeWeights": {
+            "chest": 0.7796621918678284,
+            "neck": 0.013932054862380028,
+            "pelvis": 0.07375691831111908,
+            "spine": 0.13264885544776917
+          },
+          "currentWeights": {
+            "chest": 0.7796621918678284,
+            "neck": 0.013932054862380028,
+            "pelvis": 0.07375691831111908,
+            "spine": 0.13264885544776917
+          }
+        },
+        {
+          "vertex": 13094,
+          "restPosition": [
+            0.15870241820812225,
+            1.2591307163238525,
+            0.020660756155848503
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.020135318929656816,
+          "nativeWeights": {
+            "chest": 0.9068885445594788,
+            "left_upper_arm": 0.09311145544052124
+          },
+          "currentWeights": {
+            "chest": 0.9068885445594788,
+            "left_upper_arm": 0.09311145544052124
+          }
+        },
+        {
+          "vertex": 13096,
+          "restPosition": [
+            0.16112494468688965,
+            1.2759323120117188,
+            0.0413554310798645
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.007263722509138131,
+          "nativeWeights": {
+            "chest": 0.8180343508720398,
+            "left_upper_arm": 0.1819656491279602
+          },
+          "currentWeights": {
+            "chest": 0.8180343508720398,
+            "left_upper_arm": 0.1819656491279602
+          }
+        },
+        {
+          "vertex": 13097,
+          "restPosition": [
+            0.17065462470054626,
+            1.2720603942871094,
+            0.024790124967694283
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.01741737787235875,
+          "nativeWeights": {
+            "chest": 0.7007179260253906,
+            "left_upper_arm": 0.2992820739746094
+          },
+          "currentWeights": {
+            "chest": 0.7007179260253906,
+            "left_upper_arm": 0.2992820739746094
+          }
+        }
+      ],
+      "boundaryEdgesTouching": []
+    },
+    "13095": {
+      "restPosition": [
+        0.1607077270746231,
+        1.253641128540039,
+        -0.003636156441643834
+      ],
+      "originalNativeWeights": {
+        "chest": 0.9100658893585205,
+        "left_upper_arm": 0.0899340957403183
+      },
+      "currentRawNamedWeights": {
+        "chest": 0.9120194315910339,
+        "left_upper_arm": 0.08798055350780487
+      },
+      "supportCoefficientWithoutAlpha": 0.07240654720353504,
+      "currentBlendAmount": 0.021721964161060512,
+      "nativeProofRecord": {
+        "position": [
+          0.1607077270746231,
+          1.253641128540039,
+          -0.003636156441643834
+        ],
+        "original": {
+          "left_upper_arm": 0.0899340957403183,
+          "chest": 0.9100658893585205
+        },
+        "weights": {
+          "left_upper_arm": 0.08798055350780487,
+          "chest": 0.9120194315910339
+        }
+      },
+      "neighbors": [
+        {
+          "vertex": 12264,
+          "restPosition": [
+            0.1552734375,
+            1.2484934329986572,
+            -0.0040068053640425205
+          ],
+          "coefficient": 0.046404945374240406,
+          "active951": true,
+          "restLength": 0.007494508202096729,
+          "nativeWeights": {
+            "chest": 0.9790666699409485,
+            "neck": 0.0013932069996371865,
+            "pelvis": 0.007371488492935896,
+            "spine": 0.012168641202151775
+          },
+          "currentWeights": {
+            "chest": 0.9793580770492554,
+            "neck": 0.0013738115085288882,
+            "pelvis": 0.007268866524100304,
+            "spine": 0.011999235488474369
+          }
+        },
+        {
+          "vertex": 12266,
+          "restPosition": [
+            0.16050946712493896,
+            1.2517578601837158,
+            -0.00856869574636221
+          ],
+          "coefficient": 0.10861778561911622,
+          "active951": true,
+          "restLength": 0.005283554741097023,
+          "nativeWeights": {
+            "chest": 0.9359284043312073,
+            "left_upper_arm": 0.06407158821821213
+          },
+          "currentWeights": {
+            "chest": 0.9380161762237549,
+            "left_upper_arm": 0.06198379397392273
+          }
+        },
+        {
+          "vertex": 12268,
+          "restPosition": [
+            0.1667415350675583,
+            1.2585748434066772,
+            -0.009399146772921085
+          ],
+          "coefficient": 0.16523268935609634,
+          "active951": true,
+          "restLength": 0.009693319289040787,
+          "nativeWeights": {
+            "chest": 0.8246452808380127,
+            "left_upper_arm": 0.1753547340631485
+          },
+          "currentWeights": {
+            "chest": 0.8333375453948975,
+            "left_upper_arm": 0.16666243970394135
+          }
+        },
+        {
+          "vertex": 12269,
+          "restPosition": [
+            0.17885485291481018,
+            1.2712688446044922,
+            0.0008777054026722908
+          ],
+          "coefficient": 0.08228607735662591,
+          "active951": true,
+          "restLength": 0.025698822904135846,
+          "nativeWeights": {
+            "chest": 0.6016800403594971,
+            "left_upper_arm": 0.39831995964050293
+          },
+          "currentWeights": {
+            "chest": 0.6115128993988037,
+            "left_upper_arm": 0.3884871006011963
+          }
+        },
+        {
+          "vertex": 12270,
+          "restPosition": [
+            0.16998416185379028,
+            1.2621208429336548,
+            -0.005337046924978495
+          ],
+          "coefficient": 0.13578565486552502,
+          "active951": true,
+          "restLength": 0.01268269793244854,
+          "nativeWeights": {
+            "chest": 0.75787353515625,
+            "left_upper_arm": 0.2421264797449112
+          },
+          "currentWeights": {
+            "chest": 0.7677367329597473,
+            "left_upper_arm": 0.23226328194141388
+          }
+        },
+        {
+          "vertex": 13092,
+          "restPosition": [
+            0.1540183126926422,
+            1.2509198188781738,
+            0.010897055268287659
+          ],
+          "coefficient": 0.002152039218705797,
+          "active951": true,
+          "restLength": 0.016228617737050307,
+          "nativeWeights": {
+            "chest": 0.9711174368858337,
+            "neck": 0.0019515722524374723,
+            "pelvis": 0.009993784129619598,
+            "spine": 0.01693718507885933
+          },
+          "currentWeights": {
+            "chest": 0.9711360931396484,
+            "neck": 0.0019503122894093394,
+            "pelvis": 0.009987331926822662,
+            "spine": 0.016926249489188194
+          }
+        },
+        {
+          "vertex": 13099,
+          "restPosition": [
+            0.16070060431957245,
+            1.257718563079834,
+            0.013990133069455624
+          ],
+          "coefficient": 0.00024946017849155244,
+          "active951": true,
+          "restLength": 0.018091755168834416,
+          "nativeWeights": {
+            "chest": 0.9138979911804199,
+            "left_upper_arm": 0.08610199391841888
+          },
+          "currentWeights": {
+            "chest": 0.9139044284820557,
+            "left_upper_arm": 0.08609554916620255
+          }
+        },
+        {
+          "vertex": 13102,
+          "restPosition": [
+            0.17556937038898468,
+            1.2710613012313843,
+            0.013252053409814835
+          ],
+          "coefficient": 0.001363207852204864,
+          "active951": true,
+          "restLength": 0.028452460185131676,
+          "nativeWeights": {
+            "chest": 0.674001932144165,
+            "left_upper_arm": 0.32599806785583496
+          },
+          "currentWeights": {
+            "chest": 0.6741352677345276,
+            "left_upper_arm": 0.3258647322654724
+          }
+        }
+      ],
+      "boundaryEdgesTouching": []
+    },
+    "13096": {
+      "restPosition": [
+        0.16112494468688965,
+        1.2759323120117188,
+        0.0413554310798645
+      ],
+      "originalNativeWeights": {
+        "chest": 0.8180343508720398,
+        "left_upper_arm": 0.1819656491279602
+      },
+      "currentRawNamedWeights": {
+        "chest": 0.8180343508720398,
+        "left_upper_arm": 0.1819656491279602
+      },
+      "supportCoefficientWithoutAlpha": 0.0,
+      "currentBlendAmount": 0.0,
+      "nativeProofRecord": null,
+      "neighbors": [
+        {
+          "vertex": 12865,
+          "restPosition": [
+            0.16515353322029114,
+            1.2789396047592163,
+            0.0394572913646698
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.005373664449796322,
+          "nativeWeights": {
+            "chest": 0.7535504102706909,
+            "left_upper_arm": 0.24644961953163147
+          },
+          "currentWeights": {
+            "chest": 0.7535504102706909,
+            "left_upper_arm": 0.24644961953163147
+          }
+        },
+        {
+          "vertex": 12868,
+          "restPosition": [
+            0.16972137987613678,
+            1.2979164123535156,
+            0.04984709247946739
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.025086005643119545,
+          "nativeWeights": {
+            "chest": 0.6254543662071228,
+            "left_upper_arm": 0.3745456337928772
+          },
+          "currentWeights": {
+            "chest": 0.6254543662071228,
+            "left_upper_arm": 0.3745456337928772
+          }
+        },
+        {
+          "vertex": 12869,
+          "restPosition": [
+            0.1685633510351181,
+            1.2892268896102905,
+            0.04467757046222687
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.015592058638988467,
+          "nativeWeights": {
+            "chest": 0.666325569152832,
+            "left_upper_arm": 0.3336744010448456
+          },
+          "currentWeights": {
+            "chest": 0.666325569152832,
+            "left_upper_arm": 0.3336744010448456
+          }
+        },
+        {
+          "vertex": 13068,
+          "restPosition": [
+            0.1536172330379486,
+            1.269268274307251,
+            0.04157542064785957
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.010041091979473137,
+          "nativeWeights": {
+            "chest": 0.9385274648666382,
+            "left_upper_arm": 0.061472538858652115
+          },
+          "currentWeights": {
+            "chest": 0.9385274648666382,
+            "left_upper_arm": 0.061472538858652115
+          }
+        },
+        {
+          "vertex": 13070,
+          "restPosition": [
+            0.15607000887393951,
+            1.276282787322998,
+            0.04599640145897865
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.0068712309724442465,
+          "nativeWeights": {
+            "chest": 0.9004891514778137,
+            "left_upper_arm": 0.09951087087392807
+          },
+          "currentWeights": {
+            "chest": 0.9004891514778137,
+            "left_upper_arm": 0.09951087087392807
+          }
+        },
+        {
+          "vertex": 13071,
+          "restPosition": [
+            0.15879479050636292,
+            1.2702877521514893,
+            0.03742211312055588
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.007263722509138131,
+          "nativeWeights": {
+            "chest": 0.9051990509033203,
+            "left_upper_arm": 0.09480097144842148
+          },
+          "currentWeights": {
+            "chest": 0.9051990509033203,
+            "left_upper_arm": 0.09480097144842148
+          }
+        },
+        {
+          "vertex": 13097,
+          "restPosition": [
+            0.17065462470054626,
+            1.2720603942871094,
+            0.024790124967694283
+          ],
+          "coefficient": 0.0,
+          "active951": false,
+          "restLength": 0.01949912599627826,
+          "nativeWeights": {
+            "chest": 0.7007179260253906,
+            "left_upper_arm": 0.2992820739746094
+          },
+          "currentWeights": {
+            "chest": 0.7007179260253906,
+            "left_upper_arm": 0.2992820739746094
+          }
+        }
+      ],
+      "boundaryEdgesTouching": []
+    }
+  }
+}

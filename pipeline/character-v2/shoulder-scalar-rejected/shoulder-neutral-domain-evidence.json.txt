@@ -1,0 +1,124 @@
+{
+  "allChestUpperArmMixed": {
+    "vertices": 2913,
+    "extentXYZ": [
+      [
+        -0.27966445684432983,
+        0.2794838547706604
+      ],
+      [
+        1.1919145584106445,
+        1.50633704662323
+      ],
+      [
+        -0.12098804861307144,
+        0.1277325302362442
+      ]
+    ],
+    "components": [
+      1461,
+      1452
+    ],
+    "left": 1452,
+    "right": 1461,
+    "tinyNativeInfluences": 414,
+    "sameChestSlot": true,
+    "maximumPositiveSlots": 3
+  },
+  "withinOldXYOuter": {
+    "vertices": 1174,
+    "extentXYZ": [
+      [
+        -0.25932130217552185,
+        0.258632630109787
+      ],
+      [
+        1.1919145584106445,
+        1.3699439764022827
+      ],
+      [
+        -0.12098804861307144,
+        0.11695960909128189
+      ]
+    ],
+    "components": [
+      588,
+      586
+    ],
+    "left": 588,
+    "right": 586,
+    "tinyNativeInfluences": 126,
+    "sameChestSlot": true,
+    "maximumPositiveSlots": 3
+  },
+  "withinOldXYCore": {
+    "vertices": 79,
+    "extentXYZ": [
+      [
+        -0.19682173430919647,
+        0.19591626524925232
+      ],
+      [
+        1.2505831718444824,
+        1.2889862060546875
+      ],
+      [
+        -0.10086889564990997,
+        0.01979544386267662
+      ]
+    ],
+    "components": [
+      42,
+      37
+    ],
+    "left": 37,
+    "right": 42,
+    "tinyNativeInfluences": 0,
+    "sameChestSlot": true,
+    "maximumPositiveSlots": 2
+  },
+  "landmarkBoxMixed": {
+    "vertices": 1893,
+    "extentXYZ": [
+      [
+        -0.27881312370300293,
+        0.278165727853775
+      ],
+      [
+        1.1919145584106445,
+        1.4299612045288086
+      ],
+      [
+        -0.12098804861307144,
+        0.1277325302362442
+      ]
+    ],
+    "components": [
+      951,
+      942
+    ],
+    "left": 942,
+    "right": 951,
+    "tinyNativeInfluences": 317,
+    "sameChestSlot": true,
+    "maximumPositiveSlots": 3
+  },
+  "anteriorOutsideOldZ": {
+    "vertices": 442,
+    "extentXYZ": [
+      [
+        -0.2586677670478821,
+        0.2583608031272888
+      ],
+      [
+        1.233872652053833,
+        1.3699439764022827
+      ],
+      [
+        0.015017179772257805,
+        0.11695960909128189
+      ]
+    ],
+    "tinyNativeInfluences": 30
+  }
+}

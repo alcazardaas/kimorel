@@ -1,0 +1,19 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+26545 !== 26939
+
+    at runFeasibility (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-regions-feasibility.mjs:357:10)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-regions-feasibility.mjs:605:18 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 26545,
+  expected: 26939,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

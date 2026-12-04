@@ -1,0 +1,34 @@
+{
+  "status": "hypothetical-reference-envelope-cost-map-not-selected-or-authorized",
+  "derivation": "Retain oldXY/posterior collar; proposed anterior core/outer ends from maximumZ native chest+same-sideupperarm mixed vertices in oldXYcore/outer, BEFOREanyposes. g=Fnew-Fold, a_delta=.3Fold+delta*g.",
+  "proposedZAnteriorCore": 0.01979544386267662,
+  "proposedZAnteriorOuter": 0.11695960909128189,
+  "positiveGVertices": 1114,
+  "affectedEdgesAllLengths": 3598,
+  "affectedEdgesAtLeast1mm": 3596,
+  "completeBoundaryEdgesAllLengths": 504,
+  "preservedExteriorVertices": 25825,
+  "existingPositiveChestSlotOnAll": true,
+  "maximumNativeSlots": 4,
+  "tinyPositiveNativeSlotsInNewField": 98,
+  "strictRealArithmeticDeltaUpper": 1.0,
+  "endpoints": {
+    "12264": {
+      "F0": 0.046404945374240406,
+      "g": 0.27920215451404046
+    },
+    "13095": {
+      "F0": 0.07240654720353504,
+      "g": 0.4541221404496065
+    },
+    "13071": {
+      "F0": 0.0,
+      "g": 0.4153822937968758
+    },
+    "13096": {
+      "F0": 0.0,
+      "g": 0.47390795203943786
+    }
+  },
+  "edgeConstraintCount74x121": 32198584
+}

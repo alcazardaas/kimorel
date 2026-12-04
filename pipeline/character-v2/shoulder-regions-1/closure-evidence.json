@@ -1,0 +1,68 @@
+{
+  "schema": "kimorel.shoulder-regions-necessary-closure/v1",
+  "status": "necessary-math-feasible-pending-parent-independent-verification-and-commit",
+  "contractSha256": "8f900ea92e96715f3ab133b0497f7aee85207d2561f9948f85bbb8fb01a5fb83",
+  "edgeProofSha256": "25591d2b55174431e2d7204db2baaf67a5a16656c44d09ee95f3636276f8ecc0",
+  "sources": {
+    "pipeline/character-v2/shoulder_regions.py": "22eb3c023077dda37208b72106a2565017ca4063b27190793c4716d707ad718e",
+    "pipeline/tests/test_shoulder_regions.py": "7e8e95d680031e0e119e916d9487d32b975652396f82fc38e8afd54478f49d48",
+    "scripts/character-v2-shoulder-regions-feasibility.mjs": "d5f36845663cbcca38f577a5366e3fcbf5dbf8e9ebd752b818f580ba0e7f6266",
+    "scripts/character-v2-shoulder-regions-proof.mjs": "ac4919af7fe7598df694d702cb3dac09bd31c4ba818c996e8fca385cb38af76d",
+    "scripts/character-v2-shoulder-regions-proof.test.mjs": "b29cd0b33cfbc2092dd97accc4f00257863818e835064b973c2ab6ccf5f251cd",
+    "scripts/character-v2-shoulder-regions.mjs": "bc8d3bbefc4ae2c243feaa58f8cf652efa0ca1145f2776552dd0947bf2fb90ce",
+    "scripts/character-v2-shoulder-regions.test.mjs": "f10ea27b35ce636f2794046c8ef34736a2ae37a14d58977c3740b4bdda722f4e",
+    "docs/architecture/character-v2-shoulder-regions.md": "fcee9af5e7946f76989fcb2f8ccc8fe06e7d74a991506d125c060b3937a35e57"
+  },
+  "evidence": {
+    "certificate-radius-check-1-failure.txt": "b26539308c055b6cfe4e2da3cfecc884fffda522550fe36dbf1eb176a74192e6",
+    "contract-2.json": "76d5bc8f1296bd93f387231b3ff898c85054e51170e9c1b8f9a38cbdea112b5e",
+    "contract-3.json": "8f900ea92e96715f3ab133b0497f7aee85207d2561f9948f85bbb8fb01a5fb83",
+    "contract.json": "66d0febb3396b863d7415282a1ed57a67ed9d785e8bbf877e63453a94eac08f8",
+    "edge-feasibility.json": "25591d2b55174431e2d7204db2baaf67a5a16656c44d09ee95f3636276f8ecc0",
+    "entry-1-failure.txt": "b5b412c9e634ea5b5724f5055a9c5d2640f62d00a6e130c55f2a7c009f5ac92c",
+    "entry-2-failure.txt": "94ee29d55ad36bc05587e2acb96932dfab589f1a7f89a83e21569138f838c040",
+    "feasibility-entry-1.mjs.txt": "3e3510b639cde2010f17db664362b5fa6348ca066b996f2ad6ac09e4933c389d",
+    "feasibility-entry-2.mjs.txt": "19d4c26804f7aa9252a55e4af9a5f4b6e56b79509ccbc22f29db47a8702e7d64"
+  },
+  "selectedMathematicalWitness": [0.6546403754259351, 0.42061284152130207],
+  "quantizedCandidateSelected": false,
+  "bodyVariantWritten": false,
+  "nativeJobRun": false,
+  "physicalConstraintsTested": false,
+  "actualEngineeringCandidateCount": 72,
+  "pendingMigrationIds": 28,
+  "actualPriorAssetsHashAndRawBaselineVerified": 72,
+  "originalPendingSourceAssetsHashBound": 3,
+  "frames": 9075,
+  "constraints": 32633700,
+  "activeReferenceDomainVertices": 1114,
+  "affectedEligibleEdges": 3596,
+  "checks": {
+    "focusedNode": "PASS7groups incl independentPython/JS1114field and Float32native/restore/loader stages, all72raw/hash identity, necessaryplane/radius/witness/count corruption",
+    "fullNecessaryReproduction": "PASS node scripts/character-v2-shoulder-regions-proof.mjs --check:2090cuts/9075frames/32633700constraints/26frozenbindings; exact same values except elapsedSeconds",
+    "pnpm test": "PASS142Vitest+314Node;6SKIP only historical preserved failedfirstbandattachment actualgroups; Node181.208709459s",
+    "fullPython": "PASS191tests51.081s",
+    "typecheck": "PASS",
+    "build": "PASS; existing Vite>500kBchunk/nativeconfig warnings",
+    "lint": "PASS",
+    "format": "PASS",
+    "character:check": "PASS100v1/420artifacts/34inputs",
+    "validate:preview": "PASS100examples/220records/exactreviewhashes"
+  },
+  "retainedSetupFailures": [
+    "entry-1-failure.txt",
+    "entry-2-failure.txt",
+    "certificate-radius-check-1-failure.txt"
+  ],
+  "nativeReview": "UNREVIEWED per prior explicit user refusal; no START/STATUS/toggle",
+  "pending": [
+    "Parent independent verification and work-unit commit",
+    "SH2-B ONE quantized candidate, full virtual physical regression with new reference-aware checker, raw/non-target-byte proof, then guarded fresh native source readiness",
+    "Remaining28migrationIDs and actual100 gate before runtime activation",
+    "Human/anatomical/clinical/physical-device/full-temporal approval (task6 excluded)"
+  ],
+  "rollback": "Remove only this unit new files and .prettierignore exclusions; all72prior assets/cache/proofs/geometry/morphs/choreography and runtime unchanged",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

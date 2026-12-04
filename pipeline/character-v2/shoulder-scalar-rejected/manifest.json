@@ -1,0 +1,13 @@
+{
+  "schema": "kimorel.shoulder-scalar-rejected/v1",
+  "status": "retained-empty-no-body-variant",
+  "files": {
+    "shoulder-feasibility.json.txt": "a83b3b3898de26b1e770b2b42e957c0f4b85d6d5a3b82397ced546d3425e5277",
+    "shoulder-feasibility.mjs.txt": "78bcb08743d925ce4f622704cc2865736c399d8b6099a96e2a1d49a3ec405380",
+    "shoulder-witness.json.txt": "282b0c776737416b1df0e44c67ac8f32870f89f98c7c2bf86654c7814ae6cd94",
+    "shoulder-envelope-proposal.json.txt": "cfeec06d69f82482c9e740a8cd605dab8fef7ba7cd30780475cc9885d976b204",
+    "shoulder-neutral-domain-evidence.json.txt": "a09eff6f74e0322d4b60a0176328351973c2cf041ec5aa1ec311fa7a956cfafc",
+    "shoulder-conflict-map.json.txt": "b7bdeccb84da1a7bfeed51a31196acfde268003a92082d5bcd212a29536fe673",
+    "shoulder-causal-map.json.txt": "428330f58a3803a671beccecb4944323964e5e858da9392112d8099abfee33d3"
+  }
+}

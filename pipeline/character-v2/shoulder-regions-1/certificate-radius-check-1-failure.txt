@@ -1,0 +1,23 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 0.02214604137422473
+- 0.022146041374224726
+                    ^
+
+    at verifyCertificate (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-regions-proof.mjs:83:12)
+    at checkProof (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-regions-proof.mjs:131:18)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-regions-proof.mjs:162:30 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 0.02214604137422473,
+  expected: 0.022146041374224726,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

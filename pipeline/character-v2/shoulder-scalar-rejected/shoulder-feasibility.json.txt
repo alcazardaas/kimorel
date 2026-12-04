@@ -1,0 +1,1758 @@
+{
+  "schema": "kimorel.shoulder-readonly-edge-feasibility/v1",
+  "status": "empty-stop-no-alternate-field",
+  "interval": null,
+  "strictPositivityUpper": 1,
+  "globalLo": 0.02795674177430944,
+  "globalHi": 0.0175567768096471,
+  "lowerWitness": {
+    "id": "barbell-overhead-press",
+    "frame": 54,
+    "time": 1.8,
+    "pair": [
+      12264,
+      13095
+    ],
+    "restMeters": 0.007494508202096729,
+    "reserveMeters": 5.039660298269482e-07,
+    "lo": 0.02795674177430944,
+    "hi": 6.393901646578819,
+    "aa": 0.00019777927536834743,
+    "bb": -0.0012701104985666253,
+    "cc": 3.535357102378827e-05,
+    "unreservedInterval": [
+      0.02792074387960416,
+      6.3939376444735245
+    ]
+  },
+  "upperWitness": {
+    "id": "barbell-overhead-press",
+    "frame": 53,
+    "time": 1.7666666666666666,
+    "pair": [
+      14806,
+      14808
+    ],
+    "restMeters": 0.0042913525529570335,
+    "reserveMeters": 5.523971076933305e-07,
+    "lo": -0.5535726240758396,
+    "hi": 0.0175567768096471,
+    "aa": 0.006840933396901828,
+    "bb": 0.0036668487108319258,
+    "cc": -6.648669653915918e-05
+  },
+  "maximumPerVertexReserveMeters": 3.895058490958549e-07,
+  "maximumBaselineModelError": 8.177520416090943e-08,
+  "totalConstraints": 31959042,
+  "expectedFullConstraints": 32198584,
+  "elapsedSeconds": 7.119691625,
+  "bindings": {
+    "closure-evidence.json": "4e2dace99edbee29a4994b4541e54244e8dd0f41c9ef7dd6bbe76e722754865d",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "original-native-proof.json": "eb625a1cd87b5ba652b2d9204d6b225f5db0f93a0556a53e5de8f0ff6940800a",
+    "proposal.json": "cfeec06d69f82482c9e740a8cd605dab8fef7ba7cd30780475cc9885d976b204",
+    "node_modules/three/src/objects/SkinnedMesh.js": "eccf1f61a657abc9c1856b59cbe870a7bb44e7e787763e2ae9b3304506d7929e",
+    "node_modules/three/src/objects/Mesh.js": "ebbd21c8e67dc741909d87587992f448dce24c1c8b05ca6464c407ddd1cd61d5",
+    "node_modules/three/examples/jsm/loaders/GLTFLoader.js": "532ac726e120039acbcd6cf54328c57acbf7b438176afaa6951257126d11bff1",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "assets/exercises/dead-bug.glb": "1d2834871515e4f481a397f75c613c4b84f434eac1855008d51eabf5687b5fb1",
+    "assets/exercises/dumbbell-pullover.glb": "e00193cb7a89ba5eb66162562e8c4923fa2c59645fd4aae69cb057f89bfaf2f1",
+    "assets/exercises/barbell-overhead-press.glb": "8ef36c9416d6d99e1df056302ce75a0eb877f6810c1a06c9f5f86f69848f49e2",
+    "diagnosticScriptSha256": "78bcb08743d925ce4f622704cc2865736c399d8b6099a96e2a1d49a3ec405380"
+  },
+  "results": [
+    {
+      "id": "bodyweight-squat",
+      "framesRequested": 121,
+      "milliseconds": 84.23474999999999,
+      "lo": 0,
+      "hi": 0.20566169132659437,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "push-up",
+      "framesRequested": 121,
+      "milliseconds": 66.278334,
+      "lo": 0,
+      "hi": 0.1696867367311135,
+      "last": {
+        "lo": 0,
+        "hi": 0.16968673826044564,
+        "low": null,
+        "high": {
+          "id": "push-up",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.5723347048059832e-07,
+          "lo": -0.703059081172104,
+          "hi": 0.16968673826044564,
+          "aa": 0.002841129352896405,
+          "bb": 0.0015153798194694396,
+          "cc": -0.0003389461700765389
+        }
+      }
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "framesRequested": 121,
+      "milliseconds": 67.46166700000003,
+      "lo": 0,
+      "hi": 0.023345801119961235,
+      "last": {
+        "lo": 0,
+        "hi": 0.3397904377343687,
+        "low": null,
+        "high": {
+          "id": "dumbbell-shoulder-press",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            11396,
+            12955
+          ],
+          "restMeters": 0.0025279726856266434,
+          "reserveMeters": 4.84209358908571e-07,
+          "lo": -1.05159959345328,
+          "hi": 0.3397904377343687,
+          "aa": 0.00046559216194022986,
+          "bb": 0.0003314127637000177,
+          "cc": -0.0001663670144429265
+        }
+      }
+    },
+    {
+      "id": "reverse-lunge",
+      "framesRequested": 121,
+      "milliseconds": 66.496917,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "standing-calf-raise",
+      "framesRequested": 121,
+      "milliseconds": 65.44429200000002,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "lateral-lunge",
+      "framesRequested": 121,
+      "milliseconds": 90.78949999999998,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "forearm-plank",
+      "framesRequested": 121,
+      "milliseconds": 67.286834,
+      "lo": 0,
+      "hi": 0.23369899852697215,
+      "last": {
+        "lo": 0,
+        "hi": 0.23369899852697215,
+        "low": null,
+        "high": {
+          "id": "forearm-plank",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.429005883758334e-07,
+          "lo": -0.7224187091284636,
+          "hi": 0.23369899852697215,
+          "aa": 0.0023100554648050804,
+          "bb": 0.0011289696382329327,
+          "cc": -0.0003900032656629297
+        }
+      }
+    },
+    {
+      "id": "supine-serratus-punch",
+      "framesRequested": 121,
+      "milliseconds": 67.72720800000002,
+      "lo": 0,
+      "hi": 0.09544290146270462,
+      "last": {
+        "lo": 0,
+        "hi": 0.1675446803938641,
+        "low": null,
+        "high": {
+          "id": "supine-serratus-punch",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14807,
+            14811
+          ],
+          "restMeters": 0.004795673431583733,
+          "reserveMeters": 2.1084339389065403e-07,
+          "lo": -0.6600780316590726,
+          "hi": 0.1675446803938641,
+          "aa": 0.0046164736913958115,
+          "bb": 0.002273767258250847,
+          "cc": -0.0005105476568579709
+        }
+      }
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "framesRequested": 121,
+      "milliseconds": 94.26333399999999,
+      "lo": 0,
+      "hi": 0.6115884237182893,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "split-squat",
+      "framesRequested": 121,
+      "milliseconds": 72.41454099999999,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "framesRequested": 121,
+      "milliseconds": 71.32829100000004,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "standing-hip-abduction",
+      "framesRequested": 121,
+      "milliseconds": 69.90537499999994,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "standing-hip-extension",
+      "framesRequested": 121,
+      "milliseconds": 69.82837500000005,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "standing-hip-flexion",
+      "framesRequested": 121,
+      "milliseconds": 68.00479099999984,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "side-plank",
+      "framesRequested": 121,
+      "milliseconds": 98.97004199999992,
+      "lo": 0,
+      "hi": 0.24433280588795292,
+      "last": {
+        "lo": 0,
+        "hi": 0.24433280588795292,
+        "low": null,
+        "high": {
+          "id": "side-plank",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            11396,
+            12955
+          ],
+          "restMeters": 0.0025279726856266434,
+          "reserveMeters": 1.8211452603351843e-07,
+          "lo": -1.1656638565844444,
+          "hi": 0.24433280588795292,
+          "aa": 0.000445937019087886,
+          "bb": 0.00041085562234070334,
+          "cc": -0.00012700728708885535
+        }
+      }
+    },
+    {
+      "id": "bird-dog",
+      "framesRequested": 121,
+      "milliseconds": 86.25254100000006,
+      "lo": 0,
+      "hi": 0.04883235559572209,
+      "last": {
+        "lo": 0,
+        "hi": 0.1101071867450001,
+        "low": null,
+        "high": {
+          "id": "bird-dog",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.841986996152023e-07,
+          "lo": -0.6459838120144065,
+          "hi": 0.1101071867450001,
+          "aa": 0.003776464591964278,
+          "bb": 0.0020237191009912234,
+          "cc": -0.00026861033505121596
+        }
+      }
+    },
+    {
+      "id": "cat-cow",
+      "framesRequested": 121,
+      "milliseconds": 73.84033299999987,
+      "lo": 0,
+      "hi": 0.0859272268928627,
+      "last": {
+        "lo": 0,
+        "hi": 0.11932247268692461,
+        "low": null,
+        "high": {
+          "id": "cat-cow",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.852344135816264e-07,
+          "lo": -0.6517216210975125,
+          "hi": 0.11932247268692461,
+          "aa": 0.0036211023904864593,
+          "bb": 0.0019278718290025349,
+          "cc": -0.00028159515534017805
+        }
+      }
+    },
+    {
+      "id": "fire-hydrant",
+      "framesRequested": 121,
+      "milliseconds": 68.55150000000003,
+      "lo": 0,
+      "hi": 0.11010719068603723,
+      "last": {
+        "lo": 0,
+        "hi": 0.11010719068603723,
+        "low": null,
+        "high": {
+          "id": "fire-hydrant",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.8397815736542724e-07,
+          "lo": -0.6459838159414879,
+          "hi": 0.11010719068603723,
+          "aa": 0.0037764645928329696,
+          "bb": 0.0020237191014040317,
+          "cc": -0.0002686103463602447
+        }
+      }
+    },
+    {
+      "id": "quadruped-hip-extension",
+      "framesRequested": 121,
+      "milliseconds": 68.763958,
+      "lo": 0,
+      "hi": 0.11010718104351201,
+      "last": {
+        "lo": 0,
+        "hi": 0.11010718104351201,
+        "low": null,
+        "high": {
+          "id": "quadruped-hip-extension",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.8415461509063266e-07,
+          "lo": -0.6459837328579611,
+          "hi": 0.11010718104351201,
+          "aa": 0.0037764653515342033,
+          "bb": 0.00202371923062689,
+          "cc": -0.0002686103422540002
+        }
+      }
+    },
+    {
+      "id": "quadruped-thoracic-rotation",
+      "framesRequested": 121,
+      "milliseconds": 69.42716700000005,
+      "lo": 0,
+      "hi": 0.08464013455333329,
+      "last": {
+        "lo": 0,
+        "hi": 0.08464013455333329,
+        "low": null,
+        "high": {
+          "id": "quadruped-thoracic-rotation",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 1.9394882258138666e-07,
+          "lo": -0.5321013130575217,
+          "hi": 0.08464013455333329,
+          "aa": 0.005551182711413365,
+          "bb": 0.0024839387581411,
+          "cc": -0.000250009319293039
+        }
+      }
+    },
+    {
+      "id": "hollow-body-hold",
+      "framesRequested": 121,
+      "milliseconds": 67.2203340000001,
+      "lo": 0,
+      "hi": 0.051249566550670644,
+      "last": {
+        "lo": 0,
+        "hi": 0.051249566550670644,
+        "low": null,
+        "high": {
+          "id": "hollow-body-hold",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 2.1702819063250073e-07,
+          "lo": -0.6204793976376441,
+          "hi": 0.051249566550670644,
+          "aa": 0.004948214974926769,
+          "bb": 0.002816671574359598,
+          "cc": -0.00015734977335548782
+        }
+      }
+    },
+    {
+      "id": "prone-hamstring-curl",
+      "framesRequested": 121,
+      "milliseconds": 74.85954199999992,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "prone-hip-extension",
+      "framesRequested": 121,
+      "milliseconds": 70.09249999999997,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "ankle-dorsiflexion-rock",
+      "framesRequested": 121,
+      "milliseconds": 92.92308400000002,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "cervical-lateral-flexion",
+      "framesRequested": 121,
+      "milliseconds": 81.02291700000023,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "cervical-rotation",
+      "framesRequested": 121,
+      "milliseconds": 68.49108400000023,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "chin-tuck",
+      "framesRequested": 121,
+      "milliseconds": 68.01237499999979,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "scapular-retraction",
+      "framesRequested": 121,
+      "milliseconds": 68.32074999999986,
+      "lo": 0,
+      "hi": 0.941948223846317,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "bench-dip",
+      "framesRequested": 121,
+      "milliseconds": 69.91883299999972,
+      "lo": 0,
+      "hi": 0.3432273045700582,
+      "last": {
+        "lo": 0,
+        "hi": 0.9513817711172947,
+        "low": null,
+        "high": {
+          "id": "bench-dip",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            11396,
+            12955
+          ],
+          "restMeters": 0.0025279726856266434,
+          "reserveMeters": 3.305292479488494e-07,
+          "lo": -1.2015157699682033,
+          "hi": 0.9513817711172947,
+          "aa": 0.000187962215782011,
+          "bb": 4.70157406664318e-05,
+          "cc": -0.00021485964668926176
+        }
+      }
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "framesRequested": 121,
+      "milliseconds": 69.40495800000008,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "forearm-wall-slide",
+      "framesRequested": 121,
+      "milliseconds": 68.43229199999996,
+      "lo": 0,
+      "hi": 0.12278101989195797,
+      "last": {
+        "lo": 0,
+        "hi": 0.4306893063652287,
+        "low": null,
+        "high": {
+          "id": "forearm-wall-slide",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.818668064504797e-07,
+          "lo": -1.272848269551427,
+          "hi": 0.4306893063652287,
+          "aa": 0.0008040279581047078,
+          "bb": 0.0006771193515701768,
+          "cc": -0.00044076984590309793
+        }
+      }
+    },
+    {
+      "id": "seated-calf-raise",
+      "framesRequested": 121,
+      "milliseconds": 68.74712499999987,
+      "lo": 0,
+      "hi": 0.200566225935412,
+      "last": {
+        "lo": 0,
+        "hi": 0.200566225935412,
+        "low": null,
+        "high": {
+          "id": "seated-calf-raise",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 3.690118759275974e-07,
+          "lo": -1.1223931784161694,
+          "hi": 0.200566225935412,
+          "aa": 0.0014145985969817602,
+          "bb": 0.0013040151136392514,
+          "cc": -0.00031844618028717235
+        }
+      }
+    },
+    {
+      "id": "seated-trunk-rotation",
+      "framesRequested": 121,
+      "milliseconds": 91.74170800000002,
+      "lo": 0,
+      "hi": 0.26783758311708167,
+      "last": {
+        "lo": 0,
+        "hi": 0.3519072230817474,
+        "low": null,
+        "high": {
+          "id": "seated-trunk-rotation",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 3.633477326594696e-07,
+          "lo": -1.2174554686795138,
+          "hi": 0.3519072230817474,
+          "aa": 0.0009349320590948932,
+          "bb": 0.0008092288035026921,
+          "cc": -0.00040055422593485786
+        }
+      }
+    },
+    {
+      "id": "shoulder-pendulum",
+      "framesRequested": 121,
+      "milliseconds": 81.59012500000017,
+      "lo": 0,
+      "hi": 0.1274121170400676,
+      "last": {
+        "lo": 0,
+        "hi": 0.1274121170400676,
+        "low": null,
+        "high": {
+          "id": "shoulder-pendulum",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            11399,
+            11960
+          ],
+          "restMeters": 0.004348693189261679,
+          "reserveMeters": 4.046469607103123e-07,
+          "lo": -0.7791734260693935,
+          "hi": 0.1274121170400676,
+          "aa": 0.002827641306016009,
+          "bb": 0.0018429471990743871,
+          "cc": -0.00028071730216776167
+        }
+      }
+    },
+    {
+      "id": "sit-to-stand",
+      "framesRequested": 121,
+      "milliseconds": 70.1952080000001,
+      "lo": 0,
+      "hi": 0.15164736167122925,
+      "last": {
+        "lo": 0,
+        "hi": 0.20056619250742652,
+        "low": null,
+        "high": {
+          "id": "sit-to-stand",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 3.6206846400684286e-07,
+          "lo": -1.122393175859115,
+          "hi": 0.20056619250742652,
+          "aa": 0.0014145996822327543,
+          "bb": 0.0013040161577228771,
+          "cc": -0.00031844637079220223
+        }
+      }
+    },
+    {
+      "id": "wall-sit",
+      "framesRequested": 121,
+      "milliseconds": 65.47733300000027,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "bent-over-dumbbell-row",
+      "framesRequested": 121,
+      "milliseconds": 67.28504199999998,
+      "lo": 0,
+      "hi": 0.7108645142571601,
+      "last": {
+        "lo": 0,
+        "hi": 0.7108645593321898,
+        "low": null,
+        "high": {
+          "id": "bent-over-dumbbell-row",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.0110040795705946e-07,
+          "lo": -1.0454455731304104,
+          "hi": 0.7108645593321898,
+          "aa": 0.0008167755212856273,
+          "bb": 0.00027327758195731523,
+          "cc": -0.000607003232939797
+        }
+      }
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "framesRequested": 121,
+      "milliseconds": 65.67712500000016,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "framesRequested": 121,
+      "milliseconds": 67.63854199999969,
+      "lo": 0,
+      "hi": 0.14417342647839076,
+      "last": {
+        "lo": 0,
+        "hi": 0.5464867644943397,
+        "low": null,
+        "high": {
+          "id": "dumbbell-reverse-fly",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.1836111659450476e-07,
+          "lo": -1.0046297072681198,
+          "hi": 0.5464867644943397,
+          "aa": 0.001024727278927592,
+          "bb": 0.0004694715711084553,
+          "cc": -0.0005625925307349519
+        }
+      }
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "framesRequested": 121,
+      "milliseconds": 66.69270899999992,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "framesRequested": 121,
+      "milliseconds": 67.06129199999987,
+      "lo": 0,
+      "hi": 0.7433597395677578,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "framesRequested": 121,
+      "milliseconds": 90.04666700000007,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "framesRequested": 121,
+      "milliseconds": 83.15787499999988,
+      "lo": 0,
+      "hi": 0.05269234570445923,
+      "last": {
+        "lo": 0,
+        "hi": 0.05269234570445923,
+        "low": null,
+        "high": {
+          "id": "overhead-triceps-extension",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 5.46746638337765e-07,
+          "lo": -0.5651834599049678,
+          "hi": 0.05269234570445923,
+          "aa": 0.005706861995230897,
+          "bb": 0.00292471606252442,
+          "cc": -0.00016995515685533423
+        }
+      }
+    },
+    {
+      "id": "barbell-bent-over-row",
+      "framesRequested": 121,
+      "milliseconds": 72.8372089999998,
+      "lo": 0,
+      "hi": 0.4758662844839153,
+      "last": {
+        "lo": 0,
+        "hi": 0.4758662844839153,
+        "low": null,
+        "high": {
+          "id": "barbell-bent-over-row",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.183190311454746e-07,
+          "lo": -0.986847487767185,
+          "hi": 0.4758662844839153,
+          "aa": 0.0011436045117105289,
+          "bb": 0.000584360409474022,
+          "cc": -0.0005370451955292508
+        }
+      }
+    },
+    {
+      "id": "barbell-conventional-deadlift",
+      "framesRequested": 121,
+      "milliseconds": 70.92795799999976,
+      "lo": 0,
+      "hi": 0.2043602298161755,
+      "last": {
+        "lo": 0,
+        "hi": 0.2043602298161755,
+        "low": null,
+        "high": {
+          "id": "barbell-conventional-deadlift",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 2.759015512358453e-07,
+          "lo": -0.7485039721882929,
+          "hi": 0.2043602298161755,
+          "aa": 0.0023570743859279222,
+          "bb": 0.0012825872774082803,
+          "cc": -0.0003605485723791038
+        }
+      }
+    },
+    {
+      "id": "barbell-front-squat",
+      "framesRequested": 121,
+      "milliseconds": 96.12212500000032,
+      "lo": 0,
+      "hi": 0.17782689899776538,
+      "last": {
+        "lo": 0,
+        "hi": 0.20648871466737126,
+        "low": null,
+        "high": {
+          "id": "barbell-front-squat",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.97921246195428e-07,
+          "lo": -0.9630490683552607,
+          "hi": 0.20648871466737126,
+          "aa": 0.0016868657792580431,
+          "bb": 0.0012762157705794623,
+          "cc": -0.0003354480443800793
+        }
+      }
+    },
+    {
+      "id": "landmine-press",
+      "framesRequested": 121,
+      "milliseconds": 80.7077089999998,
+      "lo": 0,
+      "hi": 0.06496463990746129,
+      "last": {
+        "lo": 0,
+        "hi": 0.17454976161118843,
+        "low": null,
+        "high": {
+          "id": "landmine-press",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 5.043908675289002e-07,
+          "lo": -0.9274421862268392,
+          "hi": 0.17454976161118843,
+          "aa": 0.0019198129468692856,
+          "bb": 0.001445412624376934,
+          "cc": -0.0003107885589659882
+        }
+      }
+    },
+    {
+      "id": "landmine-row",
+      "framesRequested": 121,
+      "milliseconds": 69.82825000000003,
+      "lo": 0,
+      "hi": 0.17528444711041682,
+      "last": {
+        "lo": 0,
+        "hi": 0.49807930042373805,
+        "low": null,
+        "high": {
+          "id": "landmine-row",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.0681669880197574e-07,
+          "lo": -1.220712571345912,
+          "hi": 0.49807930042373805,
+          "aa": 0.0008254646423344783,
+          "bb": 0.0005965082145207663,
+          "cc": -0.0005018921303911522
+        }
+      }
+    },
+    {
+      "id": "dead-hang",
+      "framesRequested": 121,
+      "milliseconds": 67.55399999999963,
+      "lo": 0,
+      "hi": 0.05540663752380475,
+      "last": {
+        "lo": 0,
+        "hi": 0.05540663752380475,
+        "low": null,
+        "high": {
+          "id": "dead-hang",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 6.578787025114229e-07,
+          "lo": -0.6036055410274758,
+          "hi": 0.05540663752380475,
+          "aa": 0.005106671966190825,
+          "bb": 0.0027994719724187458,
+          "cc": -0.0001707862780293603
+        }
+      }
+    },
+    {
+      "id": "hanging-knee-raise",
+      "framesRequested": 121,
+      "milliseconds": 69.24333300000035,
+      "lo": 0,
+      "hi": 0.05540663752380475,
+      "last": {
+        "lo": 0,
+        "hi": 0.05540663752380475,
+        "low": null,
+        "high": {
+          "id": "hanging-knee-raise",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 6.578787025114229e-07,
+          "lo": -0.6036055410274758,
+          "hi": 0.05540663752380475,
+          "aa": 0.005106671966190825,
+          "bb": 0.0027994719724187458,
+          "cc": -0.0001707862780293603
+        }
+      }
+    },
+    {
+      "id": "inverted-row",
+      "framesRequested": 121,
+      "milliseconds": 69.79854100000011,
+      "lo": 0,
+      "hi": 0.2918385764499431,
+      "last": {
+        "lo": 0,
+        "hi": 0.36192924502244134,
+        "low": null,
+        "high": {
+          "id": "inverted-row",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 2.456631309610402e-07,
+          "lo": -1.4054909576538732,
+          "hi": 0.36192924502244134,
+          "aa": 0.000775134217215978,
+          "bb": 0.0008089003912371303,
+          "cc": -0.00039430169264679106
+        }
+      }
+    },
+    {
+      "id": "pull-up",
+      "framesRequested": 121,
+      "milliseconds": 68.42475000000013,
+      "lo": 0,
+      "hi": 0.0539485433907857,
+      "last": {
+        "lo": 0,
+        "hi": 0.055406782888500095,
+        "low": null,
+        "high": {
+          "id": "pull-up",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 6.578787025114227e-07,
+          "lo": -0.6036056326652434,
+          "hi": 0.055406782888500095,
+          "aa": 0.005106667922917708,
+          "bb": 0.002799469481535278,
+          "cc": -0.000170786616809526
+        }
+      }
+    },
+    {
+      "id": "lying-triceps-extension",
+      "framesRequested": 121,
+      "milliseconds": 92.87145899999996,
+      "lo": 0,
+      "hi": 0.16031076682706777,
+      "last": {
+        "lo": 0,
+        "hi": 0.16031076682706777,
+        "low": null,
+        "high": {
+          "id": "lying-triceps-extension",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14807,
+            14811
+          ],
+          "restMeters": 0.004795673431583733,
+          "reserveMeters": 3.162117055320653e-07,
+          "lo": -0.6445351533069492,
+          "hi": 0.16031076682706777,
+          "aa": 0.004884856033678507,
+          "bb": 0.0023653664159505217,
+          "cc": -0.000504732266577435
+        }
+      }
+    },
+    {
+      "id": "seated-knee-extension",
+      "framesRequested": 121,
+      "milliseconds": 70.63537499999984,
+      "lo": 0,
+      "hi": 0.20056620014667345,
+      "last": {
+        "lo": 0,
+        "hi": 0.20056620014667345,
+        "low": null,
+        "high": {
+          "id": "seated-knee-extension",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 3.7280129230339733e-07,
+          "lo": -1.1223930154346216,
+          "hi": 0.20056620014667345,
+          "aa": 0.0014145984119882829,
+          "bb": 0.0013040147490345478,
+          "cc": -0.00031844605145559473
+        }
+      }
+    },
+    {
+      "id": "step-up",
+      "framesRequested": 121,
+      "milliseconds": 69.43112500000007,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-chest-press",
+      "framesRequested": 121,
+      "milliseconds": 92.12187499999982,
+      "lo": 0,
+      "hi": 0.35443266526111955,
+      "last": {
+        "lo": 0,
+        "hi": 0.5222133511612508,
+        "low": null,
+        "high": {
+          "id": "band-chest-press",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.829720909315997e-07,
+          "lo": -1.2961309550233162,
+          "hi": 0.5222133511612508,
+          "aa": 0.0007779854805888416,
+          "bb": 0.0006020966589767937,
+          "cc": -0.0005265848325193074
+        }
+      }
+    },
+    {
+      "id": "band-external-rotation",
+      "framesRequested": 121,
+      "milliseconds": 82.5878330000005,
+      "lo": 0,
+      "hi": 0.9380428146499074,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-face-pull",
+      "framesRequested": 121,
+      "milliseconds": 70.03937500000029,
+      "lo": 0,
+      "hi": 0.159761848883684,
+      "last": {
+        "lo": 0,
+        "hi": 0.16434015932169324,
+        "low": null,
+        "high": {
+          "id": "band-face-pull",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.939569506322533e-07,
+          "lo": -1.0489466165770398,
+          "hi": 0.16434015932169324,
+          "aa": 0.0016899369343832112,
+          "bb": 0.0014949291245096937,
+          "cc": -0.00029131817990239923
+        }
+      }
+    },
+    {
+      "id": "band-internal-rotation",
+      "framesRequested": 121,
+      "milliseconds": 67.96133299999929,
+      "lo": 0,
+      "hi": 0.9380427370813221,
+      "last": {
+        "lo": 0,
+        "hi": 0.9380427508490062,
+        "low": null,
+        "high": {
+          "id": "band-internal-rotation",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            15579,
+            15583
+          ],
+          "restMeters": 0.005603110962889445,
+          "reserveMeters": 4.83839329397636e-07,
+          "lo": -1.031447236480208,
+          "hi": 0.9380427508490062,
+          "aa": 0.0011490505486874303,
+          "bb": 0.00010732647546439986,
+          "cc": -0.0011117542098780305
+        }
+      }
+    },
+    {
+      "id": "band-pull-apart",
+      "framesRequested": 121,
+      "milliseconds": 70.29208299999937,
+      "lo": 0,
+      "hi": 0.15912887761508349,
+      "last": {
+        "lo": 0,
+        "hi": 0.21816762650298263,
+        "low": null,
+        "high": {
+          "id": "band-pull-apart",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.956430070757752e-07,
+          "lo": -1.0517193452888345,
+          "hi": 0.21816762650298263,
+          "aa": 0.0014682931678161146,
+          "bb": 0.0012238982937146457,
+          "cc": -0.00033690150201931167
+        }
+      }
+    },
+    {
+      "id": "band-row",
+      "framesRequested": 121,
+      "milliseconds": 67.3072089999996,
+      "lo": 0,
+      "hi": 0.6323640646760298,
+      "last": {
+        "lo": 0,
+        "hi": 0.6323641180668194,
+        "low": null,
+        "high": {
+          "id": "band-row",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14806,
+            14808
+          ],
+          "restMeters": 0.0042913525529570335,
+          "reserveMeters": 4.81431316456532e-07,
+          "lo": -1.3958868106946538,
+          "hi": 0.6323641180668194,
+          "aa": 0.0006032461493012703,
+          "bb": 0.00046059212423187854,
+          "cc": -0.0005324906435131148
+        }
+      }
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "framesRequested": 121,
+      "milliseconds": 67.19775000000027,
+      "lo": 0,
+      "hi": 0.29806303526914774,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "framesRequested": 121,
+      "milliseconds": 66.78520899999967,
+      "lo": 0,
+      "hi": 0.22773123616150379,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "framesRequested": 121,
+      "milliseconds": 68.09925000000021,
+      "lo": 0,
+      "hi": 0.48510854131789116,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "framesRequested": 121,
+      "milliseconds": 68.15566600000056,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-ankle-dorsiflexion",
+      "framesRequested": 121,
+      "milliseconds": 68.6576670000004,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-ankle-plantarflexion",
+      "framesRequested": 121,
+      "milliseconds": 69.04791599999953,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-hip-adduction",
+      "framesRequested": 121,
+      "milliseconds": 68.94554199999948,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-pallof-press",
+      "framesRequested": 121,
+      "milliseconds": 91.82108299999982,
+      "lo": 0,
+      "hi": 0.504319421649715,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-terminal-knee-extension",
+      "framesRequested": 121,
+      "milliseconds": 68.67566600000009,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "framesRequested": 121,
+      "milliseconds": 79.37037499999951,
+      "lo": 0,
+      "hi": 1,
+      "last": {
+        "lo": 0,
+        "hi": 1,
+        "low": null,
+        "high": null
+      }
+    },
+    {
+      "id": "dead-bug",
+      "lo": 0.0024459618357630564,
+      "hi": 0.04660603164806243,
+      "last": {
+        "lo": 0,
+        "hi": 0.1549752280588211,
+        "low": null,
+        "high": {
+          "id": "dead-bug",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14807,
+            14811
+          ],
+          "restMeters": 0.004795673431583733,
+          "reserveMeters": 2.1525022441118324e-07,
+          "lo": -0.6443425707787303,
+          "hi": 0.1549752280588211,
+          "aa": 0.004949582429325033,
+          "bb": 0.002422164001011944,
+          "cc": -0.0004942511300174454
+        }
+      }
+    },
+    {
+      "id": "dumbbell-pullover",
+      "lo": 0.010244134220561203,
+      "hi": 0.05012575987785334,
+      "last": {
+        "lo": 0,
+        "hi": 0.16144602740525854,
+        "low": null,
+        "high": {
+          "id": "dumbbell-pullover",
+          "frame": 120,
+          "time": 4,
+          "pair": [
+            14807,
+            14811
+          ],
+          "restMeters": 0.004795673431583733,
+          "reserveMeters": 3.1024932659876124e-07,
+          "lo": -0.6552169416615317,
+          "hi": 0.16144602740525854,
+          "aa": 0.00473994882318359,
+          "bb": 0.0023404488639513074,
+          "cc": -0.0005014020832014062
+        }
+      }
+    },
+    {
+      "id": "barbell-overhead-press",
+      "lo": 0.02795674177430944,
+      "hi": 0.0175567768096471,
+      "last": {
+        "lo": 0.02795674177430944,
+        "hi": 0.01803268693765113,
+        "low": {
+          "id": "barbell-overhead-press",
+          "frame": 54,
+          "time": 1.8,
+          "pair": [
+            12264,
+            13095
+          ],
+          "restMeters": 0.007494508202096729,
+          "reserveMeters": 5.039660298269482e-07,
+          "lo": 0.02795674177430944,
+          "hi": 6.393901646578819,
+          "aa": 0.00019777927536834743,
+          "bb": -0.0012701104985666253,
+          "cc": 3.535357102378827e-05,
+          "unreservedInterval": [
+            0.02792074387960416,
+            6.3939376444735245
+          ]
+        },
+        "high": {
+          "id": "barbell-overhead-press",
+          "frame": 54,
+          "time": 1.8,
+          "pair": [
+            11399,
+            11960
+          ],
+          "restMeters": 0.004348693189261679,
+          "reserveMeters": 5.532151692011082e-07,
+          "lo": -0.5628321598177163,
+          "hi": 0.01803268693765113,
+          "aa": 0.00678848280637834,
+          "bb": 0.003698361854570305,
+          "cc": -6.889886539765498e-05,
+          "unreservedInterval": [
+            -0.5628394809153703,
+            0.018040008035305134
+          ]
+        },
+        "empty": {
+          "id": "barbell-overhead-press",
+          "frame": 54,
+          "time": 1.8,
+          "pair": [
+            12264,
+            13095
+          ],
+          "restMeters": 0.007494508202096729,
+          "reserveMeters": 5.039660298269482e-07,
+          "lo": 0.02795674177430944,
+          "hi": 6.393901646578819,
+          "aa": 0.00019777927536834743,
+          "bb": -0.0012701104985666253,
+          "cc": 3.535357102378827e-05
+        }
+      }
+    }
+  ],
+  "physicalConstraintsTested": false,
+  "deltaSelected": false,
+  "sameFrameContradiction": {
+    "lower": {
+      "id": "barbell-overhead-press",
+      "frame": 54,
+      "time": 1.8,
+      "pair": [
+        12264,
+        13095
+      ],
+      "restMeters": 0.007494508202096729,
+      "reserveMeters": 5.039660298269482e-07,
+      "lo": 0.02795674177430944,
+      "hi": 6.393901646578819,
+      "aa": 0.00019777927536834743,
+      "bb": -0.0012701104985666253,
+      "cc": 3.535357102378827e-05,
+      "unreservedInterval": [
+        0.02792074387960416,
+        6.3939376444735245
+      ]
+    },
+    "upper": {
+      "id": "barbell-overhead-press",
+      "frame": 54,
+      "time": 1.8,
+      "pair": [
+        11399,
+        11960
+      ],
+      "restMeters": 0.004348693189261679,
+      "reserveMeters": 5.532151692011082e-07,
+      "lo": -0.5628321598177163,
+      "hi": 0.01803268693765113,
+      "aa": 0.00678848280637834,
+      "bb": 0.003698361854570305,
+      "cc": -6.889886539765498e-05,
+      "unreservedInterval": [
+        -0.5628394809153703,
+        0.018040008035305134
+      ]
+    }
+  },
+  "aggregatorCorrection": "Local per-frame infeasibility now propagates to final globalLo/globalHi and interval:null in the diagnostic script. Numeric matrix/witness results unchanged; no matrix rerun or alternate field.",
+  "unreservedSameFrameEmpty": true,
+  "sameFrameBaselineCheck": {
+    "witness": {
+      "lo": 0.02795674177430944,
+      "hi": 0.01803268693765113,
+      "low": {
+        "id": "barbell-overhead-press",
+        "frame": 54,
+        "time": 1.8,
+        "pair": [
+          12264,
+          13095
+        ],
+        "restMeters": 0.007494508202096729,
+        "reserveMeters": 5.039660298269482e-07,
+        "lo": 0.02795674177430944,
+        "hi": 6.393901646578819,
+        "aa": 0.00019777927536834743,
+        "bb": -0.0012701104985666253,
+        "cc": 3.535357102378827e-05
+      },
+      "high": {
+        "id": "barbell-overhead-press",
+        "frame": 54,
+        "time": 1.8,
+        "pair": [
+          11399,
+          11960
+        ],
+        "restMeters": 0.004348693189261679,
+        "reserveMeters": 5.532151692011082e-07,
+        "lo": -0.5628321598177163,
+        "hi": 0.01803268693765113,
+        "aa": 0.00678848280637834,
+        "bb": 0.003698361854570305,
+        "cc": -6.889886539765498e-05
+      },
+      "empty": {
+        "id": "barbell-overhead-press",
+        "frame": 54,
+        "time": 1.8,
+        "pair": [
+          12264,
+          13095
+        ],
+        "restMeters": 0.007494508202096729,
+        "reserveMeters": 5.039660298269482e-07,
+        "lo": 0.02795674177430944,
+        "hi": 6.393901646578819,
+        "aa": 0.00019777927536834743,
+        "bb": -0.0012701104985666253,
+        "cc": 3.535357102378827e-05
+      }
+    },
+    "baselineError": 5.982077331168181e-08,
+    "maximumReserve": 3.041927974069872e-07
+  },
+  "framesVisited": 8888,
+  "reserveDefinition": {
+    "float32UnitRoundoff": 5.960464477539063e-08,
+    "float32HalfMinimumSubnormal": 7.006492321624085e-46,
+    "doubleUnitEpsilon": 2.220446049250313e-16,
+    "rawWeightL1Error": "Eraw = u32*S + n*eta + 32*epsilon64*S",
+    "loadedNormalizedWeightL1Error": "Enorm = 2*Eraw/(S-Eraw) + u32 + n*eta + 32*epsilon64",
+    "pointRadius": "Enorm * max_j ||L*T_j*bind*morphedReferenceVertex|| + 128*epsilon64*(maxNorm+norm(worldTranslation)+1)",
+    "edgeConstraint": "||A+delta*B|| <= 6*rest - radius(endpointA)-radius(endpointB)",
+    "matrixSource": "Exact installed Three CPU getVertexPosition bone.matrixWorld*boneInverse Double arithmetic, not GPU/F32 bone texture; original actual samplers and morphs unchanged"
+  }
+}
