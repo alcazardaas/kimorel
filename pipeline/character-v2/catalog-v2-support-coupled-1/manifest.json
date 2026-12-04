@@ -1,0 +1,167 @@
+{
+  "schema": "kimorel.support-coupled/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "071f62d0628b7a7414df26ed26ebb1fa79820cba35644e0595de088d05f8289a",
+  "surfaceSha256": "b90aa40da8cd8aa4e8ca7f94b20a1438100256dde217689e94d103a978462f97",
+  "sources": {
+    "assets/exercises/half-kneeling-hip-flexor-stretch.glb": "eae7fd2208ea83b507248a188f47d47513cfca6c62afb6899ca8421fad3e9dcc",
+    "assets/exercises/seated-knee-extension.glb": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+    "assets/exercises/step-up.glb": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+    "pipeline/character-v2/catalog-v2-groin-1/native-weight-proof.json": "d56a83fe5879cad8c0995c9bbeb55c888dcd87f3ba826a104e699a96839d28b4",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "pipeline/character-v2/exercise-pilot/native-weight-proof.json": "eb625a1cd87b5ba652b2d9204d6b225f5db0f93a0556a53e5de8f0ff6940800a",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/support_coupled.py": "b90aa40da8cd8aa4e8ca7f94b20a1438100256dde217689e94d103a978462f97",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "pipeline/character-v2/support_roots.py": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-coupled-byte-proof.mjs": "90610aed99e7aaa9971fd0c8400413daaf88ac1352559528fd5d2313be5f2b7d",
+    "scripts/character-v2-support-coupled-plan.mjs": "8f9d232681987af829ab11c2e286b73fa19a11ee3fdd380cefad0181cb894fcb",
+    "scripts/character-v2-support-coupled-preflight.mjs": "17028313c7a2c2b76ae13dee9449b0a91978ba7ead3019038bd730ac24f17e69",
+    "scripts/character-v2-support-coupled-qa.mjs": "d2f0555c29c199a6afeae6b4f23cdb78983820d9e324b76ab49acd4abd40f7b6",
+    "scripts/character-v2-support-coupled-report.mjs": "3c5b701b406e5083930b4a9a83271d379bfa62d712c89d714405901cb1eed04e",
+    "scripts/character-v2-support-coupled-virtual.mjs": "4949caeb122ca06b001befca6e8ef86208bf122ea27ab5107ae0a50d4d5a1f4c",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-support-root-intervals.mjs": "ffc900daed86f9c7f579d3db58e19cea85f55f364aa8ef36cf47a0d35511f0c2",
+    "scripts/character-v2-support-root-plan.mjs": "fb2e487c86aa3e69f1cbaedb0194dcefa59540ecb95ef4c3da8ef96224625fd7",
+    "scripts/character-v2-support-root-preflight.mjs": "1c8b56a96bd3fe3416bbcedf240b696ba1bac0f7503a134451a8f6bf656e66d1",
+    "scripts/character-v2-support-root-qa.mjs": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+    "scripts/character-v2-support-root-virtual.mjs": "1b3e343756add2f70a4f5fcc7215f775bc2ab508a0b4c6a6ddcea7191fe926e5",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "pipeline/character-v2/build_support_coupled.py": "071f62d0628b7a7414df26ed26ebb1fa79820cba35644e0595de088d05f8289a",
+    "pipeline/character-v2/support-coupled-plan.json": "1c1f315e992db2fd7302885343faab735471b20b008b1cb07563268a4049d779"
+  },
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "half-kneeling-hip-flexor-stretch": {
+      "footPitch": 4.322098336513497,
+      "ankleHeightMode": "fixed-knee-shin-sphere-equator"
+    }
+  },
+  "planSha256": "1c1f315e992db2fd7302885343faab735471b20b008b1cb07563268a4049d779",
+  "propsSha256": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+  "qaSourceSha256": "d2f0555c29c199a6afeae6b4f23cdb78983820d9e324b76ab49acd4abd40f7b6",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "half-kneeling-hip-flexor-stretch",
+      "batch": "CV2-09ALL-03",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "822e5f37063070a1b0d7e132899f571899d5b5c8259c64540656162c0deb53c1",
+      "v1File": "assets/exercises/half-kneeling-hip-flexor-stretch.glb",
+      "v1Sha256": "eae7fd2208ea83b507248a188f47d47513cfca6c62afb6899ca8421fad3e9dcc",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "half-kneeling-hip-flexor-stretch",
+      "batch": "CV2-09ALL-03",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "822e5f37063070a1b0d7e132899f571899d5b5c8259c64540656162c0deb53c1",
+      "v1File": "assets/exercises/half-kneeling-hip-flexor-stretch.glb",
+      "v1Sha256": "eae7fd2208ea83b507248a188f47d47513cfca6c62afb6899ca8421fad3e9dcc",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "half-kneeling-hip-flexor-stretch": {
+      "sha256": "8beea9c744b926767a8d72571e4f285cbc82372d4402d09665cd37a4fa3feb50",
+      "bytes": 2118800
+    }
+  },
+  "exporterSources": {
+    "blender/exp/nodes.py": "4ee23688b86f3250057b305fe9397755e6be1dcb4dd99c7ecc39e879a3f9cbcb",
+    "blender/exp/primitive_extract.py": "ede08dd6f7931a1206e087117c9bac3422825e9aeb95fbe1097d91c772825550",
+    "io/com/constants.py": "199e6ef99c863b8bc0027c71a85a0e114cb798b2b006a8e1f0ade3edb24e7e13"
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "half-kneeling-hip-flexor-stretch-comparison.png": {
+      "sha256": "c8e0632e57525f39684e8701cbde5595fd02af51f77d54214a3dff2859a870d6",
+      "bytes": 1099628
+    },
+    "half-kneeling-hip-flexor-stretch-native-weights.json": {
+      "sha256": "e89b68fd61f0c3aae6246393e09780722c957ad9d4fc6213a2cc8a9fabc8ecef",
+      "bytes": 159
+    },
+    "half-kneeling-hip-flexor-stretch-prepatch.glb": {
+      "sha256": "8502003848326a48fb2c72e34c465ab9b312b44e5ef186663d19636d2a5a9ce6",
+      "bytes": 2118800
+    },
+    "half-kneeling-hip-flexor-stretch-v1-front.png": {
+      "sha256": "7d1a0dec449dccab70f7f8492e4fdd392f4d24cfdf108e1bcc260c619fb89c5d",
+      "bytes": 205453
+    },
+    "half-kneeling-hip-flexor-stretch-v1-quarter.png": {
+      "sha256": "b965a63a95970c2a9fb199fd7b9966814eb3af9ff26e48af936e3f67513464e0",
+      "bytes": 237906
+    },
+    "half-kneeling-hip-flexor-stretch-v1-side.png": {
+      "sha256": "4a35ac6daa29f5449c373afd54b5f4cc91160bc1eb6c8e89ad365cbfb7c0a9e5",
+      "bytes": 208653
+    },
+    "half-kneeling-hip-flexor-stretch-v2-front.png": {
+      "sha256": "15fac119edd2e56c00993720c7aa0f9748b1d30e398697d97ae0f5d12ce06313",
+      "bytes": 208672
+    },
+    "half-kneeling-hip-flexor-stretch-v2-quarter.png": {
+      "sha256": "63276665cf9d1eece65ed07a48a22b71a112fce69b06493c5e70e611c465c7e2",
+      "bytes": 240234
+    },
+    "half-kneeling-hip-flexor-stretch-v2-side.png": {
+      "sha256": "11f12c1d82bcc9292e6b7181bd3260f9b90b2f97b273f898380de9bd9616ed64",
+      "bytes": 210477
+    },
+    "half-kneeling-hip-flexor-stretch.glb": {
+      "sha256": "8beea9c744b926767a8d72571e4f285cbc82372d4402d09665cd37a4fa3feb50",
+      "bytes": 2118800
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

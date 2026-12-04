@@ -1,0 +1,111 @@
+{
+  "schema": "kimorel.support-coupled-qa/v1",
+  "status": "actual-engineering-pass-pending-parent-verification",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "validatorSources": {
+    "scripts/character-v2-support-coupled-qa.mjs": "d2f0555c29c199a6afeae6b4f23cdb78983820d9e324b76ab49acd4abd40f7b6",
+    "scripts/character-v2-support-coupled-qa-v2.mjs": "0d3499b111b042664786dbd09511cf74452f9dfeffb66858bf5b49c364116551",
+    "scripts/character-v2-support-coupled-report-v2.mjs": "3564b5b07b831a5a0ed13baed918ade9593103c35920a2267c9715be4293cc91",
+    "pipeline/character-v2/support-coupled-checker-path-failure.json": "4d47481246deb3c6922c7083cb8771fa4ad14159d1c1c5c8eb390da63b96cc82"
+  },
+  "results": [
+    {
+      "id": "half-kneeling-hip-flexor-stretch",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": -0.0016035813234452773,
+      "edgeRatio": 4.463426030715798,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": -1.2646100538450666e-7,
+          "maximum": -1.2646100538450666e-7,
+          "maximumGap": 1.2646100538450666e-7
+        },
+        {
+          "patch": "dorsalFoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 222,
+          "minimum": 0.004112261112356588,
+          "maximum": 0.004112261112356588,
+          "maximumGap": 0.004112261112356588
+        },
+        {
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 310,
+          "minimum": 0.007647946854956665,
+          "maximum": 0.007647946854956665,
+          "maximumGap": 0.007647946854956665
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [],
+      "samples": 121,
+      "edges": 78222,
+      "maximumPhasePlanarDrift": 0,
+      "minimumReachMargin": null,
+      "core": {
+        "id": "half-kneeling-hip-flexor-stretch",
+        "sha256": "8beea9c744b926767a8d72571e4f285cbc82372d4402d09665cd37a4fa3feb50",
+        "samples": 121,
+        "source": "assets/exercises/half-kneeling-hip-flexor-stretch.glb",
+        "sourceSha256": "eae7fd2208ea83b507248a188f47d47513cfca6c62afb6899ca8421fad3e9dcc",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 5.598356230527929e-7,
+        "rotationError": 1.2989609388114332e-14,
+        "morphError": 0,
+        "loopErrorMeters": 0,
+        "movementMeters": 0,
+        "angularMovementRadians": 7.300048299977715e-8,
+        "edgeRatio": 4.463426030715798,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            14205,
+            14206
+          ],
+          "time": 0,
+          "restMeters": 0.007336837053355847,
+          "posedMeters": 0.03274742948706868
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "9682d4a885b6cfe7c283951be5dbca40cb35b4347eabab1957c6d7f561d71f10",
+        "beforeSha256": "8502003848326a48fb2c72e34c465ab9b312b44e5ef186663d19636d2a5a9ce6",
+        "afterSha256": "8beea9c744b926767a8d72571e4f285cbc82372d4402d09665cd37a4fa3feb50"
+      }
+    }
+  ]
+}
