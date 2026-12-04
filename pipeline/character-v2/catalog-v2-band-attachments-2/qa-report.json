@@ -1,0 +1,394 @@
+{
+  "schema": "kimorel.band-attachment-actual-qa/v1",
+  "status": "actual-engineering-pass-pending-parent-closure",
+  "manifestSha256": "75d3677e7cbc5d18463ae2033680761f4fa104061b357f453e4cf88cd2e26eb8",
+  "orientationProof": {
+    "originalCheckerSha256": "08ddbb88d357a5d8ffdd3d413cb2ac6ed07fc65157430b16b33a62674526ebde",
+    "successorCheckerSha256": "75c61d70c648323ce1ce8e0890f0566d91cdcb44885459218969bd953590eb1b",
+    "predicateSha256": "0d85b2afecf62d8f050a322faa005339a8163e8870a08a6b3d11b223258a2671",
+    "policy": "Finite nonzero quaternions normalized before SAME1e-10 dot-angle criterion; no source/asset/physical threshold change"
+  },
+  "nativeFileHashesVerified": 57,
+  "sourceBindingsVerified": 121,
+  "normalCertificateSha256": "42f5c2421b7df8a2bc968f9052326c16c1d9f4edc738aaf977d00b40887e5376",
+  "results": [
+    {
+      "id": "band-ankle-dorsiflexion",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007180404043092478,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360951834584546,
+        "upper": 0.007999495777719738,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007180908265372741,
+      "maximumEdgeRatio": 4.378346272041128,
+      "maximumEndpointDrift": 0.0011805477916567893,
+      "maximumCuffGap": 0.0002571503956834906,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.1113837240444391,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.2579146719825339,
+      "maximumPropPenetration": 0.007721592508505071,
+      "maximumSeatGap": 0.029703651547011156,
+      "minimumBandY": 0.19134624771134806,
+      "bandLengthRange": [
+        0.3263372935937105,
+        0.42500339864628833
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007180908265372741,
+          "max": 0.007180908265372741,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 22,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "04a3cf3fb1ce4f122e8d12d730225cfc7879715f74fe439c135e789a2051fa61",
+        "afterSha256": "3736ec28f87b71c1b8d218c60ff2a99fcc5b40bca38ef897650e18238d90102e",
+        "allNonBodyBytesSha256": "ea9b0e6811327d83f633d5df461f987cef834774bd7df87f4622e93c4c8ce22d"
+      },
+      "maximumBodyError": 8.201649535274355e-7,
+      "maximumPropMatrixError": 5.598471613521561e-7,
+      "minimumActualBandY": 0.19134624771134806,
+      "maximumBandError": 9.133409620642838e-8,
+      "maximumJointMatrixError": 8.54481445267119e-7,
+      "maximumMarkerError": 3.3197008412758843e-7,
+      "maximumEndpointError": 8.940696716308594e-8,
+      "loopError": 2.0402080107298235e-8,
+      "sha256": "3736ec28f87b71c1b8d218c60ff2a99fcc5b40bca38ef897650e18238d90102e",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-ankle-plantarflexion",
+      "status": "actual-engineering-pass",
+      "rootY": 0.0071804043526477145,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006361105988529009,
+        "upper": 0.007999496087274974,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007180908265372741,
+      "maximumEdgeRatio": 4.496418474912434,
+      "maximumEndpointDrift": 0.0011807016485607422,
+      "maximumCuffGap": 0.00025715039568362935,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.0030019719865043547,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.1822079961906508,
+      "maximumPropPenetration": 0.007721592508505071,
+      "maximumSeatGap": 0.029703651547011156,
+      "minimumBandY": 0.11079554423842919,
+      "bandLengthRange": [
+        0.6918244313789503,
+        0.7958313024591038
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007180908265372741,
+          "max": 0.007180908265372741,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 61,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "785a31d7866f7a1da8d19c4e640ddf6839e0959cf06aa9f8bf59790dc7a0ebf6",
+        "afterSha256": "d2d3b9eb8a8b76ff707f7db3c3876c36eb78d8cdadc91470b423cba3161f98b9",
+        "allNonBodyBytesSha256": "f7e3688e0720af880fae79897ed856876f113ceae556b7d6e7f3bc76aff34082"
+      },
+      "maximumBodyError": 8.198694144082913e-7,
+      "maximumPropMatrixError": 7.453914103727755e-7,
+      "minimumActualBandY": 0.11079554423842919,
+      "maximumBandError": 8.804213686015269e-8,
+      "maximumJointMatrixError": 0.0000010644919655744545,
+      "maximumMarkerError": 3.2156903642088404e-7,
+      "maximumEndpointError": 8.429369702178807e-8,
+      "loopError": 2.0402080107298235e-8,
+      "sha256": "d2d3b9eb8a8b76ff707f7db3c3876c36eb78d8cdadc91470b423cba3161f98b9",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-hip-adduction",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007180373980494195,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360812354263197,
+        "upper": 0.007999717693526129,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007180656286968066,
+      "maximumEdgeRatio": 2.628787433206675,
+      "maximumEndpointDrift": 0.001180438388581339,
+      "maximumCuffGap": 0.02440642963058444,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.04386450399586926,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.45804192760449597,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 0.21100001776511387,
+      "bandLengthRange": [
+        0.6347455283835935,
+        0.8961320035001733
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007180656286968066,
+          "max": 0.007180656286968066,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 32,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "da144a54147b1dbb9db6a2978ed876760fd8e132647b0c25e32ad0a1dbac6a08",
+        "afterSha256": "9d088c39bb71e99175ecfd64fd6ca9545f866580784c160c5151404cca25755b",
+        "allNonBodyBytesSha256": "6c7e568837edc6a186cbac9d0f3202cf2b8dcf0bed7b7b4d65ed099d32a7da85"
+      },
+      "maximumBodyError": 6.99708532798837e-7,
+      "maximumPropMatrixError": 7.032064226475399e-7,
+      "minimumActualBandY": 0.21100001776511387,
+      "maximumBandError": 6.336751503279513e-8,
+      "maximumJointMatrixError": 6.954052120811127e-7,
+      "maximumMarkerError": 3.383011477335636e-7,
+      "maximumEndpointError": 6.322026604111173e-8,
+      "loopError": 1.338670456816467e-7,
+      "sha256": "9d088c39bb71e99175ecfd64fd6ca9545f866580784c160c5151404cca25755b",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-pallof-press",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144555847061539,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006361000295151402,
+        "upper": 0.007928050280726406,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144863958926937,
+      "maximumEdgeRatio": 4.9780999850601795,
+      "maximumEndpointDrift": 0.0012164444486341395,
+      "maximumCuffGap": 0,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.003000515966688275,
+      "maximumHandleGrip": 0.0012164444487307124,
+      "maximumPalmSurfaceGap": 0.000011736756834565543,
+      "minimumHandleClearance": 0.020409804638818134,
+      "minimumAnchorClearance": 0.5893123546068207,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 1.2410000009238717,
+      "bandLengthRange": [
+        1,
+        1.0307764064044151
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144863958926937,
+          "max": 0.007144863958926937,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216505566335133,
+          "max": 0.007216505566335133,
+          "drift": 0
+        }
+      },
+      "worst": {},
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "e876399bc0abece72f6e94a80126cbcba71d3898fcfb840b49d74591f2d4a9bb",
+        "afterSha256": "cc3e2b23583b21cb142e54c061a2412d6db24aaab1543346907c7984cb26a37e",
+        "allNonBodyBytesSha256": "671c54117106b7f6af5d624b5b17507d0b55c58c71f5c175dce9ecbaf3261042"
+      },
+      "maximumBodyError": 0.0000012433938891352612,
+      "maximumPropMatrixError": 8.940696721859709e-8,
+      "minimumActualBandY": 1.2410000009238717,
+      "maximumBandError": 1.9831670262511936e-7,
+      "maximumJointMatrixError": 0.0000013911313800907266,
+      "maximumMarkerError": 3.383788492252555e-7,
+      "maximumEndpointError": 8.940696721859709e-8,
+      "loopError": 3.007805563229667e-8,
+      "sha256": "cc3e2b23583b21cb142e54c061a2412d6db24aaab1543346907c7984cb26a37e",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-terminal-knee-extension",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144549324430599,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360775730678787,
+        "upper": 0.007928263688324597,
+        "feasible": true
+      },
+      "minimumSkinY": 0.00714455751591044,
+      "maximumEdgeRatio": 2.6287874378500637,
+      "maximumEndpointDrift": 0.0012162264087222203,
+      "maximumCuffGap": 0.012872246329231327,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.01051033220627732,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.5720787293849589,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 0.421069338016876,
+      "bandLengthRange": [
+        0.7749057791771782,
+        0.880894733963144
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.00714455751591044,
+          "max": 0.007144644144174074,
+          "drift": 2.1484377192571014e-7
+        },
+        "sole:right_foot": {
+          "min": 0.00721619907699886,
+          "max": 0.007216285636106002,
+          "drift": 2.1487497495198404e-7
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 0,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "fe18605f578fbb4b40e63b860cf19e73c253487651cefd2aca3eaca2ad309bd6",
+        "afterSha256": "8e12608cc538ff6f4f05c20f4baf823a2f7e7cbffd3379b71aaf77bf5c9f971e",
+        "allNonBodyBytesSha256": "f5212fb1b7cc6ad1f34f4d581f3fc1289199da8802c6782ed56aaff27d8336d6"
+      },
+      "maximumBodyError": 9.570433974330141e-7,
+      "maximumPropMatrixError": 4.822263197645782e-7,
+      "minimumActualBandY": 0.421069338016876,
+      "maximumBandError": 8.655251183142625e-8,
+      "maximumJointMatrixError": 0.0000010388459136256856,
+      "maximumMarkerError": 2.8133349002847524e-7,
+      "maximumEndpointError": 8.429369702178807e-8,
+      "loopError": 2.707539597800634e-8,
+      "sha256": "8e12608cc538ff6f4f05c20f4baf823a2f7e7cbffd3379b71aaf77bf5c9f971e",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "status": "actual-engineering-pass",
+      "rootY": 0.007144579274794824,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360509092573744,
+        "upper": 0.007928043791106818,
+        "feasible": true
+      },
+      "minimumSkinY": 0.00714489387627981,
+      "maximumEdgeRatio": 4.978138105831388,
+      "maximumEndpointDrift": 0.0012159298188831086,
+      "maximumCuffGap": 0,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.0030273777246751198,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0.0010585521827160063,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.022160102062291298,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 0.8465595235639094,
+      "bandLengthRange": [
+        0.36204771705206834,
+        0.6957654489547811
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.00714489387627981,
+          "max": 0.00714489387627981,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216535483688006,
+          "max": 0.007216535483688006,
+          "drift": 0
+        }
+      },
+      "worst": {},
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "733d13f92874380949506b33dae1fb630c8220d0890fb5a41d94e596fb498ddc",
+        "afterSha256": "8983c85a436553fb7ba9a2f0744e90a13676e4792d8e8e0e68b3703c6478f036",
+        "allNonBodyBytesSha256": "85941148d936642bf89b0ac9e5a23070c754778c60f066910c742c7e59fdc9c1"
+      },
+      "maximumBodyError": 8.808629250104771e-7,
+      "maximumPropMatrixError": 1.1920928966180355e-8,
+      "minimumActualBandY": 0.8465595235639094,
+      "maximumBandError": 1.2137976241390088e-7,
+      "maximumJointMatrixError": 9.900672306439873e-7,
+      "maximumMarkerError": 6.033797253726666e-7,
+      "maximumEndpointError": 1.1920928955078125e-7,
+      "loopError": 8.646942026862276e-9,
+      "sha256": "8983c85a436553fb7ba9a2f0744e90a13676e4792d8e8e0e68b3703c6478f036",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "pending": [
+    "Full ordinary checks",
+    "Independent verification",
+    "Actual reimported views",
+    "Parent work-unit commit"
+  ],
+  "rejected": [
+    "seated-band-hamstring-curl: retained original cuff gap27.426800mm exceeds25mm"
+  ],
+  "inventoryClaim": "Only these actual results; prior65/new union must be independently reconciled, never inferred from preflight"
+}

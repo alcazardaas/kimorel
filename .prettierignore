@@ -146,3 +146,10 @@ pipeline/character-v2/catalog-v2-load-stance-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-load-stance-1/manifest.json
 scripts/character-v2-load-stance-preflight-plan-2.mjs.txt
 pipeline/character-v2/load-stance-plan-2.json
+
+# Preserve failed/current attachment native proofs, manifest and observed serialization.
+pipeline/character-v2/catalog-v2-band-attachments-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-band-attachments-2/manifest.json
+pipeline/character-v2/catalog-v2-band-attachments-2/native-weight-proof.json
+pipeline/character-v2/catalog-v2-band-attachments-2/normal-value-certificate.json
+pipeline/character-v2/catalog-v2-band-attachments-2/qa-report.json

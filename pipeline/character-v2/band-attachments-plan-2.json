@@ -1,0 +1,463 @@
+{
+  "schema": "kimorel.band-attachment-preflight/v1",
+  "status": "six-source-ready-one-cuff-rejected-not-exported",
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sources": {
+    "scripts/character-v2-band-preflight.mjs": "af9f791d89229f0c458efc28d8497509945f0405c544771b9290d989d2de07b3",
+    "scripts/character-v2-band-raw-qa.mjs": "3d8d474944b545c52d3f750e6ed511a3992bd138c48edf867f5310f889126bc8",
+    "scripts/character-v2-bands-qa.mjs": "f0ac4b8047039b597589b638af144b0c082ceee75a4a415428cb2db95fad46c4",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-shared-preflight.mjs": "c2cd8b400552cf8585a856447284780d541e791ca0d6edbc02650baa6bfa0619",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/band-qa.mjs": "769bc6a98e2e7b47b357c45ffee112258a88c007992bb7232ca029defabadc5d",
+    "scripts/band-attachments-qa.mjs": "4cb2b51b1a719d5c39ab096cfab5a9b9ef08aa81c852aca3089b982212f471ca",
+    "scripts/barbell-qa.mjs": "f4641982ab3df9f1b46c69a57f6e7cef91e7410f12211a29f4e45b3e3054d484",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "pipeline/character/build.py": "bb61d56fcd181561df259cf78fd10a008e1b668f6c95ca5f1bfd523f58b3cb16",
+    "pipeline/character/motions.py": "a0cdb6b3adbb4a6266d46c9805ef80ee1a66f7825f907a384708e6291e7b823b",
+    "pipeline/character/motion_band.py": "721a702af10403d8359a1e400376313f368e537cf5fd61e2d741882ba74adce4",
+    "pipeline/character/motion_band_lower.py": "082b57d1cefa594c65670bb304ad1302969ee9297161072d1bf04e74a6906451",
+    "pipeline/character/props.py": "6120bd297c653e4d28609666ff3d402d40c4e65c91c85bee86f3c85657015e6e",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+    "pipeline/character-v2/exercise-pilot/dumbbell-shoulder-press.glb": "1013c7f16017c34e50df2288291b4458f9d91f171d62cd6649f4434dcc614c42",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/pilot_motion.py": "3601bf07303f5b0290042475308946fafc2979d5b6a624e7c5fcb9ffe646b9f9",
+    "pipeline/character-v2/build_exercise_pilot.py": "fce5fc9c8f00d41f103386c1bf159ce2c6f3056e15a814c7296af592ec840553",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "assets/exercises/band-row.glb": "3a994b788f23c576d271b8978ea8dcca0b763e520b4d1e7de15610979fd19034",
+    "assets/exercises/band-chest-press.glb": "5060aea48b75ed5bd98b5ed6b6fd9bbc4791f1876444eddc014b60f047400fae",
+    "assets/exercises/band-pull-apart.glb": "826c6819f0f91ab4cce265fae1fedd92fa301ab88b5946a024bae3225780c907",
+    "assets/exercises/band-face-pull.glb": "779c2d1537ff12bea2ae4dda4dfb890b64d8cda4b4590dabe1e2567d3c9209e2",
+    "assets/exercises/band-external-rotation.glb": "b1370a3c3d375a8efce9ad2905856b61b804e1487fae9fd70dfec561291a56e9",
+    "assets/exercises/band-internal-rotation.glb": "9ce7eb78a79bac8d75a9b1bae5aaa0dec2c94db2f34e9dbdb2095179b9cf5c75",
+    "assets/exercises/band-pallof-press.glb": "78b247f7cadd51af874ca5e25842e55a49ace2a7fe462c2f2db59075c01659ea",
+    "assets/exercises/band-triceps-pushdown.glb": "efeffbcbefb7e93abc188d8cf846645453e6adc14b6326425beb539838f3819c",
+    "assets/exercises/seated-band-hamstring-curl.glb": "e58e5b796d8c547ebb884baca3b65e20b2a0c805d1981bf6187bdb01479030b5",
+    "assets/exercises/band-terminal-knee-extension.glb": "94a1c7319495c1a0d875b9ef0569f049997eaca23991223b461a6cd85a55f2a4",
+    "assets/exercises/band-hip-adduction.glb": "dc2b47095a984eb1fd0b7e87a55e733d50191e8aea2f6719b42b8b0f267ee5c0",
+    "assets/exercises/band-ankle-dorsiflexion.glb": "822de1742753a86a5e0785f82f2ceee7eb18c0d86d4705c71413944a17feaffd",
+    "assets/exercises/band-ankle-plantarflexion.glb": "4f13d5d9f39fe84d175900b9b7ca491fe95cc027dad966a28649f2299a304113",
+    "pipeline/character-v2/final_support.py": "14a2a4cea6a1ea7bc141fed8a713227cd8aed7dc69fb10097264e5be047a24c8",
+    "pipeline/character-v2/shared_loads.py": "dbaefe356329f9f46b351ab7a5eb34e86131ff19cd505d1de4e187e34848dd58",
+    "pipeline/character-v2/standing_loads.py": "b5afa480a14a39fd51239e1182ac4903578e4dcddb1ca58cfce500b7cfab77f7",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/basic_repairs.py": "4f4228464a38d5f2a1f60aaaf2ab881d4d7e04597a6068f8c24d8e1b89478210",
+    "pipeline/character-v2/band-attempt-1-sources.json": "3b35903449aee58fa8a80463a67a90353da57f94c7c42239549233a8a0d99fa9",
+    "pipeline/character-v2/band_attachments.py": "83645ffb16ef30dcf7d0af727d617bcd57435a34fb56b0b2418997dbf2f8cbc6",
+    "pipeline/character-v2/band_attachment_action.py": "2814c85182f1d2c8189068a861d9f9ae5c0740c3d9f56601850b9e16024dfdf5",
+    "pipeline/character-v2/band_action.py": "bc3addaddd07f9a7efff5c67f82196c393f7da311d4c8cd83a69b84eccc38e56",
+    "pipeline/character-v2/build_band_attachments.py": "69944df4434c0c8c29d6ca705586f9f09973c276755e49363e0c65402392f9fd",
+    "scripts/character-v2-band-attachments-preflight.mjs": "ebd18d8975404bcf728a78cb48c6e4fad8cb63e397d9b3df471e0d833746f355",
+    "scripts/character-v2-band-attachments-qa.mjs": "4269aa380bafb679d202282f83c9069aef6e7aad5d6f1584e674648e30a71900",
+    "scripts/character-v2-band-attachment-normals.mjs": "4a551a72f7c570a805073c92f30b35f6b1a942923c581c312443e463aeb8471f",
+    "scripts/character-v2-band-normal-values.mjs": "03b08ffbf1391c8710657e7d53b3b921a6dc957bf5d90adec439b816c22e9984",
+    "pipeline/character-v2/band_attachments_v2.py": "462dc240fb81796fc6f9c8c5737757952d7da82a32e79ac523fa5557474c4cb0",
+    "pipeline/character-v2/build_band_attachments_v2.py": "063382685ecf792d69e362b2b43c8e1e2c47ce4c888dc9bcd129813daa5cc814",
+    "pipeline/character-v2/band-attachment-attempt-1-failure.json": "4b4e6feb4fcdd4d30efa6f2e84a9e6f19fa16c5a4ba8dd6af7d0dcb5f1026a06",
+    "scripts/character-v2-band-attachment-normals-v2.mjs": "4d9bceb2a3b152bced9d6e32e032b947fd4f7c66d33c7c1e0f6361e44f36d2e3",
+    "scripts/character-v2-band-attachments-qa-v2.mjs": "08ddbb88d357a5d8ffdd3d413cb2ac6ed07fc65157430b16b33a62674526ebde",
+    "scripts/character-v2-band-attachments-report-v2.mjs": "c3293171500655c72a02f98da6aaaa853347e30911e9f6e5760a1777fd14cb70",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-v1-quarter.png": "8e4401322a6653b5243dec22bf70ba3e6083ce360dafc0d25ab49c65a2716b50",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-v1-front.png": "aea36d775e7bea5e4fbfde46ebec48d9a3310eba43b3703ee39002772a30cfbf",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-native-before-patch.glb": "733d13f92874380949506b33dae1fb630c8220d0890fb5a41d94e596fb498ddc",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-v2-side.png": "bcf176693973648f34bee122f7d48d8a000ae64dede25949c346880ba2576a3e",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-v2-quarter.png": "9e6edc81f85b99015bfce2df10bc0bbc24a5c03ef65f49f6427eac2b95e02c86",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-v1-side.png": "83d4818ab33f2c8eb356461c8ce17b990654b0a88439a52f9a8bc8c404cf6e48",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-v2-front.png": "d08c99bd91e0795c0ad63dacab495c9506b3b8200d17e834fde2e7770db14c3c",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction.glb": "9d088c39bb71e99175ecfd64fd6ca9545f866580784c160c5151404cca25755b",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-v2-quarter.png": "9329023c11d6892c9b3f02d0eea2c33ebb5f472ba32b76b39a7932e9d7e06db9",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-native-before-patch.glb": "fe18605f578fbb4b40e63b860cf19e73c253487651cefd2aca3eaca2ad309bd6",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-v1-side.png": "5c3d335e32f3912fe9f1055de278938aa868bc3429edfd4c731ceca58cb8ec19",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-v2-front.png": "38529e7eb6ad513a65568a22d9c5c2d529440941895434bab1921e72094f47bb",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-v1-quarter.png": "8dc3d363e4da73096897dfcbfce9f7f00fc5a6c6be9ecff6e7e95ef5a04fee2e",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-v2-front.png": "8d7fa53997785bf8afbf45bcedbc4c5ce0c1f4902b72e0df09b84a42124b6ea3",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-v2-side.png": "593f9f3a319767b1797f1619d92dc2ccd71cf84fcc57c57e3b6667fe7e173b84",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-v2-quarter.png": "7ff24056ec5f93937dc3c89f5e5f1fa62ff863f213c6743a4fe5bd42f5b8daed",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-v1-quarter.png": "a31ad9e099b17416e24088586ea90924288b4937a900e7f8515a6decd0322adf",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-v2-quarter.png": "34e7054bc32d7c25ee081a2422c3f51462735cc8f0276fd67cc10543699730ec",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-comparison.png": "6952a2049e73d5cbc0fbb3dac6b8c7663bcd8e980325c3465912b1de0b6a93fd",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-v1-side.png": "d6e0389b7d4482d41ab0431cd34d717d1bb0eccb2da468fcb25cbdfab6b3de9d",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-v1-quarter.png": "0aab1887475a584686e0c9693dbf3b18c5087e664b767b11f9607c31148018c5",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-v1-quarter.png": "5ce4002032b1a95940d7f05226c9285e0183ccffc38e292fae6321ee0e7ab567",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-v2-side.png": "b37159579c917ef1ba8a25370190f34f4b91030b19012b72e365b8048ff264e0",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension.glb": "8e12608cc538ff6f4f05c20f4baf823a2f7e7cbffd3379b71aaf77bf5c9f971e",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-v2-front.png": "67a32d582b3a835ca20f2f7e683aaeec8af0b7add49169e95a197291f5667415",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-v2-front.png": "2c1176ed74ad59681f220f58dde2582defa4fa88ad9f9f06d1d545ac7cf08aec",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-v2-quarter.png": "cdad4e6dcc9d4c7d5bcb9f358477bd5eb278e831fa80e61d2cbea996f753dbd2",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-v2-quarter.png": "f84f962fc19f6bc148fb9ce29cb7aa0fc039817b134f21d13466ccb2c127caa4",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-v1-side.png": "b6b771b1fd724dfca2b19db030b51875903203e3c601d07fed66d0c39804aa69",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-v2-side.png": "e48a22029ab86452f6c8ca7ef29aecb84495b035cfb7069c932e3323820bdcef",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-native-before-patch.glb": "da144a54147b1dbb9db6a2978ed876760fd8e132647b0c25e32ad0a1dbac6a08",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion.glb": "3736ec28f87b71c1b8d218c60ff2a99fcc5b40bca38ef897650e18238d90102e",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-v2-side.png": "cf3cb759da779126206770e9e54c05b7873af7a0ced9eac21f2aa7a94143d427",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-comparison.png": "1324b9dd6835a50c6badd7ef1dfe4009f536edd6be3f5a0f5f33cf2965204731",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion.glb": "d2d3b9eb8a8b76ff707f7db3c3876c36eb78d8cdadc91470b423cba3161f98b9",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown.glb": "8983c85a436553fb7ba9a2f0744e90a13676e4792d8e8e0e68b3703c6478f036",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-comparison.png": "b029338ab02475ef2ed8f9c488877f6d3ee31d55570c2e458006a1af15731143",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-v1-front.png": "8b6a18f6ea7216a5a9f3d31b0f1415f38d573183afb73d3f50ad1756947bd492",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-v1-side.png": "d8ce5d76fb9c68c91361cf0449333f260ed51571dd1c06490a9e062856c732d5",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-v1-front.png": "62fee3ed597c0962d99be6706d6a1b48f137c597e60e3cbba1772ce46c84363f",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-comparison.png": "9bdf9dd4abdf414d58d0b0260818dc248f57ff4f1a24acc53701194a0f4db792",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press-native-before-patch.glb": "e876399bc0abece72f6e94a80126cbcba71d3898fcfb840b49d74591f2d4a9bb",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-native-before-patch.glb": "785a31d7866f7a1da8d19c4e640ddf6839e0959cf06aa9f8bf59790dc7a0ebf6",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-v2-front.png": "f364bc08595c603d47f2c9f0614503a918d0fe74fdf54a9b650e46f5de44aa17",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-v1-side.png": "ce04fe5c35dd35a5777c6203d05de8d96d88346f34db981c9ff2da5dfa9beefb",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-hip-adduction-v2-side.png": "f86761897fe2a02c5721f18ee78891c94caea58184a9645ef25bc8275b1c59c0",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-v1-front.png": "2c03a9925d23dc922386451d598c73c48a32b1d0a00e6064bf7ffd18d6350359",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-comparison.png": "5985777909aac5e048e69432af7ae3c5f9f568c2d960e8a1adcb2c9c0a62d50e",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-pallof-press.glb": "cc3e2b23583b21cb142e54c061a2412d6db24aaab1543346907c7984cb26a37e",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-v1-front.png": "8f89be890792a4a0f4ba01cefa83a4ca56c8a184feac5fe8d834a34a69072b83",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-terminal-knee-extension-v1-quarter.png": "bec55ca1b4ab8f9fc14b0ef22d941b6a2e419320e8e1ffb802e13a56daa6f855",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-plantarflexion-comparison.png": "52a9fa26e895d73807b7b6a0db5cd5df54d7de22371fd18c96ddb6460ed9dec7",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-triceps-pushdown-v1-front.png": "27a025bae970820c7ec23cfb9cdb21e4b20af5f881cba551bbf6a08814cedea6",
+    "pipeline/character-v2/catalog-v2-band-attachments-1/band-ankle-dorsiflexion-native-before-patch.glb": "04a3cf3fb1ce4f122e8d12d730225cfc7879715f74fe439c135e789a2051fa61"
+  },
+  "selection": [
+    "band-ankle-dorsiflexion",
+    "band-ankle-plantarflexion",
+    "band-hip-adduction",
+    "band-pallof-press",
+    "band-terminal-knee-extension",
+    "band-triceps-pushdown"
+  ],
+  "results": [
+    {
+      "id": "band-ankle-dorsiflexion",
+      "status": "virtual-pass-not-exported",
+      "rootY": 0.007180404043092478,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360905667838385,
+        "upper": 0.007999902418346546,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007180501624745932,
+      "maximumEdgeRatio": 4.378346443219004,
+      "maximumEndpointDrift": 0.0011805016247873603,
+      "maximumCuffGap": 0.0002568023484737017,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.11138368601413708,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.25791438931075394,
+      "maximumPropPenetration": 0.007721895190348715,
+      "maximumSeatGap": 0.029703366043285884,
+      "minimumBandY": 0.1913461571983711,
+      "bandLengthRange": [0.3263372994384239, 0.42500336061278643],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007180501624745932,
+          "max": 0.007180501624745932,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 60,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "rootDerivation": {
+        "lower": 0.00636090566783841,
+        "upper": 0.007999902418346546,
+        "feasible": true
+      }
+    },
+    {
+      "id": "band-ankle-plantarflexion",
+      "status": "virtual-pass-not-exported",
+      "rootY": 0.0071804043526477145,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360906286948879,
+        "upper": 0.007999902418346546,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007180501934301168,
+      "maximumEdgeRatio": 4.496419730477962,
+      "maximumEndpointDrift": 0.0011805019344029374,
+      "maximumCuffGap": 0.000256781451790207,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.0030019604425861133,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.1822078308625166,
+      "maximumPropPenetration": 0.007721894880793501,
+      "maximumSeatGap": 0.0297033663528411,
+      "minimumBandY": 0.11079547759292219,
+      "bandLengthRange": [0.6918243985320737, 0.7958312813701282],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007180501934301168,
+          "max": 0.007180501934301168,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 120,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "rootDerivation": {
+        "lower": 0.0063609062869488826,
+        "upper": 0.007999902418346546,
+        "feasible": true
+      }
+    },
+    {
+      "id": "band-hip-adduction",
+      "status": "virtual-pass-not-exported",
+      "rootY": 0.007180373980494195,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.0063608808250045605,
+        "upper": 0.00799986713598382,
+        "feasible": true
+      },
+      "minimumSkinY": 0.0071805068445103745,
+      "maximumEdgeRatio": 2.6287877939509743,
+      "maximumEndpointDrift": 0.001180506844515676,
+      "maximumCuffGap": 0.0244062995886362,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.043864903519305075,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.45804188584819894,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 0.2110000023274998,
+      "bandLengthRange": [0.6347455296661376, 0.8961320332981503],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.0071805068445103745,
+          "max": 0.0071805068445103745,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 32,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "rootDerivation": {
+        "lower": 0.006360880825004569,
+        "upper": 0.00799986713598382,
+        "feasible": true
+      }
+    },
+    {
+      "id": "band-pallof-press",
+      "status": "virtual-pass-not-exported",
+      "rootY": 0.007144555847061539,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.00636088621150221,
+        "upper": 0.007928225482620878,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144688711077719,
+      "maximumEdgeRatio": 4.97811337044331,
+      "maximumEndpointDrift": 0.0012163303644626203,
+      "maximumCuffGap": 0,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.00300156638138549,
+      "maximumHandleGrip": 0.0012163303645074247,
+      "maximumPalmSurfaceGap": 1.1697453347267461e-5,
+      "minimumHandleClearance": 0.020409830199664157,
+      "minimumAnchorClearance": 0.589312322428665,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 1.24100000038743,
+      "bandLengthRange": [1, 1.0307764064044151],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144688711077719,
+          "max": 0.007144688711077719,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216330364440662,
+          "max": 0.007216330364440662,
+          "drift": 0
+        }
+      },
+      "worst": {},
+      "failures": [],
+      "rootDerivation": {
+        "lower": 0.0063608862115022,
+        "upper": 0.007928225482620878,
+        "feasible": true
+      }
+    },
+    {
+      "id": "band-terminal-knee-extension",
+      "status": "virtual-pass-not-exported",
+      "rootY": 0.007144549324430599,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360903527119789,
+        "upper": 0.007928195121741413,
+        "feasible": true
+      },
+      "minimumSkinY": 0.0071446501355998705,
+      "maximumEdgeRatio": 2.6287878056229097,
+      "maximumEndpointDrift": 0.0012163542026925984,
+      "maximumCuffGap": 0.012872265170936342,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.010510261103069138,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.5720788303633604,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 0.4210693080831337,
+      "bandLengthRange": [0.7749058053142334, 0.8808947531598753],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.0071446501355998705,
+          "max": 0.007144712487629747,
+          "drift": 2.5474273884773524e-8
+        },
+        "sole:right_foot": {
+          "min": 0.0072162918702860165,
+          "max": 0.007216354202689186,
+          "drift": 2.548572984595321e-8
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 120,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "rootDerivation": {
+        "lower": 0.006360903527119784,
+        "upper": 0.007928195121741413,
+        "feasible": true
+      }
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "status": "virtual-pass-not-exported",
+      "rootY": 0.007144579274794824,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360933066968756,
+        "upper": 0.007928225482620878,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007144712138811004,
+      "maximumEdgeRatio": 4.978137975147233,
+      "maximumEndpointDrift": 0.0012163537921785392,
+      "maximumCuffGap": 0,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.0030273515302634574,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0.0010586989022154918,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.022160076972364495,
+      "maximumPropPenetration": 0,
+      "maximumSeatGap": 0,
+      "minimumBandY": 0.8465595224467907,
+      "bandLengthRange": [0.36204773486215935, 0.6957654791381245],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007144712138811004,
+          "max": 0.007144712138811004,
+          "drift": 0
+        },
+        "sole:right_foot": {
+          "min": 0.007216353792173946,
+          "max": 0.007216353792173946,
+          "drift": 0
+        }
+      },
+      "worst": {},
+      "failures": [],
+      "rootDerivation": {
+        "lower": 0.00636093306696877,
+        "upper": 0.007928225482620878,
+        "feasible": true
+      }
+    },
+    {
+      "id": "seated-band-hamstring-curl",
+      "status": "preflight-rejected",
+      "rootY": 0.00718038498095879,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360867543571025,
+        "upper": 0.007999902418346546,
+        "feasible": true
+      },
+      "minimumSkinY": 0.0071804825626122434,
+      "maximumEdgeRatio": 4.3091488104390026,
+      "maximumEndpointDrift": 0.0011804825631535783,
+      "maximumCuffGap": 0.027426800370756885,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.014654799461364673,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.31417758469986334,
+      "maximumPropPenetration": 0.00772191425248242,
+      "maximumSeatGap": 0.02970334698115218,
+      "minimumBandY": 0.17508757431418487,
+      "bandLengthRange": [0.7393916782920904, 0.8937026070329183],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.0071804825626122434,
+          "max": 0.0071804825626122434,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 37,
+          "attachment": 0
+        }
+      },
+      "failures": ["cuff gap25mm"],
+      "rootDerivation": {
+        "lower": 0.006360867543571034,
+        "upper": 0.007999902418346546,
+        "feasible": true
+      }
+    }
+  ],
+  "sourcePolicy": "Original source motion/phase/anchors/closed grips and exact physical prop boxes. Root is midpoint of whole-skin/soles/fixed-endpoint interval. Cuff gap/penetration evaluated on fixed native lower-leg fields including blended shin+foot at distal shin; never pure-foot proximal knee. Band/handle clearance is conservative AABB lower bound for far triangles, exact original distance for near triangles. No threshold or cuff resizing.",
+  "rejectedCase": "Hamstring cuff gap27.426800mm exceeds original25mm despite original source pose; no parameter fitting or promotion.",
+  "retainedFailure": "pipeline/character-v2/band-attachment-attempt-1-failure.json",
+  "successorScope": "Missing inventory forwarding only; original source trajectories, bodies, action, physical criteria and selected six unchanged. Fresh directory2."
+}
