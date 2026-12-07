@@ -1,0 +1,182 @@
+{
+  "schema": "kimorel.child-pose/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "98129b36dffa69220c4b684d2d957d4397b153e1d8799011c6d50dd552062d47",
+  "surfaceSha256": "01fa6ba0a1a040674efaab65773b6be47061c49f520dd3311f954ed149059335",
+  "sources": {
+    "assets/exercises/childs-pose.glb": "4764fb8762c4372ae2fc9337ed83cd05f8f4b3c22fa8fb342ce772d661cd18fb",
+    "assets/exercises/seated-knee-extension.glb": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+    "assets/exercises/step-up.glb": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+    "pipeline/character-v2/basic_catalog.py": "f1b2011a6f085dbe637179fddd647abb8a11378104d9f92072a400da02799676",
+    "pipeline/character-v2/basic_repairs.py": "4f4228464a38d5f2a1f60aaaf2ab881d4d7e04597a6068f8c24d8e1b89478210",
+    "pipeline/character-v2/basic_surfaces.py": "beb1024fe5211b9e9f32b15e0192567604feec669ef712ce3b37a7ccf62ae751",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/build_child_pose_contact.py": "98129b36dffa69220c4b684d2d957d4397b153e1d8799011c6d50dd552062d47",
+    "pipeline/character-v2/build_deformation.py": "1196f939df601f28efe77004f07c120ed99365d4ad19a3b714fa9f52657a7aa1",
+    "pipeline/character-v2/build_exercise_pilot.py": "fce5fc9c8f00d41f103386c1bf159ce2c6f3056e15a814c7296af592ec840553",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "pipeline/character-v2/catalog-v2-groin-1/native-weight-proof.json": "d56a83fe5879cad8c0995c9bbeb55c888dcd87f3ba826a104e699a96839d28b4",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "pipeline/character-v2/child_pose_contact.py": "01fa6ba0a1a040674efaab65773b6be47061c49f520dd3311f954ed149059335",
+    "pipeline/character-v2/exercise-pilot/native-weight-proof.json": "eb625a1cd87b5ba652b2d9204d6b225f5db0f93a0556a53e5de8f0ff6940800a",
+    "pipeline/character-v2/groin_weights.py": "faa6a0fbcc1771e173a1596caac0721abdc11aa7c445e5024dca08830a8e0e96",
+    "pipeline/character-v2/pilot_motion.py": "3601bf07303f5b0290042475308946fafc2979d5b6a624e7c5fcb9ffe646b9f9",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/shoulder_weights.py": "36d9d5d21ee0f7fe7529c3fe105b54980239b5b26934bc0e56d65f6138480bbf",
+    "pipeline/character-v2/standing_articulation.py": "ee5fea6c10bad7b512d03fcd3aa665834f4313077799d021f8f1c4eb1984739b",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "pipeline/character-v2/support_roots.py": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-child-pose-byte-proof.mjs": "c72a00302d61bb0dbb6ffaebf2104ebebb53223cee04d2e46922381e609ae261",
+    "scripts/character-v2-child-pose-plan.mjs": "55502be0617bcaba07b9ae2cee543e03f7d1b6d5359e0fba9663bca35690cb51",
+    "scripts/character-v2-child-pose-preflight.mjs": "89ef89686c5e482f361c30500fa455d3f64b6119fca71e7c554f751ce2412371",
+    "scripts/character-v2-child-pose-qa.mjs": "68ddf267c54da203c4d2c810da64df471c6aeb007cfa85d6f3061ecec9669a8d",
+    "scripts/character-v2-child-pose-report.mjs": "882b1f4ff8d7943ef49234aae33c40f3c63fab3b07146caf264befbe3b3fd2ef",
+    "scripts/character-v2-child-pose-virtual.mjs": "217698e8d694705f0257d3df7bc80fd92d35ff87bbd4c042c2e4b41849c9c0ac",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-load-stance.mjs": "fb577da568b35e8fcac9f9f44835fca4468b6d9f007b9554eab92c6333d3bfd2",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-coupled-preflight.mjs": "17028313c7a2c2b76ae13dee9449b0a91978ba7ead3019038bd730ac24f17e69",
+    "scripts/character-v2-support-coupled-virtual.mjs": "4949caeb122ca06b001befca6e8ef86208bf122ea27ab5107ae0a50d4d5a1f4c",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-support-root-intervals.mjs": "ffc900daed86f9c7f579d3db58e19cea85f55f364aa8ef36cf47a0d35511f0c2",
+    "scripts/character-v2-support-root-plan.mjs": "fb2e487c86aa3e69f1cbaedb0194dcefa59540ecb95ef4c3da8ef96224625fd7",
+    "scripts/character-v2-support-root-preflight.mjs": "1c8b56a96bd3fe3416bbcedf240b696ba1bac0f7503a134451a8f6bf656e66d1",
+    "scripts/character-v2-support-root-qa.mjs": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+    "scripts/character-v2-support-root-virtual.mjs": "1b3e343756add2f70a4f5fcc7215f775bc2ab508a0b4c6a6ddcea7191fe926e5",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "pipeline/character-v2/child-pose-plan.json": "5d814b6cd0d38bfb524e5d888a4603679c53fe48a35b722e7788493e1e39faf1"
+  },
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "childs-pose": {
+      "footPitch": 4.27690642014347,
+      "rootY": -0.0319277683688244
+    }
+  },
+  "planSha256": "5d814b6cd0d38bfb524e5d888a4603679c53fe48a35b722e7788493e1e39faf1",
+  "propsSha256": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+  "qaSourceSha256": "68ddf267c54da203c4d2c810da64df471c6aeb007cfa85d6f3061ecec9669a8d",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "childs-pose",
+      "batch": "CV2-09ALL-03",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "bf666e0347f43babfbfa66a34eab0bffe373ea72e7f9d95a51e2eb981d4f8dfb",
+      "v1File": "assets/exercises/childs-pose.glb",
+      "v1Sha256": "4764fb8762c4372ae2fc9337ed83cd05f8f4b3c22fa8fb342ce772d661cd18fb",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "childs-pose",
+      "batch": "CV2-09ALL-03",
+      "clip": "hold",
+      "kind": "hold",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "bf666e0347f43babfbfa66a34eab0bffe373ea72e7f9d95a51e2eb981d4f8dfb",
+      "v1File": "assets/exercises/childs-pose.glb",
+      "v1Sha256": "4764fb8762c4372ae2fc9337ed83cd05f8f4b3c22fa8fb342ce772d661cd18fb",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "childs-pose": {
+      "sha256": "08fe3f450f08a5849a1d89ed765c71565c1f12f711c587bef287b7bdbacfaaf3",
+      "bytes": 2118368
+    }
+  },
+  "exporterSources": {
+    "blender/exp/nodes.py": "4ee23688b86f3250057b305fe9397755e6be1dcb4dd99c7ecc39e879a3f9cbcb",
+    "blender/exp/primitive_extract.py": "ede08dd6f7931a1206e087117c9bac3422825e9aeb95fbe1097d91c772825550",
+    "io/com/constants.py": "199e6ef99c863b8bc0027c71a85a0e114cb798b2b006a8e1f0ade3edb24e7e13"
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "childs-pose-comparison.png": {
+      "sha256": "9da3b4dfaab30e2872ad066db50785dc0951ca9da245269bf3fdaef7604a04b2",
+      "bytes": 1111059
+    },
+    "childs-pose-native-weights.json": {
+      "sha256": "d54e96c936b54bc6ef70807941984ea8242bd04ecb00c24597a77520b857aeb6",
+      "bytes": 159
+    },
+    "childs-pose-prepatch.glb": {
+      "sha256": "d2d3cb217dea1166bb8a79ab727e56fbd0eb0244a9eb1a9d09b86d117c1e8403",
+      "bytes": 2118368
+    },
+    "childs-pose-v1-front.png": {
+      "sha256": "dd83937a7e8cd705dcad5390adcd3258ab82d7c1e054fd205b33ca1cb388ef7a",
+      "bytes": 210007
+    },
+    "childs-pose-v1-quarter.png": {
+      "sha256": "07c44d78a1f2c49976ad17be63a3dd9287b2bd93862d23699d6f9da646d493f7",
+      "bytes": 242814
+    },
+    "childs-pose-v1-side.png": {
+      "sha256": "f5eb9f3eff35e791f36700bdb798a81ced09182890878dc1a53bcde754a2710b",
+      "bytes": 214184
+    },
+    "childs-pose-v2-front.png": {
+      "sha256": "4127d75338d75da8edfdf6dbd57f8b8195ba951b033dd55c15fcf9244fb06628",
+      "bytes": 210794
+    },
+    "childs-pose-v2-quarter.png": {
+      "sha256": "e1b525ac5ce3b932b4c2de4b921011de1354815973af630c7b3edb7448b455c5",
+      "bytes": 244002
+    },
+    "childs-pose-v2-side.png": {
+      "sha256": "9f904781efc61daa0429fb6fb92c2cf4518be60b21e91f7c06b093ad734004f6",
+      "bytes": 215222
+    },
+    "childs-pose.glb": {
+      "sha256": "08fe3f450f08a5849a1d89ed765c71565c1f12f711c587bef287b7bdbacfaaf3",
+      "bytes": 2118368
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

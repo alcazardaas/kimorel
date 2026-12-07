@@ -1,0 +1,7 @@
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 3.757s
+
+OK
+CHILD_POSE_EXPORTED 1 pending independent QA
+SUPPORT_COUPLED_EXPORTED 1 pending independent QA

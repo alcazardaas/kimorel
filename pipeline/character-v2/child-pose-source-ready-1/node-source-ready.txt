@@ -1,0 +1,16 @@
+﹣ actual child pose support source/native/raw/full121 physical report (0.279167ms) # SKIP
+﹣ actual native-byte boundary independently rejects JSON and POSITION changes (0.042667ms) # SKIP
+﹣ actual animated rear-foot WORLD rotation mutation reaches unchanged physical support rejection (0.039667ms) # SKIP
+✔ fixed non-foot witness root and complete pitch arcs preserve the unchanged contact limits (1.280291ms)
+✔ complete121 analytic construction reproduces selected root and bilateral WORLD-foot arc (7636.187417ms)
+✔ independent Python canonical121 frames agree with JS WORLD source correction and preserve all morph/segment inputs (764.053459ms)
+✔ repeated/reversed phase sampling preserves26939-point original hold; wrong pitch remains a physical rejection (1418.877334ms)
+✔ raw restoration whitelist keeps every non-target byte unchanged before loader normalization (139.8575ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 3
+ℹ todo 0
+ℹ duration_ms 10111.010167

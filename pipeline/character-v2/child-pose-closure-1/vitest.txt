@@ -1,0 +1,15 @@
+
+ RUN  v5.1.0 /Users/dyalca/Projects/kimorel
+
+(node:14259) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+ Test Files  16 passed (16)
+      Tests  142 passed (142)
+   Start at  14:57:12
+   Duration  6.00s (tests 53%, environment 28%, import 17%, transform 2%, worker 1%)
+
+    Isolate  16 workers spawned · ~148ms startup each (spawn + environment, per file)
+             at least ~2.22s faster with isolate: false — reuses workers across files instead of one per file
+

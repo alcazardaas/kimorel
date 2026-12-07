@@ -1,0 +1,5 @@
+
+> kimorel@0.0.0 character:check /Users/dyalca/Projects/kimorel
+> node scripts/character-baseline.mjs
+
+Preserved 100 v1 exercises and 420 artifacts (76939780 bytes); human/device approval remains separate.

@@ -1,0 +1,151 @@
+{
+  "schema": "kimorel.child-pose-qa/v1",
+  "status": "actual-engineering-pass-pending-parent-verification",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "validatorSources": {
+    "scripts/character-v2-child-pose-qa.mjs": "68ddf267c54da203c4d2c810da64df471c6aeb007cfa85d6f3061ecec9669a8d",
+    "scripts/character-v2-child-pose-report.mjs": "882b1f4ff8d7943ef49234aae33c40f3c63fab3b07146caf264befbe3b3fd2ef"
+  },
+  "results": [
+    {
+      "id": "childs-pose",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": -0.004575178723405236,
+      "edgeRatio": 5.364905172632639,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 0,
+      "supports": [
+        {
+          "patch": "dorsalFoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 224,
+          "minimum": 0.0033614663184522164,
+          "maximum": 0.0033614663184522164,
+          "maximumGap": 0.0033614663184522164
+        },
+        {
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 309,
+          "minimum": 0.0010081327480166004,
+          "maximum": 0.0010081327480166004,
+          "maximumGap": 0.0010081327480166004
+        },
+        {
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.0013066456167815292,
+          "maximum": 0.0013066456167815292,
+          "maximumGap": 0.0013066456167815292
+        },
+        {
+          "patch": "dorsalFoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 222,
+          "minimum": 0.0033111265579620353,
+          "maximum": 0.0033111265579620353,
+          "maximumGap": 0.0033111265579620353
+        },
+        {
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 310,
+          "minimum": 0.0010080918874069821,
+          "maximum": 0.0010080918874069821,
+          "maximumGap": 0.0010080918874069821
+        },
+        {
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.001291784206287642,
+          "maximum": 0.001291784206287642,
+          "maximumGap": 0.001291784206287642
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [],
+      "samples": 121,
+      "edges": 78222,
+      "maximumPhasePlanarDrift": 0,
+      "minimumReachMargin": null,
+      "core": {
+        "id": "childs-pose",
+        "sha256": "08fe3f450f08a5849a1d89ed765c71565c1f12f711c587bef287b7bdbacfaaf3",
+        "samples": 121,
+        "source": "assets/exercises/childs-pose.glb",
+        "sourceSha256": "4764fb8762c4372ae2fc9337ed83cd05f8f4b3c22fa8fb342ce772d661cd18fb",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 3.1407059912984735e-7,
+        "rotationError": 2.236724361281972e-8,
+        "morphError": 0,
+        "loopErrorMeters": 0,
+        "movementMeters": 0,
+        "angularMovementRadians": 0.0006018731513925643,
+        "edgeRatio": 5.364905172632639,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12264,
+            13095
+          ],
+          "time": 0,
+          "restMeters": 0.007494508202096729,
+          "posedMeters": 0.04020732581976648
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "aa457cd5d1343fac92348a4c0698f9015854d6e08d9988527b3b8c97b4b7f3f6",
+        "beforeSha256": "d2d3cb217dea1166bb8a79ab727e56fbd0eb0244a9eb1a9d09b86d117c1e8403",
+        "afterSha256": "08fe3f450f08a5849a1d89ed765c71565c1f12f711c587bef287b7bdbacfaaf3"
+      }
+    }
+  ]
+}

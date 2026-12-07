@@ -1,0 +1,189 @@
+{
+  "schema": "kimorel.child-pose-source-ready/v1",
+  "status": "source-ready-no-native-job",
+  "acceptedEngineeringCount": 74,
+  "newActualExercises": 0,
+  "nativeRun": false,
+  "nativeFreshOutput": "pipeline/character-v2/catalog-v2-child-pose-1",
+  "nativeForecast": {
+    "seconds": [30, 90],
+    "files": 14,
+    "outputMiB": [12, 20]
+  },
+  "resourcePolicy": {
+    "foregroundCheckJobs": 1,
+    "nodeV8MiB": 512,
+    "nodeTestConcurrency": 1,
+    "requestedBlenderCpuThreads": 1,
+    "effectiveNativeThreadsVerified": false,
+    "osRssOrGpuCapClaim": false,
+    "lowerPriorityClaim": false,
+    "shutdownCauseKnown": false
+  },
+  "sourceHashes": {
+    "docs/architecture/character-v2-child-pose-contact.md": "c663eeeced6bf91e8c3535994aa3cfff2dfa14e968d3977e764c2e58c24b825f",
+    "pipeline/character-v2/build_child_pose_contact.py": "98129b36dffa69220c4b684d2d957d4397b153e1d8799011c6d50dd552062d47",
+    "pipeline/character-v2/child-pose-plan.json": "5d814b6cd0d38bfb524e5d888a4603679c53fe48a35b722e7788493e1e39faf1",
+    "pipeline/character-v2/child_pose_contact.py": "01fa6ba0a1a040674efaab65773b6be47061c49f520dd3311f954ed149059335",
+    "pipeline/tests/test_child_pose_contact.py": "095533e196cab1fc48aa63693c976bee71e7671a2ebed4bfc9d75b711f92d516",
+    "scripts/character-v2-child-pose-actual.test.mjs": "030e7cbdccde18b0a889487dc3dcc7f8680de7a7fbe6800933cf3d066b0d665b",
+    "scripts/character-v2-child-pose-byte-proof.mjs": "c72a00302d61bb0dbb6ffaebf2104ebebb53223cee04d2e46922381e609ae261",
+    "scripts/character-v2-child-pose-plan.mjs": "55502be0617bcaba07b9ae2cee543e03f7d1b6d5359e0fba9663bca35690cb51",
+    "scripts/character-v2-child-pose-preflight.mjs": "89ef89686c5e482f361c30500fa455d3f64b6119fca71e7c554f751ce2412371",
+    "scripts/character-v2-child-pose-qa.mjs": "68ddf267c54da203c4d2c810da64df471c6aeb007cfa85d6f3061ecec9669a8d",
+    "scripts/character-v2-child-pose-report.mjs": "882b1f4ff8d7943ef49234aae33c40f3c63fab3b07146caf264befbe3b3fd2ef",
+    "scripts/character-v2-child-pose-virtual.mjs": "217698e8d694705f0257d3df7bc80fd92d35ff87bbd4c042c2e4b41849c9c0ac",
+    "scripts/character-v2-child-pose.test.mjs": "67fa9b949875b694a1137d686ab98e8fb36e5e266d7d0def64e8a912b0d98ef3"
+  },
+  "planSourceBindings": 52,
+  "planResults": [
+    {
+      "id": "childs-pose",
+      "rootY": -0.0319277683688244,
+      "rootInterval": {
+        "lower": -0.03860117659273993,
+        "upper": -0.025254360144908873
+      },
+      "originalRootInterval": {
+        "lower": -0.0328870928419763,
+        "upper": -0.04716757224099885,
+        "feasible": false
+      },
+      "footPitch": 4.27690642014347,
+      "footPitchChangeRadians": 1.1353137665536766,
+      "domain": [3.141592653589793, 4.71238898038469],
+      "allowed": [[4.128628542040644, 4.425184298246295]],
+      "fixedVertices": 20119,
+      "selection": "midpoint of complete fixed non-foot root interval, then midpoint of first full-skin pitch-feasible arc; not a pose-change minimum",
+      "predictionReserveMeters": 2e-5,
+      "affineResidualMeters": 1.4570176731787399e-9,
+      "phaseCoefficientVariationMeters": 2.7755575615628914e-16,
+      "status": "virtual-preflight-pass-not-exported",
+      "minimumSkinY": -0.004575308791135767,
+      "edgeRatio": 5.364907630625812,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 1.1102230246251565e-16,
+      "supports": [
+        {
+          "patch": "dorsalFoot:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 224,
+          "minimum": 0.0033614237729911456,
+          "maximum": 0.0033614237729911456,
+          "maximumGap": 0.0033614237729911456
+        },
+        {
+          "patch": "patella:left_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 309,
+          "minimum": 0.0010079913792533923,
+          "maximum": 0.0010079913792534062,
+          "maximumGap": 0.0010079913792534062
+        },
+        {
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.0013065916274090097,
+          "maximum": 0.0013065916274091593,
+          "maximumGap": 0.0013065916274091593
+        },
+        {
+          "patch": "dorsalFoot:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 222,
+          "minimum": 0.003311084031692446,
+          "maximum": 0.003311084031692446,
+          "maximumGap": 0.003311084031692446
+        },
+        {
+          "patch": "patella:right_shin",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 310,
+          "minimum": 0.0010079505186886013,
+          "maximum": 0.0010079505186886151,
+          "maximumGap": 0.0010079505186886151
+        },
+        {
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.0012917301669786653,
+          "maximum": 0.0012917301669788152,
+          "maximumGap": 0.0012917301669788152
+        }
+      ],
+      "authoredGoals": [],
+      "failures": [],
+      "samples": 121,
+      "edges": 78222,
+      "maximumPhasePlanarDrift": 1.1102230246251565e-16,
+      "minimumReachMargin": null
+    }
+  ],
+  "nativeCommandSha256": "b603adacd68e995645d7ed6cfb887cc3993bb36363fdb5c1db9bfb73bb0d93c8",
+  "checks": {
+    "node": "5PASS;3actual-onlySKIP pendingnative;121-phase analytic/canonical/physical and wrong-pitch proof",
+    "python": "6PASS;full-main nativeboundary explicitlydoubled,notBlender",
+    "eslint": "PASS",
+    "prettier": "PASS",
+    "pythonAST": "3PASS",
+    "frozenV1": "PASS100IDs420artifacts34inputs"
+  },
+  "logs": {
+    "ast.txt": "f8212782d04c19f2dddb4e6dad2e21af45ba27e78d82331802b57d3070188625",
+    "eslint.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "format.txt": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "native-command.txt": "b603adacd68e995645d7ed6cfb887cc3993bb36363fdb5c1db9bfb73bb0d93c8",
+    "node-source-ready.txt": "f0c8f66e06c7ee42ef62c555a3040b77963f7f957fb19ea6ddf8e9369e6efdb7",
+    "preservation.txt": "f436c03842ceeb793ee48f2087d759f10819e993fbf560d4d69782901caa2849",
+    "python-source-ready.txt": "76fc437e00d82a52154d2a087919d702facae76bd7773a840387333867fa0752"
+  },
+  "pending": [
+    "Parent native export and effective resource observation",
+    "Actual raw/source/native/121physical checks",
+    "Actual corruption fixtures and reimported views",
+    "Applicable sequential post-native ordinary checks",
+    "Independent verification and parent work-unit commit",
+    "Unrelated unchanged shoulder-regions Node file remains an unconfirmed coverage gap"
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
