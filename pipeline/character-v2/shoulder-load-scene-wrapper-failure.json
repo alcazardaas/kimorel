@@ -1,0 +1,10 @@
+{
+  "schema": "kimorel.shoulder-loads-checker-failure/v1",
+  "reason": "Frozen supported checker passed a filtered duck scene into strict scene-root identity validation. Real exported prop parent is the actual GLTF scene.",
+  "originalChecker": "scripts/character-v2-shoulder-loads-supported.mjs",
+  "originalCheckerSha256": "0aa5c8697f26e19ef643be1309df104cec39581067028a07c1b61af0a502ad01",
+  "observed": "Rigid prop must be scene-root",
+  "nativeArtifactsChanged": false,
+  "thresholdsChanged": false,
+  "originalLogSha256": "e1eff576949daa47a897b27aae95e200dc793b59a8c7eade7a6a74e737804f92"
+}

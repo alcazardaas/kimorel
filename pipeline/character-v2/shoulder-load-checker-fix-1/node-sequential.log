@@ -1,0 +1,1511 @@
+TAP version 13
+# Subtest: asset validation accepts only existing regular files
+ok 1 - asset validation accepts only existing regular files
+  ---
+  duration_ms: 3.209041
+  type: 'test'
+  ...
+# Subtest: eight band actions prove cuff/skin or two-hand contact with distinct deformation
+ok 2 - eight band actions prove cuff/skin or two-hand contact with distinct deformation
+  ---
+  duration_ms: 7178.106958
+  type: 'test'
+  ...
+# Subtest: limb bands reject fake cuffs, hand substitutions, invalid binds, moved roots and broken handle grips
+ok 3 - limb bands reject fake cuffs, hand substitutions, invalid binds, moved roots and broken handle grips
+  ---
+  duration_ms: 193.523333
+  type: 'test'
+  ...
+# Subtest: standalone new band attachments reject node scale and broken topology
+ok 4 - standalone new band attachments reject node scale and broken topology
+  ---
+  duration_ms: 1.49025
+  type: 'test'
+  ...
+# Subtest: five elastic clips deform with real palm/anchor attachment and body clearance
+ok 5 - five elastic clips deform with real palm/anchor attachment and body clearance
+  ---
+  duration_ms: 2982.598208
+  type: 'test'
+  ...
+# Subtest: band exports reject fake endpoints, geometry, weights, transforms, stretch and skin crossings
+ok 6 - band exports reject fake endpoints, geometry, weights, transforms, stretch and skin crossings
+  ---
+  duration_ms: 176.330042
+  type: 'test'
+  ...
+# Subtest: eight shared-bar clips verify two grips, actual surfaces, clearances and support
+ok 7 - eight shared-bar clips verify two grips, actual surfaces, clearances and support
+  ---
+  duration_ms: 2225.711375
+  type: 'test'
+  ...
+# Subtest: shared-bar QA rejects independent-hand fakes, broken shafts, head contact and unsupported loads
+ok 8 - shared-bar QA rejects independent-hand fakes, broken shafts, head contact and unsupported loads
+  ---
+  duration_ms: 234.579917
+  type: 'test'
+  ...
+# Subtest: capture is deterministic and records file, permission, motion and rig facts
+ok 9 - capture is deterministic and records file, permission, motion and rig facts
+  ---
+  duration_ms: 19.665167
+  type: 'test'
+  ...
+# Subtest: default CLI check is read-only; capture is explicit and never overwrites
+ok 10 - default CLI check is read-only; capture is explicit and never overwrites
+  ---
+  duration_ms: 547.318458
+  type: 'test'
+  ...
+# Subtest: changed or missing artifacts cannot be hidden by refreshed review hashes
+ok 11 - changed or missing artifacts cannot be hidden by refreshed review hashes
+  ---
+  duration_ms: 12.005583
+  type: 'test'
+  ...
+# Subtest: diagnostic images and legacy source are independently frozen
+ok 12 - diagnostic images and legacy source are independently frozen
+  ---
+  duration_ms: 20.127792
+  type: 'test'
+  ...
+# Subtest: registry semantics, permissions and region definitions remain frozen
+ok 13 - registry semantics, permissions and region definitions remain frozen
+  ---
+  duration_ms: 30.389875
+  type: 'test'
+  ...
+# Subtest: duplicate current identities and inconsistent review/provenance records fail
+ok 14 - duplicate current identities and inconsistent review/provenance records fail
+  ---
+  duration_ms: 42.001917
+  type: 'test'
+  ...
+# Subtest: malformed baseline structure, metadata, ordering and traversal paths are rejected
+ok 15 - malformed baseline structure, metadata, ordering and traversal paths are rejected
+  ---
+  duration_ms: 7.114292
+  type: 'test'
+  ...
+# Subtest: derived baseline claims are independently recomputed, not trusted
+ok 16 - derived baseline claims are independently recomputed, not trusted
+  ---
+  duration_ms: 6.616625
+  type: 'test'
+  ...
+# Subtest: non-regular files, leaf symlinks and symlink parents are rejected
+ok 17 - non-regular files, leaf symlinks and symlink parents are rejected
+  ---
+  duration_ms: 18.212791
+  type: 'test'
+  ...
+# Subtest: capture refuses symlink output parents and leaves destinations untouched
+ok 18 - capture refuses symlink output parents and leaves destinations untouched
+  ---
+  duration_ms: 67.401584
+  type: 'test'
+  ...
+# Subtest: new files outside the frozen v1 scopes are allowed, additions within them are not
+ok 19 - new files outside the frozen v1 scopes are allowed, additions within them are not
+  ---
+  duration_ms: 11.03075
+  type: 'test'
+  ...
+# Subtest: malformed GLB timing is rejected even when mutable review hashes agree
+ok 20 - malformed GLB timing is rejected even when mutable review hashes agree
+  ---
+  duration_ms: 6.431459
+  type: 'test'
+  ...
+# Subtest: unit-angle comparison rejects invalid norms and genuine orientation drift without changing1e-10 limit
+ok 21 - unit-angle comparison rejects invalid norms and genuine orientation drift without changing1e-10 limit
+  ---
+  duration_ms: 0.838041
+  type: 'test'
+  ...
+# Subtest: entire physical checker preserved except mathematically required unit-quaternion operation
+ok 22 - entire physical checker preserved except mathematically required unit-quaternion operation
+  ---
+  duration_ms: 44.591584
+  type: 'test'
+  ...
+# Subtest: actual121-frame hip rejection is length-only; normalized orientation passes and animated rotation drift rejects
+ok 23 - actual121-frame hip rejection is length-only; normalized orientation passes and animated rotation drift rejects
+  ---
+  duration_ms: 1094.190125
+  type: 'test'
+  ...
+# Subtest: new own target-bound exact numeric normal certificate reproduces
+ok 24 - new own target-bound exact numeric normal certificate reproduces
+  ---
+  duration_ms: 93.313625
+  type: 'test'
+  ...
+# Subtest: six actual original attachments satisfy all121 raw/source/body/contact/prop gates
+ok 25 - six actual original attachments satisfy all121 raw/source/body/contact/prop gates
+  ---
+  duration_ms: 90863.200625
+  type: 'test'
+  ...
+# Subtest: actual before/after byte proof rejects normal, JSON and independent band weight corruption
+ok 26 - actual before/after byte proof rejects normal, JSON and independent band weight corruption
+  ---
+  duration_ms: 451.9275
+  type: 'test'
+  ...
+# Subtest: actual ANIMATED band_strap_0 corruption reaches physical rejection band-hip-adduction
+ok 27 - actual ANIMATED band_strap_0 corruption reaches physical rejection band-hip-adduction
+  ---
+  duration_ms: 14487.308333
+  type: 'test'
+  ...
+# Subtest: actual ANIMATED band_distal_0 corruption reaches physical rejection band-terminal-knee-extension
+ok 28 - actual ANIMATED band_distal_0 corruption reaches physical rejection band-terminal-knee-extension
+  ---
+  duration_ms: 13918.263667
+  type: 'test'
+  ...
+# Subtest: actual ANIMATED band_handle corruption reaches physical rejection band-pallof-press
+ok 29 - actual ANIMATED band_handle corruption reaches physical rejection band-pallof-press
+  ---
+  duration_ms: 15198.244625
+  type: 'test'
+  ...
+# Subtest: new own target-bound exact numeric normal certificate reproduces
+ok 30 - new own target-bound exact numeric normal certificate reproduces # SKIP PENDING parent-owned native export; no actual evidence claimed
+  ---
+  duration_ms: 0.32925
+  type: 'test'
+  ...
+# Subtest: six actual original attachments satisfy all121 raw/source/body/contact/prop gates
+ok 31 - six actual original attachments satisfy all121 raw/source/body/contact/prop gates # SKIP PENDING parent-owned native export; no actual evidence claimed
+  ---
+  duration_ms: 0.0615
+  type: 'test'
+  ...
+# Subtest: actual before/after byte proof rejects normal, JSON and independent band weight corruption
+ok 32 - actual before/after byte proof rejects normal, JSON and independent band weight corruption # SKIP PENDING parent-owned native export; no actual evidence claimed
+  ---
+  duration_ms: 0.040459
+  type: 'test'
+  ...
+# Subtest: actual ANIMATED band_strap_0 corruption reaches physical rejection band-hip-adduction
+ok 33 - actual ANIMATED band_strap_0 corruption reaches physical rejection band-hip-adduction # SKIP PENDING parent-owned native export; no actual evidence claimed
+  ---
+  duration_ms: 0.039208
+  type: 'test'
+  ...
+# Subtest: actual ANIMATED band_distal_0 corruption reaches physical rejection band-terminal-knee-extension
+ok 34 - actual ANIMATED band_distal_0 corruption reaches physical rejection band-terminal-knee-extension # SKIP PENDING parent-owned native export; no actual evidence claimed
+  ---
+  duration_ms: 0.058125
+  type: 'test'
+  ...
+# Subtest: actual ANIMATED band_handle corruption reaches physical rejection band-pallof-press
+ok 35 - actual ANIMATED band_handle corruption reaches physical rejection band-pallof-press # SKIP PENDING parent-owned native export; no actual evidence claimed
+  ---
+  duration_ms: 0.03375
+  type: 'test'
+  ...
+# Subtest: successor preserves entire frozen source except target bindings: character-v2-band-attachment-normals.mjs
+ok 36 - successor preserves entire frozen source except target bindings: character-v2-band-attachment-normals.mjs
+  ---
+  duration_ms: 30.906333
+  type: 'test'
+  ...
+# Subtest: successor preserves entire frozen source except target bindings: character-v2-band-attachments-qa.mjs
+ok 37 - successor preserves entire frozen source except target bindings: character-v2-band-attachments-qa.mjs
+  ---
+  duration_ms: 19.319958
+  type: 'test'
+  ...
+# Subtest: successor preserves entire frozen source except target bindings: character-v2-band-attachments-report.mjs
+ok 38 - successor preserves entire frozen source except target bindings: character-v2-band-attachments-report.mjs
+  ---
+  duration_ms: 4.704375
+  type: 'test'
+  ...
+# Subtest: successor preserves entire frozen source except target bindings: character-v2-band-attachments-actual.test.mjs
+ok 39 - successor preserves entire frozen source except target bindings: character-v2-band-attachments-actual.test.mjs
+  ---
+  duration_ms: 5.30225
+  type: 'test'
+  ...
+# Subtest: seven unchanged diagnostics and all57 incomplete native artifacts hash-bound without acceptance
+ok 40 - seven unchanged diagnostics and all57 incomplete native artifacts hash-bound without acceptance
+  ---
+  duration_ms: 42.629833
+  type: 'test'
+  ...
+# Subtest: seven complete121-frame physical preflights reproduce, six ready and rejected cuff preserved
+ok 41 - seven complete121-frame physical preflights reproduce, six ready and rejected cuff preserved
+  ---
+  duration_ms: 99263.377583
+  type: 'test'
+  ...
+# Subtest: distal lower-leg field includes native mixed shin/foot weights, not opposite or upper limbs or proximal pure foot
+ok 42 - distal lower-leg field includes native mixed shin/foot weights, not opposite or upper limbs or proximal pure foot
+  ---
+  duration_ms: 190.821542
+  type: 'test'
+  ...
+# Subtest: exact cuff solid/surface predicates reject interior marker and preserve original millimetres
+ok 43 - exact cuff solid/surface predicates reject interior marker and preserve original millimetres
+  ---
+  duration_ms: 0.185791
+  type: 'test'
+  ...
+# Subtest: independent canonical Python source matches all121 JS semantic transforms/endpoints and sample permutations
+ok 44 - independent canonical Python source matches all121 JS semantic transforms/endpoints and sample permutations
+  ---
+  duration_ms: 30850.337
+  type: 'test'
+  ...
+# Subtest: closed anchor-box separation detects face crossings and near-wall gaps
+ok 45 - closed anchor-box separation detects face crossings and near-wall gaps
+  ---
+  duration_ms: 0.747542
+  type: 'test'
+  ...
+# Subtest: complete retained diagnostic rejects24 nonzero words, not only96 signed zeros
+ok 46 - complete retained diagnostic rejects24 nonzero words, not only96 signed zeros
+  ---
+  duration_ms: 2.616833
+  type: 'test'
+  ...
+# Subtest: canonicalizing only zero sign CANNOT admit the current nonzero mismatches
+ok 47 - canonicalizing only zero sign CANNOT admit the current nonzero mismatches
+  ---
+  duration_ms: 2.457667
+  type: 'test'
+  ...
+# Subtest: one magnitude bit, signed-zero bit, and nonfinite fixtures all fail strict exact proof
+ok 48 - one magnitude bit, signed-zero bit, and nonfinite fixtures all fail strict exact proof
+  ---
+  duration_ms: 0.311416
+  type: 'test'
+  ...
+# Subtest: numeric predicate accepts opposite-sign zero only; every nonzero bit remains exact
+ok 49 - numeric predicate accepts opposite-sign zero only; every nonzero bit remains exact
+  ---
+  duration_ms: 0.964666
+  type: 'test'
+  ...
+# Subtest: reviewed source records produce explicitly numeric certificate and retained byte proof remains failed
+ok 50 - reviewed source records produce explicitly numeric certificate and retained byte proof remains failed
+  ---
+  duration_ms: 29.354833
+  type: 'test'
+  ...
+# Subtest: misbound source diagnostic manifest and actual normal asset fail closed
+ok 51 - misbound source diagnostic manifest and actual normal asset fail closed
+  ---
+  duration_ms: 7.782709
+  type: 'test'
+  ...
+# Subtest: all retained v3 nonzero Float32 failures stay rejected by exact numeric contract
+ok 52 - all retained v3 nonzero Float32 failures stay rejected by exact numeric contract
+  ---
+  duration_ms: 0.984292
+  type: 'test'
+  ...
+# Subtest: successor preserves the complete frozen checker body except exact native-normal representation gate
+ok 53 - successor preserves the complete frozen checker body except exact native-normal representation gate
+  ---
+  duration_ms: 1.872417
+  type: 'test'
+  ...
+# Subtest: all six current actual normal proofs reject explicitly; absent certificate is not a test-import failure
+ok 54 - all six current actual normal proofs reject explicitly; absent certificate is not a test-import failure
+  ---
+  duration_ms: 37.796
+  type: 'test'
+  ...
+# Subtest: six retained native bands reproduce a rejected diagnostic, never candidate promotion
+ok 55 - six retained native bands reproduce a rejected diagnostic, never candidate promotion
+  ---
+  duration_ms: 1162.527917
+  type: 'test'
+  ...
+# Subtest: entire physical validator is static frozen source except the explicit normal predicate substitution
+ok 56 - entire physical validator is static frozen source except the explicit normal predicate substitution
+  ---
+  duration_ms: 2.033625
+  type: 'test'
+  ...
+# Subtest: actual six numeric-normal candidates reproduce new physical report without altering old failures
+ok 57 - actual six numeric-normal candidates reproduce new physical report without altering old failures
+  ---
+  duration_ms: 23834.229541
+  type: 'test'
+  ...
+# Subtest: actual body skin band endpoint weights trajectory anchor and normal corruption remain rejected
+ok 58 - actual body skin band endpoint weights trajectory anchor and normal corruption remain rejected
+  ---
+  duration_ms: 103.213875
+  type: 'test'
+  ...
+# Subtest: 13 IDs retain distinct six-palm and seven pending attachment contracts
+ok 59 - 13 IDs retain distinct six-palm and seven pending attachment contracts
+  ---
+  duration_ms: 0.590041
+  type: 'test'
+  ...
+# Subtest: fixed 2mm sphere interval does not move original endpoints
+ok 60 - fixed 2mm sphere interval does not move original endpoints
+  ---
+  duration_ms: 0.104833
+  type: 'test'
+  ...
+# Subtest: raw dual skin gate and readonly body projection preserve native binary
+ok 61 - raw dual skin gate and readonly body projection preserve native binary
+  ---
+  duration_ms: 189.712417
+  type: 'test'
+  ...
+# Subtest: raw corruption and wrong endpoint identity fail before loader normalization
+ok 62 - raw corruption and wrong endpoint identity fail before loader normalization
+  ---
+  duration_ms: 2.462
+  type: 'test'
+  ...
+# Subtest: retained first native export has two semantic skins and exact independent band deformation
+ok 63 - retained first native export has two semantic skins and exact independent band deformation
+  ---
+  duration_ms: 22.718
+  type: 'test'
+  ...
+# Subtest: actual hold is not rejected as frozen repetition but remains subject to contact gates
+ok 64 - actual hold is not rejected as frozen repetition but remains subject to contact gates
+  ---
+  duration_ms: 2063.33575
+  type: 'test'
+  ...
+# Subtest: a hold cannot be silently treated as a repetition
+ok 65 - a hold cannot be silently treated as a repetition
+  ---
+  duration_ms: 75.533042
+  type: 'test'
+  ...
+# Subtest: actual new-body shoulder failure is retained as a negative fixture, never accepted by relaxed bounds
+ok 66 - actual new-body shoulder failure is retained as a negative fixture, never accepted by relaxed bounds
+  ---
+  duration_ms: 1049.2575
+  type: 'test'
+  ...
+# Subtest: compact native shoulder field retains tiny slots and exact exterior
+ok 67 - compact native shoulder field retains tiny slots and exact exterior
+  ---
+  duration_ms: 0.623459
+  type: 'test'
+  ...
+# Subtest: actual native proof covers full boundary; missing and altered boundary fail
+ok 68 - actual native proof covers full boundary; missing and altered boundary fail
+  ---
+  duration_ms: 480.329916
+  type: 'test'
+  ...
+# Subtest: actual repaired hold retains canonical correction, static identity and real forearm support
+ok 69 - actual repaired hold retains canonical correction, static identity and real forearm support
+  ---
+  duration_ms: 1634.162667
+  type: 'test'
+  ...
+# Subtest: actual serratus still fails fixed upper-back patch; never hide the gap with another patch
+ok 70 - actual serratus still fails fixed upper-back patch; never hide the gap with another patch
+  ---
+  duration_ms: 1633.840833
+  type: 'test'
+  ...
+# Subtest: six actual standing clips preserve canonical motion, raw native skin and physical soles
+ok 71 - six actual standing clips preserve canonical motion, raw native skin and physical soles
+  ---
+  duration_ms: 9606.887
+  type: 'test'
+  ...
+# Subtest: raw NaN and unnormalized weights fail before loader normalization can hide them
+ok 72 - raw NaN and unnormalized weights fail before loader normalization can hide them
+  ---
+  duration_ms: 4.100959
+  type: 'test'
+  ...
+# Subtest: repetition cannot substitute for actual declared hold and unsupported floor families stay pending
+ok 73 - repetition cannot substitute for actual declared hold and unsupported floor families stay pending
+  ---
+  duration_ms: 90.969666
+  type: 'test'
+  ...
+# Subtest: six actual derived-body exports match independent source clips, native skin and contact phases
+ok 74 - six actual derived-body exports match independent source clips, native skin and contact phases
+  ---
+  duration_ms: 6464.019584
+  type: 'test'
+  ...
+# Subtest: frozen/wrong-rest-basis joint tracks cannot substitute for the exercise
+ok 75 - frozen/wrong-rest-basis joint tracks cannot substitute for the exercise
+  ---
+  duration_ms: 973.5155
+  type: 'test'
+  ...
+# Subtest: changed native geometry and tiny skin weights are rejected independently of manifest hashes
+ok 76 - changed native geometry and tiny skin weights are rejected independently of manifest hashes
+  ---
+  duration_ms: 47.491959
+  type: 'test'
+  ...
+# Subtest: frozen corrective influences are rejected against independent v1 joint-angle envelopes
+ok 77 - frozen corrective influences are rejected against independent v1 joint-angle envelopes
+  ---
+  duration_ms: 959.502667
+  type: 'test'
+  ...
+# Subtest: detached calf forefoot pivots are rejected against the frozen v1 marker, not writer frames
+ok 78 - detached calf forefoot pivots are rejected against the frozen v1 marker, not writer frames
+  ---
+  duration_ms: 91.744833
+  type: 'test'
+  ...
+# Subtest: unmodified inherited groin field is not accepted as the derived candidate
+ok 79 - unmodified inherited groin field is not accepted as the derived candidate
+  ---
+  duration_ms: 23.156583
+  type: 'test'
+  ...
+# Subtest: independent analytic collar is continuous across the old left/right weight jump and exact outside
+ok 80 - independent analytic collar is continuous across the old left/right weight jump and exact outside
+  ---
+  duration_ms: 0.642042
+  type: 'test'
+  ...
+# Subtest: exported corrective morphs play with skin and improve local sharp residual
+ok 81 - exported corrective morphs play with skin and improve local sharp residual
+  ---
+  duration_ms: 5086.461625
+  type: 'test'
+  ...
+# Subtest: reject missing and frozen baked morph channels
+ok 82 - reject missing and frozen baked morph channels
+  ---
+  duration_ms: 22.807166
+  type: 'test'
+  ...
+# Subtest: reject NaN morph positions and raw skin weights
+ok 83 - reject NaN morph positions and raw skin weights
+  ---
+  duration_ms: 13.078959
+  type: 'test'
+  ...
+# Subtest: reject corrective on remote head geometry and corrupted legacy joint
+ok 84 - reject corrective on remote head geometry and corrupted legacy joint
+  ---
+  duration_ms: 752.270375
+  type: 'test'
+  ...
+# Subtest: reject morph neutral-return failure
+ok 85 - reject morph neutral-return failure
+  ---
+  duration_ms: 219.967208
+  type: 'test'
+  ...
+# Subtest: reject matching nonzero morph corrections at both neutral endpoints
+ok 86 - reject matching nonzero morph corrections at both neutral endpoints
+  ---
+  duration_ms: 614.636542
+  type: 'test'
+  ...
+# Subtest: reject unrelated corrective activation away from the midpoint
+ok 87 - reject unrelated corrective activation away from the midpoint
+  ---
+  duration_ms: 2980.521583
+  type: 'test'
+  ...
+# Subtest: reject unrelated cubic interpolation pulse between zero-valued keys
+ok 88 - reject unrelated cubic interpolation pulse between zero-valued keys
+  ---
+  duration_ms: 2923.96875
+  type: 'test'
+  ...
+# Subtest: analytical extrema expose positive off-midpoint overshoot that keys/midpoint miss
+ok 89 - analytical extrema expose positive off-midpoint overshoot that keys/midpoint miss
+  ---
+  duration_ms: 5.478792
+  type: 'test'
+  ...
+# Subtest: connected reduced draft has real stress deformation and sagittal knee travel
+ok 90 - connected reduced draft has real stress deformation and sagittal knee travel
+  ---
+  duration_ms: 535.797041
+  type: 'test'
+  ...
+# Subtest: reject missing stress, missing digit and budget explosion
+ok 91 - reject missing stress, missing digit and budget explosion
+  ---
+  duration_ms: 373.646916
+  type: 'test'
+  ...
+# Subtest: reject raw NaN weights and open wrist topology
+ok 92 - reject raw NaN weights and open wrist topology
+  ---
+  duration_ms: 85.255708
+  type: 'test'
+  ...
+# Subtest: reject frozen skin animation and nonclosing stress loop
+ok 93 - reject frozen skin animation and nonclosing stress loop
+  ---
+  duration_ms: 855.706125
+  type: 'test'
+  ...
+# Subtest: reject anatomically unrelated upper-body influence on thighs
+ok 94 - reject anatomically unrelated upper-body influence on thighs
+  ---
+  duration_ms: 169.265958
+  type: 'test'
+  ...
+# Subtest: four actual hanging exports preserve fixed grips, real frames and canonical hold versus rep
+ok 95 - four actual hanging exports preserve fixed grips, real frames and canonical hold versus rep
+  ---
+  duration_ms: 16192.490958
+  type: 'test'
+  ...
+# Subtest: canonical hold metadata omission is the only successor physical checker change
+ok 96 - canonical hold metadata omission is the only successor physical checker change
+  ---
+  duration_ms: 1.145417
+  type: 'test'
+  ...
+# Subtest: dead-hang cannot be silently exported as a rep
+ok 97 - dead-hang cannot be silently exported as a rep
+  ---
+  duration_ms: 79.990833
+  type: 'test'
+  ...
+# Subtest: pull-up cannot masquerade as a static hold
+ok 98 - pull-up cannot masquerade as a static hold
+  ---
+  duration_ms: 84.812791
+  type: 'test'
+  ...
+# Subtest: actual physical frame cannot move with the body
+ok 99 - actual physical frame cannot move with the body
+  ---
+  duration_ms: 1146.847583
+  type: 'test'
+  ...
+# Subtest: actual hanging support cannot be missing
+ok 100 - actual hanging support cannot be missing
+  ---
+  duration_ms: 1067.718416
+  type: 'test'
+  ...
+# Subtest: support marker must have the true anatomical hand parent
+ok 101 - support marker must have the true anatomical hand parent
+  ---
+  duration_ms: 981.757083
+  type: 'test'
+  ...
+# Subtest: animated support palm local frame cannot drift
+ok 102 - animated support palm local frame cannot drift
+  ---
+  duration_ms: 1062.462125
+  type: 'test'
+  ...
+# Subtest: physical frame cannot be made invisible
+ok 103 - physical frame cannot be made invisible
+  ---
+  duration_ms: 1007.7235
+  type: 'test'
+  ...
+# Subtest: raw NaN body weights reject before loader normalization
+ok 104 - raw NaN body weights reject before loader normalization
+  ---
+  duration_ms: 3.31875
+  type: 'test'
+  ...
+# Subtest: physical frame provenance metadata cannot be dropped
+ok 105 - physical frame provenance metadata cannot be dropped
+  ---
+  duration_ms: 994.5445
+  type: 'test'
+  ...
+# Subtest: actual physical frame cannot reverse canonical triangle winding
+ok 106 - actual physical frame cannot reverse canonical triangle winding
+  ---
+  duration_ms: 1002.002625
+  type: 'test'
+  ...
+# Subtest: last eighteen inventory separates five rigid support contracts from thirteen unproved elastic skins
+ok 107 - last eighteen inventory separates five rigid support contracts from thirteen unproved elastic skins
+  ---
+  duration_ms: 0.5415
+  type: 'test'
+  ...
+# Subtest: fixed hanging targets are source frame planes, never a body-relative alias
+ok 108 - fixed hanging targets are source frame planes, never a body-relative alias
+  ---
+  duration_ms: 0.171833
+  type: 'test'
+  ...
+# Subtest: kneeling wheel uses fixed dorsal feet and patella domains, not inverted sole patches
+ok 109 - kneeling wheel uses fixed dorsal feet and patella domains, not inverted sole patches
+  ---
+  duration_ms: 62.349916
+  type: 'test'
+  ...
+# Subtest: four declared roots are all-frame feasible midpoints; wheel stays rejected and bands unexported
+ok 110 - four declared roots are all-frame feasible midpoints; wheel stays rejected and bands unexported
+  ---
+  duration_ms: 1.22925
+  type: 'test'
+  ...
+# Subtest: exact23floor IDs retain family partition and reject unsupported standing cases
+ok 111 - exact23floor IDs retain family partition and reject unsupported standing cases
+  ---
+  duration_ms: 0.990958
+  type: 'test'
+  ...
+# Subtest: bird-dog support switches by original phase; no universal flat feet are added
+ok 112 - bird-dog support switches by original phase; no universal flat feet are added
+  ---
+  duration_ms: 0.197792
+  type: 'test'
+  ...
+# Subtest: upper paired foot is not classified as ground and sliding foot remains explicit
+ok 113 - upper paired foot is not classified as ground and sliding foot remains explicit
+  ---
+  duration_ms: 0.141625
+  type: 'test'
+  ...
+# Subtest: v1 coordinate boxes cannot select or silently alter v2 anatomical patch identities
+ok 114 - v1 coordinate boxes cannot select or silently alter v2 anatomical patch identities
+  ---
+  duration_ms: 0.662291
+  type: 'test'
+  ...
+# Subtest: articulated bridge and tilt support upper thorax rather than imposing mid-back contact
+ok 115 - articulated bridge and tilt support upper thorax rather than imposing mid-back contact
+  ---
+  duration_ms: 0.1215
+  type: 'test'
+  ...
+# Subtest: nine actual floor exports preserve source motion and declared phase-aware surfaces
+ok 116 - nine actual floor exports preserve source motion and declared phase-aware surfaces
+  ---
+  duration_ms: 14333.878917
+  type: 'test'
+  ...
+# Subtest: removing the declared root from an actual export exposes its floating palms
+ok 117 - removing the declared root from an actual export exposes its floating palms
+  ---
+  duration_ms: 1309.776
+  type: 'test'
+  ...
+# Subtest: declared root offset cannot be omitted from independent source evidence
+ok 118 - declared root offset cannot be omitted from independent source evidence
+  ---
+  duration_ms: 1637.365833
+  type: 'test'
+  ...
+# Subtest: another grounded quadruped cannot masquerade as bird-dog phase choreography
+ok 119 - another grounded quadruped cannot masquerade as bird-dog phase choreography
+  ---
+  duration_ms: 1766.617208
+  type: 'test'
+  ...
+# Subtest: four corrected actual standing loads preserve pilot grip, true handedness and physical skin clearance
+ok 120 - four corrected actual standing loads preserve pilot grip, true handedness and physical skin clearance
+  ---
+  duration_ms: 17248.697209
+  type: 'test'
+  ...
+# Subtest: actual physical handle measurement rejects a displaced mesh, not just joint marker drift
+ok 121 - actual physical handle measurement rejects a displaced mesh, not just joint marker drift
+  ---
+  duration_ms: 1000.174541
+  type: 'test'
+  ...
+# Subtest: single-sided exercise cannot substitute the opposite load identity
+ok 122 - single-sided exercise cannot substitute the opposite load identity
+  ---
+  duration_ms: 1063.191834
+  type: 'test'
+  ...
+# Subtest: actual loaded fingers cannot be silently opened instead of the declared pilot grip
+ok 123 - actual loaded fingers cannot be silently opened instead of the declared pilot grip
+  ---
+  duration_ms: 1015.131125
+  type: 'test'
+  ...
+# Subtest: physical load topology rejects reversed triangle winding
+ok 124 - physical load topology rejects reversed triangle winding
+  ---
+  duration_ms: 1062.178334
+  type: 'test'
+  ...
+# Subtest: canonical source equipment cannot be replaced with a static load
+ok 125 - canonical source equipment cannot be replaced with a static load
+  ---
+  duration_ms: 2198.942125
+  type: 'test'
+  ...
+# Subtest: standing load rejects raw NaN skin before loader normalization
+ok 126 - standing load rejects raw NaN skin before loader normalization
+  ---
+  duration_ms: 2.250208
+  type: 'test'
+  ...
+# Subtest: small digit-rest corruption fails the declared grip gate before deformation becomes severe
+ok 127 - small digit-rest corruption fails the declared grip gate before deformation becomes severe
+  ---
+  duration_ms: 2318.431792
+  type: 'test'
+  ...
+# Subtest: physical load cannot be replaced with invisible material
+ok 128 - physical load cannot be replaced with invisible material
+  ---
+  duration_ms: 1009.8565
+  type: 'test'
+  ...
+# Subtest: original source morph envelopes remain mandatory after plane correction
+ok 129 - original source morph envelopes remain mandatory after plane correction
+  ---
+  duration_ms: 988.544375
+  type: 'test'
+  ...
+# Subtest: undeclared extra physical mesh cannot be hidden behind load filtering
+ok 130 - undeclared extra physical mesh cannot be hidden behind load filtering
+  ---
+  duration_ms: 1039.917458
+  type: 'test'
+  ...
+# Subtest: animated shoulder stance and WORLD wrist orientation cannot silently revert
+ok 131 - animated shoulder stance and WORLD wrist orientation cannot silently revert
+  ---
+  duration_ms: 2088.169125
+  type: 'test'
+  ...
+# Subtest: all actual corrected poses preserve original segment lengths, hand orientation, envelopes and angular amount
+ok 132 - all actual corrected poses preserve original segment lengths, hand orientation, envelopes and angular amount
+  ---
+  duration_ms: 497.364208
+  type: 'test'
+  ...
+# Subtest: actual canonical supplement rejects animated segment length and original morph corruption
+ok 133 - actual canonical supplement rejects animated segment length and original morph corruption
+  ---
+  duration_ms: 838.328667
+  type: 'test'
+  ...
+# Subtest: complete trig intervals include every disjoint turn and strict constant case
+ok 134 - complete trig intervals include every disjoint turn and strict constant case
+  ---
+  duration_ms: 0.735333
+  type: 'test'
+  ...
+# Subtest: all finite prism faces constrain penetration, not infinite load proxy
+ok 135 - all finite prism faces constrain penetration, not infinite load proxy
+  ---
+  duration_ms: 0.153166
+  type: 'test'
+  ...
+# Subtest: all121 poses preserve segment lengths, bend angle, world hand orientation and untouched joints
+ok 136 - all121 poses preserve segment lengths, bend angle, world hand orientation and untouched joints
+  ---
+  duration_ms: 10582.315542
+  type: 'test'
+  ...
+# Subtest: all121 source poses are independent of forward/reverse/permuted sampling order
+ok 137 - all121 source poses are independent of forward/reverse/permuted sampling order
+  ---
+  duration_ms: 23626.695042
+  type: 'test'
+  ...
+# Subtest: successor core changes ONLY source morph cache timing, never a bound or check
+ok 138 - successor core changes ONLY source morph cache timing, never a bound or check
+  ---
+  duration_ms: 74.887291
+  type: 'test'
+  ...
+# {"maximumPositionError":8.920952741129447e-8,"maximumQuaternionError":2.220446049250313e-15,"maximumEquipmentError":7.112252989074269e-8}
+# Subtest: independent canonical Python and loaded JS agree on all121 corrected joints and equipment
+ok 139 - independent canonical Python and loaded JS agree on all121 corrected joints and equipment
+  ---
+  duration_ms: 6585.7095
+  type: 'test'
+  ...
+# {"maximumAffineError":1.2113412559536245e-8}
+# Subtest: complete121-frame skin and actual load-relative paths obey declared affine trigonometric identity
+ok 140 - complete121-frame skin and actual load-relative paths obey declared affine trigonometric identity
+  ---
+  duration_ms: 30452.137209
+  type: 'test'
+  ...
+# Subtest: invalid first attempt and approximate unreserved construction remain independently hash-bound evidence
+ok 141 - invalid first attempt and approximate unreserved construction remain independently hash-bound evidence
+  ---
+  duration_ms: 6.115083
+  type: 'test'
+  ...
+# Subtest: all26 loaded IDs partition with eleven standing dumbbells, not all exportable aliases
+ok 142 - all26 loaded IDs partition with eleven standing dumbbells, not all exportable aliases
+  ---
+  duration_ms: 0.3315
+  type: 'test'
+  ...
+# Subtest: exact pilot digit declaration reproduces derived local matrix bases
+ok 143 - exact pilot digit declaration reproduces derived local matrix bases
+  ---
+  duration_ms: 4.061625
+  type: 'test'
+  ...
+# Subtest: semantic grip exemption cannot hide non-hand body or head penetration
+ok 144 - semantic grip exemption cannot hide non-hand body or head penetration
+  ---
+  duration_ms: 0.32925
+  type: 'test'
+  ...
+# Subtest: closed pilot grip preflight matches actual unchanged repaired press skin
+ok 145 - closed pilot grip preflight matches actual unchanged repaired press skin
+  ---
+  duration_ms: 86.779917
+  type: 'test'
+  ...
+# Subtest: actual temporary CLI inspect/write/catalog roundtrip materializes the real GLB vertex domain
+ok 146 - actual temporary CLI inspect/write/catalog roundtrip materializes the real GLB vertex domain
+  ---
+  duration_ms: 292.226042
+  type: 'test'
+  ...
+# Subtest: canonical writes are deterministic and refuse overwrite, stale hash and protected output
+ok 147 - canonical writes are deterministic and refuse overwrite, stale hash and protected output
+  ---
+  duration_ms: 16.009917
+  type: 'test'
+  ...
+# Subtest: rejects malformed payload, mapping drift and invalid real domains
+ok 148 - rejects malformed payload, mapping drift and invalid real domains
+  ---
+  duration_ms: 15.253333
+  type: 'test'
+  ...
+# Subtest: rejects symlinked output parents and existing symlink leaves
+ok 149 - rejects symlinked output parents and existing symlink leaves
+  ---
+  duration_ms: 9.494042
+  type: 'test'
+  ...
+# Subtest: underflow proposals fail actual inspect/write/catalog CLIs without creating output
+ok 150 - underflow proposals fail actual inspect/write/catalog CLIs without creating output
+  ---
+  duration_ms: 1458.890583
+  type: 'test'
+  ...
+# Subtest: stages and validates the actual four-mask bundle before successful publication
+ok 151 - stages and validates the actual four-mask bundle before successful publication
+  ---
+  duration_ms: 54.458
+  type: 'test'
+  ...
+# Subtest: every exclusive write failure rolls back only new files and permits clean retry
+ok 152 - every exclusive write failure rolls back only new files and permits clean retry
+  ---
+  duration_ms: 285.210709
+  type: 'test'
+  ...
+# Subtest: real staging catalog validation failure creates no final files and retry succeeds
+ok 153 - real staging catalog validation failure creates no final files and retry succeeds
+  ---
+  duration_ms: 54.316
+  type: 'test'
+  ...
+# Subtest: real staged mask hash failure prevents publication and permits retry
+ok 154 - real staged mask hash failure prevents publication and permits retry
+  ---
+  duration_ms: 53.022708
+  type: 'test'
+  ...
+# Subtest: postpublication readback failure rolls back the entire new bundle
+ok 155 - postpublication readback failure rolls back the entire new bundle
+  ---
+  duration_ms: 56.66675
+  type: 'test'
+  ...
+# Subtest: every preexisting final target is preserved without publishing any other file
+ok 156 - every preexisting final target is preserved without publishing any other file
+  ---
+  duration_ms: 17.454041
+  type: 'test'
+  ...
+# Subtest: a concurrent exclusive-create collision preserves the other writer file
+ok 157 - a concurrent exclusive-create collision preserves the other writer file
+  ---
+  duration_ms: 25.530666
+  type: 'test'
+  ...
+# Subtest: real draft catalog and read-only CLI report zero masks and zero new anatomy claims
+ok 158 - real draft catalog and read-only CLI report zero masks and zero new anatomy claims
+  ---
+  duration_ms: 95.939042
+  type: 'test'
+  ...
+# Subtest: reject changed actual character hash, path traversal and promotion
+ok 159 - reject changed actual character hash, path traversal and promotion
+  ---
+  duration_ms: 3.447667
+  type: 'test'
+  ...
+# Subtest: reject symlinked character ancestors without reading through them
+ok 160 - reject symlinked character ancestors without reading through them
+  ---
+  duration_ms: 1.663541
+  type: 'test'
+  ...
+# Subtest: reject unknown exercise references and wrong real vertex domains
+ok 161 - reject unknown exercise references and wrong real vertex domains
+  ---
+  duration_ms: 8.487166
+  type: 'test'
+  ...
+# Subtest: rejects arbitrary mask bytes even when declared file hash and vertex domain match
+ok 162 - rejects arbitrary mask bytes even when declared file hash and vertex domain match
+  ---
+  duration_ms: 11.782167
+  type: 'test'
+  ...
+# Subtest: three real exercise exports preserve canonical trajectories, skin, morphs and physical contacts
+ok 163 - three real exercise exports preserve canonical trajectories, skin, morphs and physical contacts
+  ---
+  duration_ms: 4138.697583
+  type: 'test'
+  ...
+# Subtest: stress aliases cannot substitute for the real rep
+ok 164 - stress aliases cannot substitute for the real rep
+  ---
+  duration_ms: 139.619542
+  type: 'test'
+  ...
+# Subtest: wrong local rotation basis and frozen joint curves are rejected
+ok 165 - wrong local rotation basis and frozen joint curves are rejected
+  ---
+  duration_ms: 1318.161166
+  type: 'test'
+  ...
+# Subtest: detached dumbbell trajectories are rejected
+ok 166 - detached dumbbell trajectories are rejected
+  ---
+  duration_ms: 434.244167
+  type: 'test'
+  ...
+# Subtest: frozen corrective weights and changed neutral geometry are rejected
+ok 167 - frozen corrective weights and changed neutral geometry are rejected
+  ---
+  duration_ms: 1411.140166
+  type: 'test'
+  ...
+# Subtest: annular chest ownership on adjacent arm vertices cannot pass deformation proof
+ok 168 - annular chest ownership on adjacent arm vertices cannot pass deformation proof
+  ---
+  duration_ms: 133.457041
+  type: 'test'
+  ...
+# Subtest: actual sparse corrective corruption is rejected by surface deformation proof
+ok 169 - actual sparse corrective corruption is rejected by surface deformation proof
+  ---
+  duration_ms: 396.022541
+  type: 'test'
+  ...
+# Subtest: rough hip displacement gradients are rejected without changing activation
+ok 170 - rough hip displacement gradients are rejected without changing activation
+  ---
+  duration_ms: 213.7495
+  type: 'test'
+  ...
+# Subtest: elbow torso contamination is rejected in the semantic arm core
+ok 171 - elbow torso contamination is rejected in the semantic arm core
+  ---
+  duration_ms: 135.312292
+  type: 'test'
+  ...
+# Subtest: old stitched shoulder field is rejected by whole-arm adjacency proof
+ok 172 - old stitched shoulder field is rejected by whole-arm adjacency proof
+  ---
+  duration_ms: 133.964458
+  type: 'test'
+  ...
+# Subtest: rough shoulder corrective gradients cannot pass with correct pose activation
+ok 173 - rough shoulder corrective gradients cannot pass with correct pose activation
+  ---
+  duration_ms: 411.448333
+  type: 'test'
+  ...
+# Subtest: restored bad proximal palm weights fail the unchanged actual deformation gate
+ok 174 - restored bad proximal palm weights fail the unchanged actual deformation gate
+  ---
+  duration_ms: 123.999166
+  type: 'test'
+  ...
+# Subtest: exporter-style tiny influence pruning is rejected against native provenance
+ok 175 - exporter-style tiny influence pruning is rejected against native provenance
+  ---
+  duration_ms: 121.665292
+  type: 'test'
+  ...
+# Subtest: frame distribution uses nearest-rank percentiles without mutating samples
+ok 176 - frame distribution uses nearest-rank percentiles without mutating samples
+  ---
+  duration_ms: 0.681958
+  type: 'test'
+  ...
+# Subtest: missing frames are unavailable, not fabricated zero FPS; invalid intervals reject
+ok 177 - missing frames are unavailable, not fabricated zero FPS; invalid intervals reject
+  ---
+  duration_ms: 0.136792
+  type: 'test'
+  ...
+# Subtest: JS heap availability preserves genuine zero while rejecting missing or malformed data
+ok 178 - JS heap availability preserves genuine zero while rejecting missing or malformed data
+  ---
+  duration_ms: 0.087
+  type: 'test'
+  ...
+# Subtest: sample draw proof requires positive delta on the same attached non-lost context
+ok 179 - sample draw proof requires positive delta on the same attached non-lost context
+  ---
+  duration_ms: 0.178916
+  type: 'test'
+  ...
+# Subtest: provenance derives headed/headless from effective fixture and actual launch switches
+ok 180 - provenance derives headed/headless from effective fixture and actual launch switches
+  ---
+  duration_ms: 0.264208
+  type: 'test'
+  ...
+# Subtest: fresh profiling contexts preserve desktop and mobile project settings without mutating them
+ok 181 - fresh profiling contexts preserve desktop and mobile project settings without mutating them
+  ---
+  duration_ms: 0.125292
+  type: 'test'
+  ...
+# Subtest: unsupported or malformed project emulation settings fail rather than silently using desktop
+ok 182 - unsupported or malformed project emulation settings fail rather than silently using desktop
+  ---
+  duration_ms: 0.086375
+  type: 'test'
+  ...
+# Subtest: every ANGLE switch must be the exact supported request regardless of order
+ok 183 - every ANGLE switch must be the exact supported request regardless of order
+  ---
+  duration_ms: 0.113
+  type: 'test'
+  ...
+# Subtest: v2 draft exported surface and finger deformation
+ok 184 - v2 draft exported surface and finger deformation
+  ---
+  duration_ms: 208.874459
+  type: 'test'
+  ...
+# Subtest: reject missing hand motion and broken digit identity
+ok 185 - reject missing hand motion and broken digit identity
+  ---
+  duration_ms: 389.89875
+  type: 'test'
+  ...
+# Subtest: rejects enlarged body and malformed surfaces
+ok 186 - rejects enlarged body and malformed surfaces
+  ---
+  duration_ms: 70.819959
+  type: 'test'
+  ...
+# Subtest: rejects raw NaN and unnormalized weights before loader normalization
+ok 187 - rejects raw NaN and unnormalized weights before loader normalization
+  ---
+  duration_ms: 5.521792
+  type: 'test'
+  ...
+# Subtest: actual contact-only successor preserves body and meets every unchanged surface gate
+ok 188 - actual contact-only successor preserves body and meets every unchanged surface gate
+  ---
+  duration_ms: 1641.886375
+  type: 'test'
+  ...
+# Subtest: retained previous successor still fails14mm fixed-back support; new declaration cannot hide old trajectories
+ok 189 - retained previous successor still fails14mm fixed-back support; new declaration cannot hide old trajectories
+  ---
+  duration_ms: 2689.795417
+  type: 'test'
+  ...
+# Subtest: new successor cannot masquerade as old contact declaration
+ok 190 - new successor cannot masquerade as old contact declaration
+  ---
+  duration_ms: 1050.284208
+  type: 'test'
+  ...
+# Subtest: five actual shared loads preserve raw skin, full source motion and real physical contacts
+ok 191 - five actual shared loads preserve raw skin, full source motion and real physical contacts
+  ---
+  duration_ms: 33660.739875
+  type: 'test'
+  ...
+# Subtest: shared bar cannot be substituted with a hand-parented load
+ok 192 - shared bar cannot be substituted with a hand-parented load
+  ---
+  duration_ms: 5.268917
+  type: 'test'
+  ...
+# Subtest: front-rack marker cannot silently use default bar spacing
+ok 193 - front-rack marker cannot silently use default bar spacing
+  ---
+  duration_ms: 1181.0905
+  type: 'test'
+  ...
+# Subtest: animated palm marker must preserve the true neutral hand rest basis
+ok 194 - animated palm marker must preserve the true neutral hand rest basis
+  ---
+  duration_ms: 1154.808875
+  type: 'test'
+  ...
+# Subtest: actual landmine root cannot move away from its fixed world pivot
+ok 195 - actual landmine root cannot move away from its fixed world pivot
+  ---
+  duration_ms: 1205.329083
+  type: 'test'
+  ...
+# Subtest: actual landmine anchor must retain the canonical rigid support transform
+ok 196 - actual landmine anchor must retain the canonical rigid support transform
+  ---
+  duration_ms: 1072.940125
+  type: 'test'
+  ...
+# Subtest: actual corrected deadlift cannot omit its declared source root correction
+ok 197 - actual corrected deadlift cannot omit its declared source root correction
+  ---
+  duration_ms: 925.014667
+  type: 'test'
+  ...
+# Subtest: shared physical bar cannot be hidden behind transparent material
+ok 198 - shared physical bar cannot be hidden behind transparent material
+  ---
+  duration_ms: 984.492042
+  type: 'test'
+  ...
+# Subtest: shared load raw NaN skin rejects before loader normalization
+ok 199 - shared load raw NaN skin rejects before loader normalization
+  ---
+  duration_ms: 2.93725
+  type: 'test'
+  ...
+# Subtest: shared physical shaft triangles cannot reverse their canonical winding
+ok 200 - shared physical shaft triangles cannot reverse their canonical winding
+  ---
+  duration_ms: 988.726542
+  type: 'test'
+  ...
+# Subtest: all ten source profiles preserve primary front rack span and plate endpoint phases
+ok 201 - all ten source profiles preserve primary front rack span and plate endpoint phases
+  ---
+  duration_ms: 0.544375
+  type: 'test'
+  ...
+# Subtest: physical-object travel is measured without pretending bars are bones
+ok 202 - physical-object travel is measured without pretending bars are bones
+  ---
+  duration_ms: 0.338708
+  type: 'test'
+  ...
+# Subtest: three root corrections are unique midpoint solutions of retained all-frame bounds
+ok 203 - three root corrections are unique midpoint solutions of retained all-frame bounds
+  ---
+  duration_ms: 1.285917
+  type: 'test'
+  ...
+# Subtest: actual neutral hand rest bases require corrected palm marker offsets
+ok 204 - actual neutral hand rest bases require corrected palm marker offsets
+  ---
+  duration_ms: 2.842958
+  type: 'test'
+  ...
+# Subtest: reference-aware core keeps every original source/contact/edge predicate exactly
+ok 205 - reference-aware core keeps every original source/contact/edge predicate exactly
+  ---
+  duration_ms: 53.389542
+  type: 'test'
+  ...
+# Subtest: floor adapter changes only explicit validated trajectory boundary, retains all physical predicates
+ok 206 - floor adapter changes only explicit validated trajectory boundary, retains all physical predicates
+  ---
+  duration_ms: 15.777833
+  type: 'test'
+  ...
+# Subtest: anatomical domains and every contact predicate retain original neutral reference definition
+ok 207 - anatomical domains and every contact predicate retain original neutral reference definition
+  ---
+  duration_ms: 7.731542
+  type: 'test'
+  ...
+# Subtest: standing phase/sole/planar drift predicates retained for both original standing families
+ok 208 - standing phase/sole/planar drift predicates retained for both original standing families
+  ---
+  duration_ms: 5.631125
+  type: 'test'
+  ...
+# Subtest: fixed original standing support domain reaches physical rejection on a virtual surface mutant
+ok 209 - fixed original standing support domain reaches physical rejection on a virtual surface mutant
+  ---
+  duration_ms: 124512.34875
+  type: 'test'
+  ...
+# Subtest: complete physical evidence rejects missing/duplicate IDs, promoted status and widened limits
+ok 210 - complete physical evidence rejects missing/duplicate IDs, promoted status and widened limits
+  ---
+  duration_ms: 3811.232375
+  type: 'test'
+  ...
+# Subtest: actual neutral native GLB is byte-exact sole prediction; cache/native groups and exterior prove unchanged
+ok 211 - actual neutral native GLB is byte-exact sole prediction; cache/native groups and exterior prove unchanged
+  ---
+  duration_ms: 7626.874959
+  type: 'test'
+  ...
+# Subtest: actual position/nonweight normal/tiny raw weight mutations reject without loader normalization hiding them
+ok 212 - actual position/nonweight normal/tiny raw weight mutations reject without loader normalization hiding them
+  ---
+  duration_ms: 4863.129541
+  type: 'test'
+  ...
+# Subtest: native tiny/exterior/activation/duplicate records cannot forge exact source cache evidence
+ok 213 - native tiny/exterior/activation/duplicate records cannot forge exact source cache evidence
+  ---
+  duration_ms: 3716.730792
+  type: 'test'
+  ...
+# Subtest: parent-native neutral actual candidate is exact sole predicted raw/native/geometry reference
+ok 214 - parent-native neutral actual candidate is exact sole predicted raw/native/geometry reference
+  ---
+  duration_ms: 3759.573292
+  type: 'test'
+  ...
+# Subtest: native target cells cannot authorize a JSON/position/nonbody mutation
+ok 215 - native target cells cannot authorize a JSON/position/nonbody mutation
+  ---
+  duration_ms: 145.28775
+  type: 'test'
+  ...
+# Subtest: sole witness quantization preserves1114native slots/98tiny and exact exterior/nonweight bytes
+ok 216 - sole witness quantization preserves1114native slots/98tiny and exact exterior/nonweight bytes
+  ---
+  duration_ms: 3397.00575
+  type: 'test'
+  ...
+# Subtest: all1114candidate native/restored/loader stages match independent Python exactFloat32
+ok 217 - all1114candidate native/restored/loader stages match independent Python exactFloat32
+  ---
+  duration_ms: 3381.319584
+  type: 'test'
+  ...
+# Subtest: invalid/tiny-erasing quantization and changed native semantic field reject
+ok 218 - invalid/tiny-erasing quantization and changed native semantic field reject
+  ---
+  duration_ms: 3492.197417
+  type: 'test'
+  ...
+# Subtest: necessary physical gate reports preexisting separately and never upgrades acceptance
+ok 219 - necessary physical gate reports preexisting separately and never upgrades acceptance
+  ---
+  duration_ms: 0.492542
+  type: 'test'
+  ...
+# Subtest: bulk virtual CPU skin and unchanged physical predicates match installed Three
+ok 220 - bulk virtual CPU skin and unchanged physical predicates match installed Three
+  ---
+  duration_ms: 3376.629625
+  type: 'test'
+  ...
+# Subtest: new native reference byte authority rejects a nonweight asset mutation
+ok 221 - new native reference byte authority rejects a nonweight asset mutation
+  ---
+  duration_ms: 11678.43675
+  type: 'test'
+  ...
+# Subtest: two actual shoulder load exports full source/raw/native/equipment/support121 gates
+ok 222 - two actual shoulder load exports full source/raw/native/equipment/support121 gates
+  ---
+  duration_ms: 14364.648916
+  type: 'test'
+  ...
+# Subtest: actual native patch boundary rejects nonweight bytes and raw weight corruption
+ok 223 - actual native patch boundary rejects nonweight bytes and raw weight corruption
+  ---
+  duration_ms: 1787.53975
+  type: 'test'
+  ...
+# Subtest: export-time source history is exact and the active checker has its own identity without skips
+ok 224 - export-time source history is exact and the active checker has its own identity without skips
+  ---
+  duration_ms: 161.323333
+  type: 'test'
+  ...
+# Subtest: source history rejects forged manifests, maps, snapshots and active checker drift
+ok 225 - source history rejects forged manifests, maps, snapshots and active checker drift
+  ---
+  duration_ms: 10.029625
+  type: 'test'
+  ...
+# Subtest: source snapshot reader rejects traversal, absolute paths and symlink components
+ok 226 - source snapshot reader rejects traversal, absolute paths and symlink components
+  ---
+  duration_ms: 0.833166
+  type: 'test'
+  ...
+# Subtest: successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+ok 227 - successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+  ---
+  duration_ms: 63.377458
+  type: 'test'
+  ...
+# Subtest: original scene wrapper failure remains reproducible on exact native bench; successor actual two loads pass all121 gates
+ok 228 - original scene wrapper failure remains reproducible on exact native bench; successor actual two loads pass all121 gates
+  ---
+  duration_ms: 14689.440167
+  type: 'test'
+  ...
+# Subtest: actual rigid support rejects reparenting, undeclared meshes and missing geometry without weakening identity
+ok 229 - actual rigid support rejects reparenting, undeclared meshes and missing geometry without weakening identity
+  ---
+  duration_ms: 6.686166
+  type: 'test'
+  ...
+# Subtest: new core changes ONLY explicit actual-native reference authority; original source/morph/6x/contact predicates retained
+ok 230 - new core changes ONLY explicit actual-native reference authority; original source/morph/6x/contact predicates retained
+  ---
+  duration_ms: 1.451
+  type: 'test'
+  ...
+# Subtest: new two-ID physical adapters retain original complete predicates, narrow selection, change reference and freeze baseline domains only
+ok 231 - new two-ID physical adapters retain original complete predicates, narrow selection, change reference and freeze baseline domains only
+  ---
+  duration_ms: 92.573875
+  type: 'test'
+  ...
+# Subtest: scripts/character-v2-shoulder-loads.test.mjs
+not ok 48 - scripts/character-v2-shoulder-loads.test.mjs
+  ---
+  duration_ms: 118841.295583
+  type: 'test'
+  location: '/Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-loads.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: ~
+  signal: 'SIGKILL'
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# THREE.GLTFLoader: Missing min/max properties for accessor POSITION.
+# Subtest: actual shoulder variant improves every sampled pose while preserving exact bindings and motion
+ok 233 - actual shoulder variant improves every sampled pose while preserving exact bindings and motion
+  ---
+  duration_ms: 2245.713084
+  type: 'test'
+  ...
+# Subtest: unchanged baseline cannot masquerade as a rebuilt shoulder variant
+ok 234 - unchanged baseline cannot masquerade as a rebuilt shoulder variant
+  ---
+  duration_ms: 23.505833
+  type: 'test'
+  ...
+# Subtest: frozen arm animation is rejected independently of strain improvement
+ok 235 - frozen arm animation is rejected independently of strain improvement
+  ---
+  duration_ms: 13.053542
+  type: 'test'
+  ...
+# Subtest: remote weight spill and NaN skin weights are rejected
+ok 236 - remote weight spill and NaN skin weights are rejected
+  ---
+  duration_ms: 179.575584
+  type: 'test'
+  ...
+# Subtest: old shoulder morph mixed with new weights fails the rebuilt-target gate
+ok 237 - old shoulder morph mixed with new weights fails the rebuilt-target gate
+  ---
+  duration_ms: 28.801417
+  type: 'test'
+  ...
+# Subtest: excessive smoothing and neutral/topology changes are rejected
+ok 238 - excessive smoothing and neutral/topology changes are rejected
+  ---
+  duration_ms: 51.260959
+  type: 'test'
+  ...
+# Subtest: frozen75-trajectory necessary certificate and all72raw/hash baselines remain bound
+ok 239 - frozen75-trajectory necessary certificate and all72raw/hash baselines remain bound
+  ---
+  duration_ms: 3311.845334
+  type: 'test'
+  ...
+# Subtest: plane/radius/witness/count corruption cannot turn necessary math into asset acceptance
+ok 240 - plane/radius/witness/count corruption cannot turn necessary math into asset acceptance
+  ---
+  duration_ms: 71.786166
+  type: 'test'
+  ...
+# Subtest: native semantic ownership is complementary C1 and preserves tiny existing slots
+ok 241 - native semantic ownership is complementary C1 and preserves tiny existing slots
+  ---
+  duration_ms: 2.688042
+  type: 'test'
+  ...
+# Subtest: convex necessary halfplanes prove empty constraints without choosing a body candidate
+ok 242 - convex necessary halfplanes prove empty constraints without choosing a body candidate
+  ---
+  duration_ms: 0.337333
+  type: 'test'
+  ...
+# Subtest: all neutral active vertices agree with independent Python; baseline and tiny raw slots preserved
+ok 243 - all neutral active vertices agree with independent Python; baseline and tiny raw slots preserved
+  ---
+  duration_ms: 184.419167
+  type: 'test'
+  ...
+# Subtest: raw body comparison rejects pre-loader corruption and uses body skin independently of bands
+ok 244 - raw body comparison rejects pre-loader corruption and uses body skin independently of bands
+  ---
+  duration_ms: 136.595584
+  type: 'test'
+  ...
+# Subtest: necessary planes are outward padded and a conservative reserve cannot widen the6x limit
+ok 245 - necessary planes are outward padded and a conservative reserve cannot widen the6x limit
+  ---
+  duration_ms: 0.804459
+  type: 'test'
+  ...
+# Subtest: five actual standing articulations retain authored nonzero goals and fixed split-stance support
+ok 246 - five actual standing articulations retain authored nonzero goals and fixed split-stance support
+  ---
+  duration_ms: 8474.067916
+  type: 'test'
+  ...
+# Subtest: reject frozen authored translation: chin-tuck
+ok 247 - reject frozen authored translation: chin-tuck
+  ---
+  duration_ms: 1030.328334
+  type: 'test'
+  ...
+# Subtest: reject frozen authored translation: scapular-retraction
+ok 248 - reject frozen authored translation: scapular-retraction
+  ---
+  duration_ms: 1003.220417
+  type: 'test'
+  ...
+# Subtest: neck rotation cannot masquerade as neck lateral flexion
+ok 249 - neck rotation cannot masquerade as neck lateral flexion
+  ---
+  duration_ms: 1019.200709
+  type: 'test'
+  ...
+# Subtest: reject frozen pure neck rotation despite stationary joint centers
+ok 250 - reject frozen pure neck rotation despite stationary joint centers
+  ---
+  duration_ms: 1026.268625
+  type: 'test'
+  ...
+# Interrupted while running: scripts/character-v2-standing-loads-qa.test.mjs at /Users/dyalca/Projects/kimorel/scripts/character-v2-standing-loads-qa.test.mjs:1:1

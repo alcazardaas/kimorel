@@ -1,0 +1,28 @@
+TAP version 13
+# Subtest: export-time source history is exact and the active checker has its own identity without skips
+ok 1 - export-time source history is exact and the active checker has its own identity without skips
+  ---
+  duration_ms: 312.055125
+  type: 'test'
+  ...
+# Subtest: source history rejects forged manifests, maps, snapshots and active checker drift
+ok 2 - source history rejects forged manifests, maps, snapshots and active checker drift
+  ---
+  duration_ms: 9.645
+  type: 'test'
+  ...
+# Subtest: source snapshot reader rejects traversal, absolute paths and symlink components
+ok 3 - source snapshot reader rejects traversal, absolute paths and symlink components
+  ---
+  duration_ms: 0.974416
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 364.04875

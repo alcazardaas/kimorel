@@ -1,0 +1,106 @@
+{
+  "schema": "kimorel.shoulder-load-checker-checks/v1",
+  "executionPolicy": "sequential; V8 heap cap 1024 MiB; no native jobs",
+  "checks": [
+    {
+      "command": "node --test --test-name-pattern=... scripts/character-v2-shoulder-loads-actual.test.mjs (original)",
+      "result": "FAIL file-level test termination; no assertion cause established",
+      "log": "original-test-red.log"
+    },
+    {
+      "command": "node --test --test-concurrency=1 actual + successor (first attempt)",
+      "result": "corrected actual2PASS; successor file SIGKILL after162s; cause not established; not retried unchanged",
+      "log": "actual-tests-green.log"
+    },
+    {
+      "command": "node --test --test-concurrency=1 --test-reporter=tap actual + successor + source-history",
+      "result": "PASS8 tests,0fail,0skip,32.15s after bounded native-bench fixture fix",
+      "log": "focused-green.log"
+    },
+    {
+      "command": "python3 -m unittest pipeline/tests/test_shoulder_load_source_history.py pipeline/tests/test_shoulder_loads.py",
+      "result": "PASS9 tests5.654s",
+      "log": "python-focused.log"
+    },
+    {
+      "command": "focused ESLint",
+      "result": "PASS",
+      "log": "eslint-focused.log"
+    },
+    {
+      "command": "node --max-old-space-size=1024 scripts/character-v2-shoulder-loads-report-v2.mjs --check",
+      "result": "PASS exact2result reproduction",
+      "log": "actual-report-check.log"
+    },
+    {
+      "command": "pnpm build:packages",
+      "result": "PASS",
+      "log": "build-packages.log"
+    },
+    {
+      "command": "pnpm exec vitest run --maxWorkers=1 --no-file-parallelism",
+      "result": "PASS142 tests16files5.62s; existingThree CJSdeprecationwarning",
+      "log": "vitest-sequential.log"
+    },
+    {
+      "command": "node --test --test-concurrency=1 scripts/*.test.mjs (initial sequential segment)",
+      "result": "INTERRUPTED exit130 deliberately at large-payload negative assertion;0 observedfailures;47 preceding files completed; fullcommandNOTPASS",
+      "log": "node-sequential.log"
+    },
+    {
+      "command": "node --test --test-concurrency=1 four shoulder-loads consumer test files after exact equality reporting correction",
+      "result": "PASS12,0fail,0skip35.264s",
+      "log": "equality-focused-green.log"
+    },
+    {
+      "command": "sequential Node suffix segment",
+      "result": "INTERRUPTED exit130 deliberately at unchanged shoulder-regions.test.mjs third case;10observedpass,0failure; cause unknown; filegap not retried",
+      "log": "node-suffix-sequential.log"
+    },
+    {
+      "command": "remaining21 Node test files --test-concurrency=1",
+      "result": "PASS103,0fail,0skip162.623s; segmented unique coverage338PASS6historicalSKIP across71/72files; unchanged shoulder-regions file gap remains",
+      "log": "node-remaining-sequential.log"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s pipeline/tests",
+      "result": "PASS205 tests57.197s; exporter messages arise from doubled pure test entrypoints, not native execution",
+      "log": "python-full.log"
+    },
+    {
+      "command": "pnpm typecheck",
+      "result": "PASS",
+      "log": "typecheck.log"
+    },
+    {
+      "command": "pnpm build",
+      "result": "PASS; existing Vite native-config and >500kBchunk warnings",
+      "log": "build.log"
+    },
+    {
+      "command": "pnpm lint",
+      "result": "PASS",
+      "log": "lint.log"
+    },
+    {
+      "command": "pnpm format:check",
+      "result": "PASS",
+      "log": "format-check.log"
+    },
+    {
+      "command": "pnpm character:check",
+      "result": "PASS100v1/420artifacts/frozen34sourceinputs",
+      "log": "character-check.log"
+    },
+    {
+      "command": "pnpm validate:preview",
+      "result": "PASS100examples220records/exactreviewhashes",
+      "log": "preview.log"
+    },
+    {
+      "command": "node --max-old-space-size=1024 scripts/character-v2-shoulder-loads-report-v2.mjs --check (finalactivecode)",
+      "result": "PASS exact2result reproduction",
+      "log": "actual-report-final-check.log"
+    }
+  ]
+}

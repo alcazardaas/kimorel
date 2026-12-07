@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: two actual shoulder load exports full source/raw/native/equipment/support121 gates
+ok 1 - two actual shoulder load exports full source/raw/native/equipment/support121 gates
+  ---
+  duration_ms: 14061.00425
+  type: 'test'
+  ...
+# Subtest: actual native patch boundary rejects nonweight bytes and raw weight corruption
+ok 2 - actual native patch boundary rejects nonweight bytes and raw weight corruption
+  ---
+  duration_ms: 1808.722667
+  type: 'test'
+  ...
+# Subtest: successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+ok 3 - successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+  ---
+  duration_ms: 62.260459
+  type: 'test'
+  ...
+# Subtest: scripts/character-v2-shoulder-loads-successor.test.mjs
+not ok 2 - scripts/character-v2-shoulder-loads-successor.test.mjs
+  ---
+  duration_ms: 162103.171959
+  type: 'test'
+  location: '/Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-loads-successor.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: ~
+  signal: 'SIGKILL'
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 3
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 178062.799833

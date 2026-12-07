@@ -1,0 +1,36 @@
+{
+  "schema": "kimorel.shoulder-load-checker-sources/v1",
+  "manifestSha256": "3e812c70041abbd2868c4baab09fa107e3461497c68b3135237564dddc795832",
+  "historicalSources": {
+    "scripts/character-v2-shoulder-loads-reference.mjs": {
+      "sha256": "1352280650695c8a02a44dc33d50673f360875a38337079d920509be1c8c73f4",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/1-character-v2-shoulder-loads-reference.mjs.txt"
+    },
+    "scripts/character-v2-shoulder-loads-actual.test.mjs": {
+      "sha256": "3d1601cc4b22e0bf0197c08c9ba8ecf075781eb90abd454334dc104b2c85495b",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/2-character-v2-shoulder-loads-actual.test.mjs.txt"
+    },
+    "pipeline/character-v2/shoulder_loads.py": {
+      "sha256": "ea6d7459a7d961b1d2a2babbc0e9f55f9f81f2b15cbce3aff0f798f7b3ff1e23",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/3-shoulder_loads.py.txt"
+    },
+    "pipeline/tests/test_shoulder_loads.py": {
+      "sha256": "58d6b29917ce770186fdcc5a175fdb0e40805cb2d242ced0321ae497f5b1c530",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/4-test_shoulder_loads.py.txt"
+    }
+  },
+  "activeSources": {
+    "scripts/character-v2-shoulder-loads-reference.mjs": "c18afd7ad16a6cd1be7d64749b2a3a2258f19ccc7e16fb61a888045d768e54c1",
+    "scripts/character-v2-shoulder-loads-actual.test.mjs": "cbecbe0503309e764f45cd15798463f63a6df688d6b8723fa8f6bb97a5398d0b",
+    "pipeline/character-v2/shoulder_loads.py": "8401ea4dc36aea72c62ab67e72a94adb70129577e472baba987a6a7759edb3e3",
+    "pipeline/tests/test_shoulder_loads.py": "ca9b9280e9f3aaf0020a6744d7169c5017016ee670f454c0045be60df551cea7",
+    "scripts/character-v2-shoulder-loads-source-history.mjs": "fb0b5e462b6eb7512af4e9dae8b009d5d668d9ec15494543e9adccd1f71974da",
+    "scripts/character-v2-shoulder-loads-source-history.test.mjs": "c27e7dbd0c661a2df784fbc367740082a4c5b3ef23458674515f848bd345984e",
+    "pipeline/character-v2/shoulder_load_source_history.py": "68c534aeb59513cf8d1fce36400f009dd672f1dc440919f9b5a1dea9424433d7",
+    "pipeline/tests/test_shoulder_load_source_history.py": "c08e563dbd45518e1f003f559c722211aa3d5879184751c4911a6156c0017800",
+    "scripts/character-v2-shoulder-loads-report-v2.mjs": "e3402c90243254fef2ea62e72b6aca2b314d5f819b3f3200870af5dd5eec5581",
+    "scripts/character-v2-shoulder-loads-rigid-v2.mjs": "135e77e93ea6ff695ecf952afc6f4d2d85e76f7c09aecbfa40f62704b58c7d5e",
+    "scripts/character-v2-shoulder-loads-supported-v2.mjs": "33e465c110166d1974b4e3da2027112822a3fef78495f406967b4738ced2e4a5",
+    "scripts/character-v2-shoulder-loads-successor.test.mjs": "d95ad801e4b591ee0449eafe023bd2361f8c41b3ce1d41de3c8687257c138620"
+  }
+}

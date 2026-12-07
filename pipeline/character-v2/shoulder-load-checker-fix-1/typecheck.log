@@ -1,0 +1,21 @@
+
+> kimorel@0.0.0 typecheck /Users/dyalca/Projects/kimorel
+> pnpm build:packages && tsc --noEmit -p tsconfig.json && pnpm --filter @kimorel/demo typecheck && tsc -p tsconfig.browser.json
+
+
+> kimorel@0.0.0 build:packages /Users/dyalca/Projects/kimorel
+> pnpm --filter "./packages/**" -r build
+
+Scope: 4 of 6 workspace projects
+packages/schemas build$ tsc -p tsconfig.json
+packages/schemas build: Done
+packages/core build$ tsc -p tsconfig.json
+packages/core build: Done
+packages/data build$ tsc -p tsconfig.json
+packages/data build: Done
+packages/react build$ tsc -p tsconfig.json
+packages/react build: Done
+
+> @kimorel/demo@0.0.0 typecheck /Users/dyalca/Projects/kimorel/apps/demo
+> tsc --noEmit
+

@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: two actual shoulder load exports full source/raw/native/equipment/support121 gates
+ok 1 - two actual shoulder load exports full source/raw/native/equipment/support121 gates
+  ---
+  duration_ms: 14535.373375
+  type: 'test'
+  ...
+# Subtest: actual native patch boundary rejects nonweight bytes and raw weight corruption
+ok 2 - actual native patch boundary rejects nonweight bytes and raw weight corruption
+  ---
+  duration_ms: 1211.949042
+  type: 'test'
+  ...
+# Subtest: export-time source history is exact and the active checker has its own identity without skips
+ok 3 - export-time source history is exact and the active checker has its own identity without skips
+  ---
+  duration_ms: 166.334667
+  type: 'test'
+  ...
+# Subtest: source history rejects forged manifests, maps, snapshots and active checker drift
+ok 4 - source history rejects forged manifests, maps, snapshots and active checker drift
+  ---
+  duration_ms: 10.782291
+  type: 'test'
+  ...
+# Subtest: source snapshot reader rejects traversal, absolute paths and symlink components
+ok 5 - source snapshot reader rejects traversal, absolute paths and symlink components
+  ---
+  duration_ms: 0.895625
+  type: 'test'
+  ...
+# Subtest: successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+ok 6 - successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+  ---
+  duration_ms: 66.5765
+  type: 'test'
+  ...
+# Subtest: original scene wrapper failure remains reproducible on exact native bench; successor actual two loads pass all121 gates
+ok 7 - original scene wrapper failure remains reproducible on exact native bench; successor actual two loads pass all121 gates
+  ---
+  duration_ms: 14563.607666
+  type: 'test'
+  ...
+# Subtest: actual rigid support rejects reparenting, undeclared meshes and missing geometry without weakening identity
+ok 8 - actual rigid support rejects reparenting, undeclared meshes and missing geometry without weakening identity
+  ---
+  duration_ms: 6.261958
+  type: 'test'
+  ...
+# Subtest: new core changes ONLY explicit actual-native reference authority; original source/morph/6x/contact predicates retained
+ok 9 - new core changes ONLY explicit actual-native reference authority; original source/morph/6x/contact predicates retained
+  ---
+  duration_ms: 1.668791
+  type: 'test'
+  ...
+# Subtest: new two-ID physical adapters retain original complete predicates, narrow selection, change reference and freeze baseline domains only
+ok 10 - new two-ID physical adapters retain original complete predicates, narrow selection, change reference and freeze baseline domains only
+  ---
+  duration_ms: 78.213334
+  type: 'test'
+  ...
+# Subtest: actual-neutral raw authority rejects position/tiny-weight mutations and wrong body or unselected IDs
+ok 11 - actual-neutral raw authority rejects position/tiny-weight mutations and wrong body or unselected IDs
+  ---
+  duration_ms: 4246.890375
+  type: 'test'
+  ...
+# Subtest: baseline domain adapter samples exact candidate geometry, restores selectors even on failure, and closes with original arrays
+ok 12 - baseline domain adapter samples exact candidate geometry, restores selectors even on failure, and closes with original arrays
+  ---
+  duration_ms: 46.983375
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35264.255667

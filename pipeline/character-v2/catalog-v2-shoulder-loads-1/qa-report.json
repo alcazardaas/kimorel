@@ -1,0 +1,258 @@
+{
+  "schema": "kimorel.shoulder-loads-qa/v1",
+  "status": "two-actual-engineering-pass-pending-parent-verification",
+  "manifestSha256": "3e812c70041abbd2868c4baab09fa107e3461497c68b3135237564dddc795832",
+  "results": [
+    {
+      "id": "barbell-overhead-press",
+      "status": "actual-engineering-pass",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000442885891015,
+        "upper": 0.00792791550670079,
+        "feasible": true
+      },
+      "minimumSkinY": 4.428858910148631e-7,
+      "edgeRatio": 5.754057589542767,
+      "worstEdge": {
+        "vertices": [
+          12915,
+          13102
+        ],
+        "time": 2,
+        "restMeters": 0.006621884315775571,
+        "posedMeters": 0.038102703704262636
+      },
+      "maximumGripDrift": 0.0000011322494945391158,
+      "maximumHandGap": 0.00005364361486735053,
+      "minimumShaftClearance": 0.02341695519652009,
+      "minimumPlateClearance": 0.08901915363482127,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 1.3116391563415528,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 4.428858910148631e-7,
+          "maximumY": 4.428858910148631e-7
+        },
+        "right": {
+          "minimumY": 0.00007208449329921054,
+          "maximumY": 0.00007208449329921054
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.49,
+          "maxMeters": 0.51,
+          "mode": "travel",
+          "maximum": 0.5
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 3.296878219316568e-7,
+      "maximumLoadSourceError": 1.4901159417490817e-7,
+      "core": {
+        "id": "barbell-overhead-press",
+        "sha256": "ec7d4bb6b62195ae2e1ceede191de9f4a2aba6105f7a3cf3954d52583a9d8f1f",
+        "samples": 121,
+        "source": "assets/exercises/barbell-overhead-press.glb",
+        "sourceSha256": "8ef36c9416d6d99e1df056302ce75a0eb877f6810c1a06c9f5f86f69848f49e2",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 0.0000012498349996862486,
+        "rotationError": 1.1132375010713957e-7,
+        "morphError": 0,
+        "loopErrorMeters": 1.9513591437645483e-8,
+        "movementMeters": 0.5635608062188059,
+        "angularMovementRadians": 3.061378360541501,
+        "edgeRatio": 5.754057589542767,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12915,
+            13102
+          ],
+          "time": 2,
+          "restMeters": 0.006621884315775571,
+          "posedMeters": 0.038102703704262636
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "byteProof": {
+        "eligibleBytes": 266160,
+        "beforeSha256": "010e61c09e76a38ae18553342e504f249c0e2bbc416ce3eaa7ef46c2c841885e",
+        "afterSha256": "ec7d4bb6b62195ae2e1ceede191de9f4a2aba6105f7a3cf3954d52583a9d8f1f"
+      }
+    },
+    {
+      "id": "dumbbell-pullover",
+      "status": "actual-engineering-pass",
+      "samples": 121,
+      "edges": 78222,
+      "minimumSkinY": 5.138078120019152e-7,
+      "edgeRatio": 5.785700736288929,
+      "worstEdge": {
+        "vertices": [
+          12756,
+          12791
+        ],
+        "time": 1.0666666666666667,
+        "restMeters": 0.00783234477324937,
+        "posedMeters": 0.04531560292145763
+      },
+      "maximumGripGap": 0.0000023893684071539523,
+      "minimumHeadClearance": 0.14823296270551692,
+      "maximumBodyPenetration": 0,
+      "worstBodyContact": null,
+      "maximumPropPenetration": 0.006115770372172646,
+      "maximumSupportOverhang": 0,
+      "maximumPairedBoneError": 0,
+      "maximumPairedSurfaceGap": 0,
+      "maximumPairedSurfaceDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "plane": 0,
+          "tolerance": 0.008,
+          "from": 0,
+          "to": 1,
+          "min": 5.138078120019152e-7,
+          "max": 5.138078120019152e-7,
+          "planarDrift": 0,
+          "vertices": 573
+        },
+        {
+          "patch": "sole:right_foot",
+          "plane": 0,
+          "tolerance": 0.008,
+          "from": 0,
+          "to": 1,
+          "min": 0.00007215758093074599,
+          "max": 0.00007215758093074599,
+          "planarDrift": 0,
+          "vertices": 577
+        },
+        {
+          "patch": "sacrum",
+          "plane": 0.45,
+          "tolerance": 0.035,
+          "from": 0,
+          "to": 1,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -1.3,
+            0.19999999999999996
+          ],
+          "min": 0.4488704481969618,
+          "max": 0.4488704481969618,
+          "planarDrift": 5.364336092018247e-18,
+          "vertices": 126
+        },
+        {
+          "patch": "back",
+          "plane": 0.45,
+          "tolerance": 0.035,
+          "from": 0,
+          "to": 1,
+          "bounds": [
+            -0.325,
+            0.325,
+            0.35000000000000003,
+            0.45,
+            -1.3,
+            0.19999999999999996
+          ],
+          "min": 0.47210339134264934,
+          "max": 0.47210339134264934,
+          "planarDrift": 0,
+          "vertices": 15
+        },
+        {
+          "patch": "headBack",
+          "plane": 0.5,
+          "tolerance": 0.035,
+          "from": 0,
+          "to": 1,
+          "bounds": [
+            -0.15,
+            0.15,
+            0.44999999999999996,
+            0.5,
+            -0.85,
+            -0.63
+          ],
+          "min": 0.4954726657765938,
+          "max": 0.4954726657765938,
+          "planarDrift": 0,
+          "vertices": 96
+        }
+      ],
+      "rootInterval": {
+        "lower": -0.008000513807812002,
+        "upper": 0.007927842419069254,
+        "feasible": true
+      },
+      "authoredGoals": [
+        {
+          "bone": "left_hand",
+          "axis": 2,
+          "minMeters": 0.45,
+          "maxMeters": 0.52,
+          "mode": "travel",
+          "maximum": 0.48398213949219493
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 3.5762785943749265e-7,
+      "maximumEquipmentSourceError": 3.766502947311068e-7,
+      "core": {
+        "id": "dumbbell-pullover",
+        "sha256": "6fb3e7db56af54ee23548fbf5d0fceb4b7c80929c1deb9655f1d9250727cbadb",
+        "samples": 121,
+        "source": "assets/exercises/dumbbell-pullover.glb",
+        "sourceSha256": "e00193cb7a89ba5eb66162562e8c4923fa2c59645fd4aae69cb057f89bfaf2f1",
+        "bodySha256": "0655f662481ae36a4364ea4db43a3a6b66cf80dc0a3468dea32ffbefc4b46802",
+        "jointErrorMeters": 5.397077522528059e-7,
+        "rotationError": 3.7678512865291225e-8,
+        "morphError": 3.9707420598084076e-9,
+        "loopErrorMeters": 7.637463032851856e-9,
+        "movementMeters": 0.5967994238414668,
+        "angularMovementRadians": 2.726168202448419,
+        "edgeRatio": 5.785700736288929,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            12756,
+            12791
+          ],
+          "time": 1.0666666666666667,
+          "restMeters": 0.00783234477324937,
+          "posedMeters": 0.04531560292145763
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "byteProof": {
+        "eligibleBytes": 266160,
+        "beforeSha256": "1769d6f66dced6e591112dd07f5964c845df809b35688d1c4a9a11c7d74dcba4",
+        "afterSha256": "6fb3e7db56af54ee23548fbf5d0fceb4b7c80929c1deb9655f1d9250727cbadb"
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

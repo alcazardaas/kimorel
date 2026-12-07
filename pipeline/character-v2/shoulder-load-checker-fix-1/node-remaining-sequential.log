@@ -1,0 +1,628 @@
+TAP version 13
+# Subtest: five actual standing articulations retain authored nonzero goals and fixed split-stance support
+ok 1 - five actual standing articulations retain authored nonzero goals and fixed split-stance support
+  ---
+  duration_ms: 8698.502209
+  type: 'test'
+  ...
+# Subtest: reject frozen authored translation: chin-tuck
+ok 2 - reject frozen authored translation: chin-tuck
+  ---
+  duration_ms: 1180.74
+  type: 'test'
+  ...
+# Subtest: reject frozen authored translation: scapular-retraction
+ok 3 - reject frozen authored translation: scapular-retraction
+  ---
+  duration_ms: 1090.971208
+  type: 'test'
+  ...
+# Subtest: neck rotation cannot masquerade as neck lateral flexion
+ok 4 - neck rotation cannot masquerade as neck lateral flexion
+  ---
+  duration_ms: 1161.321833
+  type: 'test'
+  ...
+# Subtest: reject frozen pure neck rotation despite stationary joint centers
+ok 5 - reject frozen pure neck rotation despite stationary joint centers
+  ---
+  duration_ms: 1241.792083
+  type: 'test'
+  ...
+# Subtest: seven actual standing loads preserve pilot grip, true handedness and physical skin clearance
+ok 6 - seven actual standing loads preserve pilot grip, true handedness and physical skin clearance
+  ---
+  duration_ms: 22862.831417
+  type: 'test'
+  ...
+# Subtest: actual physical handle measurement rejects a displaced mesh, not just joint marker drift
+ok 7 - actual physical handle measurement rejects a displaced mesh, not just joint marker drift
+  ---
+  duration_ms: 786.889958
+  type: 'test'
+  ...
+# Subtest: single-sided exercise cannot substitute the opposite load identity
+ok 8 - single-sided exercise cannot substitute the opposite load identity
+  ---
+  duration_ms: 1012.920625
+  type: 'test'
+  ...
+# Subtest: actual loaded fingers cannot be silently opened instead of the declared pilot grip
+ok 9 - actual loaded fingers cannot be silently opened instead of the declared pilot grip
+  ---
+  duration_ms: 1006.256792
+  type: 'test'
+  ...
+# Subtest: physical load topology rejects reversed triangle winding
+ok 10 - physical load topology rejects reversed triangle winding
+  ---
+  duration_ms: 1003.1195
+  type: 'test'
+  ...
+# Subtest: canonical source equipment cannot be replaced with a static load
+ok 11 - canonical source equipment cannot be replaced with a static load
+  ---
+  duration_ms: 2183.7835
+  type: 'test'
+  ...
+# Subtest: standing load rejects raw NaN skin before loader normalization
+ok 12 - standing load rejects raw NaN skin before loader normalization
+  ---
+  duration_ms: 2.308625
+  type: 'test'
+  ...
+# Subtest: small digit-rest corruption fails the declared grip gate before deformation becomes severe
+ok 13 - small digit-rest corruption fails the declared grip gate before deformation becomes severe
+  ---
+  duration_ms: 1978.438375
+  type: 'test'
+  ...
+# Subtest: physical load cannot be replaced with invisible material
+ok 14 - physical load cannot be replaced with invisible material
+  ---
+  duration_ms: 1017.100584
+  type: 'test'
+  ...
+# Subtest: fourteen support identities keep physical prop planes distinct from joint height
+ok 15 - fourteen support identities keep physical prop planes distinct from joint height
+  ---
+  duration_ms: 0.844042
+  type: 'test'
+  ...
+# Subtest: rigid support rejects missing, moved, rotated and falsely skinned props
+ok 16 - rigid support rejects missing, moved, rotated and falsely skinned props
+  ---
+  duration_ms: 5.749292
+  type: 'test'
+  ...
+# Subtest: rigid support rejects missing metadata and changed physical topology
+ok 17 - rigid support rejects missing metadata and changed physical topology
+  ---
+  duration_ms: 1.541459
+  type: 'test'
+  ...
+# Subtest: v1 human selector boxes cannot change fixed v2 contact identities or phases
+ok 18 - v1 human selector boxes cannot change fixed v2 contact identities or phases
+  ---
+  duration_ms: 0.5385
+  type: 'test'
+  ...
+# Subtest: wrong step or seat contact phases fail closed rather than becoming ground aliases
+ok 19 - wrong step or seat contact phases fail closed rather than becoming ground aliases
+  ---
+  duration_ms: 0.478708
+  type: 'test'
+  ...
+# Subtest: actual coupled support source/native/raw/full121 physical report
+ok 20 - actual coupled support source/native/raw/full121 physical report
+  ---
+  duration_ms: 1995.94125
+  type: 'test'
+  ...
+# Subtest: actual native-byte boundary independently rejects JSON and POSITION changes
+ok 21 - actual native-byte boundary independently rejects JSON and POSITION changes
+  ---
+  duration_ms: 188.196917
+  type: 'test'
+  ...
+# Subtest: actual animated rear-foot WORLD rotation mutation reaches unchanged physical support rejection
+ok 22 - actual animated rear-foot WORLD rotation mutation reaches unchanged physical support rejection
+  ---
+  duration_ms: 719.26025
+  type: 'test'
+  ...
+# Subtest: native-bound path failure retained; successor changes ONLY output-folder typo, no validator gates
+ok 23 - native-bound path failure retained; successor changes ONLY output-folder typo, no validator gates
+  ---
+  duration_ms: 22.250791
+  type: 'test'
+  ...
+# Subtest: complete analytic arcs honor every vertex floor and each fixed patch, not a sampled pitch fit
+ok 24 - complete analytic arcs honor every vertex floor and each fixed patch, not a sampled pitch fit
+  ---
+  duration_ms: 1.041084
+  type: 'test'
+  ...
+# Subtest: all121 independent full-skin derivation reproduces frozen equator/pitch construction
+ok 25 - all121 independent full-skin derivation reproduces frozen equator/pitch construction
+  ---
+  duration_ms: 5033.469958
+  type: 'test'
+  ...
+# Subtest: all121 Python canonical frames and JS original-source corrections agree; all unaffected WORLD joints/morphs preserved
+ok 26 - all121 Python canonical frames and JS original-source corrections agree; all unaffected WORLD joints/morphs preserved
+  ---
+  duration_ms: 761.801708
+  type: 'test'
+  ...
+# Subtest: original incompatible root interval stays empty; out-of-arc real pose fails physical constraints
+ok 27 - original incompatible root interval stays empty; out-of-arc real pose fails physical constraints
+  ---
+  duration_ms: 601.141875
+  type: 'test'
+  ...
+# Subtest: permuted/repeated phase sampling retains the full 26939-point hold rather than mutable source drift
+ok 28 - permuted/repeated phase sampling retains the full 26939-point hold rather than mutable source drift
+  ---
+  duration_ms: 187.432209
+  type: 'test'
+  ...
+# Subtest: raw byte whitelist derives the unchanged native active field and refuses non-target bytes before loader normalization
+ok 29 - raw byte whitelist derives the unchanged native active field and refuses non-target bytes before loader normalization
+  ---
+  duration_ms: 209.957791
+  type: 'test'
+  ...
+# Subtest: eight actual physical-support exports retain real props, source phases and raw skin
+ok 30 - eight actual physical-support exports retain real props, source phases and raw skin
+  ---
+  duration_ms: 23756.913291
+  type: 'test'
+  ...
+# Subtest: actual support rejects translated physical bench
+ok 31 - actual support rejects translated physical bench
+  ---
+  duration_ms: 1083.904583
+  type: 'test'
+  ...
+# Subtest: actual support rejects missing physical bench
+ok 32 - actual support rejects missing physical bench
+  ---
+  duration_ms: 1089.54075
+  type: 'test'
+  ...
+# Subtest: actual support rejects missing rigid identity metadata
+ok 33 - actual support rejects missing rigid identity metadata
+  ---
+  duration_ms: 1171.411667
+  type: 'test'
+  ...
+# Subtest: actual seat motion rejects shifted endpoint choreography
+ok 34 - actual seat motion rejects shifted endpoint choreography
+  ---
+  duration_ms: 1262.319208
+  type: 'test'
+  ...
+# Subtest: actual support rejects raw NaN skin before loader normalization
+ok 35 - actual support rejects raw NaN skin before loader normalization
+  ---
+  duration_ms: 4.125458
+  type: 'test'
+  ...
+# Subtest: finite prop forbidden intervals preserve exact15mm boundaries and disconnected alternatives
+ok 36 - finite prop forbidden intervals preserve exact15mm boundaries and disconnected alternatives
+  ---
+  duration_ms: 0.680792
+  type: 'test'
+  ...
+# Subtest: stationary foot IK preserves segment lengths, bend side and source foot without iterative fitting
+ok 37 - stationary foot IK preserves segment lengths, bend side and source foot without iterative fitting
+  ---
+  duration_ms: 0.540708
+  type: 'test'
+  ...
+# Subtest: all121 Python native frames agree independently with JS corrected original-source transforms
+ok 38 - all121 Python native frames agree independently with JS corrected original-source transforms
+  ---
+  duration_ms: 1365.060375
+  type: 'test'
+  ...
+# Subtest: actual-QA declaration applies and restores exact corrected source world transforms
+ok 39 - actual-QA declaration applies and restores exact corrected source world transforms
+  ---
+  duration_ms: 1140.025333
+  type: 'test'
+  ...
+# Subtest: both actual support corrections retain complete physical/source proof and original morph/IK trajectories
+ok 40 - both actual support corrections retain complete physical/source proof and original morph/IK trajectories
+  ---
+  duration_ms: 7077.29225
+  type: 'test'
+  ...
+# Subtest: actual missing root lift and moved fixed right foot are independently rejected
+ok 41 - actual missing root lift and moved fixed right foot are independently rejected
+  ---
+  duration_ms: 1147.331041
+  type: 'test'
+  ...
+# Subtest: dynamic step-up left/right source trajectories cannot be exchanged
+ok 42 - dynamic step-up left/right source trajectories cannot be exchanged
+  ---
+  duration_ms: 559.858584
+  type: 'test'
+  ...
+# Subtest: original morph envelopes cannot be silently frozen despite a declared IK transform
+ok 43 - original morph envelopes cannot be silently frozen despite a declared IK transform
+  ---
+  duration_ms: 545.988625
+  type: 'test'
+  ...
+# Subtest: actual finite support translation, opacity and unknown mesh are rejected
+ok 44 - actual finite support translation, opacity and unknown mesh are rejected
+  ---
+  duration_ms: 7006.064583
+  type: 'test'
+  ...
+# Subtest: one actual supported load passes complete source/raw/closed grip/physical bench proof
+ok 45 - one actual supported load passes complete source/raw/closed grip/physical bench proof
+  ---
+  duration_ms: 4099.18025
+  type: 'test'
+  ...
+# Subtest: actual animated load displacement cannot pass source or physical contact
+ok 46 - actual animated load displacement cannot pass source or physical contact
+  ---
+  duration_ms: 4161.733166
+  type: 'test'
+  ...
+# Subtest: actual small digit drift fails the unchanged thirty-matrix declaration
+ok 47 - actual small digit drift fails the unchanged thirty-matrix declaration
+  ---
+  duration_ms: 4062.492833
+  type: 'test'
+  ...
+# Subtest: real support geometry, head pad, visibility, metadata and hierarchy cannot be substituted
+ok 48 - real support geometry, head pad, visibility, metadata and hierarchy cannot be substituted
+  ---
+  duration_ms: 4365.623291
+  type: 'test'
+  ...
+# Subtest: actual load handedness, opacity and raw NaN skin are rejected
+ok 49 - actual load handedness, opacity and raw NaN skin are rejected
+  ---
+  duration_ms: 2372.730083
+  type: 'test'
+  ...
+# Subtest: supplemental validator changes only the proxy boundary and preserves frozen source bindings
+ok 50 - supplemental validator changes only the proxy boundary and preserves frozen source bindings
+  ---
+  duration_ms: 11.877458
+  type: 'test'
+  ...
+# Subtest: real parent and extra unknown mesh are rejected without cyclic object diagnostics; enumeration is restored
+ok 51 - real parent and extra unknown mesh are rejected without cyclic object diagnostics; enumeration is restored
+  ---
+  duration_ms: 6.92375
+  type: 'test'
+  ...
+# Subtest: supported load contracts preserve floor versus physical bench/head-pad intent
+ok 52 - supported load contracts preserve floor versus physical bench/head-pad intent
+  ---
+  duration_ms: 0.97725
+  type: 'test'
+  ...
+# Subtest: upper paired foot is never ground and actual opposed foot skins are required
+ok 53 - upper paired foot is never ground and actual opposed foot skins are required
+  ---
+  duration_ms: 0.102708
+  type: 'test'
+  ...
+# Subtest: analytic uniform-root interval preserves floor/support bounds without fitted offsets
+ok 54 - analytic uniform-root interval preserves floor/support bounds without fitted offsets
+  ---
+  duration_ms: 0.076959
+  type: 'test'
+  ...
+# Subtest: pilot grip bases are the unchanged full thirty-matrix declaration
+ok 55 - pilot grip bases are the unchanged full thirty-matrix declaration
+  ---
+  duration_ms: 21.628833
+  type: 'test'
+  ...
+# Subtest: all-five source-bound diagnostics retain four rejections and only the bench triceps readiness
+ok 56 - all-five source-bound diagnostics retain four rejections and only the bench triceps readiness
+  ---
+  duration_ms: 6.98325
+  type: 'test'
+  ...
+# Subtest: actual frozen variant has four source-backed pending identities/masks and zero roles
+ok 57 - actual frozen variant has four source-backed pending identities/masks and zero roles
+  ---
+  duration_ms: 15.49675
+  type: 'test'
+  ...
+# Subtest: repeat materialization exactly matches all four canonical payloads without writing
+ok 58 - repeat materialization exactly matches all four canonical payloads without writing
+  ---
+  duration_ms: 37.971833
+  type: 'test'
+  ...
+# Subtest: actual patches occupy correct shoulder/anterior-arm neighborhoods and remain connected
+ok 59 - actual patches occupy correct shoulder/anterior-arm neighborhoods and remain connected
+  ---
+  duration_ms: 1.255458
+  type: 'test'
+  ...
+# Subtest: opposite side, remote leg support and broad circumferential spill are rejected
+ok 60 - opposite side, remote leg support and broad circumferential spill are rejected
+  ---
+  duration_ms: 2.426459
+  type: 'test'
+  ...
+# Subtest: disconnected real-geometry islands are not accepted as one surface region
+ok 61 - disconnected real-geometry islands are not accepted as one surface region
+  ---
+  duration_ms: 0.3835
+  type: 'test'
+  ...
+# Subtest: stale exact hash/domain/side bindings fail before anatomical content could be admitted
+ok 62 - stale exact hash/domain/side bindings fail before anatomical content could be admitted
+  ---
+  duration_ms: 1.270334
+  type: 'test'
+  ...
+# Subtest: curved knot interpolation tapers to zero and is not a rectangular selector
+ok 63 - curved knot interpolation tapers to zero and is not a rectangular selector
+  ---
+  duration_ms: 0.096167
+  type: 'test'
+  ...
+# Subtest: repeat actual-mesh inspection is byte-exact and labels all six views
+ok 64 - repeat actual-mesh inspection is byte-exact and labels all six views
+  ---
+  duration_ms: 313.556708
+  type: 'test'
+  ...
+# Subtest: virtual preflight agrees with actual unchanged export: cervical-rotation
+ok 65 - virtual preflight agrees with actual unchanged export: cervical-rotation
+  ---
+  duration_ms: 130.564292
+  type: 'test'
+  ...
+# Subtest: virtual preflight agrees with actual unchanged export: standing-hip-flexion
+ok 66 - virtual preflight agrees with actual unchanged export: standing-hip-flexion
+  ---
+  duration_ms: 106.930666
+  type: 'test'
+  ...
+# Subtest: six distinct dumbbell clips and full-length physical bench pass exported QA
+ok 67 - six distinct dumbbell clips and full-length physical bench pass exported QA
+  ---
+  duration_ms: 936.912959
+  type: 'test'
+  ...
+# Subtest: exported QA rejects static aliases, false upper-arm motion, missing support and wrong load sides
+ok 68 - exported QA rejects static aliases, false upper-arm motion, missing support and wrong load sides
+  ---
+  duration_ms: 1288.206334
+  type: 'test'
+  ...
+# Subtest: final seventeen exercise exports prove real support, rolling and mobility
+ok 69 - final seventeen exercise exports prove real support, rolling and mobility
+  ---
+  duration_ms: 5438.117292
+  type: 'test'
+  ...
+# Subtest: hanging and rolling exports reject displaced grips, animated supports and fake wheel travel
+ok 70 - hanging and rolling exports reject displaced grips, animated supports and fake wheel travel
+  ---
+  duration_ms: 1335.498292
+  type: 'test'
+  ...
+# Subtest: real squat GLB has a skeleton, rep, finite weights and stable contacts
+ok 71 - real squat GLB has a skeleton, rep, finite weights and stable contacts
+  ---
+  duration_ms: 82.936334
+  type: 'test'
+  ...
+# Subtest: rejects broken GLB and missing animation
+ok 72 - rejects broken GLB and missing animation
+  ---
+  duration_ms: 3.953583
+  type: 'test'
+  ...
+# Subtest: push-up and curl use exercise-specific contacts and equipment rules
+ok 73 - push-up and curl use exercise-specific contacts and equipment rules
+  ---
+  duration_ms: 164.101041
+  type: 'test'
+  ...
+# Subtest: standalone dumbbell contains only reusable meter-scaled equipment
+ok 74 - standalone dumbbell contains only reusable meter-scaled equipment
+  ---
+  duration_ms: 2.549041
+  type: 'test'
+  ...
+# Subtest: exported region labels stay identical on the canonical skin across clips
+ok 75 - exported region labels stay identical on the canonical skin across clips
+  ---
+  duration_ms: 146.433125
+  type: 'test'
+  ...
+# Subtest: rejects missing or invalid exported muscle-region labels
+ok 76 - rejects missing or invalid exported muscle-region labels
+  ---
+  duration_ms: 12.236875
+  type: 'test'
+  ...
+# Subtest: all registered original clips pass their declared contact, pivot and equipment profiles
+ok 77 - all registered original clips pass their declared contact, pivot and equipment profiles
+  ---
+  duration_ms: 25218.227791
+  type: 'test'
+  ...
+# Subtest: contact phase, forefoot marker and floor QA reject deliberately broken expanded clips
+ok 78 - contact phase, forefoot marker and floor QA reject deliberately broken expanded clips
+  ---
+  duration_ms: 155.89375
+  type: 'test'
+  ...
+# Subtest: isometric, supported-slide, paired-foot and spinal contracts are explicit
+ok 79 - isometric, supported-slide, paired-foot and spinal contracts are explicit
+  ---
+  duration_ms: 304.104125
+  type: 'test'
+  ...
+# Subtest: rejects fake oscillating holds, unsupported sliding, separated feet and rigid-spine substitutes
+ok 80 - rejects fake oscillating holds, unsupported sliding, separated feet and rigid-spine substitutes
+  ---
+  duration_ms: 246.012875
+  type: 'test'
+  ...
+# Subtest: landmine press and row prove anchored rotation, actual grip and rotated clearances
+ok 81 - landmine press and row prove anchored rotation, actual grip and rotated clearances
+  ---
+  duration_ms: 1688.111791
+  type: 'test'
+  ...
+# Subtest: landmine exports reject floating pivots, fake distal grips and corrupted rigid geometry
+ok 82 - landmine exports reject floating pivots, fake distal grips and corrupted rigid geometry
+  ---
+  duration_ms: 384.244875
+  type: 'test'
+  ...
+# Subtest: actual installed skills pass offline integrity and structure checks
+ok 83 - actual installed skills pass offline integrity and structure checks
+  ---
+  duration_ms: 14.33625
+  type: 'test'
+  ...
+# Subtest: changed skill bytes fail without refreshing hashes
+ok 84 - changed skill bytes fail without refreshing hashes
+  ---
+  duration_ms: 11.361708
+  type: 'test'
+  ...
+# Subtest: missing and unexpected files fail inventory checks
+ok 85 - missing and unexpected files fail inventory checks
+  ---
+  duration_ms: 8.937583
+  type: 'test'
+  ...
+# Subtest: symlinked reference files are rejected
+ok 86 - symlinked reference files are rejected
+  ---
+  duration_ms: 7.437792
+  type: 'test'
+  ...
+# Subtest: escaping manifest paths are rejected before file access
+ok 87 - escaping manifest paths are rejected before file access
+  ---
+  duration_ms: 7.853916
+  type: 'test'
+  ...
+# Subtest: invalid source pins and inconsistent source hashes fail
+ok 88 - invalid source pins and inconsistent source hashes fail
+  ---
+  duration_ms: 17.628375
+  type: 'test'
+  ...
+# Subtest: removed routing registration fails even with updated AGENTS hash
+ok 89 - removed routing registration fails even with updated AGENTS hash
+  ---
+  duration_ms: 9.673959
+  type: 'test'
+  ...
+# Subtest: executable permissions are rejected even when bytes match
+ok 90 - executable permissions are rejected even when bytes match
+  ---
+  duration_ms: 9.188959
+  type: 'test'
+  ...
+# Subtest: missing provenance cannot be hidden by dropping the source record
+ok 91 - missing provenance cannot be hidden by dropping the source record
+  ---
+  duration_ms: 11.979083
+  type: 'test'
+  ...
+# Subtest: skill structure is checked independently of content hashes
+ok 92 - skill structure is checked independently of content hashes
+  ---
+  duration_ms: 10.600583
+  type: 'test'
+  ...
+# Subtest: external instruction references fail even with updated file hashes
+ok 93 - external instruction references fail even with updated file hashes
+  ---
+  duration_ms: 10.413458
+  type: 'test'
+  ...
+# Subtest: source records need an inventoried path and a valid SHA-256 digest
+ok 94 - source records need an inventoried path and a valid SHA-256 digest
+  ---
+  duration_ms: 50.265375
+  type: 'test'
+  ...
+# Subtest: AGENTS routing must have its own valid integrity entry
+ok 95 - AGENTS routing must have its own valid integrity entry
+  ---
+  duration_ms: 15.886542
+  type: 'test'
+  ...
+# Subtest: installed-skill test works from a checkout containing spaces
+ok 96 - installed-skill test works from a checkout containing spaces
+  ---
+  duration_ms: 104.98925
+  type: 'test'
+  ...
+# Subtest: review display identifies the exact current bytes and pending approval status
+ok 97 - review display identifies the exact current bytes and pending approval status
+  ---
+  duration_ms: 75.406833
+  type: 'test'
+  ...
+# Subtest: original bench, box and wall exports contain only finite meter-scaled rigid geometry
+ok 98 - original bench, box and wall exports contain only finite meter-scaled rigid geometry
+  ---
+  duration_ms: 5.934125
+  type: 'test'
+  ...
+# Subtest: seating, stepping, rear-foot and wall contacts use actual rigid supports
+ok 99 - seating, stepping, rear-foot and wall contacts use actual rigid supports
+  ---
+  duration_ms: 852.631125
+  type: 'test'
+  ...
+# Subtest: exported QA rejects missing, shifted or malformed rigid supports and false elevated planes
+ok 100 - exported QA rejects missing, shifted or malformed rigid supports and false elevated planes
+  ---
+  duration_ms: 124.263
+  type: 'test'
+  ...
+# Subtest: actual skinned body vertices cannot occupy the wall volume
+ok 101 - actual skinned body vertices cannot occupy the wall volume
+  ---
+  duration_ms: 90.830458
+  type: 'test'
+  ...
+# Subtest: upper-quarter exported pilot passes versioned physical and articulation checks
+ok 102 - upper-quarter exported pilot passes versioned physical and articulation checks
+  ---
+  duration_ms: 295.007291
+  type: 'test'
+  ...
+# Subtest: rejects missing girdle hierarchy, missing translation and frozen wrist motion
+ok 103 - rejects missing girdle hierarchy, missing translation and frozen wrist motion
+  ---
+  duration_ms: 79.003667
+  type: 'test'
+  ...
+1..103
+# tests 103
+# suites 0
+# pass 103
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 162622.725917

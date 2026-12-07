@@ -1,0 +1,34 @@
+{
+  "historicalSources": {
+    "scripts/character-v2-shoulder-loads-reference.mjs": {
+      "sha256": "1352280650695c8a02a44dc33d50673f360875a38337079d920509be1c8c73f4",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/1-character-v2-shoulder-loads-reference.mjs.txt"
+    },
+    "scripts/character-v2-shoulder-loads-actual.test.mjs": {
+      "sha256": "3d1601cc4b22e0bf0197c08c9ba8ecf075781eb90abd454334dc104b2c85495b",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/2-character-v2-shoulder-loads-actual.test.mjs.txt"
+    },
+    "pipeline/character-v2/shoulder_loads.py": {
+      "sha256": "ea6d7459a7d961b1d2a2babbc0e9f55f9f81f2b15cbce3aff0f798f7b3ff1e23",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/3-shoulder_loads.py.txt"
+    },
+    "pipeline/tests/test_shoulder_loads.py": {
+      "sha256": "58d6b29917ce770186fdcc5a175fdb0e40805cb2d242ced0321ae497f5b1c530",
+      "snapshot": "pipeline/character-v2/shoulder-load-checker-fix-1/sources/4-test_shoulder_loads.py.txt"
+    }
+  },
+  "currentSourceFiles": [
+    "scripts/character-v2-shoulder-loads-reference.mjs",
+    "scripts/character-v2-shoulder-loads-actual.test.mjs",
+    "pipeline/character-v2/shoulder_loads.py",
+    "pipeline/tests/test_shoulder_loads.py",
+    "scripts/character-v2-shoulder-loads-source-history.mjs",
+    "scripts/character-v2-shoulder-loads-source-history.test.mjs",
+    "pipeline/character-v2/shoulder_load_source_history.py",
+    "pipeline/tests/test_shoulder_load_source_history.py",
+    "scripts/character-v2-shoulder-loads-report-v2.mjs",
+    "scripts/character-v2-shoulder-loads-rigid-v2.mjs",
+    "scripts/character-v2-shoulder-loads-supported-v2.mjs",
+    "scripts/character-v2-shoulder-loads-successor.test.mjs"
+  ]
+}

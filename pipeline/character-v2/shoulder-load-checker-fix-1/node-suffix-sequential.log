@@ -1,0 +1,63 @@
+TAP version 13
+# THREE.GLTFLoader: Missing min/max properties for accessor POSITION.
+# Subtest: actual shoulder variant improves every sampled pose while preserving exact bindings and motion
+ok 1 - actual shoulder variant improves every sampled pose while preserving exact bindings and motion
+  ---
+  duration_ms: 1180.48975
+  type: 'test'
+  ...
+# Subtest: unchanged baseline cannot masquerade as a rebuilt shoulder variant
+ok 2 - unchanged baseline cannot masquerade as a rebuilt shoulder variant
+  ---
+  duration_ms: 22.002
+  type: 'test'
+  ...
+# Subtest: frozen arm animation is rejected independently of strain improvement
+ok 3 - frozen arm animation is rejected independently of strain improvement
+  ---
+  duration_ms: 16.810084
+  type: 'test'
+  ...
+# Subtest: remote weight spill and NaN skin weights are rejected
+ok 4 - remote weight spill and NaN skin weights are rejected
+  ---
+  duration_ms: 156.033917
+  type: 'test'
+  ...
+# Subtest: old shoulder morph mixed with new weights fails the rebuilt-target gate
+ok 5 - old shoulder morph mixed with new weights fails the rebuilt-target gate
+  ---
+  duration_ms: 26.818417
+  type: 'test'
+  ...
+# Subtest: excessive smoothing and neutral/topology changes are rejected
+ok 6 - excessive smoothing and neutral/topology changes are rejected
+  ---
+  duration_ms: 45.193584
+  type: 'test'
+  ...
+# Subtest: frozen75-trajectory necessary certificate and all72raw/hash baselines remain bound
+ok 7 - frozen75-trajectory necessary certificate and all72raw/hash baselines remain bound
+  ---
+  duration_ms: 3373.285416
+  type: 'test'
+  ...
+# Subtest: plane/radius/witness/count corruption cannot turn necessary math into asset acceptance
+ok 8 - plane/radius/witness/count corruption cannot turn necessary math into asset acceptance
+  ---
+  duration_ms: 73.314709
+  type: 'test'
+  ...
+# Subtest: native semantic ownership is complementary C1 and preserves tiny existing slots
+ok 9 - native semantic ownership is complementary C1 and preserves tiny existing slots
+  ---
+  duration_ms: 2.476083
+  type: 'test'
+  ...
+# Subtest: convex necessary halfplanes prove empty constraints without choosing a body candidate
+ok 10 - convex necessary halfplanes prove empty constraints without choosing a body candidate
+  ---
+  duration_ms: 0.306791
+  type: 'test'
+  ...
+# Interrupted while running: scripts/character-v2-shoulder-regions.test.mjs at /Users/dyalca/Projects/kimorel/scripts/character-v2-shoulder-regions.test.mjs:1:1

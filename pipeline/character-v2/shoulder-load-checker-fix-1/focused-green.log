@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: two actual shoulder load exports full source/raw/native/equipment/support121 gates
+ok 1 - two actual shoulder load exports full source/raw/native/equipment/support121 gates
+  ---
+  duration_ms: 14898.141667
+  type: 'test'
+  ...
+# Subtest: actual native patch boundary rejects nonweight bytes and raw weight corruption
+ok 2 - actual native patch boundary rejects nonweight bytes and raw weight corruption
+  ---
+  duration_ms: 1825.609333
+  type: 'test'
+  ...
+# Subtest: export-time source history is exact and the active checker has its own identity without skips
+ok 3 - export-time source history is exact and the active checker has its own identity without skips
+  ---
+  duration_ms: 166.799958
+  type: 'test'
+  ...
+# Subtest: source history rejects forged manifests, maps, snapshots and active checker drift
+ok 4 - source history rejects forged manifests, maps, snapshots and active checker drift
+  ---
+  duration_ms: 10.625416
+  type: 'test'
+  ...
+# Subtest: source snapshot reader rejects traversal, absolute paths and symlink components
+ok 5 - source snapshot reader rejects traversal, absolute paths and symlink components
+  ---
+  duration_ms: 0.8345
+  type: 'test'
+  ...
+# Subtest: successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+ok 6 - successor preserves all rigid predicates and repairs only filtered inventory plus real scene identity
+  ---
+  duration_ms: 73.264125
+  type: 'test'
+  ...
+# Subtest: original scene wrapper failure remains reproducible on exact native bench; successor actual two loads pass all121 gates
+ok 7 - original scene wrapper failure remains reproducible on exact native bench; successor actual two loads pass all121 gates
+  ---
+  duration_ms: 14926.384875
+  type: 'test'
+  ...
+# Subtest: actual rigid support rejects reparenting, undeclared meshes and missing geometry without weakening identity
+ok 8 - actual rigid support rejects reparenting, undeclared meshes and missing geometry without weakening identity
+  ---
+  duration_ms: 6.868875
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 32149.54525
