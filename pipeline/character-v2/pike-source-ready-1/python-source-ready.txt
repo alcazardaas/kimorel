@@ -1,0 +1,6 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 2.251s
+
+OK
+PIKE_EXPORTED 1 pending independent QA

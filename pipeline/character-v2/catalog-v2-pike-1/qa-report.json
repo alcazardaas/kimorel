@@ -1,0 +1,132 @@
+{
+  "schema": "kimorel.pike-qa/v1",
+  "status": "actual-engineering-pass-pending-parent-verification",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "validatorSources": {
+    "scripts/character-v2-pike-qa-v2.mjs": "a2ff3c5004c9632534053366b718729b778fbcee81dcb413911327b8398801aa",
+    "scripts/character-v2-pike-report-v2.mjs": "d1cbb7064fdb4411a071c936dc0f96e20aa9d6f8d8d646f9417e0826e701eebf"
+  },
+  "results": [
+    {
+      "id": "pike-push-up",
+      "status": "actual-engineering-pass",
+      "minimumSkinY": -0.0023270577993031653,
+      "edgeRatio": 5.6090369633782755,
+      "maximumPropPenetration": 0,
+      "maximumGroundPlanarDrift": 0.0034930196720716015,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 573,
+          "minimum": -1.4339244420319419e-8,
+          "maximum": 3.102051609384787e-7,
+          "maximumGap": 3.102051609384787e-7
+        },
+        {
+          "patch": "sole:right_foot",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 577,
+          "minimum": 0.00007163088874293823,
+          "maximum": 0.00007194857919314013,
+          "maximumGap": 0.00007194857919314013
+        },
+        {
+          "patch": "palm:left_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 16,
+          "minimum": 0.0018713875089066568,
+          "maximum": 0.002309237152600058,
+          "maximumGap": 0.002309237152600058
+        },
+        {
+          "patch": "palm:right_hand",
+          "from": 0,
+          "to": 1,
+          "axis": 1,
+          "plane": 0,
+          "tolerance": 0.008,
+          "ground": true,
+          "samples": 121,
+          "vertices": 15,
+          "minimum": 0.0018935342185123004,
+          "maximum": 0.002326960832799887,
+          "maximumGap": 0.002326960832799887
+        }
+      ],
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.11,
+          "maxMeters": 0.13,
+          "mode": "travel",
+          "maximum": 0.11999999761581337
+        }
+      ],
+      "failures": [],
+      "samples": 121,
+      "edges": 78222,
+      "maximumPhasePlanarDrift": 0.0034930196720716015,
+      "minimumReachMargin": null,
+      "core": {
+        "id": "pike-push-up",
+        "sha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3",
+        "samples": 121,
+        "source": "assets/exercises/pike-push-up.glb",
+        "sourceSha256": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 6.582443696059818e-7,
+        "rotationError": 1.9182315735832844e-9,
+        "morphError": 9.72153659795083e-8,
+        "loopErrorMeters": 1.2417903011080485e-7,
+        "movementMeters": 0.23517514753404964,
+        "angularMovementRadians": 0.8633333059980041,
+        "edgeRatio": 5.6090369633782755,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            13071,
+            13096
+          ],
+          "time": 2,
+          "restMeters": 0.007263722509138132,
+          "posedMeters": 0.04074248804547858
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "ac99c1eb4a44409fe531f976af1869f6a5cac1199decb411bfe99d064809a819",
+        "beforeSha256": "36f965b9b87f15d15db2f40dbc34bc317b2089865a63aa6818b44635242dc704",
+        "afterSha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3"
+      }
+    }
+  ]
+}

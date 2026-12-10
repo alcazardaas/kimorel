@@ -1,0 +1,7 @@
+............
+----------------------------------------------------------------------
+Ran 12 tests in 3.849s
+
+OK
+PIKE_EXPORTED 1 pending independent QA
+CHILD_POSE_EXPORTED 1 pending independent QA

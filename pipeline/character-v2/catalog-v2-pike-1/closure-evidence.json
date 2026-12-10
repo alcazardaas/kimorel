@@ -1,0 +1,647 @@
+{
+  "schema": "kimorel.pike-closure/v1",
+  "status": "actual-engineering-pass-pending-parent-independent-verification-and-commit",
+  "nativeProcessExitObservedBy": "parent",
+  "nativeProcessExitCode": 0,
+  "nativeCpuThreadsRequested": 1,
+  "effectiveNativeThreadsOrRssGpuMeasured": false,
+  "nativeManifestSha256": "8ec4e8db717f984d4d93f0fbb8b6bba3047caeea035cd4ca94f035228726492b",
+  "nativeFilesVerified": 13,
+  "nativeInventoryIncludingManifest": 14,
+  "nativeSourceBindingsVerified": 50,
+  "actualReportSha256": "11151abe8ca1262f4f434795ad6dd7ea1450e0aa458a2751c827358e742da205",
+  "sourceProofSha256": "6d565fd818405fb7310039d52223020c58515dc1b28254624cd0e34d608819ea",
+  "currentValidatorAndTestSources": {
+    "scripts/character-v2-pike-qa-v2.mjs": "a2ff3c5004c9632534053366b718729b778fbcee81dcb413911327b8398801aa",
+    "scripts/character-v2-pike-report.mjs": "0ec0cb23e02eeac14841c8f6a6491b5899ecaa2fec421dd746c9ce76305539f1",
+    "scripts/character-v2-pike-byte-proof.mjs": "afe03c67ba685e481d3f8310b40f56bfec5b55d8de2e0ed51aed7dfcd04995f0",
+    "scripts/character-v2-pike-report-v2.mjs": "d1cbb7064fdb4411a071c936dc0f96e20aa9d6f8d8d646f9417e0826e701eebf",
+    "scripts/character-v2-pike.test.mjs": "afc581c7e6e5f53d45badac5b18c34e993b58045f8555d28944d813c10726cc4",
+    "scripts/character-v2-pike-plan.mjs": "457c32f338eed48275272a5a87c23bb43e72aed1a5df9758d034b972d9a29d62",
+    "scripts/character-v2-pike-source-proof.mjs": "d68a3702b111aaac516376c83ef2f0364b24af2f3b99ad337496b3079efefa31",
+    "scripts/character-v2-pike-preflight.mjs": "8131af1af89f24432fd6f77d2e5598cbbd71891e9fe8b9dba96bb41fbb5246bd",
+    "scripts/character-v2-pike-qa.mjs": "801871dbfe4a78b08762c462d646c5effbfc448807085429926d29ce3387d16d",
+    "scripts/character-v2-pike-virtual.mjs": "c23386afa6a6b1f951f1d3362ad427e32696c12309d6f3253c642df75d0263d7",
+    "scripts/character-v2-pike-binding.test.mjs": "86c52e1b07065966175559cee6a7e09e08ba974aed91c1a7f21970e39f719d95",
+    "scripts/character-v2-pike-actual.test.mjs": "060f84c7cd387f634b6ba0c04ce6e4e084ea7bef9257f38fc2a7d95662f6f5ad"
+  },
+  "retainedCheckerFailure": "pipeline/character-v2/pike-checker-id-failure.json",
+  "checkerSuccessorChange": "exact single copied selection-ID literal only; original predicates/sources preserved",
+  "newActualAssets": {
+    "pike-push-up": {
+      "path": "pipeline/character-v2/catalog-v2-pike-1/pike-push-up.glb",
+      "sha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3"
+    }
+  },
+  "priorAcceptedAssets": {
+    "bodyweight-squat": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/bodyweight-squat.glb",
+      "sha256": "02e84b42f0ba2b5a2d452e2df2009116ddcca047e0471e0cd1690fcd41a3df85",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "push-up": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/push-up.glb",
+      "sha256": "75d40dae2e3bd7f2cb9bf0454dccff1e1f38bbd29cc340653d5c956343a8ef89",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "dumbbell-shoulder-press": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/dumbbell-shoulder-press.glb",
+      "sha256": "0ee46a616b97d5d5b6c71b3ab971896be0d48167bb58881c2d3759d4eceb0ca7",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "reverse-lunge": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/reverse-lunge.glb",
+      "sha256": "32cfa3ef13a1da238efbac0f7ab204b8d849543edc554dce00a3c562ce414d55",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "standing-calf-raise": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/standing-calf-raise.glb",
+      "sha256": "cd76a17097735db2a43ef0d6f00db4bb799c63e6c5bdfb5e0d9c7140a0428181",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "lateral-lunge": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/lateral-lunge.glb",
+      "sha256": "338eb14ed8c53e9a4c6280877f6293251da1c619266fc65bd4df3ce5cd3638ca",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "forearm-plank": {
+      "path": "pipeline/character-v2/catalog-v2-basic-repair-1/forearm-plank.glb",
+      "sha256": "04b4ba46a78da7e6f10c74fde51010e0acf6fce9771b304e75acf03861a7843d",
+      "report": "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json"
+    },
+    "supine-serratus-punch": {
+      "path": "pipeline/character-v2/catalog-v2-serratus-contact-1/supine-serratus-punch.glb",
+      "sha256": "aba4585fef61d10b87553269e82f56272543412a466da4229ccdf3739e2915ca",
+      "report": "pipeline/character-v2/catalog-v2-serratus-contact-1/qa-report.json"
+    },
+    "single-leg-romanian-deadlift": {
+      "path": "pipeline/character-v2/catalog-v2-basic-standing-1/single-leg-romanian-deadlift.glb",
+      "sha256": "b026d21d490d1aa5ebdc3f0016931b25456ca871f1650ed895f6482ccea85deb",
+      "report": "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json"
+    },
+    "split-squat": {
+      "path": "pipeline/character-v2/catalog-v2-basic-standing-1/split-squat.glb",
+      "sha256": "78ed519059eae2efb39728972fa20356cd116f71412ff3bc4289886bc1ffbdfd",
+      "report": "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json"
+    },
+    "standing-hamstring-stretch": {
+      "path": "pipeline/character-v2/catalog-v2-basic-standing-1/standing-hamstring-stretch.glb",
+      "sha256": "f3ba3c2cd121a94d7fb4a19c3da8b7931f9b8c71ca30779d219aef853065e693",
+      "report": "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json"
+    },
+    "standing-hip-abduction": {
+      "path": "pipeline/character-v2/catalog-v2-basic-standing-1/standing-hip-abduction.glb",
+      "sha256": "331977827468f1238a8fd76145f9ff129519b7f65bdd6c62addb068d3e14e813",
+      "report": "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json"
+    },
+    "standing-hip-extension": {
+      "path": "pipeline/character-v2/catalog-v2-basic-standing-1/standing-hip-extension.glb",
+      "sha256": "dd637deb497782c611de2433b980695e3d0937266c5084cf4b3ac7ac91a47c9b",
+      "report": "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json"
+    },
+    "standing-hip-flexion": {
+      "path": "pipeline/character-v2/catalog-v2-basic-standing-1/standing-hip-flexion.glb",
+      "sha256": "e07dc5a79cb4f65ceb152ef870914fc481cce74d625062f7d70322f38ed7fbb7",
+      "report": "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json"
+    },
+    "side-plank": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/side-plank.glb",
+      "sha256": "7ff09cebc9e43ee3d779535f44b93277d2f1262c71b9379ae5673d99e4ed20a9",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "bird-dog": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/bird-dog.glb",
+      "sha256": "4c598a76edec7967795b1261f2e805f78a64ac01c9a36085aa71f6b06e95e67c",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "cat-cow": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/cat-cow.glb",
+      "sha256": "24e6e4e9765ea31e62661473e39958f6db69fa644139b94c11a1e38b774ecb88",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "fire-hydrant": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/fire-hydrant.glb",
+      "sha256": "fde9c4d4a79120ac37efc2adc5beb91da940f024efbbe07bf3bb85e1c2fa70d0",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "quadruped-hip-extension": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/quadruped-hip-extension.glb",
+      "sha256": "4c6f66169d574a73d825fe663b4ed09e3f3e913f6d45f7f0db9fd9c22ebdd111",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "quadruped-thoracic-rotation": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/quadruped-thoracic-rotation.glb",
+      "sha256": "74a190c0d16bdbb6998f78c7ebd27e3481e4dbb69919821e514677e4fe875596",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "hollow-body-hold": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/hollow-body-hold.glb",
+      "sha256": "5fac1c9c5c92c374d5479c55e3920ec2ec0b20af03c9760c1afcd233a36d6925",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "prone-hamstring-curl": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/prone-hamstring-curl.glb",
+      "sha256": "e3b991b12efa11f48e117fe81a486524119bcd6b5721580cf9cdeac5df4cbef3",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "prone-hip-extension": {
+      "path": "pipeline/character-v2/catalog-v2-floor-root-1/prone-hip-extension.glb",
+      "sha256": "50e9c16364858e80e820a76ad2e39a518f705977586776c8b5e53fa626a269b6",
+      "report": "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json"
+    },
+    "ankle-dorsiflexion-rock": {
+      "path": "pipeline/character-v2/catalog-v2-standing-articulation-1/ankle-dorsiflexion-rock.glb",
+      "sha256": "88383797d630d6938b8ff7f1aa10912844db25667c7bb7d2aa680d90a701e15d",
+      "report": "pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json"
+    },
+    "cervical-lateral-flexion": {
+      "path": "pipeline/character-v2/catalog-v2-standing-articulation-1/cervical-lateral-flexion.glb",
+      "sha256": "18565abc1bec377fae9f1c1f7360bfc0bd9f7770f32dcc7535301aac140ac5d7",
+      "report": "pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json"
+    },
+    "cervical-rotation": {
+      "path": "pipeline/character-v2/catalog-v2-standing-articulation-1/cervical-rotation.glb",
+      "sha256": "a2f195832c244a984264e09e8c5086981276fc8214e89abcd2a43e5c0b2fffc5",
+      "report": "pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json"
+    },
+    "chin-tuck": {
+      "path": "pipeline/character-v2/catalog-v2-standing-articulation-1/chin-tuck.glb",
+      "sha256": "1cce134850b1e7dad411a57b5f7f4a29088f772445159567f94f8802442c3dc8",
+      "report": "pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json"
+    },
+    "scapular-retraction": {
+      "path": "pipeline/character-v2/catalog-v2-standing-articulation-1/scapular-retraction.glb",
+      "sha256": "ece195892af1fbb21dd76910de21221c9236b181f587382e315d5eefc9d0cc33",
+      "report": "pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json"
+    },
+    "bench-dip": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/bench-dip.glb",
+      "sha256": "e45dc43005f27aff9bb15c3ffaef487a0fe0511787a73ad80cb59a771d4f69e4",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "bulgarian-split-squat": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/bulgarian-split-squat.glb",
+      "sha256": "2f14b507308416c2e3919690c510d4fbdd34bb061d20c74c9916e08f507244a4",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "forearm-wall-slide": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/forearm-wall-slide.glb",
+      "sha256": "4bf6ce935d97998c93af11665ad9b75665a189f2fde907dbdf5a5c88a13fbc9c",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "seated-calf-raise": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/seated-calf-raise.glb",
+      "sha256": "88a90b731911400077c0ca26d762ffe88b7f8eb1305386d8406ae98c6fd3568a",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "seated-trunk-rotation": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/seated-trunk-rotation.glb",
+      "sha256": "2c4c500e3612fd215ee1db97b57d4d1da451fb875126bb3211bdde5153605666",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "shoulder-pendulum": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/shoulder-pendulum.glb",
+      "sha256": "0ca3c5dc5a76a56931c3953aef305f6f8b1b2983ef477ee1eab3945a08f1b906",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "sit-to-stand": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/sit-to-stand.glb",
+      "sha256": "9ddb8a5859bf00197b1b45a9b1c16064dd7c84fcae6c11703ffe6bd11306e5ee",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "wall-sit": {
+      "path": "pipeline/character-v2/catalog-v2-support-mobility-1/wall-sit.glb",
+      "sha256": "d4f7260b9f9330642e3181a9f00051a89b189b578cebf7e26cb62cfc1d5ea314",
+      "report": "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json"
+    },
+    "bent-over-dumbbell-row": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/bent-over-dumbbell-row.glb",
+      "sha256": "3a70880e92e72f2127547d97129d7315a2ddbfda771a80023952562010dfe0df",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "dumbbell-biceps-curl": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/dumbbell-biceps-curl.glb",
+      "sha256": "1fd6d56b7132c664060f82646165ef8e8931ed53aef99c81be4993999bbbb845",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "dumbbell-reverse-fly": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/dumbbell-reverse-fly.glb",
+      "sha256": "26d620d31a72832c1b1734e61d5bcbbc604b2e85efdfdb8125a46ab9cf21eb6e",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "dumbbell-reverse-wrist-curl": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/dumbbell-reverse-wrist-curl.glb",
+      "sha256": "8b14b9273c6395bd701f333265021b843c5c27afb40258340fa6f6dc1b6142c2",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "dumbbell-side-bend": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/dumbbell-side-bend.glb",
+      "sha256": "1e99cd1aac6863642da41376248d7da1c59ea4ca9e588c5c139449e0629f2b3a",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "dumbbell-wrist-curl": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/dumbbell-wrist-curl.glb",
+      "sha256": "02e8e8812d3bd6eef06fa8dd69c2525ab4bcc061cf91d358fc4381efb9ca887b",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "overhead-triceps-extension": {
+      "path": "pipeline/character-v2/catalog-v2-standing-loads-1/overhead-triceps-extension.glb",
+      "sha256": "484ec18740cb94004960453dc467b2413f7a8827646410c6d07a6ca8aa5e8459",
+      "report": "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json"
+    },
+    "barbell-bent-over-row": {
+      "path": "pipeline/character-v2/catalog-v2-shared-loads-1/barbell-bent-over-row.glb",
+      "sha256": "2bcda09351401f1711b1e89bc3fad70ac863d3bbff29bc690510537adf038353",
+      "report": "pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json"
+    },
+    "barbell-conventional-deadlift": {
+      "path": "pipeline/character-v2/catalog-v2-shared-loads-1/barbell-conventional-deadlift.glb",
+      "sha256": "c632a7dc8483c5e3c17d30049b201bdd332e524a3e2f6e96aabd49a4a0834958",
+      "report": "pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json"
+    },
+    "barbell-front-squat": {
+      "path": "pipeline/character-v2/catalog-v2-shared-loads-1/barbell-front-squat.glb",
+      "sha256": "dccc2cf9929510523be4238728a2670ac7762c7017cd0ed821fd968769338df2",
+      "report": "pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json"
+    },
+    "landmine-press": {
+      "path": "pipeline/character-v2/catalog-v2-shared-loads-1/landmine-press.glb",
+      "sha256": "5c0d61bb8e2231e1356990afecfba455ac3a1de1c7a1d317033d0af14c88e16a",
+      "report": "pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json"
+    },
+    "landmine-row": {
+      "path": "pipeline/character-v2/catalog-v2-shared-loads-1/landmine-row.glb",
+      "sha256": "c9ae52294fc6773b55105dc62ffac8ce51003d51d2bfd411d89661c311b1f7a2",
+      "report": "pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json"
+    },
+    "dead-hang": {
+      "path": "pipeline/character-v2/catalog-v2-final-supports-1/dead-hang.glb",
+      "sha256": "97db730f1641b27b274f55e23cef982598e11742d3fab7221e2e14917deb90e7",
+      "report": "pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json"
+    },
+    "hanging-knee-raise": {
+      "path": "pipeline/character-v2/catalog-v2-final-supports-1/hanging-knee-raise.glb",
+      "sha256": "56eeb37d2172b9717524463a99fb6851279a03f10d3677231f830e27e0b3d104",
+      "report": "pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json"
+    },
+    "inverted-row": {
+      "path": "pipeline/character-v2/catalog-v2-final-supports-1/inverted-row.glb",
+      "sha256": "be9e14c56cd7d691ab5243429d6c51e5b98df1d13d56717b0f4b6502a4687879",
+      "report": "pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json"
+    },
+    "pull-up": {
+      "path": "pipeline/character-v2/catalog-v2-final-supports-1/pull-up.glb",
+      "sha256": "5583e72233dcda06619aba44447a3ae42921bf8abfbfe8b8bb4dc3890ea4afa6",
+      "report": "pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json"
+    },
+    "lying-triceps-extension": {
+      "path": "pipeline/character-v2/catalog-v2-supported-loads-1/lying-triceps-extension.glb",
+      "sha256": "92d2767efc72e96e6390ff0a41b0e06f9b46d8b4462a7c7bcb2c682e61087f57",
+      "report": "pipeline/character-v2/catalog-v2-supported-loads-1/qa-report.json"
+    },
+    "seated-knee-extension": {
+      "path": "pipeline/character-v2/catalog-v2-support-roots-1/seated-knee-extension.glb",
+      "sha256": "356b9c9ac28af3a0dbf81718548f035abc835cc62915c0b13433e91d278ca10f",
+      "report": "pipeline/character-v2/catalog-v2-support-roots-1/qa-report.json"
+    },
+    "step-up": {
+      "path": "pipeline/character-v2/catalog-v2-support-roots-1/step-up.glb",
+      "sha256": "5178fe1f97bad6e734b0cf0d8ba225bf6ecbafb644095d10216aa95de9f08529",
+      "report": "pipeline/character-v2/catalog-v2-support-roots-1/qa-report.json"
+    },
+    "band-chest-press": {
+      "path": "pipeline/character-v2/catalog-v2-bands-2/band-chest-press.glb",
+      "sha256": "0f97e2ca2aff27a956ffd61e1e9c9653b9dfd2154904acb55d033881c0f121fd",
+      "report": "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json"
+    },
+    "band-external-rotation": {
+      "path": "pipeline/character-v2/catalog-v2-bands-2/band-external-rotation.glb",
+      "sha256": "5f8e82b750283157706911beb656f807b7cdc3a03ab476b90c331d7240d7c175",
+      "report": "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json"
+    },
+    "band-face-pull": {
+      "path": "pipeline/character-v2/catalog-v2-bands-2/band-face-pull.glb",
+      "sha256": "f706f5a9052d3b18e045a43dc3993e7c741ac31d9b593105a2e2d257eef907c4",
+      "report": "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json"
+    },
+    "band-internal-rotation": {
+      "path": "pipeline/character-v2/catalog-v2-bands-2/band-internal-rotation.glb",
+      "sha256": "f04c3c50e31ec84695ae78dfb26b7a7b69770957845b800d5e12c6a8193c9d6a",
+      "report": "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json"
+    },
+    "band-pull-apart": {
+      "path": "pipeline/character-v2/catalog-v2-bands-2/band-pull-apart.glb",
+      "sha256": "7598b10af07baa4a347809ee7c9371614f2b132898bdd56e19a36c78887f66a5",
+      "report": "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json"
+    },
+    "band-row": {
+      "path": "pipeline/character-v2/catalog-v2-bands-2/band-row.glb",
+      "sha256": "213d1629358f783d1c045bd93860aa780a73b5920d0d1f5bc5e1d1e658b608c0",
+      "report": "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json"
+    },
+    "dumbbell-front-raise": {
+      "path": "pipeline/character-v2/catalog-v2-load-stance-1/dumbbell-front-raise.glb",
+      "sha256": "d001ccba2e4aa366869aa538d79251a8d54b69c429fe49cfcb78b9e783ac2a30",
+      "report": "pipeline/character-v2/catalog-v2-load-stance-1/qa-report.json"
+    },
+    "dumbbell-lateral-raise": {
+      "path": "pipeline/character-v2/catalog-v2-load-stance-1/dumbbell-lateral-raise.glb",
+      "sha256": "ed6edc2d8380e20bd2b81edc154db7b472d8755cb5023edb206cd5b286d4627a",
+      "report": "pipeline/character-v2/catalog-v2-load-stance-1/qa-report.json"
+    },
+    "dumbbell-romanian-deadlift": {
+      "path": "pipeline/character-v2/catalog-v2-load-stance-1/dumbbell-romanian-deadlift.glb",
+      "sha256": "38147fffc27b8fd7ce96c0ed862c49389883b4e42eea7013b30e77248f5e57a8",
+      "report": "pipeline/character-v2/catalog-v2-load-stance-1/qa-report.json"
+    },
+    "dumbbell-triceps-kickback": {
+      "path": "pipeline/character-v2/catalog-v2-load-stance-1/dumbbell-triceps-kickback.glb",
+      "sha256": "12ef1c868f5d6dd85d1fa2b123c8074ff82d259222c8550cfd6e4052506365a7",
+      "report": "pipeline/character-v2/catalog-v2-load-stance-1/qa-report.json"
+    },
+    "band-ankle-dorsiflexion": {
+      "path": "pipeline/character-v2/catalog-v2-band-attachments-2/band-ankle-dorsiflexion.glb",
+      "sha256": "3736ec28f87b71c1b8d218c60ff2a99fcc5b40bca38ef897650e18238d90102e"
+    },
+    "band-ankle-plantarflexion": {
+      "path": "pipeline/character-v2/catalog-v2-band-attachments-2/band-ankle-plantarflexion.glb",
+      "sha256": "d2d3b9eb8a8b76ff707f7db3c3876c36eb78d8cdadc91470b423cba3161f98b9"
+    },
+    "band-hip-adduction": {
+      "path": "pipeline/character-v2/catalog-v2-band-attachments-2/band-hip-adduction.glb",
+      "sha256": "9d088c39bb71e99175ecfd64fd6ca9545f866580784c160c5151404cca25755b"
+    },
+    "band-pallof-press": {
+      "path": "pipeline/character-v2/catalog-v2-band-attachments-2/band-pallof-press.glb",
+      "sha256": "cc3e2b23583b21cb142e54c061a2412d6db24aaab1543346907c7984cb26a37e"
+    },
+    "band-terminal-knee-extension": {
+      "path": "pipeline/character-v2/catalog-v2-band-attachments-2/band-terminal-knee-extension.glb",
+      "sha256": "8e12608cc538ff6f4f05c20f4baf823a2f7e7cbffd3379b71aaf77bf5c9f971e"
+    },
+    "band-triceps-pushdown": {
+      "path": "pipeline/character-v2/catalog-v2-band-attachments-2/band-triceps-pushdown.glb",
+      "sha256": "8983c85a436553fb7ba9a2f0744e90a13676e4792d8e8e0e68b3703c6478f036"
+    },
+    "half-kneeling-hip-flexor-stretch": {
+      "path": "pipeline/character-v2/catalog-v2-support-coupled-1/half-kneeling-hip-flexor-stretch.glb",
+      "sha256": "8beea9c744b926767a8d72571e4f285cbc82372d4402d09665cd37a4fa3feb50"
+    },
+    "barbell-overhead-press": {
+      "path": "pipeline/character-v2/catalog-v2-shoulder-loads-1/barbell-overhead-press.glb",
+      "sha256": "ec7d4bb6b62195ae2e1ceede191de9f4a2aba6105f7a3cf3954d52583a9d8f1f",
+      "report": "pipeline/character-v2/catalog-v2-shoulder-loads-1/qa-report.json"
+    },
+    "dumbbell-pullover": {
+      "path": "pipeline/character-v2/catalog-v2-shoulder-loads-1/dumbbell-pullover.glb",
+      "sha256": "6fb3e7db56af54ee23548fbf5d0fceb4b7c80929c1deb9655f1d9250727cbadb",
+      "report": "pipeline/character-v2/catalog-v2-shoulder-loads-1/qa-report.json"
+    },
+    "childs-pose": {
+      "path": "pipeline/character-v2/catalog-v2-child-pose-1/childs-pose.glb",
+      "sha256": "08fe3f450f08a5849a1d89ed765c71565c1f12f711c587bef287b7bdbacfaaf3"
+    }
+  },
+  "priorReports": {
+    "pipeline/character-v2/catalog-v2-basic-repair-1/qa-report.json": "c789cfb7c8a8120b42504a25f1a56ec0ffd6f354d60c1dea50d966d9fac38a14",
+    "pipeline/character-v2/catalog-v2-serratus-contact-1/qa-report.json": "d88e635436b318d94768f3b805fe39e4a906096592597c0ee112d95eb8d75f16",
+    "pipeline/character-v2/catalog-v2-basic-standing-1/qa-report.json": "e98ca2fbe8cfba57a89ca1d4f0114b9a2a9898454f6790661d3c626f8c71fae2",
+    "pipeline/character-v2/catalog-v2-floor-root-1/qa-report.json": "5c3455cbcb77e780283085186be0da8c9ee34d7315aaea11ebbc49eab3775db6",
+    "pipeline/character-v2/catalog-v2-standing-articulation-1/qa-report.json": "26ddb3453c48531c234bb4d41613c1630706e21617dc3563f28615e0e92b95e9",
+    "pipeline/character-v2/catalog-v2-support-mobility-1/qa-report.json": "377837f83d194b87a11860fa4159d9652c75b58e6071d2b2b80596148133e4ee",
+    "pipeline/character-v2/catalog-v2-standing-loads-1/qa-report.json": "482830ca6b7a87eff009eef6ebd1caa1e7455fb828458fcd62113161520e5773",
+    "pipeline/character-v2/catalog-v2-shared-loads-1/qa-report.json": "b7c0816098f3ad218976398e9df66265f9e2ca605336a8ae9a2e09993f756c70",
+    "pipeline/character-v2/catalog-v2-final-supports-1/qa-report.json": "0480b1c914444bd73b75debf7443e0c37c8e7b85a21c087e52bd1a1a51bce38d",
+    "pipeline/character-v2/catalog-v2-supported-loads-1/qa-report.json": "3f93164786d83107bdcf681fa85da1f486a1e339cf02c903b418bbd429bd11ce",
+    "pipeline/character-v2/catalog-v2-support-roots-1/qa-report.json": "69a9ce1706978475c708d9d7fa932f0dc0e6700d4623e734576c7c99885512c5",
+    "pipeline/character-v2/catalog-v2-bands-2/actual-numeric-qa-report.json": "8fa52bdf63df904c311891fe0e6764116db907908b2a62320c363aad4aaaa4e0",
+    "pipeline/character-v2/catalog-v2-load-stance-1/qa-report.json": "c9d98e9baac6288a2fa93d712e919764c787fd3039b7ca5d13842640d4ca20fc",
+    "pipeline/character-v2/catalog-v2-band-attachments-2/qa-report.json": "5355f2bcfdeb31bfbfa6705bf2369b1a47d6c39489664f863e5ddbfe00835d85",
+    "pipeline/character-v2/catalog-v2-support-coupled-1/qa-report.json": "35fd7f6b083187b5d027f3badbd7b9952e98c4a0c669a9f944a687634eb64c1f",
+    "pipeline/character-v2/catalog-v2-shoulder-loads-1/qa-report.json": "f53bdcd4ab01db2c039f6b323385c6f7c92cdaca5b1d74c3df81f3683334d96b",
+    "pipeline/character-v2/catalog-v2-child-pose-1/qa-report.json": "32d3a5d3fb9faf781c9cd26d1be812b3fc2fdd1e14700d967cb86e2cc0124533"
+  },
+  "priorClosureSha256": "90f9b79fe67da60165e412a36b93d6025a3d2cff7fccd98be6938bf952a52020",
+  "scopeInventory": {
+    "priorAcceptedIds": 75,
+    "newIds": 1,
+    "overlapIds": [],
+    "actualEngineeringCandidateUnion": 76,
+    "pending": 24,
+    "pendingBreakdown": {
+      "basic": 14,
+      "support": 1,
+      "loaded": 7,
+      "bands": 1,
+      "wheel": 1
+    },
+    "pendingIds": [
+      "ab-wheel-rollout",
+      "barbell-back-squat",
+      "barbell-bench-press",
+      "barbell-good-morning",
+      "bicycle-crunch",
+      "curl-up",
+      "dead-bug",
+      "dumbbell-chest-fly",
+      "dumbbell-floor-press",
+      "glute-bridge",
+      "hip-thrust",
+      "ninety-ninety-hip-rotation",
+      "reverse-crunch",
+      "seated-band-hamstring-curl",
+      "side-lying-clamshell",
+      "side-lying-dumbbell-external-rotation",
+      "side-lying-hip-abduction",
+      "single-leg-glute-bridge",
+      "straight-leg-raise",
+      "superman",
+      "supine-heel-slide",
+      "supine-pelvic-tilt",
+      "supine-trunk-rotation",
+      "thoracic-open-book"
+    ]
+  },
+  "actualMetrics": {
+    "id": "pike-push-up",
+    "status": "actual-engineering-pass",
+    "minimumSkinY": -0.0023270577993031653,
+    "edgeRatio": 5.6090369633782755,
+    "maximumPropPenetration": 0,
+    "maximumGroundPlanarDrift": 0.0034930196720716015,
+    "supports": [
+      {
+        "patch": "sole:left_foot",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 573,
+        "minimum": -1.4339244420319419e-8,
+        "maximum": 3.102051609384787e-7,
+        "maximumGap": 3.102051609384787e-7
+      },
+      {
+        "patch": "sole:right_foot",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 577,
+        "minimum": 7.163088874293823e-5,
+        "maximum": 7.194857919314013e-5,
+        "maximumGap": 7.194857919314013e-5
+      },
+      {
+        "patch": "palm:left_hand",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 16,
+        "minimum": 0.0018713875089066568,
+        "maximum": 0.002309237152600058,
+        "maximumGap": 0.002309237152600058
+      },
+      {
+        "patch": "palm:right_hand",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 15,
+        "minimum": 0.0018935342185123004,
+        "maximum": 0.002326960832799887,
+        "maximumGap": 0.002326960832799887
+      }
+    ],
+    "authoredGoals": [
+      {
+        "bone": "pelvis",
+        "axis": 1,
+        "minMeters": 0.11,
+        "maxMeters": 0.13,
+        "mode": "travel",
+        "maximum": 0.11999999761581337
+      }
+    ],
+    "failures": [],
+    "samples": 121,
+    "edges": 78222,
+    "maximumPhasePlanarDrift": 0.0034930196720716015,
+    "minimumReachMargin": null,
+    "core": {
+      "id": "pike-push-up",
+      "sha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3",
+      "samples": 121,
+      "source": "assets/exercises/pike-push-up.glb",
+      "sourceSha256": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+      "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "jointErrorMeters": 6.582443696059818e-7,
+      "rotationError": 1.9182315735832844e-9,
+      "morphError": 9.72153659795083e-8,
+      "loopErrorMeters": 1.2417903011080485e-7,
+      "movementMeters": 0.23517514753404964,
+      "angularMovementRadians": 0.8633333059980041,
+      "edgeRatio": 5.6090369633782755,
+      "testedEdges": 78222,
+      "worstEdge": {
+        "vertices": [13071, 13096],
+        "time": 2,
+        "restMeters": 0.007263722509138132,
+        "posedMeters": 0.04074248804547858
+      },
+      "contacts": {},
+      "heelRiseMeters": 0,
+      "anatomicalValidation": false,
+      "humanApproval": false
+    },
+    "bodyByteProof": {
+      "positions": 26939,
+      "restoredVertices": 13308,
+      "allowedBytes": 266160,
+      "changedBytes": 146787,
+      "inactiveBytesSha256": "ac99c1eb4a44409fe531f976af1869f6a5cac1199decb411bfe99d064809a819",
+      "beforeSha256": "36f965b9b87f15d15db2f40dbc34bc317b2089865a63aa6818b44635242dc704",
+      "afterSha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3"
+    }
+  },
+  "selfContainedGlbResourcesVerified": true,
+  "checks": {
+    "focusedNode": "PASS11/0skip/8.3s final normalized source; real original failure/current binding and actual raw/morph/physical corruptions",
+    "Vitest": "PASS142/16files/5.6s maxWorkers1/no-file-parallelism",
+    "relevantPython": "PASS12/3.849s pike6+childpose6; native boundaries explicitly doubled",
+    "build": "PASS; existingVite>500kBchunk warning",
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "format": "PASS fullcheck after closure/docs and2exact native JSON serialization ignore entries",
+    "character:check": "PASS100IDs420artifacts34inputs",
+    "validate:preview": "PASS100examples220recordsexacthashes",
+    "actualReportCheck": "PASS exact reproduction",
+    "sourceProofCheck": "PASS independent actual121 ankle/segments/original morph reproduction"
+  },
+  "broadSuiteGap": "OPEN unchanged shoulder-regions Node file incomplete from previous unit; not retried, no fullsuitePASS",
+  "resourcePolicy": {
+    "singleForegroundJob": true,
+    "nodeHeapMiB": 512,
+    "nodeTestConcurrency": 1,
+    "vitestMaxWorkers": 1,
+    "vitestFileParallelism": false,
+    "pnpmWorkspaceConcurrencyRequested": 1,
+    "nicePriorityAchieved": false,
+    "nativeByWriter": false,
+    "fullTrajectoryMatrixOrBroadNodeReplay": false
+  },
+  "views": {
+    "sampleFrame": 61,
+    "inspected": ["front", "side", "quarter"],
+    "observations": "Feet/palms nearfloor; existing angular shoulder/back/axillary draft remains. No anatomy or temporal acceptance.",
+    "notInspected": ["back", "grip/foot closeups", "temporal sequence"]
+  },
+  "serializationPreserved": true,
+  "nativeArtifactsChangedAfterExport": false,
+  "packageChanged": false,
+  "runtimeChanged": false,
+  "pending": ["Parent independent verification", "Parent work-unit commit"],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "nativeReview": "UNREVIEWED under explicit user refusal; no START/STATUS/toggle",
+  "logs": {
+    "pipeline/character-v2/pike-closure-1/format-closure.txt": "df676b4a2008f12fc716f61fc54ce297122a650c82a5f22e2df56c3400fabde2",
+    "pipeline/character-v2/pike-closure-1/format-source.txt": "1a6bbff27c504a666f3c05d501a42e6c6f41ed446fced7cfd725a4b121e2805f",
+    "pipeline/character-v2/pike-closure-1/report-check.txt": "e7b652ff78fb6b0819c43d09139ad115b98466fbafcf744e0251530909566d85",
+    "pipeline/character-v2/pike-closure-1/preservation.txt": "f436c03842ceeb793ee48f2087d759f10819e993fbf560d4d69782901caa2849",
+    "pipeline/character-v2/pike-closure-1/vitest.txt": "d3c90bbe5d69f03795ed34fed6b558d1a14f8e1afcd522ae7fcf721d94db937c",
+    "pipeline/character-v2/pike-closure-1/actual-report-v2.txt": "d7b6c1181df1244579a29c50681d8a04f2222ae8026d2600df45aa6befe296c5",
+    "pipeline/character-v2/pike-closure-1/python-relevant.txt": "d7d3bde408720eff017e795927e65df4da63ffb9bd91767a5898719f9e64912b",
+    "pipeline/character-v2/pike-closure-1/binding-fix.txt": "4d8e794eadc0a6588677b50debd8d15b2e976eb5d144c08a79a0a06f8d4f0edc",
+    "pipeline/character-v2/pike-closure-1/source-proof.txt": "8f52177d150ef14b50271e26c483e4daf350322047d3d8390e76e872b2b80529",
+    "pipeline/character-v2/pike-closure-1/format-initial.txt": "c7b1769cba33365bc5232a9a0268d6598e165c7f1c0020a65c307a3d02cc78d8",
+    "pipeline/character-v2/pike-closure-1/actual-report.txt": "2e26bc154b5cf5e81b7a1ee3b459d21045c456496947ab20c7a770e66215f9df",
+    "pipeline/character-v2/pike-closure-1/preview.txt": "77dc1806ee9100b2ee1a9fadd97733ebfe5f01d2545ab839150b6bd51b0f25f5",
+    "pipeline/character-v2/pike-closure-1/actual-tests-final.txt": "7bf2915664f9a1cc6e4f763eef72e36f19d37b1c5441ee528aae42d196a593d6",
+    "pipeline/character-v2/pike-closure-1/source-proof-check.txt": "8f52177d150ef14b50271e26c483e4daf350322047d3d8390e76e872b2b80529",
+    "pipeline/character-v2/pike-closure-1/build.txt": "25b57fbdafcdc4bc8e8d4391b7b6a70da5d69639b14a45585e39f5933fe18e13",
+    "pipeline/character-v2/pike-closure-1/eslint-focused.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pipeline/character-v2/pike-closure-1/lint.txt": "6bb5466010578515186e846b803c35f35f0cc65c1acfb1c91e0482e6e07f5ce2",
+    "pipeline/character-v2/pike-closure-1/format-final.txt": "b37fccd63086a8a74e1915eb8a628a9c23582001f775e0cb6a74025bc744b99e",
+    "pipeline/character-v2/pike-closure-1/binding-final.txt": "92092135a50ef60a9b232f88a3ebdd650399b8308206e44318c8e6bcea8e27f5",
+    "pipeline/character-v2/pike-closure-1/actual-tests.txt": "498cfb4d0f9e4f41a2e9fc30d4f448563fd2d59e4f6c0e698294cd579500cc5f",
+    "pipeline/character-v2/pike-closure-1/actual-tests-attempt-1.txt": "3f5e620449214b3ed50b8649d2507728ed98ddb0f27996035c3c749f2c3f1868",
+    "pipeline/character-v2/pike-closure-1/typecheck.txt": "c596fc2e6f28ff82429b3dc0de6b8a36ff789f0db6e5cc4333e06737134f57cc",
+    "pipeline/character-v2/pike-closure-1/format-closure-check.txt": "b37fccd63086a8a74e1915eb8a628a9c23582001f775e0cb6a74025bc744b99e"
+  }
+}

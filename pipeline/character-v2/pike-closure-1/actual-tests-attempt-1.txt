@@ -1,0 +1,35 @@
+✔ actual pike support source/native/raw/full121 physical report (2045.409458ms)
+✔ actual native-byte boundary independently rejects JSON and POSITION changes (184.164541ms)
+✖ actual animated rear-foot WORLD rotation mutation reaches unchanged physical support rejection (739.271041ms)
+✔ actual animated hip morph corruption is rejected against ORIGINAL pre-IK envelope, not recomputed IK (1012.576959ms)
+✔ native-bound copied selection failure preserved; successor changes exactly one ID literal (24.385542ms)
+✔ real native binding consumer executes exact pike ID, schema, output folder and all hashes (23.73225ms)
+✔ exact fixed-root and strict two-link reach bounds reject missing domains and unreachable targets (0.971417ms)
+✔ full121 analytic interval and exact bilateral source-plane IK reproduce one correction (1908.202833ms)
+✔ Python and JS agree all121 joints, original-morph reference, pinned ankles and source restore (737.585375ms)
+✔ phase reordering retains source morph cache and allskin points; wrong root reaches physical rejection (1412.202666ms)
+✔ actual core retains the verified pre-IK ORIGINAL source envelope contract (0.658625ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 10
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8307.143042
+
+✖ failing tests:
+
+test at scripts/character-v2-pike-actual.test.mjs:65:1
+✖ actual animated rear-foot WORLD rotation mutation reaches unchanged physical support rejection (739.271041ms)
+  AssertionError [ERR_ASSERTION]: {"id":"pike-push-up","status":"virtual-preflight-pass-not-exported","minimumSkinY":-0.005860011639700189,"edgeRatio":5.6090369633782755,"maximumPropPenetration":0,"maximumGroundPlanarDrift":0.0034930196720716015,"supports":[{"patch":"sole:left_foot","from":0,"to":1,"axis":1,"plane":0,"tolerance":0.008,"ground":true,"samples":121,"vertices":573,"minimum":-1.4339244420319419e-8,"maximum":3.102051609384787e-7,"maximumGap":3.102051609384787e-7},{"patch":"sole:right_foot","from":0,"to":1,"axis":1,"plane":0,"tolerance":0.008,"ground":true,"samples":121,"vertices":577,"minimum":-0.005860011639700189,"maximum":-0.005859602641083367,"maximumGap":0.000030967434268745764},{"patch":"palm:left_hand","from":0,"to":1,"axis":1,"plane":0,"tolerance":0.008,"ground":true,"samples":121,"vertices":16,"minimum":0.0018713875089066568,"maximum":0.002309237152600058,"maximumGap":0.002309237152600058},{"patch":"palm:right_hand","from":0,"to":1,"axis":1,"plane":0,"tolerance":0.008,"ground":true,"samples":121,"vertices":15,"minimum":0.0018935342185123004,"maximum":0.002326960832799887,"maximumGap":0.002326960832799887}],"authoredGoals":[{"bone":"pelvis","axis":1,"minMeters":0.11,"maxMeters":0.13,"mode":"travel","maximum":0.11999999761581337}],"failures":[],"samples":121,"edges":78222,"maximumPhasePlanarDrift":0.0034930196720716015,"minimumReachMargin":null}
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-pike-actual.test.mjs:136:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

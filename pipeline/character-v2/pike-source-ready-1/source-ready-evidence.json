@@ -1,0 +1,158 @@
+{
+  "schema": "kimorel.pike-source-ready/v1",
+  "status": "source-ready-not-exported",
+  "selection": ["pike-push-up"],
+  "sources": {
+    "pipeline/character-v2/build_pike_contact.py": "f4018f022a11697028e271c61a6b4df361130a692a8f9ddf591f6030f6886e39",
+    "pipeline/character-v2/pike_contact.py": "4fbfb79b7a1d359635fb8adeac238dbbc66889ee25e94874ee2f8f09f4c9d16d",
+    "pipeline/character-v2/pike-plan.json": "358b570619c9191ddae1b019f6be5c6a512795f89b24117c85f8b427bad2868b",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "scripts/character-v2-pike-qa.mjs": "801871dbfe4a78b08762c462d646c5effbfc448807085429926d29ce3387d16d"
+  },
+  "causalSourcesVerified": 49,
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "virtual": {
+    "id": "pike-push-up",
+    "rootY": -0.031368579328832094,
+    "rootInterval": {
+      "lower": -0.03702156187650591,
+      "upper": -0.02571559678115827
+    },
+    "originalRootInterval": {
+      "lower": -0.008000079336994712,
+      "upper": -0.02569559678115827,
+      "feasible": false
+    },
+    "fixedVertices": 18270,
+    "morphReference": "original-canonical-before-IK",
+    "predictionReserveMeters": 2e-5,
+    "selection": "midpoint of complete fixed upper-body floor/palm and outer pinned-ankle reach intersection; exact original knee-plane IK, inner reach independently verified; not a pose-change minimum",
+    "status": "virtual-preflight-pass-not-exported",
+    "minimumSkinY": -0.0023270174523260306,
+    "edgeRatio": 5.609038643480752,
+    "maximumPropPenetration": 0,
+    "maximumGroundPlanarDrift": 0.003493168919888834,
+    "supports": [
+      {
+        "patch": "sole:left_foot",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 573,
+        "minimum": 7.933699464057753e-8,
+        "maximum": 1.7760764330944367e-7,
+        "maximumGap": 1.7760764330944367e-7
+      },
+      {
+        "patch": "sole:right_foot",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 577,
+        "minimum": 7.172129966768505e-5,
+        "maximum": 7.181901394222312e-5,
+        "maximumGap": 7.181901394222312e-5
+      },
+      {
+        "patch": "palm:left_hand",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 16,
+        "minimum": 0.0018714832121140713,
+        "maximum": 0.002309294175411069,
+        "maximumGap": 0.002309294175411069
+      },
+      {
+        "patch": "palm:right_hand",
+        "from": 0,
+        "to": 1,
+        "axis": 1,
+        "plane": 0,
+        "tolerance": 0.008,
+        "ground": true,
+        "samples": 121,
+        "vertices": 15,
+        "minimum": 0.0018936300542871465,
+        "maximum": 0.00232701791975458,
+        "maximumGap": 0.00232701791975458
+      }
+    ],
+    "authoredGoals": [
+      {
+        "bone": "pelvis",
+        "axis": 1,
+        "minMeters": 0.11,
+        "maxMeters": 0.13,
+        "mode": "travel",
+        "maximum": 0.12000000476837158
+      }
+    ],
+    "failures": [],
+    "samples": 121,
+    "edges": 78222,
+    "maximumPhasePlanarDrift": 0.003493168919888834,
+    "minimumReachMargin": 0.13858867259731433
+  },
+  "morphReference": "original-canonical-before-IK",
+  "recomputedMorphDeltaNotUsed": 0.173246083009445,
+  "checks": {
+    "Python": "PASS6, real helper and full executed manifest with explicit native-boundary doubles",
+    "Node": "PASS5;4 actual-only groups SKIP pending native",
+    "plan": "PASS exact full121 result/source reproduction",
+    "format": "PASS scoped",
+    "eslint": "PASS scoped",
+    "ast": "PASS3",
+    "frozenV1": "PASS100IDs420artifacts34inputs"
+  },
+  "nativeExecuted": false,
+  "acceptedEngineeringCount": 75,
+  "outputDirectory": "pipeline/character-v2/catalog-v2-pike-1",
+  "freshOutputObservedAbsent": true,
+  "forecast": {
+    "seconds": [30, 90],
+    "files": 14,
+    "bytesMiB": [12, 20]
+  },
+  "resourceControls": {
+    "nodeHeapMiB": 512,
+    "testConcurrency": 1,
+    "singleForegroundJob": true,
+    "nativeThreadRequest": 1,
+    "nicePriorityAchieved": false,
+    "rssOrGpuCapVerified": false
+  },
+  "pending": [
+    "Parent native execution",
+    "Actual raw/source/morph/physical121 proofs and negative fixtures",
+    "Actual reimport views",
+    "Applicable sequential ordinary checks",
+    "Independent verification",
+    "Parent commit"
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "logs": {
+    "preservation.txt": "f436c03842ceeb793ee48f2087d759f10819e993fbf560d4d69782901caa2849",
+    "plan-check.txt": "41891a74bddf435ce75816b3f8d2c2c9ae39e569f6f3897fbde01dd2e5ffaedd",
+    "native-command.txt": "d4eafa346f5d11b9c36f10edac04a29d14d76894cbb984b0dc41ab01ddd62ea3",
+    "node-source-ready.txt": "6321477a833e224b2a312bd261932ac4551b4b379f4f6fd52991b73960392f03",
+    "eslint.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ast.txt": "77bf0da3529dd7ec6aa16a2d04c71d7b5b055a881d289a87a00b3107fe8a18ba",
+    "format.txt": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "python-source-ready.txt": "366d13f774a7f96d204ff1bed2b9fee8293598f48b87cef5acc5e1d43dacd5f2"
+  }
+}

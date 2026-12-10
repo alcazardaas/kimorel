@@ -1,0 +1,17 @@
+﹣ actual pike support source/native/raw/full121 physical report (0.351ms) # SKIP
+﹣ actual native-byte boundary independently rejects JSON and POSITION changes (0.051584ms) # SKIP
+﹣ actual animated rear-foot WORLD rotation mutation reaches unchanged physical support rejection (0.037875ms) # SKIP
+﹣ actual animated hip morph corruption is rejected against ORIGINAL pre-IK envelope, not recomputed IK (0.038708ms) # SKIP
+✔ exact fixed-root and strict two-link reach bounds reject missing domains and unreachable targets (1.29525ms)
+✔ full121 analytic interval and exact bilateral source-plane IK reproduce one correction (1897.6075ms)
+✔ Python and JS agree all121 joints, original-morph reference, pinned ankles and source restore (725.475333ms)
+✔ phase reordering retains source morph cache and allskin points; wrong root reaches physical rejection (1548.68675ms)
+✔ actual core retains the verified pre-IK ORIGINAL source envelope contract (0.896833ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 4
+ℹ todo 0
+ℹ duration_ms 4316.98925

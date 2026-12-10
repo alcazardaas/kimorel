@@ -1,0 +1,11 @@
+{
+  "schema": "kimorel.pike-checker-id-failure/v1",
+  "reason": "Frozen QA expected a copied childs-pose selection literal; native manifest selection is pike-push-up.",
+  "originalChecker": "scripts/character-v2-pike-qa.mjs",
+  "originalCheckerSha256": "801871dbfe4a78b08762c462d646c5effbfc448807085429926d29ce3387d16d",
+  "nativeManifestSha256": "8ec4e8db717f984d4d93f0fbb8b6bba3047caeea035cd4ca94f035228726492b",
+  "originalLogSha256": "2e26bc154b5cf5e81b7a1ee3b459d21045c456496947ab20c7a770e66215f9df",
+  "nativeArtifactsChanged": false,
+  "thresholdsChanged": false,
+  "activeTestsWereNativeBound": false
+}

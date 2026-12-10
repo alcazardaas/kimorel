@@ -1,0 +1,10 @@
+✔ native-bound copied selection failure preserved; successor changes exactly one ID literal (48.019209ms)
+✔ real native binding consumer executes exact pike ID, schema, output folder and all hashes (25.968542ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.542583

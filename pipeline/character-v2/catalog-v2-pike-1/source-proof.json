@@ -1,0 +1,19 @@
+{
+  "schema": "kimorel.pike-source-proof/v1",
+  "id": "pike-push-up",
+  "samples": 121,
+  "sha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3",
+  "manifestSha256": "8ec4e8db717f984d4d93f0fbb8b6bba3047caeea035cd4ca94f035228726492b",
+  "sourceSha256": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+  "morphReference": "original-canonical-before-IK",
+  "maximumJointErrorMeters": 6.242053800171317e-7,
+  "maximumRotationDeficit": 7.538414337204813e-14,
+  "maximumSegmentLengthErrorMeters": 9.966894443103058e-8,
+  "maximumPinnedAnkleErrorMeters": 6.242053800171317e-7,
+  "maximumActualAnkleDriftMeters": 4.4109160034606544e-7,
+  "maximumOriginalMorphError": 3.987068808442018e-8,
+  "recomputedMorphDeltaNotUsed": 0.173246083009445,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

@@ -1,0 +1,4 @@
+
+> kimorel@0.0.0 lint /Users/dyalca/Projects/kimorel
+> eslint . --max-warnings 0
+

@@ -1,0 +1,179 @@
+{
+  "schema": "kimorel.pike/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "f4018f022a11697028e271c61a6b4df361130a692a8f9ddf591f6030f6886e39",
+  "surfaceSha256": "4fbfb79b7a1d359635fb8adeac238dbbc66889ee25e94874ee2f8f09f4c9d16d",
+  "sources": {
+    "assets/exercises/pike-push-up.glb": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+    "assets/exercises/seated-knee-extension.glb": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+    "assets/exercises/step-up.glb": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+    "pipeline/character-v2/basic_catalog.py": "f1b2011a6f085dbe637179fddd647abb8a11378104d9f92072a400da02799676",
+    "pipeline/character-v2/basic_repairs.py": "4f4228464a38d5f2a1f60aaaf2ab881d4d7e04597a6068f8c24d8e1b89478210",
+    "pipeline/character-v2/basic_surfaces.py": "beb1024fe5211b9e9f32b15e0192567604feec669ef712ce3b37a7ccf62ae751",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/build_deformation.py": "1196f939df601f28efe77004f07c120ed99365d4ad19a3b714fa9f52657a7aa1",
+    "pipeline/character-v2/build_exercise_pilot.py": "fce5fc9c8f00d41f103386c1bf159ce2c6f3056e15a814c7296af592ec840553",
+    "pipeline/character-v2/build_pike_contact.py": "f4018f022a11697028e271c61a6b4df361130a692a8f9ddf591f6030f6886e39",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "pipeline/character-v2/catalog-v2-groin-1/native-weight-proof.json": "d56a83fe5879cad8c0995c9bbeb55c888dcd87f3ba826a104e699a96839d28b4",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "pipeline/character-v2/exercise-pilot/native-weight-proof.json": "eb625a1cd87b5ba652b2d9204d6b225f5db0f93a0556a53e5de8f0ff6940800a",
+    "pipeline/character-v2/groin_weights.py": "faa6a0fbcc1771e173a1596caac0721abdc11aa7c445e5024dca08830a8e0e96",
+    "pipeline/character-v2/pike_contact.py": "4fbfb79b7a1d359635fb8adeac238dbbc66889ee25e94874ee2f8f09f4c9d16d",
+    "pipeline/character-v2/pilot_motion.py": "3601bf07303f5b0290042475308946fafc2979d5b6a624e7c5fcb9ffe646b9f9",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/shoulder_weights.py": "36d9d5d21ee0f7fe7529c3fe105b54980239b5b26934bc0e56d65f6138480bbf",
+    "pipeline/character-v2/standing_articulation.py": "ee5fea6c10bad7b512d03fcd3aa665834f4313077799d021f8f1c4eb1984739b",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "pipeline/character-v2/support_roots.py": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-load-stance-core-qa.mjs": "faad6b67de145fd0e21d4d21a3581f458d926da0c42b2cdac247bad1a071d152",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-pike-byte-proof.mjs": "afe03c67ba685e481d3f8310b40f56bfec5b55d8de2e0ed51aed7dfcd04995f0",
+    "scripts/character-v2-pike-plan.mjs": "457c32f338eed48275272a5a87c23bb43e72aed1a5df9758d034b972d9a29d62",
+    "scripts/character-v2-pike-preflight.mjs": "8131af1af89f24432fd6f77d2e5598cbbd71891e9fe8b9dba96bb41fbb5246bd",
+    "scripts/character-v2-pike-qa.mjs": "801871dbfe4a78b08762c462d646c5effbfc448807085429926d29ce3387d16d",
+    "scripts/character-v2-pike-report.mjs": "0ec0cb23e02eeac14841c8f6a6491b5899ecaa2fec421dd746c9ce76305539f1",
+    "scripts/character-v2-pike-virtual.mjs": "c23386afa6a6b1f951f1d3362ad427e32696c12309d6f3253c642df75d0263d7",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-support-root-intervals.mjs": "ffc900daed86f9c7f579d3db58e19cea85f55f364aa8ef36cf47a0d35511f0c2",
+    "scripts/character-v2-support-root-plan.mjs": "fb2e487c86aa3e69f1cbaedb0194dcefa59540ecb95ef4c3da8ef96224625fd7",
+    "scripts/character-v2-support-root-preflight.mjs": "1c8b56a96bd3fe3416bbcedf240b696ba1bac0f7503a134451a8f6bf656e66d1",
+    "scripts/character-v2-support-root-qa.mjs": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+    "scripts/character-v2-support-root-virtual.mjs": "1b3e343756add2f70a4f5fcc7215f775bc2ab508a0b4c6a6ddcea7191fe926e5",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "pipeline/character-v2/pike-plan.json": "358b570619c9191ddae1b019f6be5c6a512795f89b24117c85f8b427bad2868b"
+  },
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "pike-push-up": {
+      "rootY": -0.031368579328832094,
+      "morphReference": "original-canonical-before-IK"
+    }
+  },
+  "planSha256": "358b570619c9191ddae1b019f6be5c6a512795f89b24117c85f8b427bad2868b",
+  "propsSha256": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+  "qaSourceSha256": "801871dbfe4a78b08762c462d646c5effbfc448807085429926d29ce3387d16d",
+  "actionSourceSha256": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "pike-push-up",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "4fb5c2684b764ff1915052cd60b4d1749df511c6e9a7011293cabf2d1de3f53b",
+      "v1File": "assets/exercises/pike-push-up.glb",
+      "v1Sha256": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "pike-push-up",
+      "batch": "CV2-09ALL-03",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_final.py",
+      "sourceSha256": "c803b377f01391593356793c623f95586a39be458ae4412d94f5919a02cbb315",
+      "profileSha256": "4fb5c2684b764ff1915052cd60b4d1749df511c6e9a7011293cabf2d1de3f53b",
+      "v1File": "assets/exercises/pike-push-up.glb",
+      "v1Sha256": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "pike-push-up": {
+      "sha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3",
+      "bytes": 2144328
+    }
+  },
+  "exporterSources": {
+    "blender/exp/nodes.py": "4ee23688b86f3250057b305fe9397755e6be1dcb4dd99c7ecc39e879a3f9cbcb",
+    "blender/exp/primitive_extract.py": "ede08dd6f7931a1206e087117c9bac3422825e9aeb95fbe1097d91c772825550",
+    "io/com/constants.py": "199e6ef99c863b8bc0027c71a85a0e114cb798b2b006a8e1f0ade3edb24e7e13"
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "pike-push-up-comparison.png": {
+      "sha256": "1f5141c03e7cb2a44ff863223208e976f20d6c4057544fe952adf32c74f0cc59",
+      "bytes": 1133887
+    },
+    "pike-push-up-native-weights.json": {
+      "sha256": "7d52fe922a1b0545563afcfdc5cebb8a7574a94e530073c15ccec925ad986187",
+      "bytes": 159
+    },
+    "pike-push-up-prepatch.glb": {
+      "sha256": "36f965b9b87f15d15db2f40dbc34bc317b2089865a63aa6818b44635242dc704",
+      "bytes": 2144328
+    },
+    "pike-push-up-v1-front.png": {
+      "sha256": "dff25e885287e5a93e69bbd973cdafacb257fa79a2c1be1c99f5ed43263fd898",
+      "bytes": 215631
+    },
+    "pike-push-up-v1-quarter.png": {
+      "sha256": "7834a9cd0d9d41be7ae7ac03104f3fb0d6d7f6713c6d05061259c5da1df7995a",
+      "bytes": 246778
+    },
+    "pike-push-up-v1-side.png": {
+      "sha256": "dd8b4023e8a6eaa139692d30665bd63f07d3243e679dea161be143eed31916dd",
+      "bytes": 215932
+    },
+    "pike-push-up-v2-front.png": {
+      "sha256": "0ca8b734eb7550d066d1a4c659f273a8edf9b5008b1403d04f3f887eb9c21ad7",
+      "bytes": 215778
+    },
+    "pike-push-up-v2-quarter.png": {
+      "sha256": "e20794e3b28ea84451af6b1791212d1498c410abc0e3bde4c5f4453ba8884ebb",
+      "bytes": 247673
+    },
+    "pike-push-up-v2-side.png": {
+      "sha256": "0de6317d56931821de4d769a138d80055d8ce062fef363f3fc7fda53b94cd3f0",
+      "bytes": 217563
+    },
+    "pike-push-up.glb": {
+      "sha256": "20018258df9c37e4964cfd5cf392ae744716ce32fe24db94b284dea1e645c9a3",
+      "bytes": 2144328
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

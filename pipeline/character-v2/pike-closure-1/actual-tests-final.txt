@@ -1,0 +1,19 @@
+✔ actual pike support source/native/raw/full121 physical report (1918.102542ms)
+✔ actual native-byte boundary independently rejects JSON and POSITION changes (179.139875ms)
+✔ actual animated downward forefoot WORLD rotation mutation reaches unchanged physical support rejection (702.089458ms)
+✔ actual animated hip morph corruption is rejected against ORIGINAL pre-IK envelope, not recomputed IK (996.810458ms)
+✔ native-bound copied selection failure preserved; successor changes exactly one ID literal (24.197334ms)
+✔ real native binding consumer executes exact pike ID, schema, output folder and all hashes (21.168208ms)
+✔ exact fixed-root and strict two-link reach bounds reject missing domains and unreachable targets (0.790459ms)
+✔ full121 analytic interval and exact bilateral source-plane IK reproduce one correction (1864.472459ms)
+✔ Python and JS agree all121 joints, original-morph reference, pinned ankles and source restore (752.542417ms)
+✔ phase reordering retains source morph cache and allskin points; wrong root reaches physical rejection (1468.405375ms)
+✔ actual core retains the verified pre-IK ORIGINAL source envelope contract (2.373125ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8124.647292
