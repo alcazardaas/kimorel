@@ -1,0 +1,6 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 2.405s
+
+OK
+REAR_BAR_EXPORTED 2 pending independent QA

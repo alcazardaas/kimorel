@@ -1,0 +1,17 @@
+✔ actual lossless body boundary rejects JSON and POSITION corruptions (504.028875ms)
+✔ real animated bar displacement reaches physical grip and back-contact rejection (10008.112375ms)
+✔ real animated shoulder morph corruption rejects ORIGINAL pre-arm-IK envelope (2020.110583ms)
+✔ original full-domain rejection and deterministic shared construction pass both121 phases (22070.56925ms)
+✔ independent Python canonical joints/equipment agree with JS all121; original source restoration is exact (3222.591333ms)
+✔ real physical checker rejects unchanged/no-placement and excessive bar offset without gate changes (11653.710625ms)
+✔ independent manifest consumer exact selection/source/folder schema refuses copied IDs and dropped bindings (3.947292ms)
+✔ actual native binding and both physical original-source/raw proofs (11643.851417ms)
+✔ actual exact independent original/corrected Python source proof (528.346083ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 62394.163792

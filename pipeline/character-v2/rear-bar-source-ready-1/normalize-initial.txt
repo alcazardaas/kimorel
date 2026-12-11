@@ -1,0 +1,5 @@
+scripts/character-v2-rear-bar-plan.mjs 20ms
+scripts/character-v2-rear-bar-qa.mjs 26ms
+scripts/character-v2-rear-bar-report.mjs 2ms (unchanged)
+scripts/character-v2-rear-bar-source-proof.mjs 5ms
+scripts/character-v2-rear-bar.mjs 12ms

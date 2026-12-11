@@ -1,0 +1,22 @@
+✔ five actual shared loads preserve raw skin, full source motion and real physical contacts (34586.59075ms)
+✔ shared bar cannot be substituted with a hand-parented load (2.863166ms)
+✔ front-rack marker cannot silently use default bar spacing (1270.286791ms)
+✔ animated palm marker must preserve the true neutral hand rest basis (1150.848666ms)
+✔ actual landmine root cannot move away from its fixed world pivot (1146.845709ms)
+✔ actual landmine anchor must retain the canonical rigid support transform (1175.964292ms)
+✔ actual corrected deadlift cannot omit its declared source root correction (1034.301125ms)
+✔ shared physical bar cannot be hidden behind transparent material (1068.407833ms)
+✔ shared load raw NaN skin rejects before loader normalization (1.989208ms)
+✔ shared physical shaft triangles cannot reverse their canonical winding (1169.47975ms)
+✔ all ten source profiles preserve primary front rack span and plate endpoint phases (0.570292ms)
+✔ physical-object travel is measured without pretending bars are bones (0.347375ms)
+✔ three root corrections are unique midpoint solutions of retained all-frame bounds (1.354083ms)
+✔ actual neutral hand rest bases require corrected palm marker offsets (3.325875ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42794.738042

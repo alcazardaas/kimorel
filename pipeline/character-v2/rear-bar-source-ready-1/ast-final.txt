@@ -1,0 +1,3 @@
+AST_PASS pipeline/character-v2/rear_bar.py
+AST_PASS pipeline/character-v2/build_rear_bar.py
+AST_PASS pipeline/tests/test_rear_bar.py

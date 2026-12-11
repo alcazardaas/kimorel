@@ -1,0 +1,8 @@
+import {Vector3} from 'three';
+import {sharedVirtual,bodyDatum} from '../../../scripts/character-v2-shared-preflight.mjs';
+import {sharedDomains,sharedFrame} from '../../../scripts/character-v2-shared-load-physics.mjs';
+for(const id of ['barbell-back-squat','barbell-good-morning']){
+ const v=await sharedVirtual(id); const points=v.sample(0);const ctx=sharedDomains(v.mesh,id); const bar=v.source.scene.getObjectByName('barbell').matrixWorld.clone();bar.elements[13]+=bodyDatum;
+ const inv=bar.clone().invert();const patch=ctx.patches.upperBack.map(i=>({i,p:points[i].clone().applyMatrix4(inv)})).sort((a,b)=>Math.hypot(a.p.y,a.p.z)-Math.hypot(b.p.y,b.p.z));
+ console.log(JSON.stringify({id,patch:patch.map(x=>({i:x.i,local:x.p.toArray()})),frame:sharedFrame(points,bar,ctx,0),chest:v.source.scene.getObjectByName('chest').getWorldQuaternion(new (await import('three')).Quaternion()).toArray()}));v.close();
+}

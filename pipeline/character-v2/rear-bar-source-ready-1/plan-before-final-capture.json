@@ -1,0 +1,210 @@
+{
+  "schema": "kimorel.rear-bar-plan/v1",
+  "selection": [
+    "barbell-back-squat",
+    "barbell-good-morning"
+  ],
+  "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+  "sources": {
+    "assets/equipment/barbell-pad.glb": "bfeaec04eb3b31372635e85bbbc764c8e8ffa4aa4442fe5c6dd10ce4301c516f",
+    "assets/equipment/barbell.glb": "e1c0ea8cdaba2dc4252f31560d367248f64b371ee942505b966896467c5a5263",
+    "assets/equipment/bench.glb": "7ab42ca98cec3383f5c52cfcec454ed14438932e366f5430f6573c74e50138a7",
+    "assets/equipment/flat-bench.glb": "fc259c6279632eddb70a3fbb440a1df717a900d2bd90105293aef1db06120ca7",
+    "assets/equipment/landmine-anchor.glb": "b8c19a67fd7a088411317fc78015c4040df25bbba1f7dc93603731d95788846f",
+    "assets/equipment/landmine-bar.glb": "9f75109626856a3d6139b8dec7866c927d42abd12aa9c3be9a77acfa48929ebf",
+    "assets/exercises/barbell-back-squat.glb": "accbdd668613c4263d8f75ac6e5dee78682e038267842483f2abf1932817fbb6",
+    "assets/exercises/barbell-good-morning.glb": "1a9fa52ac280e85caafa85a5c3b8fd2d0fac97aeff70462080dc4039ecd22c0e",
+    "pipeline/character-v2/build_shared_loads.py": "c19621597d3076a0b39c3d2bc74d6519e9b90df07d1c106b25860643ccb874dc",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/shared_load_action.py": "b7e32ac5cef78b1618e431ac77f559a8dae4b4bd37e2b408f19bccea0a67963c",
+    "pipeline/character-v2/shared_loads.py": "dbaefe356329f9f46b351ab7a5eb34e86131ff19cd505d1de4e187e34848dd58",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character/motion_barbell.py": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+    "scripts/barbell-qa.mjs": "f4641982ab3df9f1b46c69a57f6e7cef91e7410f12211a29f4e45b3e3054d484",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rear-bar-plan.mjs": "6da75cdebc56dd7b93e042b8abb43026eed5651a59022f17f019f2e2a14895b7",
+    "scripts/character-v2-rear-bar.mjs": "9c0c13c1ad8b9f4b76a9855564968a2312328d2450a685badb7671f2119fb3bc",
+    "scripts/character-v2-shared-load-physics.mjs": "28eae33dca76a5325212cb00393455e4d3ca079dfb45f5a85017da868bd5d106",
+    "scripts/character-v2-shared-loads-qa.mjs": "25d1deb660f0c4907ef86c8e8516880efce0b2ef95e2be61a006585aa40d012a",
+    "scripts/character-v2-shared-preflight.mjs": "c2cd8b400552cf8585a856447284780d541e791ca0d6edbc02650baa6bfa0619",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/landmine-qa.mjs": "637095f29882e98a72cafccbc65fd22be2b29e74af04e3d3272b9ca109c9fa65"
+  },
+  "results": [
+    {
+      "id": "barbell-back-squat",
+      "construction": {
+        "chestOffset": [
+          0,
+          0.015839919612907483,
+          0.02674135882455648
+        ],
+        "targetDistance": 0.028000000000000004,
+        "witness": {
+          "ids": [
+            4780,
+            5108,
+            8863
+          ],
+          "point": [
+            0.004479262013142839,
+            0.030109844723196444,
+            0.050832212635634755
+          ],
+          "distance": 0.05908059402789876
+        }
+      },
+      "morphReference": "original-canonical-before-arm-IK",
+      "physical": {
+        "id": "barbell-back-squat",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0,
+        "rootInterval": {
+          "lower": -0.008000092311992444,
+          "upper": 0.007928179708753515,
+          "feasible": true
+        },
+        "minimumSkinY": 9.231199244418009e-08,
+        "edgeRatio": 4.978098610876428,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776473780245705
+        },
+        "maximumGripDrift": 7.422352922884031e-08,
+        "maximumHandGap": 5.372451451129273e-05,
+        "minimumShaftClearance": 0.0015534216793652474,
+        "minimumPlateClearance": 0.16428687637166034,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0.016000042175854542,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 0.9503961157054267,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 7.545102981287855e-08,
+        "supports": {
+          "left": {
+            "minimumY": 9.231199244418009e-08,
+            "maximumY": 1.780731416316239e-07
+          },
+          "right": {
+            "minimumY": 7.173327701606724e-05,
+            "maximumY": 7.182029124648548e-05
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "pelvis",
+            "axis": 1,
+            "minMeters": 0.32,
+            "maxMeters": 0.42,
+            "mode": "travel",
+            "maximum": 0.36000001430511475
+          }
+        ],
+        "failures": []
+      }
+    },
+    {
+      "id": "barbell-good-morning",
+      "construction": {
+        "chestOffset": [
+          0,
+          0.015839919612907483,
+          0.02674135882455648
+        ],
+        "targetDistance": 0.028000000000000004,
+        "witness": {
+          "ids": [
+            4780,
+            5108,
+            8863
+          ],
+          "point": [
+            0.004479262013142839,
+            0.030109844723196444,
+            0.050832212635634755
+          ],
+          "distance": 0.05908059402789876
+        }
+      },
+      "morphReference": "original-canonical-before-arm-IK",
+      "physical": {
+        "id": "barbell-good-morning",
+        "status": "virtual-preflight-pass-not-exported",
+        "rootY": 0,
+        "rootInterval": {
+          "lower": -0.008000084104161856,
+          "upper": 0.007928193481354666,
+          "feasible": true
+        },
+        "minimumSkinY": 8.410416185537783e-08,
+        "edgeRatio": 4.978098610876485,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 4,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.0051776473780246295
+        },
+        "maximumGripDrift": 8.542036231072697e-08,
+        "maximumHandGap": 5.377372240998428e-05,
+        "minimumShaftClearance": 0.0015534003059147535,
+        "minimumPlateClearance": 0.14628822744422199,
+        "minimumPadClearance": null,
+        "maximumContactGap": 0.016000046770267895,
+        "maximumSupportGap": 0,
+        "maximumPropPenetration": 0,
+        "minimumLoadGround": 1.1643242408029713,
+        "maximumFloorPhaseError": 0,
+        "maximumSolePlanarDrift": 6.661092150084258e-08,
+        "supports": {
+          "left": {
+            "minimumY": 8.410416185537783e-08,
+            "maximumY": 1.6449355717471081e-07
+          },
+          "right": {
+            "minimumY": 7.172513084912485e-05,
+            "maximumY": 7.180651864533392e-05
+          }
+        },
+        "authoredGoals": [
+          {
+            "bone": "chest",
+            "axis": 2,
+            "minMeters": 0.06,
+            "maxMeters": 0.2,
+            "mode": "travel",
+            "maximum": 0.07265551100674433
+          },
+          {
+            "bone": "pelvis",
+            "axis": 1,
+            "minMeters": 0.07,
+            "maxMeters": 0.09,
+            "mode": "travel",
+            "maximum": 0.08000004291534424
+          }
+        ],
+        "failures": []
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "name": "node-final",
+    "command": [
+      "node",
+      "--test",
+      "--test-concurrency=1",
+      "scripts/character-v2-rear-bar.test.mjs"
+    ],
+    "exitCode": 0,
+    "seconds": 38.579
+  },
+  {
+    "name": "python-final-normalized",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "pipeline/tests/test_rear_bar.py"
+    ],
+    "exitCode": 0,
+    "seconds": 3.049
+  },
+  {
+    "name": "shared-regression",
+    "command": [
+      "node",
+      "--test",
+      "--test-concurrency=1",
+      "scripts/character-v2-shared-loads.test.mjs",
+      "scripts/character-v2-shared-loads-qa.test.mjs"
+    ],
+    "exitCode": 0,
+    "seconds": 42.829
+  },
+  {
+    "name": "plan-check",
+    "command": [
+      "node",
+      "scripts/character-v2-rear-bar-plan.mjs",
+      "--check"
+    ],
+    "exitCode": 0,
+    "seconds": 12.704
+  },
+  {
+    "name": "preservation",
+    "command": [
+      "node",
+      "scripts/character-baseline.mjs"
+    ],
+    "exitCode": 0,
+    "seconds": 0.256
+  },
+  {
+    "name": "format-final",
+    "command": [
+      "node_modules/.bin/prettier",
+      "--check",
+      "scripts/character-v2-rear-bar.mjs",
+      "scripts/character-v2-rear-bar-plan.mjs",
+      "scripts/character-v2-rear-bar-qa.mjs",
+      "scripts/character-v2-rear-bar-report.mjs",
+      "scripts/character-v2-rear-bar-source-proof.mjs",
+      "scripts/character-v2-rear-bar.test.mjs",
+      "pipeline/character-v2/rear-bar-plan.json"
+    ],
+    "exitCode": 0,
+    "seconds": 0.173
+  }
+]

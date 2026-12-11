@@ -1,0 +1,79 @@
+[
+  {
+    "name": "python-relevant",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "pipeline/tests/test_rear_bar.py",
+      "pipeline/tests/test_stationary_back.py"
+    ],
+    "exitCode": 0,
+    "seconds": 5.501
+  },
+  {
+    "name": "typecheck",
+    "command": ["pnpm", "--workspace-concurrency=1", "typecheck"],
+    "exitCode": 0,
+    "seconds": 5.672
+  },
+  {
+    "name": "build",
+    "command": ["pnpm", "--workspace-concurrency=1", "build"],
+    "exitCode": 0,
+    "seconds": 3.312
+  },
+  {
+    "name": "vitest",
+    "command": [
+      "pnpm",
+      "exec",
+      "vitest",
+      "run",
+      "--maxWorkers=1",
+      "--no-file-parallelism"
+    ],
+    "exitCode": 0,
+    "seconds": 5.76
+  },
+  {
+    "name": "lint",
+    "command": ["pnpm", "lint"],
+    "exitCode": 0,
+    "seconds": 2.173
+  },
+  {
+    "name": "format-initial",
+    "command": ["pnpm", "format:check"],
+    "exitCode": 1,
+    "seconds": 10.182
+  },
+  {
+    "name": "preservation",
+    "command": ["node", "scripts/character-baseline.mjs"],
+    "exitCode": 0,
+    "seconds": 0.157
+  },
+  {
+    "name": "preview",
+    "command": ["pnpm", "--workspace-concurrency=1", "validate:preview"],
+    "exitCode": 0,
+    "seconds": 26.489
+  },
+  {
+    "name": "report-check",
+    "command": ["node", "scripts/character-v2-rear-bar-report.mjs", "--check"],
+    "exitCode": 0,
+    "seconds": 11.78
+  },
+  {
+    "name": "source-proof-check",
+    "command": [
+      "node",
+      "scripts/character-v2-rear-bar-source-proof.mjs",
+      "--check"
+    ],
+    "exitCode": 0,
+    "seconds": 0.524
+  }
+]

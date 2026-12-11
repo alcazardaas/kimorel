@@ -1,0 +1,66 @@
+00:16.526  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+10:42:34 | INFO: Starting glTF 2.0 export
+10:42:34 | INFO: Extracting primitive: barbell-closed-source-geometry
+10:42:34 | INFO: Primitives created: 1
+10:42:34 | INFO: Extracting primitive: Sphere
+10:42:34 | INFO: Primitives created: 1
+10:42:34 | INFO: Finished glTF 2.0 export in 0.6687629222869873 s
+00:19.311  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+
+10:42:36 | INFO: Starting glTF 2.0 export
+10:42:36 | INFO: Extracting primitive: barbell-closed-source-geometry
+10:42:36 | INFO: Primitives created: 1
+10:42:36 | INFO: Extracting primitive: Sphere
+10:42:36 | INFO: Primitives created: 1
+10:42:37 | INFO: Finished glTF 2.0 export in 0.6533570289611816 s
+
+10:42:37 | INFO: Data are loaded, start creating Blender stuff
+10:42:37 | INFO: Blender create Mesh node neutral-human-skin
+10:42:37 | INFO: Blender create Mesh node barbell
+10:42:37 | INFO: glTF import finished in 0.04s
+10:42:37 | INFO: Data are loaded, start creating Blender stuff
+10:42:37 | INFO: Blender create Mesh node barbell-closed-source-geometry
+10:42:37 | INFO: Blender create Mesh node Sphere
+10:42:37 | INFO: glTF import finished in 0.13s
+10:42:37 | INFO: Data are loaded, start creating Blender stuff
+10:42:37 | INFO: Blender create Mesh node neutral-human-skin
+10:42:37 | INFO: Blender create Mesh node barbell
+10:42:37 | INFO: glTF import finished in 0.03s
+00:23.553  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-v1-front.png'
+00:24.621  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-v1-side.png'
+00:25.888  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-v1-quarter.png'
+10:42:41 | INFO: Data are loaded, start creating Blender stuff
+10:42:41 | INFO: Blender create Mesh node barbell-closed-source-geometry
+10:42:41 | INFO: Blender create Mesh node Sphere
+10:42:41 | INFO: glTF import finished in 0.13s
+00:27.288  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-v2-front.png'
+00:28.454  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-v2-side.png'
+00:30.265  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-v2-quarter.png'
+10:42:46 | INFO: Data are loaded, start creating Blender stuff
+10:42:46 | INFO: Blender create Mesh node neutral-human-skin
+10:42:46 | INFO: Blender create Mesh node barbell
+10:42:46 | INFO: glTF import finished in 0.03s
+10:42:46 | INFO: Data are loaded, start creating Blender stuff
+10:42:46 | INFO: Blender create Mesh node barbell-closed-source-geometry
+10:42:46 | INFO: Blender create Mesh node Sphere
+10:42:46 | INFO: glTF import finished in 0.13s
+10:42:46 | INFO: Data are loaded, start creating Blender stuff
+10:42:46 | INFO: Blender create Mesh node neutral-human-skin
+10:42:46 | INFO: Blender create Mesh node barbell
+10:42:46 | INFO: glTF import finished in 0.03s
+00:31.910  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-v1-front.png'
+00:33.073  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-v1-side.png'
+00:34.378  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-v1-quarter.png'
+10:42:50 | INFO: Data are loaded, start creating Blender stuff
+10:42:50 | INFO: Blender create Mesh node barbell-closed-source-geometry
+10:42:50 | INFO: Blender create Mesh node Sphere
+10:42:50 | INFO: glTF import finished in 0.15s
+00:35.913  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-v2-front.png'
+00:37.055  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-v2-side.png'
+00:38.445  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-v2-quarter.png'
+REAR_BAR_EXPORTED 2 pending independent QA
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+
+Blender quit

@@ -1,0 +1,6 @@
+
+> kimorel@0.0.0 format:check /Users/dyalca/Projects/kimorel
+> prettier . --check
+
+Checking formatting...
+All matched files use Prettier code style!

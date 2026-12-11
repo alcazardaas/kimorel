@@ -1,0 +1,73 @@
+..EEEE
+======================================================================
+ERROR: test_full_main_serializes_real_helper_manifest_and_preserves_input_identity (pipeline.tests.test_rear_bar.RearBarTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_rear_bar.py", line 123, in test_full_main_serializes_real_helper_manifest_and_preserves_input_identity
+    out=Path(tmp)/'fresh';context['OUT']=out;context['main']()
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/build_rear_bar.py", line 54, in main
+    protected, rows = s.inputs(), s.selection()
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 48, in selection
+    rows = [r for r in c.inventory() if r['id'] in IDS and correction(r['id'])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 48, in <listcomp>
+    rows = [r for r in c.inventory() if r['id'] in IDS and correction(r['id'])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 29, in correction
+    row = next(r for r in plan()['results'] if r['id'] == exercise)
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 20, in plan
+    c.verify_hashes(c.ROOT, value['sources'])
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog_motion.py", line 56, in verify_hashes
+    raise ValueError('Immutable input changed: ' + relative)
+ValueError: Immutable input changed: scripts/character-v2-rear-bar.mjs
+
+======================================================================
+ERROR: test_independent_consumer_folder_schema_and_repetition_literals_match_real_entrypoint (pipeline.tests.test_rear_bar.RearBarTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_rear_bar.py", line 46, in test_independent_consumer_folder_schema_and_repetition_literals_match_real_entrypoint
+    self.assertEqual((h.selection()[0]['kind'],h.selection()[0]['clip']),('repetition','rep'))
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 48, in selection
+    rows = [r for r in c.inventory() if r['id'] in IDS and correction(r['id'])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 48, in <listcomp>
+    rows = [r for r in c.inventory() if r['id'] in IDS and correction(r['id'])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 29, in correction
+    row = next(r for r in plan()['results'] if r['id'] == exercise)
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 20, in plan
+    c.verify_hashes(c.ROOT, value['sources'])
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog_motion.py", line 56, in verify_hashes
+    raise ValueError('Immutable input changed: ' + relative)
+ValueError: Immutable input changed: scripts/character-v2-rear-bar.mjs
+
+======================================================================
+ERROR: test_invalid_source_plan_refuses_without_fitting (pipeline.tests.test_rear_bar.RearBarTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_rear_bar.py", line 73, in test_invalid_source_plan_refuses_without_fitting
+    original=h.plan()
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 20, in plan
+    c.verify_hashes(c.ROOT, value['sources'])
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog_motion.py", line 56, in verify_hashes
+    raise ValueError('Immutable input changed: ' + relative)
+ValueError: Immutable input changed: scripts/character-v2-rear-bar.mjs
+
+======================================================================
+ERROR: test_original_morphs_exact_segments_grip_shifts_and_unchanged_non_arm_source (pipeline.tests.test_rear_bar.RearBarTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_rear_bar.py", line 49, in test_original_morphs_exact_segments_grip_shifts_and_unchanged_non_arm_source
+    rows=h.selection();self.assertEqual([r['id'] for r in rows],list(h.IDS))
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 48, in selection
+    rows = [r for r in c.inventory() if r['id'] in IDS and correction(r['id'])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 48, in <listcomp>
+    rows = [r for r in c.inventory() if r['id'] in IDS and correction(r['id'])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 29, in correction
+    row = next(r for r in plan()['results'] if r['id'] == exercise)
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/rear_bar.py", line 20, in plan
+    c.verify_hashes(c.ROOT, value['sources'])
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog_motion.py", line 56, in verify_hashes
+    raise ValueError('Immutable input changed: ' + relative)
+ValueError: Immutable input changed: scripts/character-v2-rear-bar.mjs
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.409s
+
+FAILED (errors=4)

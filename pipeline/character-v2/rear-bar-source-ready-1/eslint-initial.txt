@@ -1,0 +1,10 @@
+
+/Users/dyalca/Projects/kimorel/scripts/character-v2-rear-bar-source-proof.mjs
+  92:13  error  Unexpected constant condition                                              no-constant-condition
+  92:13  error  Unexpected constant truthiness on the left-hand side of a `&&` expression  no-constant-binary-expression
+
+/Users/dyalca/Projects/kimorel/scripts/character-v2-rear-bar.test.mjs
+  181:17  error  'structuredClone' is not defined  no-undef
+
+✖ 3 problems (3 errors, 0 warnings)
+

@@ -1,0 +1,14 @@
+✔ original full-domain rejection and deterministic shared construction pass both121 phases (22394.09475ms)
+✔ independent Python canonical joints/equipment agree with JS all121; original source restoration is exact (3241.029708ms)
+✔ real physical checker rejects unchanged/no-placement and excessive bar offset without gate changes (12217.8445ms)
+✔ independent manifest consumer exact selection/source/folder schema refuses copied IDs and dropped bindings (2.792ms)
+﹣ actual native binding and both physical original-source/raw proofs (0.04175ms) # SKIP
+﹣ actual exact independent original/corrected Python source proof (0.031417ms) # SKIP
+ℹ tests 6
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 2
+ℹ todo 0
+ℹ duration_ms 38544.412625

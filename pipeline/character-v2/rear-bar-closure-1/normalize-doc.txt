@@ -1,0 +1,1 @@
+docs/architecture/character-v2-rear-bar-contact-actual.md 23ms

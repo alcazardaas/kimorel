@@ -1,0 +1,8 @@
+SELF_CONTAINED pipeline/character-v2/catalog-v2-rear-bar-1/character.glb
+SELF_CONTAINED pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat.glb
+SELF_CONTAINED pipeline/character-v2/catalog-v2-rear-bar-1/barbell-back-squat-prepatch.glb
+SELF_CONTAINED assets/exercises/barbell-back-squat.glb
+SELF_CONTAINED pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning.glb
+SELF_CONTAINED pipeline/character-v2/catalog-v2-rear-bar-1/barbell-good-morning-prepatch.glb
+SELF_CONTAINED assets/exercises/barbell-good-morning.glb
+PASS 7

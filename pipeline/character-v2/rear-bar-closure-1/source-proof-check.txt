@@ -1,0 +1,26 @@
+REAR_BAR_SOURCE_PROOF {
+  schema: 'kimorel.rear-bar-source-proof/v1',
+  results: [
+    {
+      id: 'barbell-back-squat',
+      samples: 121,
+      sha256: '3dee066cc2210ee57d6044d7a748f72d8004c4fa0afd6472ff7cdf9cced85c3b',
+      maximumJointErrorMeters: 7.758026875154597e-7,
+      maximumRotationDeficit: 5.495603971894525e-14,
+      maximumSegmentErrorMeters: 2.1880355161041365e-7,
+      maximumOriginalMorphError: 2.2067565616512574e-7
+    },
+    {
+      id: 'barbell-good-morning',
+      samples: 121,
+      sha256: '04664f7f2cc9a5a56a0da39a531ccacf617073e75557419548ae1f165b902d1b',
+      maximumJointErrorMeters: 7.704867943353514e-7,
+      maximumRotationDeficit: 5.417888360170764e-14,
+      maximumSegmentErrorMeters: 2.1880355161041365e-7,
+      maximumOriginalMorphError: 2.611505295901928e-7
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

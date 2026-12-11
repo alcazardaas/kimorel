@@ -1,0 +1,202 @@
+{
+  "schema": "kimorel.rear-bar-qa/v1",
+  "results": [
+    {
+      "id": "barbell-back-squat",
+      "status": "actual-engineering-pass",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000131044988387,
+        "upper": 0.00792793893366483,
+        "feasible": true
+      },
+      "minimumSkinY": 1.3104498838671652e-7,
+      "edgeRatio": 4.978082751286636,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177630882697756
+      },
+      "maximumGripDrift": 3.611740786154566e-7,
+      "maximumHandGap": 0.00005400331420218896,
+      "minimumShaftClearance": 0.001553266633179215,
+      "minimumPlateClearance": 0.16428677830101696,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.016000265464247692,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 0.950396146774292,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 4.0467938522414926e-7,
+      "supports": {
+        "left": {
+          "minimumY": 1.3104498838671652e-7,
+          "maximumY": 4.14843269872997e-7
+        },
+        "right": {
+          "minimumY": 0.00007177150608094623,
+          "maximumY": 0.00007206106633517
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.32,
+          "maxMeters": 0.42,
+          "mode": "travel",
+          "maximum": 0.360000117533291
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 3.053864150448504e-7,
+      "maximumLoadSourceError": 1.2060260799751088e-7,
+      "core": {
+        "id": "barbell-back-squat",
+        "sha256": "3dee066cc2210ee57d6044d7a748f72d8004c4fa0afd6472ff7cdf9cced85c3b",
+        "samples": 121,
+        "source": "assets/exercises/barbell-back-squat.glb",
+        "sourceSha256": "accbdd668613c4263d8f75ac6e5dee78682e038267842483f2abf1932817fbb6",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 7.769751592364318e-7,
+        "rotationError": 5.266792335589798e-9,
+        "morphError": 8.832823714111093e-8,
+        "loopErrorMeters": 7.414213449946892e-8,
+        "movementMeters": 0.396952139068287,
+        "angularMovementRadians": 1.2241878875810368,
+        "edgeRatio": 4.978082751286636,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177630882697756
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "377d22d3c4d20a56c23de8ea842fa74d2af7976c39468d16a0d42f4df6934413",
+        "beforeSha256": "492b824ea57fd6aceb02f75e2748b44eba5f3d93f298d0be5194a854920fa4d8",
+        "afterSha256": "3dee066cc2210ee57d6044d7a748f72d8004c4fa0afd6472ff7cdf9cced85c3b"
+      }
+    },
+    {
+      "id": "barbell-good-morning",
+      "status": "actual-engineering-pass",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000179093741627,
+        "upper": 0.007927958900506089,
+        "feasible": true
+      },
+      "minimumSkinY": 1.7909374162676517e-7,
+      "edgeRatio": 4.978082751286636,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177630882697756
+      },
+      "maximumGripDrift": 3.8857591429832315e-7,
+      "maximumHandGap": 0.000054109467294949365,
+      "minimumShaftClearance": 0.0015531413608341326,
+      "minimumPlateClearance": 0.14628818168303048,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.01600032101494263,
+      "maximumSupportGap": 0,
+      "maximumPropPenetration": 0,
+      "minimumLoadGround": 1.1643242502212525,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 3.756986897279768e-7,
+      "supports": {
+        "left": {
+          "minimumY": 1.7909374162676517e-7,
+          "maximumY": 3.9597278608284603e-7
+        },
+        "right": {
+          "minimumY": 0.00007181856439087905,
+          "maximumY": 0.00007204109949391149
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "chest",
+          "axis": 2,
+          "minMeters": 0.06,
+          "maxMeters": 0.2,
+          "mode": "travel",
+          "maximum": 0.07265562072817142
+        },
+        {
+          "bone": "pelvis",
+          "axis": 1,
+          "minMeters": 0.07,
+          "maxMeters": 0.09,
+          "mode": "travel",
+          "maximum": 0.08000004499268054
+        }
+      ],
+      "failures": [],
+      "maximumDigitMatrixError": 3.053864150448504e-7,
+      "maximumLoadSourceError": 1.2117484490814512e-7,
+      "core": {
+        "id": "barbell-good-morning",
+        "sha256": "04664f7f2cc9a5a56a0da39a531ccacf617073e75557419548ae1f165b902d1b",
+        "samples": 121,
+        "source": "assets/exercises/barbell-good-morning.glb",
+        "sourceSha256": "1a9fa52ac280e85caafa85a5c3b8fd2d0fac97aeff70462080dc4039ecd22c0e",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 7.568323360030812e-7,
+        "rotationError": 6.264830765267959e-9,
+        "morphError": 8.76954703299404e-8,
+        "loopErrorMeters": 7.414213449946892e-8,
+        "movementMeters": 0.36520357519178237,
+        "angularMovementRadians": 1.111096281996158,
+        "edgeRatio": 4.978082751286636,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177630882697756
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "2a8414b52ffe7d2e4b2d931a6f9a12cd0f9b1fd6af401668d40adff9fbfbe1b8",
+        "beforeSha256": "6e6e1a4460db7c5b416adf9c41d9a5f5a86b8cb2f5ebb9016f6f4ff561bc932b",
+        "afterSha256": "04664f7f2cc9a5a56a0da39a531ccacf617073e75557419548ae1f165b902d1b"
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
