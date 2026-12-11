@@ -1,0 +1,2 @@
+STATIONARY_BACK_PLAN straight-leg-raise complete-trigonometric-torso-interval-root-midpoint root 0.0025821545717829397 0.0025821545717829397 floor -0.007893280055665594 edge 3.9422263396592223 failures []
+STATIONARY_BACK_PLAN supine-heel-slide complete-trigonometric-torso-interval-root-midpoint root 0.0025841264846023964 0.0025841264846023964 floor -0.007903730641841921 edge 4.299208214614315 failures []

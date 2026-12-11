@@ -1,0 +1,16 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: No complete pitched whole-skin/support root interval {"id":"straight-leg-raise","spineX":-0.09718323702122778,"lower":0.0025345204014087285,"upper":0.0024363054116094546,"low":{"frame":99,"vertex":14170,"point":[0.10901676337288223,-0.010514520401408729,0.010569102248014474]},"supports":[{"bone":"pelvis","patch":"sacrum","from":0,"to":1,"vertices":126,"samples":121,"minimumY":-0.005343011487332471,"maximumY":-0.002482644118660244,"driftMeters":0.0028603673686722272},{"bone":"chest","patch":"back","from":0,"to":1,"vertices":15,"samples":121,"minimumY":0.0055436945883905455,"maximumY":0.0055436945883905455,"driftMeters":0}]}
+    at derive (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-stationary-back.mjs:129:3)
+    at async file:///Users/dyalca/Projects/kimorel/[eval1]:2:30 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

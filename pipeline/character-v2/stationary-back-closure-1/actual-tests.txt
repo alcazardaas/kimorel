@@ -1,0 +1,17 @@
+✔ shared consumer rejects missing source, wrong IDs, placement, clips and inventory (3.7275ms)
+✔ complete121 original witnesses and all-skin trigonometric intervals independently reproduce (18888.977458ms)
+✔ Python canonical/sourceJS agree121 phases, original morphs/segments and reversible source adjustment (2410.633625ms)
+✔ wrong placements reach unchanged full-skin/back gates for both IDs (6516.438041ms)
+✔ sliding bone and skin trajectory predicates independently reject corrupted heel motion (3331.475084ms)
+✔ actual native binding/raw/source/morph/full121physical gates for both IDs (4547.064125ms)
+✔ actual body byte boundary rejects JSON and POSITION corruptions (408.450917ms)
+✔ actual animated root corruptions reach physical penetration/support rejection (4512.10275ms)
+✔ actual animated morph corruption rejects ORIGINAL envelopes before root/IK (2212.679917ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42932.145542

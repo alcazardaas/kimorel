@@ -1,0 +1,54 @@
+00:22.164  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+08:52:54 | INFO: Starting glTF 2.0 export
+08:52:54 | INFO: Extracting primitive: Sphere
+08:52:54 | INFO: Primitives created: 1
+08:52:54 | INFO: Finished glTF 2.0 export in 0.6055963039398193 s
+00:24.209  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+
+08:52:56 | INFO: Starting glTF 2.0 export
+08:52:56 | INFO: Extracting primitive: Sphere
+08:52:56 | INFO: Primitives created: 1
+08:52:56 | INFO: Finished glTF 2.0 export in 0.5997598171234131 s
+
+08:52:57 | INFO: Data are loaded, start creating Blender stuff
+08:52:57 | INFO: Blender create Mesh node neutral-human-skin
+08:52:57 | INFO: glTF import finished in 0.03s
+08:52:57 | INFO: Data are loaded, start creating Blender stuff
+08:52:57 | INFO: Blender create Mesh node Sphere
+08:52:57 | INFO: glTF import finished in 0.14s
+08:52:57 | INFO: Data are loaded, start creating Blender stuff
+08:52:57 | INFO: Blender create Mesh node neutral-human-skin
+08:52:57 | INFO: glTF import finished in 0.03s
+00:27.781  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/straight-leg-raise-v1-front.png'
+00:28.986  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/straight-leg-raise-v1-side.png'
+00:30.167  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/straight-leg-raise-v1-quarter.png'
+08:53:01 | INFO: Data are loaded, start creating Blender stuff
+08:53:01 | INFO: Blender create Mesh node Sphere
+08:53:01 | INFO: glTF import finished in 0.14s
+00:31.423  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/straight-leg-raise-v2-front.png'
+00:32.653  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/straight-leg-raise-v2-side.png'
+00:33.895  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/straight-leg-raise-v2-quarter.png'
+08:53:04 | INFO: Data are loaded, start creating Blender stuff
+08:53:04 | INFO: Blender create Mesh node neutral-human-skin
+08:53:04 | INFO: glTF import finished in 0.03s
+08:53:04 | INFO: Data are loaded, start creating Blender stuff
+08:53:04 | INFO: Blender create Mesh node Sphere
+08:53:05 | INFO: glTF import finished in 0.12s
+08:53:05 | INFO: Data are loaded, start creating Blender stuff
+08:53:05 | INFO: Blender create Mesh node neutral-human-skin
+08:53:05 | INFO: glTF import finished in 0.03s
+00:35.302  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/supine-heel-slide-v1-front.png'
+00:36.499  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/supine-heel-slide-v1-side.png'
+00:37.752  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/supine-heel-slide-v1-quarter.png'
+08:53:08 | INFO: Data are loaded, start creating Blender stuff
+08:53:08 | INFO: Blender create Mesh node Sphere
+08:53:08 | INFO: glTF import finished in 0.13s
+00:39.015  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/supine-heel-slide-v2-front.png'
+00:40.844  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/supine-heel-slide-v2-side.png'
+00:42.068  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-stationary-back-1/supine-heel-slide-v2-quarter.png'
+STATIONARY_BACK_EXPORTED 2 pending independent QA
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+
+Blender quit

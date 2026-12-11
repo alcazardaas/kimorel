@@ -1,0 +1,28 @@
+STATIONARY_BACK_SOURCE_PROOF {
+  schema: 'kimorel.stationary-back-source-proof/v1',
+  results: [
+    {
+      id: 'straight-leg-raise',
+      samples: 121,
+      sha256: 'a2461b1acfcf9fef3c24baea619a53ba231815ee8f5d329d825e487642ed320a',
+      maximumJointErrorMeters: 6.481807386477277e-7,
+      maximumRotationDeficit: 7.438494264988549e-14,
+      maximumSegmentErrorMeters: 2.3489478084837145e-7,
+      maximumOriginalMorphError: 1.223586374998753e-7,
+      maximumPinnedAnkleErrorMeters: 0
+    },
+    {
+      id: 'supine-heel-slide',
+      samples: 121,
+      sha256: 'd1314f71ad601567ccbf483b9c9744a9e3d6541ab004432b3743d04a839ab222',
+      maximumJointErrorMeters: 3.7932016975541004e-7,
+      maximumRotationDeficit: 9.281464485866309e-14,
+      maximumSegmentErrorMeters: 2.2060607424156942e-7,
+      maximumOriginalMorphError: 1.2588342157560106e-7,
+      maximumPinnedAnkleErrorMeters: 3.6068479899324837e-7
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

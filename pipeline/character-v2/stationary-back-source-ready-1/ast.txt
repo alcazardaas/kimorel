@@ -1,0 +1,3 @@
+AST_PASS pipeline/character-v2/stationary_back.py
+AST_PASS pipeline/character-v2/build_stationary_back.py
+AST_PASS pipeline/tests/test_stationary_back.py

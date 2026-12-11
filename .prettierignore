@@ -195,3 +195,7 @@ pipeline/character-v2/catalog-v2-superman-1/qa-report.json
 pipeline/character-v2/catalog-v2-supine-1/manifest.json
 pipeline/character-v2/catalog-v2-supine-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-supine-1/qa-report.json
+
+# Preserve stationary-back native proof and observed actual QA serialization.
+pipeline/character-v2/catalog-v2-stationary-back-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-stationary-back-1/qa-report.json

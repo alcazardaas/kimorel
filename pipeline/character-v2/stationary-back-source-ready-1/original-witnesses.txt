@@ -1,0 +1,102 @@
+[
+  {
+    "id": "straight-leg-raise",
+    "originalInterval": {
+      "lower": 0.00504561116768487,
+      "upper": -0.013789455941480837,
+      "rootY": null,
+      "budgetMeters": 0.08
+    },
+    "infeasiblePhases": 121,
+    "minimumSkinY": -0.01304561116768487,
+    "supports": [
+      {
+        "bone": "pelvis",
+        "patch": "sacrum",
+        "from": 0,
+        "to": 1,
+        "vertices": 126,
+        "samples": 121,
+        "minimumY": -0.006538459015359077,
+        "maximumY": -0.004724655507586771,
+        "driftMeters": 0.001813803507772306
+      },
+      {
+        "bone": "chest",
+        "patch": "back",
+        "from": 0,
+        "to": 1,
+        "vertices": 15,
+        "samples": 121,
+        "minimumY": 0.021789455941480837,
+        "maximumY": 0.021789455941480837,
+        "driftMeters": 0
+      }
+    ],
+    "low": {
+      "frame": 99,
+      "vertex": 14170,
+      "point": [
+        0.10901676337288223,
+        -0.01304561116768487,
+        0.008473600185648966
+      ]
+    }
+  },
+  {
+    "id": "supine-heel-slide",
+    "originalInterval": {
+      "lower": 0.005196458653044989,
+      "upper": -0.013789455941480837,
+      "rootY": null,
+      "budgetMeters": 0.08
+    },
+    "infeasiblePhases": 121,
+    "minimumSkinY": -0.013196458653044989,
+    "supports": [
+      {
+        "bone": "chest",
+        "patch": "back",
+        "from": 0,
+        "to": 1,
+        "vertices": 15,
+        "samples": 121,
+        "minimumY": 0.021789455941480837,
+        "maximumY": 0.021789455941480837,
+        "driftMeters": 0
+      },
+      {
+        "bone": "right_foot",
+        "patch": "sole:right_foot",
+        "from": 0,
+        "to": 1,
+        "vertices": 577,
+        "samples": 121,
+        "minimumY": 7.172504130101981e-05,
+        "maximumY": 7.172504130101981e-05,
+        "driftMeters": 0
+      },
+      {
+        "bone": "left_foot",
+        "patch": "sole:left_foot",
+        "from": 0,
+        "to": 1,
+        "sliding": true,
+        "vertices": 573,
+        "samples": 121,
+        "minimumY": 7.587913618094244e-08,
+        "maximumY": 1.4754398320465656e-07,
+        "driftMeters": 7.166484702371412e-08
+      }
+    ],
+    "low": {
+      "frame": 0,
+      "vertex": 17249,
+      "point": [
+        -0.10881765911025797,
+        -0.013196458653044989,
+        0.0028679694598397346
+      ]
+    }
+  }
+]
