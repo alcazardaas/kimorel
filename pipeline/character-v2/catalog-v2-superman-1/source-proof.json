@@ -1,0 +1,13 @@
+{
+  "schema": "kimorel.superman-source-proof/v1",
+  "id": "superman",
+  "samples": 121,
+  "sha256": "6451e1462b001130fd959b008ff7c1b3e493c6d71381972d4873e58198fcf508",
+  "maximumJointErrorMeters": 3.946027332344954e-7,
+  "maximumRotationDeficit": 1.220135104063047e-13,
+  "maximumSegmentErrorMeters": 1.9690707520059192e-7,
+  "maximumOriginalMorphError": 0,
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

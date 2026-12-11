@@ -1,0 +1,17 @@
+✔ exact23floor IDs retain family partition and reject unsupported standing cases (1.124708ms)
+✔ bird-dog support switches by original phase; no universal flat feet are added (0.346166ms)
+✔ upper paired foot is not classified as ground and sliding foot remains explicit (0.279083ms)
+✔ v1 coordinate boxes cannot select or silently alter v2 anatomical patch identities (0.613958ms)
+✔ articulated bridge and tilt support upper thorax rather than imposing mid-back contact (0.097042ms)
+✔ nine actual floor exports preserve source motion and declared phase-aware surfaces (717338.284625ms)
+✔ removing the declared root from an actual export exposes its floating palms (1148.011ms)
+✔ declared root offset cannot be omitted from independent source evidence (1393.118583ms)
+✔ another grounded quadruped cannot masquerade as bird-dog phase choreography (1510.862458ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 721531.229167

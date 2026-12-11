@@ -1,0 +1,75 @@
+/** Rigid source placement: preserve every relative joint and original morph envelope. */
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { Quaternion, Vector3 } from 'three';
+import { virtualRetarget, meshEdges } from './character-v2-virtual-retarget.mjs';
+import { contractFor, anatomicalPatches } from './character-v2-floor-contracts.mjs';
+export const id = 'superman';
+export const datum = new Vector3(0, -0.008360867388546467, 0);
+export function placement(rootY, pitch) {
+  assert(Number.isFinite(rootY) && Math.abs(rootY) < 0.08);
+  assert(Number.isFinite(pitch) && Math.abs(pitch) < 0.01);
+  return new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), pitch);
+}
+export function adjustSource(g, { rootY, pitch }) {
+  const p = g.scene.position.clone(), q = g.scene.quaternion.clone();
+  g.scene.quaternion.premultiply(placement(rootY, pitch));
+  g.scene.position.applyQuaternion(placement(rootY, pitch)).y += rootY;
+  g.scene.updateMatrixWorld(true);
+  return () => { g.scene.position.copy(p); g.scene.quaternion.copy(q); g.scene.updateMatrixWorld(true); };
+}
+export async function supermanVirtual(rootY = 0, pitch = 0) {
+  const v = await virtualRetarget(id), base = v.sample;
+  const q = placement(rootY, pitch);
+  v.sample = time => {
+    v.actual.scene.position.set(0,0,0); v.actual.scene.quaternion.identity();
+    const points = base(time);
+    // Canonical source transform precedes the existing retarget datum.
+    v.actual.scene.quaternion.copy(q);
+    v.actual.scene.position.copy(datum).sub(datum.clone().applyQuaternion(q));
+    v.actual.scene.position.y += rootY;
+    v.actual.scene.updateMatrixWorld(true); v.mesh.skeleton.update();
+    return points.map(p => p.sub(datum).applyQuaternion(q).add(datum).add(new Vector3(0,rootY,0)));
+  };
+  return v;
+}
+export async function measure(v) {
+  const profiles=JSON.parse(await readFile('pipeline/character/motion-profiles.json'));
+  const contract=contractFor(id,profiles[id]);
+  assert.deepEqual(contract.rules.map(r=>r.patch), ['pelvisFront']);
+  assert.equal(contract.paired.length,0);assert.equal(contract.sliding.length,0);
+  const patch=anatomicalPatches(v.mesh,contract).pelvisFront, edges=meshEdges(v.mesh);
+  let minimumSkinY=Infinity, minimumSupport=Infinity, maximumSupport=-Infinity, edgeRatio=0;
+  let low=null, high=null;
+  try { for(let f=0;f<=120;f++) {
+    const points=v.sample(f/30);
+    for(let i=0;i<points.length;i++) if(points[i].y<minimumSkinY){minimumSkinY=points[i].y;low={frame:f,vertex:i,point:points[i].toArray()};}
+    const witness=patch.reduce((a,b)=>points[a].y<points[b].y?a:b), y=points[witness].y;
+    minimumSupport=Math.min(minimumSupport,y);
+    if(y>maximumSupport){maximumSupport=y;high={frame:f,vertex:witness,point:points[witness].toArray()};}
+    for(const {pair,rest} of edges)edgeRatio=Math.max(edgeRatio,points[pair[0]].distanceTo(points[pair[1]])/rest);
+  }} finally {v.close();}
+  const lower=-0.008-minimumSkinY, upper=0.008-maximumSupport;
+  const failures=[];
+  if(minimumSkinY < -0.008)failures.push('Whole-skin floor penetration');
+  if(minimumSupport < -0.008 || maximumSupport > 0.008)failures.push('Original pelvisFront support');
+  if(maximumSupport-minimumSupport>=0.008)failures.push('Original support vertical drift');
+  if(edgeRatio>6)failures.push('Whole-mesh 6x deformation');
+  return {id,samples:121,edges:edges.length,patchVertices:patch.length,minimumSkinY,minimumSupport,maximumSupport,edgeRatio,rootInterval:{lower,upper},low,high,failures};
+}
+export async function derive() {
+  const original=await measure(await supermanVirtual());
+  assert(original.rootInterval.lower>original.rootInterval.upper,'Original conflict absent');
+  const low=new Vector3(...original.low.point).sub(datum),high=new Vector3(...original.high.point).sub(datum);
+  const d=high.sub(low), radius=Math.hypot(d.y,d.z);
+  // One exact rigid-pitch solve: original limiting witness separation targets15mm,
+  // leaving1mm for full-domain validation; no search, threshold or patch fitting.
+  const pitch=Math.atan2(-d.z,d.y)-Math.acos(0.015/radius);
+  placement(0,pitch);
+  const rotated=await measure(await supermanVirtual(0,pitch));
+  const reserve=0.00002,lower=rotated.rootInterval.lower+reserve,upper=rotated.rootInterval.upper-reserve;
+  assert(lower<upper,'Rigid witness solve does not satisfy complete domain');
+  const rootY=(lower+upper)/2;
+  const actual=await measure(await supermanVirtual(rootY,pitch));assert.deepEqual(actual.failures,[]);
+  return {schema:'kimorel.superman-construction/v1',id,rootY,pitch,rootInterval:{lower,upper},original,rotated,...actual,status:'virtual-preflight-pass-not-exported',morphReference:'original-canonical-before-placement',selection:'one rigid witness-separation solve to15mm, then midpoint complete121-phase whole-skin/pelvisFront root interval with20micrometre reserve; not anatomy/minimality approval'};
+}

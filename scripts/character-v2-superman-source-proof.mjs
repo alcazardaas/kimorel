@@ -1,0 +1,130 @@
+/** Independent actual reimport vs original/corrected canonical Python frames. */
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { AnimationMixer, LoopOnce, Quaternion, Vector3 } from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { folder, validateBinding } from './character-v2-superman-qa.mjs';
+import { datum } from './character-v2-superman.mjs';
+await validateBinding();
+const source = JSON.parse(
+  execFileSync(
+    'python3',
+    [
+      '-c',
+      "import importlib.util,json;s=importlib.util.spec_from_file_location('r','pipeline/character-v2/superman_contact.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m);print(json.dumps({'old':m.CANONICAL_FRAMES('superman'),'new':m.frames('superman')}))",
+    ],
+    { encoding: 'utf8', maxBuffer: 4 * 1024 * 1024 },
+  ),
+);
+const bytes = await readFile(folder + 'superman.glb'),
+  g = await new GLTFLoader().parseAsync(
+    bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength),
+    '',
+  );
+const neutralBytes = await readFile(folder + 'character.glb'),
+  neutral = await new GLTFLoader().parseAsync(
+    neutralBytes.buffer.slice(
+      neutralBytes.byteOffset,
+      neutralBytes.byteOffset + neutralBytes.byteLength,
+    ),
+    '',
+  );
+neutral.scene.updateMatrixWorld(true);
+const rest = new Map(
+  neutral.scene
+    .getObjectsByProperty('isBone', true)
+    .map((b) => [b.name, b.getWorldQuaternion(new Quaternion())]),
+);
+assert.equal(g.animations.length, 1);
+assert.equal(g.animations[0].name, 'rep');
+assert.equal(g.animations[0].duration, 4);
+const mixer = new AnimationMixer(g.scene),
+  a = mixer.clipAction(g.animations[0]).setLoop(LoopOnce, 1),
+  mesh = g.scene.getObjectsByProperty('isSkinnedMesh', true)[0];
+a.clampWhenFinished = true;
+a.play();
+let maximumJointErrorMeters = 0,
+  maximumRotationDeficit = 0,
+  maximumSegmentErrorMeters = 0,
+  maximumOriginalMorphError = 0;
+try {
+  for (let f = 0; f <= 120; f++) {
+    a.paused = false;
+    a.enabled = true;
+    mixer.setTime(f / 30);
+    g.scene.updateMatrixWorld(true);
+    for (const [name, j] of Object.entries(source.new[f].joints)) {
+      const b = g.scene.getObjectByName(name);
+      assert(b);
+      maximumJointErrorMeters = Math.max(
+        maximumJointErrorMeters,
+        b
+          .getWorldPosition(new Vector3())
+          .distanceTo(new Vector3(...j.position).add(datum)),
+      );
+      const q = b
+        .getWorldQuaternion(new Quaternion())
+        .multiply(rest.get(name).clone().invert())
+        .normalize();
+      maximumRotationDeficit = Math.max(
+        maximumRotationDeficit,
+        1 - Math.abs(q.dot(new Quaternion(...j.rotation).normalize())),
+      );
+      if (
+        b.parent?.isBone &&
+        name !== 'pelvis' &&
+        source.old[f].joints[b.parent.name]
+      ) {
+        const original = source.old[f].joints;
+        maximumSegmentErrorMeters = Math.max(
+          maximumSegmentErrorMeters,
+          Math.abs(
+            b
+              .getWorldPosition(new Vector3())
+              .distanceTo(b.parent.getWorldPosition(new Vector3())) -
+              new Vector3(...original[name].position).distanceTo(
+                new Vector3(...original[b.parent.name].position),
+              ),
+          ),
+        );
+      }
+    }
+    for (const [name, weight] of Object.entries(source.old[f].morphWeights)) {
+      assert.equal(source.new[f].morphWeights[name], weight);
+      maximumOriginalMorphError = Math.max(
+        maximumOriginalMorphError,
+        Math.abs(
+          mesh.morphTargetInfluences[mesh.morphTargetDictionary[name]] - weight,
+        ),
+      );
+    }
+  }
+} finally {
+  mixer.stopAllAction();
+  mixer.uncacheRoot(g.scene);
+}
+assert(maximumJointErrorMeters < 2e-5);
+assert(maximumRotationDeficit < 2e-5);
+assert(maximumSegmentErrorMeters < 2e-5);
+assert(maximumOriginalMorphError < 2e-5);
+const report = {
+  schema: 'kimorel.superman-source-proof/v1',
+  id: 'superman',
+  samples: 121,
+  sha256: createHash('sha256').update(bytes).digest('hex'),
+  maximumJointErrorMeters,
+  maximumRotationDeficit,
+  maximumSegmentErrorMeters,
+  maximumOriginalMorphError,
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false,
+};
+const file = folder + 'source-proof.json';
+if (process.argv.includes('--check'))
+  assert.deepEqual(JSON.parse(await readFile(file)), report);
+else
+  await writeFile(file, JSON.stringify(report, null, 2) + '\n', { flag: 'wx' });
+console.log('SUPERMAN_SOURCE_PROOF', report);

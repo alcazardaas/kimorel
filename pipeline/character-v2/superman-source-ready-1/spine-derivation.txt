@@ -1,0 +1,145 @@
+{
+  "schema": "kimorel.superman-construction/v1",
+  "id": "superman",
+  "rootY": -0.019546338179897767,
+  "pitch": -0.0014555563478073183,
+  "rootInterval": {
+    "lower": -0.000499115376863762,
+    "upper": 0.0004991145758898663
+  },
+  "original": {
+    "id": "superman",
+    "samples": 121,
+    "edges": 78222,
+    "patchVertices": 72,
+    "minimumSkinY": 0.010858957170365056,
+    "minimumSupport": 0.024339517022549568,
+    "maximumSupport": 0.027054650618373585,
+    "edgeRatio": 5.218150406875833,
+    "rootInterval": {
+      "lower": -0.018858957170365058,
+      "upper": -0.019054650618373584
+    },
+    "low": {
+      "frame": 0,
+      "vertex": 1402,
+      "point": [
+        -0.2468786241946625,
+        0.010858957170365056,
+        0.9850546693947475
+      ]
+    },
+    "high": {
+      "frame": 120,
+      "vertex": 14631,
+      "point": [
+        0.0004144453840351079,
+        0.027054650618373585,
+        0.0145322688469306
+      ]
+    },
+    "failures": [
+      "Original pelvisFront support"
+    ]
+  },
+  "differential": {
+    "id": "superman",
+    "samples": 121,
+    "edges": 78222,
+    "patchVertices": 72,
+    "minimumSkinY": 0.010777320917915308,
+    "minimumSupport": 0.02434017446474409,
+    "maximumSupport": 0.027055161199319177,
+    "edgeRatio": 5.2181504069779265,
+    "rootInterval": {
+      "lower": -0.018777320917915306,
+      "upper": -0.019055161199319177
+    },
+    "low": {
+      "frame": 0,
+      "vertex": 440,
+      "point": [
+        0.2468786244084706,
+        0.010777320917915308,
+        0.9863577257827321
+      ]
+    },
+    "high": {
+      "frame": 120,
+      "vertex": 14631,
+      "point": [
+        0.0004144453840351079,
+        0.027055161199319177,
+        0.01453189199080268
+      ]
+    },
+    "failures": [
+      "Original pelvisFront support"
+    ]
+  },
+  "derivative": 0.8214683339533707,
+  "rotated": {
+    "id": "superman",
+    "samples": 121,
+    "edges": 78222,
+    "patchVertices": 72,
+    "minimumSkinY": 0.012045453265498142,
+    "minimumSupport": 0.02432995549603433,
+    "maximumSupport": 0.02704722309429739,
+    "edgeRatio": 5.218150405390309,
+    "rootInterval": {
+      "lower": -0.020045453265498142,
+      "upper": -0.01904722309429739
+    },
+    "low": {
+      "frame": 0,
+      "vertex": 1402,
+      "point": [
+        -0.24687862416452533,
+        0.012045453265498142,
+        0.9852441638402889
+      ]
+    },
+    "high": {
+      "frame": 120,
+      "vertex": 14631,
+      "point": [
+        0.0004144453840351079,
+        0.02704722309429739,
+        0.014537759978366947
+      ]
+    },
+    "failures": [
+      "Original pelvisFront support"
+    ]
+  },
+  "samples": 121,
+  "edges": 78222,
+  "patchVertices": 72,
+  "minimumSkinY": -0.007500884623136238,
+  "minimumSupport": 0.0047836174617681545,
+  "maximumSupport": 0.007500885424110134,
+  "edgeRatio": 5.218150466406829,
+  "low": {
+    "frame": 0,
+    "vertex": 1402,
+    "point": [
+      -0.24687862416452552,
+      -0.007500884623136238,
+      0.9852441638402888
+    ]
+  },
+  "high": {
+    "frame": 120,
+    "vertex": 14631,
+    "point": [
+      0.0004144453840351079,
+      0.007500885424110134,
+      0.014537759978366947
+    ]
+  },
+  "failures": [],
+  "status": "virtual-preflight-pass-not-exported",
+  "morphReference": "original-canonical-before-placement",
+  "selection": "one spine differential witness-separation solve to15mm, then midpoint complete121-phase whole-skin/pelvisFront root interval with20micrometre reserve; not anatomy/minimality approval"
+}

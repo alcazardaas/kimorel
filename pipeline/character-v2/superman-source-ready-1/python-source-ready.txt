@@ -1,0 +1,6 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 2.394s
+
+OK
+SUPERMAN_EXPORTED 1 pending independent QA

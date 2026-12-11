@@ -1,0 +1,1 @@
+PASS 242 hashcomparisons; prior76assets18reports unchanged; native13files58bindings exact; source-ready77identities unchanged; fourGLBs self-contained

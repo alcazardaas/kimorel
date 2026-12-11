@@ -1,0 +1,16 @@
+✔ native consumer rejects copied IDs, missing causal bindings and changed corrections (3.172542ms)
+✔ complete121 original conflict and independently rederived spine/root placement (5273.735542ms)
+✔ Python canonical/source JS agree across121 phases with original morphs and exact segments (1205.491667ms)
+✔ wrong root reaches unchanged whole-skin/support physical rejection (2819.485625ms)
+﹣ actual native binding/raw/source/morph/full121 physical gates (0.359583ms) # SKIP
+﹣ actual native-byte boundary independently rejects JSON and POSITION changes (0.042167ms) # SKIP
+﹣ actual animated root corruption reaches unchanged penetration and support gates (0.0395ms) # SKIP
+﹣ actual animated hip morph corruption is rejected against ORIGINAL pre-IK envelope, not recomputed IK (0.030792ms) # SKIP
+ℹ tests 8
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 4
+ℹ todo 0
+ℹ duration_ms 9368.148042

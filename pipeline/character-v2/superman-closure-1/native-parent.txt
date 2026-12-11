@@ -1,0 +1,30 @@
+08:30.024  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+23:18:21 | INFO: Starting glTF 2.0 export
+23:18:21 | INFO: Extracting primitive: Sphere
+23:18:21 | INFO: Primitives created: 1
+23:18:21 | INFO: Finished glTF 2.0 export in 0.5543529987335205 s
+
+23:18:21 | INFO: Data are loaded, start creating Blender stuff
+23:18:21 | INFO: Blender create Mesh node neutral-human-skin
+23:18:21 | INFO: glTF import finished in 0.03s
+23:18:21 | INFO: Data are loaded, start creating Blender stuff
+23:18:21 | INFO: Blender create Mesh node Sphere
+23:18:22 | INFO: glTF import finished in 0.12s
+23:18:22 | INFO: Data are loaded, start creating Blender stuff
+23:18:22 | INFO: Blender create Mesh node neutral-human-skin
+23:18:22 | INFO: glTF import finished in 0.03s
+08:33.286  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-superman-1/superman-v1-front.png'
+08:34.345  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-superman-1/superman-v1-side.png'
+08:35.450  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-superman-1/superman-v1-quarter.png'
+23:18:25 | INFO: Data are loaded, start creating Blender stuff
+23:18:25 | INFO: Blender create Mesh node Sphere
+23:18:25 | INFO: glTF import finished in 0.11s
+08:36.564  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-superman-1/superman-v2-front.png'
+08:37.633  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-superman-1/superman-v2-side.png'
+08:38.757  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-superman-1/superman-v2-quarter.png'
+SUPERMAN_EXPORTED 1 pending independent QA
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+
+Blender quit

@@ -1,0 +1,3 @@
+AST_PASS pipeline/character-v2/superman_contact.py
+AST_PASS pipeline/character-v2/build_superman_contact.py
+AST_PASS pipeline/tests/test_superman_contact.py

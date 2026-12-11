@@ -1,0 +1,80 @@
+{
+  "schema": "kimorel.superman-qa/v1",
+  "results": [
+    {
+      "id": "superman",
+      "samples": 121,
+      "edges": 78222,
+      "patchVertices": 72,
+      "chestTravel": 0.12000010891146519,
+      "minimumSkinY": -0.007501175774229227,
+      "minimumSupport": 0.004783578644288196,
+      "maximumSupport": 0.007500847306820339,
+      "edgeRatio": 5.218147014546996,
+      "rootInterval": {
+        "lower": -0.0004988242257707729,
+        "upper": 0.0004991526931796613
+      },
+      "low": {
+        "frame": 120,
+        "vertex": 1402,
+        "point": [
+          -0.24687876517593083,
+          -0.007501175774229227,
+          0.9852443539425209
+        ]
+      },
+      "high": {
+        "frame": 0,
+        "vertex": 14631,
+        "point": [
+          0.00041444482889902866,
+          0.007500847306820339,
+          0.014537715962411268
+        ]
+      },
+      "failures": [],
+      "core": {
+        "id": "superman",
+        "sha256": "6451e1462b001130fd959b008ff7c1b3e493c6d71381972d4873e58198fcf508",
+        "samples": 121,
+        "source": "assets/exercises/superman.glb",
+        "sourceSha256": "11b0b6b94e4f99a5bf19118eeab54ddb25759fcffb145fb23cf683f4311e951b",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 4.3092713851418876e-7,
+        "rotationError": 6.94091784048112e-10,
+        "morphError": 0,
+        "loopErrorMeters": 3.63815324122866e-8,
+        "movementMeters": 0.2512799472512997,
+        "angularMovementRadians": 0.299999994583725,
+        "edgeRatio": 5.218147014546996,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            14806,
+            14808
+          ],
+          "time": 2,
+          "restMeters": 0.004291352552957034,
+          "posedMeters": 0.022392908512581376
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "da1cc19cb93260e045a1be80d2c84a1532ab127929f25f320cfdd7f1fba55285",
+        "beforeSha256": "6711e4193edc531d47ff4e765aac918890c8448b1c4165e9d1651b09c60f00c5",
+        "afterSha256": "6451e1462b001130fd959b008ff7c1b3e493c6d71381972d4873e58198fcf508"
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
