@@ -1,0 +1,16 @@
+✔ exact positive-area rectangle operations do not search for an offset (1.406416ms)
+✔ complete121 constructive regions and full physical cuff solids reproduce (21261.130875ms)
+✔ independent canonical Python body/tube and fixed original marker agree at all121 phases (1032.023792ms)
+✔ original axial/no transverse placement fails real contact; marker wall escape refuses (16219.67225ms)
+✔ new native consumer refuses missing sources, copied IDs and undeclared cuff frames (3.757875ms)
+✔ frozen tube Float32 normal mathematics retain exact nonzero values and signed-zero-only equivalence (10.923041ms)
+﹣ actual target-bound dual-skin/raw/source/normal/fullphysical proof (0.099083ms) # SKIP
+﹣ actual independent original canonical body/morph source proof (0.0345ms) # SKIP
+ℹ tests 8
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 2
+ℹ todo 0
+ℹ duration_ms 39053.813375

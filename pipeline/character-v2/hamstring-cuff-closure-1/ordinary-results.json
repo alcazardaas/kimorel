@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "command": "node --test --test-concurrency=1 scripts/character-v2-hamstring-cuff-yz.test.mjs scripts/character-v2-hamstring-cuff-actual.test.mjs",
+      "exitCode": 0,
+      "tests": 11,
+      "skipped": 0,
+      "seconds": 85.374156542
+    },
+    {
+      "command": "python3 -m unittest pipeline/tests/test_hamstring_cuff.py pipeline/tests/test_band_body_weights.py",
+      "exitCode": 0,
+      "tests": 13,
+      "seconds": 4.486,
+      "nativeExportRenderBoundaries": "explicit doubles; actual asset checked independently in Node"
+    },
+    {
+      "command": "node scripts/character-v2-hamstring-cuff-plan.mjs --check",
+      "exitCode": 0
+    },
+    {
+      "command": "node scripts/character-baseline.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm exec vitest run --maxWorkers=1 --no-file-parallelism",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm build",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm lint",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm format:check",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm validate:preview",
+      "exitCode": 0
+    },
+    {
+      "command": "node scripts/character-v2-hamstring-cuff-actual-report.mjs --check",
+      "exitCode": 0
+    },
+    {
+      "command": "node scripts/character-v2-hamstring-cuff-source-proof.mjs --check",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm format:check (initial)",
+      "exitCode": 1,
+      "resolution": "Four exact .prettierignore entries preserve new native/observed proof JSON bytes; failure log retained."
+    },
+    {
+      "command": "Python AST parse exporter/helper/action/test",
+      "exitCode": 0,
+      "files": 4
+    }
+  ],
+  "vitestTests": 142,
+  "vitestFiles": 16,
+  "vitestSeconds": 5.63,
+  "fullHistoricalNodeMatrix": false,
+  "browserDeviceTests": false,
+  "warnings": [
+    "Existing Vite chunk-size advisory",
+    "Existing Vitest isolation advisory"
+  ],
+  "resourceDisclosure": "One brief accidental actual-report/source-proof overlap; disclosed. Other checks sequential."
+}

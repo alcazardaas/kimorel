@@ -1,0 +1,17 @@
+HAMSTRING_CUFF_SOURCE_PROOF {
+  schema: 'kimorel.hamstring-cuff-source-proof/v1',
+  results: [
+    {
+      id: 'seated-band-hamstring-curl',
+      samples: 121,
+      sha256: 'b0b4023253bca3478290b60b29c42f7de61d12a3a6d03b57b2926d00cfa155d3',
+      maximumJointErrorMeters: 7.205775134049847e-7,
+      maximumRotationDeficit: 2.375877272697835e-14,
+      maximumSegmentErrorMeters: 3.1157645147272817e-7,
+      maximumOriginalMorphError: 0
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

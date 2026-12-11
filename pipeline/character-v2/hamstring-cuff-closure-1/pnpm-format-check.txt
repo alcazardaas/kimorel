@@ -1,0 +1,11 @@
+
+> kimorel@0.0.0 format:check /Users/dyalca/Projects/kimorel
+> prettier . --check
+
+Checking formatting...
+[warn] pipeline/character-v2/catalog-v2-hamstring-cuff-1/manifest.json
+[warn] pipeline/character-v2/catalog-v2-hamstring-cuff-1/native-weight-proof.json
+[warn] pipeline/character-v2/catalog-v2-hamstring-cuff-1/normal-value-certificate.json
+[warn] pipeline/character-v2/catalog-v2-hamstring-cuff-1/qa-report.json
+[warn] Code style issues found in 4 files. Run Prettier with --write to fix.
+ ELIFECYCLE  Command failed with exit code 1.

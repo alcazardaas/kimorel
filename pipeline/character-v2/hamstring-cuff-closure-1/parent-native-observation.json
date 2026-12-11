@@ -1,0 +1,15 @@
+{
+  "schema": "kimorel.parent-native-observation/v1",
+  "kind": "parent-observation-summary-not-original-stdout",
+  "source": "parent tool transcript and parent message",
+  "invocations": 1,
+  "execSession": 79636,
+  "exitCode": 0,
+  "blender": "5.2.4 LTS",
+  "buildHash": "cd5dc428cce1",
+  "message": "HAMSTRING_CUFF_EXPORTED 1 pending independent QA",
+  "renderTimestampSeconds": [29.819, 36.178],
+  "durableOriginalStdout": false,
+  "nativeRerun": false,
+  "limitations": "Render timestamps are not external wall-clock/RSS/GPU measurements."
+}

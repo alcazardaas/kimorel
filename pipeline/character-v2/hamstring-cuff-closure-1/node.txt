@@ -1,0 +1,19 @@
+✔ actual body-only boundary rejects JSON, body POSITION, band NORMAL and band WEIGHTS changes (113.342333ms)
+✔ real animated cuff displacement reaches unchanged physical contact rejection (15092.601667ms)
+✔ real animated band endpoint displacement reaches original 2mm attachment rejection (15484.342791ms)
+✔ exact positive-area rectangle operations do not search for an offset (1.063042ms)
+✔ complete121 constructive regions and full physical cuff solids reproduce (20515.387792ms)
+✔ independent canonical Python body/tube and fixed original marker agree at all121 phases (1058.967333ms)
+✔ original axial/no transverse placement fails real contact; marker wall escape refuses (16231.612208ms)
+✔ new native consumer refuses missing sources, copied IDs and undeclared cuff frames (4.699291ms)
+✔ frozen tube Float32 normal mathematics retain exact nonzero values and signed-zero-only equivalence (8.646125ms)
+✔ actual target-bound dual-skin/raw/source/normal/fullphysical proof (15510.915333ms)
+✔ actual independent original canonical body/morph source proof (542.749792ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 85374.156542

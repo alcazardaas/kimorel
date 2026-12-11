@@ -1,0 +1,1 @@
+ATTACHMENT_NORMAL_VALUES 72 NOT byte identity

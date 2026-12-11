@@ -1,0 +1,1 @@
+CUFF_AXIAL_REJECTED 0.02637623539420729 minimum possible gap at frame37; no exporter

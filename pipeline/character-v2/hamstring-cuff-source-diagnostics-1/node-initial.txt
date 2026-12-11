@@ -1,0 +1,12 @@
+✔ closed contact unions and open penetration exclusions retain exact endpoints (1.248458ms)
+✔ all121 original physical phases reproduce; complete axial family fails without changing gates (17012.882709ms)
+✔ independent composed cuff matrices reproduce tight phase37 lower bound inside marker-preserving domain (50.683583ms)
+✔ malformed or fabricated feasible certificates refuse instead of becoming export authority (4.07725ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17161.007917

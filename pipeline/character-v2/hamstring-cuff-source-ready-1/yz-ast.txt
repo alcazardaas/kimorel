@@ -1,0 +1,4 @@
+AST_PASS pipeline/character-v2/hamstring_cuff.py
+AST_PASS pipeline/character-v2/hamstring_cuff_action.py
+AST_PASS pipeline/character-v2/build_hamstring_cuff.py
+AST_PASS pipeline/tests/test_hamstring_cuff.py

@@ -1,0 +1,17 @@
+[
+  {
+    "path": "pipeline/character-v2/catalog-v2-hamstring-cuff-1/character.glb",
+    "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "selfContained": true
+  },
+  {
+    "path": "pipeline/character-v2/catalog-v2-hamstring-cuff-1/seated-band-hamstring-curl-native-before-patch.glb",
+    "sha256": "7add4052fe22839e11e2226e0625d3174f832da8795e5a1d47fdbb7f37497f2a",
+    "selfContained": true
+  },
+  {
+    "path": "pipeline/character-v2/catalog-v2-hamstring-cuff-1/seated-band-hamstring-curl.glb",
+    "sha256": "b0b4023253bca3478290b60b29c42f7de61d12a3a6d03b57b2926d00cfa155d3",
+    "selfContained": true
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "schema": "kimorel.hamstring-cuff-actual-qa/v1",
+  "results": [
+    {
+      "id": "seated-band-hamstring-curl",
+      "status": "actual-engineering-pass",
+      "rootY": 0.00718038498095879,
+      "physical": true,
+      "rootInterval": {
+        "lower": 0.006360841889258327,
+        "upper": 0.007999489583640338,
+        "feasible": true
+      },
+      "minimumSkinY": 0.007180895397318452,
+      "maximumEdgeRatio": 4.309148794745651,
+      "maximumEndpointDrift": 0.0011804569322646657,
+      "maximumCuffGap": 0.015145668298161233,
+      "cuffPatchIntersectionPresent": true,
+      "maximumCuffPenetration": 0,
+      "minimumBandClearance": 0.014654878139495823,
+      "maximumHandleGrip": 0,
+      "maximumPalmSurfaceGap": 0,
+      "minimumHandleClearance": null,
+      "minimumAnchorClearance": 0.3141777555147223,
+      "maximumPropPenetration": 0.007721638739456527,
+      "maximumSeatGap": 0.029703596150593925,
+      "minimumBandY": 0.17508760522634306,
+      "bandLengthRange": [
+        0.7393917202382538,
+        0.8937026071933742
+      ],
+      "contacts": {
+        "sole:left_foot": {
+          "min": 0.007180895397318452,
+          "max": 0.007180895397318452,
+          "drift": 0
+        }
+      },
+      "worst": {
+        "cuffGap": {
+          "frame": 60,
+          "attachment": 0
+        }
+      },
+      "failures": [],
+      "byteProof": {
+        "beforeSha256": "7add4052fe22839e11e2226e0625d3174f832da8795e5a1d47fdbb7f37497f2a",
+        "afterSha256": "b0b4023253bca3478290b60b29c42f7de61d12a3a6d03b57b2926d00cfa155d3",
+        "allNonBodyBytesSha256": "7e41a87e59d523c3e35e4ef8cee949a13d1ca78c2f0116bf56093aa737111e22"
+      },
+      "maximumBodyError": 8.271568770280253e-7,
+      "maximumPropMatrixError": 6.279758152372139e-7,
+      "minimumActualBandY": 0.17508760522634306,
+      "maximumBandError": 1.0569360494907423e-7,
+      "maximumJointMatrixError": 0.0000012871183077134418,
+      "maximumMarkerError": 4.996405787698343e-7,
+      "maximumEndpointError": 1.043081283569336e-7,
+      "loopError": 1.365057982197711e-8,
+      "sha256": "b0b4023253bca3478290b60b29c42f7de61d12a3a6d03b57b2926d00cfa155d3",
+      "humanApproval": false,
+      "anatomicalValidation": false,
+      "physicalDeviceApproval": false
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

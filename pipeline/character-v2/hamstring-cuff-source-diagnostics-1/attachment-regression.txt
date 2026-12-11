@@ -1,0 +1,13 @@
+✔ seven complete121-frame physical preflights reproduce, six ready and rejected cuff preserved (97561.025125ms)
+✔ distal lower-leg field includes native mixed shin/foot weights, not opposite or upper limbs or proximal pure foot (192.022125ms)
+✔ exact cuff solid/surface predicates reject interior marker and preserve original millimetres (0.191417ms)
+✔ independent canonical Python source matches all121 JS semantic transforms/endpoints and sample permutations (30280.93475ms)
+✔ closed anchor-box separation detects face crossings and near-wall gaps (1.915209ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 128129.200875

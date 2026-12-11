@@ -1,0 +1,6 @@
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 4.486s
+
+OK
+HAMSTRING_CUFF_EXPORTED 1 pending independent QA

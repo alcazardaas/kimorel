@@ -208,3 +208,9 @@ pipeline/character-v2/rear-bar-source-ready-1/plan-before-final-capture.json
 pipeline/character-v2/rear-bar-source-ready-1/plan-pre-causal-snapshot.json
 pipeline/character-v2/rear-bar-source-ready-1/plan-pre-final-source.json
 pipeline/character-v2/rear-bar-source-ready-1/results.json
+
+# Preserve hamstring-cuff native and observed actual proof serialization.
+pipeline/character-v2/catalog-v2-hamstring-cuff-1/manifest.json
+pipeline/character-v2/catalog-v2-hamstring-cuff-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-hamstring-cuff-1/normal-value-certificate.json
+pipeline/character-v2/catalog-v2-hamstring-cuff-1/qa-report.json

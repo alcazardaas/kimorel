@@ -1,0 +1,12 @@
+✔ numeric predicate accepts opposite-sign zero only; every nonzero bit remains exact (1.066709ms)
+✔ reviewed source records produce explicitly numeric certificate and retained byte proof remains failed (30.287458ms)
+✔ misbound source diagnostic manifest and actual normal asset fail closed (7.487875ms)
+✔ all retained v3 nonzero Float32 failures stay rejected by exact numeric contract (1.291875ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82.873542
