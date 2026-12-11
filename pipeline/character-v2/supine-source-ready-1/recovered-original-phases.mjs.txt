@@ -1,0 +1,9 @@
+import {virtualRetarget} from '../../../scripts/character-v2-virtual-retarget.mjs';
+import {contractFor,anatomicalPatches} from '../../../scripts/character-v2-floor-contracts.mjs';
+import {readFile} from 'node:fs/promises';
+const profiles=JSON.parse(await readFile('pipeline/character/motion-profiles.json'));
+for(const id of ['bicycle-crunch','curl-up']){
+ const v=await virtualRetarget(id),c=contractFor(id,profiles[id]),patches=anatomicalPatches(v.mesh,c);let lower=-Infinity,upper=Infinity,maxConflict=-Infinity;const phases=[];
+ try {for(let f=0;f<=120;f++){const points=v.sample(f/30);let low=0;for(let i=1;i<points.length;i++)if(points[i].y<points[low].y)low=i;const supports=c.rules.map(r=>({patch:r.patch,y:Math.min(...patches[r.patch].map(i=>points[i].y))}));const lo=-.008-points[low].y,hi=Math.min(...supports.map(r=>.008-r.y));lower=Math.max(lower,lo);upper=Math.min(upper,hi);maxConflict=Math.max(maxConflict,lo-hi);phases.push({f,low,minimumY:points[low].y,supports,lower:lo,upper:hi});}}finally{v.close();}
+ console.log(JSON.stringify({id,lower,upper,maxConflict,phases}));
+}

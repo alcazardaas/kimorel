@@ -1,0 +1,2 @@
+SUPINE_PLAN bicycle-crunch constant-sacrum-clearance-root-trajectory root 0.009086915542909555 0.016226114446294185 floor -0.004683500497435023 edge 5.321957982317074 failures []
+SUPINE_PLAN curl-up constant-root-original-ankle-plane-IK root 0.011489468197583584 0.011489468197583584 floor -0.007271564501111104 edge 4.251039138845031 failures []

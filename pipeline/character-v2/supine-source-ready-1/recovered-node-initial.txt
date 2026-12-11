@@ -1,0 +1,49 @@
+✔ shared consumer rejects missing source, wrong IDs, root curves, clips and inventory (2.589667ms)
+✖ complete121 witnesses independently reproduce both constructions and retained rejected predictor (5681.86675ms)
+✖ Python canonical/sourceJS agree121 phases, original morphs/segments and reversible source adjustment (796.162583ms)
+✔ wrong root curves reach unchanged full-skin and sacrum gates for both IDs (5533.700042ms)
+﹣ actual native binding/raw/source/morph/full121physical gates for both IDs (0.395708ms) # SKIP
+﹣ actual body byte boundary rejects JSON and POSITION corruptions (0.036417ms) # SKIP
+﹣ actual animated root corruptions reach physical penetration/support rejection (0.038666ms) # SKIP
+﹣ actual animated morph corruption rejects ORIGINAL envelopes before root/IK (0.0305ms) # SKIP
+ℹ tests 8
+ℹ suites 0
+ℹ pass 2
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 4
+ℹ todo 0
+ℹ duration_ms 12081.624292
+
+✖ failing tests:
+
+test at scripts/character-v2-supine.test.mjs:83:1
+✖ complete121 witnesses independently reproduce both constructions and retained rejected predictor (5681.86675ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(
+  
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-supine.test.mjs:101:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at scripts/character-v2-supine.test.mjs:107:1
+✖ Python canonical/sourceJS agree121 phases, original morphs/segments and reversible source adjustment (796.162583ms)
+  AssertionError [ERR_ASSERTION]: left_shin
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-supine.test.mjs:129:13)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,11 @@
+
+> kimorel@0.0.0 lint /Users/dyalca/Projects/kimorel
+> eslint . --max-warnings 0
+
+
+/Users/dyalca/Projects/kimorel/odd/checks/supine-source-ready-1/source-agreement-diagnostic.mjs
+  1:107  error  'Quaternion' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (1 error, 0 warnings)
+
+ ELIFECYCLE  Command failed with exit code 1.

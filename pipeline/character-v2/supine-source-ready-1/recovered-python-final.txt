@@ -1,0 +1,23 @@
+..F...
+======================================================================
+FAIL: test_full_main_serializes_real_helper_manifest_and_preserves_input_identity (pipeline.tests.test_supine_contact.SupineContactTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_supine_contact.py", line 123, in test_full_main_serializes_real_helper_manifest_and_preserves_input_identity
+    self.assertEqual(opened,[{'filepath':str(h.BODY/'source.blend'),'use_scripts':False}])
+AssertionError: Lists differ: [{'fi[120 chars]alse}, {'filepath': '/Users/dyalca/Projects/ki[86 chars]lse}] != [{'fi[120 chars]alse}]
+
+First list contains 1 additional elements.
+First extra element 1:
+{'filepath': '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend', 'use_scripts': False}
+
+  [{'filepath': '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend',
+-   'use_scripts': False},
+-  {'filepath': '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend',
+    'use_scripts': False}]
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.799s
+
+FAILED (failures=1)
+SUPINE_EXPORTED 2 pending independent QA

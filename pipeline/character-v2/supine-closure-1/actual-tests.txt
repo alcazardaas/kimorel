@@ -1,0 +1,16 @@
+✔ shared consumer rejects missing source, wrong IDs, root curves, clips and inventory (3.159333ms)
+✔ complete121 witnesses independently reproduce both constructions and retained rejected predictor (5979.834667ms)
+✔ Python canonical/sourceJS agree121 phases, original morphs/segments and reversible source adjustment (2242.191792ms)
+✔ wrong root curves reach unchanged full-skin and sacrum gates for both IDs (6038.883209ms)
+✔ actual native binding/raw/source/morph/full121physical gates for both IDs (3938.38875ms)
+✔ actual body byte boundary rejects JSON and POSITION corruptions (392.38225ms)
+✔ actual animated root corruptions reach physical penetration/support rejection (3668.775333ms)
+✔ actual animated morph corruption rejects ORIGINAL envelopes before root/IK (1951.965041ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24297.566209

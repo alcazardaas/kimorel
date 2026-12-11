@@ -1,0 +1,6 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 2.973s
+
+OK
+SUPINE_EXPORTED 2 pending independent QA

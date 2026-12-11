@@ -1,0 +1,23 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Complete corrected physical domain failed
++ actual - expected
+
++ [
++   'Whole-skin floor penetration'
++ ]
+- []
+
+    at derive (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-supine.mjs:128:10)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-supine-plan.mjs:10:51 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [ 'Whole-skin floor penetration' ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

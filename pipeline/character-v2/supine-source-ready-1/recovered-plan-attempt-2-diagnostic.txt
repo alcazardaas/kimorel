@@ -1,0 +1,23 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Complete corrected physical domain failed {"id":"curl-up","roots":[0.010191328928034968,0.010191328928034968],"low":{"frame":60,"vertex":17378,"point":[-0.11033397942011394,-0.008554199450065594,-0.03700377391622878]},"supports":[{"bone":"pelvis","patch":"sacrum","from":0,"to":1,"vertices":126,"minimum":-0.00015713751712077752,"maximum":0.0056850630271539065},{"bone":"left_foot","patch":"sole:left_foot","from":0,"to":1,"vertices":573,"minimum":1.2397964303106912e-7,"maximum":1.2397964303106912e-7},{"bone":"right_foot","patch":"sole:right_foot","from":0,"to":1,"vertices":577,"minimum":0.00007176531910471802,"maximum":0.00007176531910471802}],"edgeRatio":4.252057101079558}
++ actual - expected
+
++ [
++   'Whole-skin floor penetration'
++ ]
+- []
+
+    at derive (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-supine.mjs:128:10)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-supine-plan.mjs:10:51 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [ 'Whole-skin floor penetration' ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

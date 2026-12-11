@@ -1,0 +1,3 @@
+AST_PASS pipeline/character-v2/supine_contact.py
+AST_PASS pipeline/character-v2/build_supine_contact.py
+AST_PASS pipeline/tests/test_supine_contact.py

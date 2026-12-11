@@ -1,0 +1,28 @@
+{
+  "schema": "kimorel.supine-source-proof/v1",
+  "results": [
+    {
+      "id": "bicycle-crunch",
+      "samples": 121,
+      "sha256": "0206e7b6ed35b283ffd743912205e21d5b22e8236792b7189632ce5aab1879c0",
+      "maximumJointErrorMeters": 0.000006026947426803118,
+      "maximumRotationDeficit": 5.278510961659322e-11,
+      "maximumSegmentErrorMeters": 3.297372677679711e-7,
+      "maximumOriginalMorphError": 4.433688702842886e-7,
+      "maximumPinnedAnkleErrorMeters": 0
+    },
+    {
+      "id": "curl-up",
+      "samples": 121,
+      "sha256": "c8270a672f2a19348f5d4b173a008bb52fdbbd68fd329d5ecdd68e4375a0b1a2",
+      "maximumJointErrorMeters": 3.937717340653107e-7,
+      "maximumRotationDeficit": 7.127631818093505e-14,
+      "maximumSegmentErrorMeters": 1.5300627576042558e-7,
+      "maximumOriginalMorphError": 3.0571168790904935e-8,
+      "maximumPinnedAnkleErrorMeters": 1.1631231090695304e-7
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}
