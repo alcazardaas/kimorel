@@ -1,0 +1,42 @@
+00:16.622  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+21:34:15 | INFO: Starting glTF 2.0 export
+21:34:15 | INFO: Extracting primitive: barbell-closed-source-geometry
+21:34:15 | INFO: Primitives created: 1
+21:34:15 | INFO: Extracting primitive: Sphere
+21:34:15 | INFO: Primitives created: 1
+21:34:15 | INFO: Extracting primitive: equipment_flat-bench-physical-cuboids
+21:34:15 | INFO: Primitives created: 1
+21:34:15 | INFO: Finished glTF 2.0 export in 0.6958279609680176 s
+
+21:34:16 | INFO: Data are loaded, start creating Blender stuff
+21:34:16 | INFO: Blender create Mesh node neutral-human-skin
+21:34:16 | INFO: Blender create Mesh node flat-bench
+21:34:16 | INFO: Blender create Mesh node barbell
+21:34:16 | INFO: glTF import finished in 0.04s
+21:34:16 | INFO: Data are loaded, start creating Blender stuff
+21:34:16 | INFO: Blender create Mesh node barbell-closed-source-geometry
+21:34:16 | INFO: Blender create Mesh node Sphere
+21:34:16 | INFO: Blender create Mesh node equipment_flat-bench-physical-cuboids
+21:34:16 | INFO: glTF import finished in 0.12s
+21:34:16 | INFO: Data are loaded, start creating Blender stuff
+21:34:16 | INFO: Blender create Mesh node neutral-human-skin
+21:34:16 | INFO: Blender create Mesh node flat-bench
+21:34:16 | INFO: Blender create Mesh node barbell
+21:34:16 | INFO: glTF import finished in 0.03s
+01:04.660  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-bench-press-1/barbell-bench-press-v1-front.png'
+01:05.943  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-bench-press-1/barbell-bench-press-v1-side.png'
+01:07.302  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-bench-press-1/barbell-bench-press-v1-quarter.png'
+21:34:20 | INFO: Data are loaded, start creating Blender stuff
+21:34:20 | INFO: Blender create Mesh node barbell-closed-source-geometry
+21:34:20 | INFO: Blender create Mesh node Sphere
+21:34:20 | INFO: Blender create Mesh node equipment_flat-bench-physical-cuboids
+21:34:20 | INFO: glTF import finished in 0.12s
+01:08.660  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-bench-press-1/barbell-bench-press-v2-front.png'
+01:09.987  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-bench-press-1/barbell-bench-press-v2-side.png'
+01:11.394  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-bench-press-1/barbell-bench-press-v2-quarter.png'
+BENCH_PRESS_EXPORTED 1 pending independent QA
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+
+Blender quit

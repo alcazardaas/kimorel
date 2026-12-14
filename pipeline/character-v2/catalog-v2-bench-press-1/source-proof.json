@@ -1,0 +1,17 @@
+{
+  "schema": "kimorel.bench-press-source-proof/v1",
+  "results": [
+    {
+      "id": "barbell-bench-press",
+      "samples": 121,
+      "sha256": "d9da10d93581c7384aa019e254d982fd59ca2dbe1539d1cc5f354695a549fc73",
+      "maximumJointErrorMeters": 6.227301982255634e-7,
+      "maximumRotationDeficit": 2.2870594307278225e-13,
+      "maximumSegmentErrorMeters": 1.573246520281124e-7,
+      "maximumOriginalMorphError": 1.4686149785170244e-7
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

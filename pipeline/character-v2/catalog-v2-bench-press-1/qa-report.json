@@ -1,0 +1,118 @@
+{
+  "schema": "kimorel.bench-press-actual/v1",
+  "results": [
+    {
+      "id": "barbell-bench-press",
+      "status": "actual-engineering-pass",
+      "rootY": 0,
+      "rootInterval": {
+        "lower": -0.008000513807812002,
+        "upper": 0.007927842419069254,
+        "feasible": true
+      },
+      "minimumSkinY": 5.138078120019152e-7,
+      "edgeRatio": 4.978070391145508,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 0,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.005177618027096188
+      },
+      "maximumGripDrift": 5.298349935215671e-7,
+      "maximumHandGap": 0.000054035615908014714,
+      "minimumShaftClearance": 0.019967743005635512,
+      "minimumPlateClearance": 0.11588617609265672,
+      "minimumPadClearance": null,
+      "maximumContactGap": 0.020442866140939934,
+      "maximumSupportGap": 0.03483030755431943,
+      "maximumPropPenetration": 0.014980197021391972,
+      "minimumLoadGround": 0.5770356321334839,
+      "maximumFloorPhaseError": 0,
+      "maximumSolePlanarDrift": 0,
+      "supports": {
+        "left": {
+          "minimumY": 5.138078120019152e-7,
+          "maximumY": 5.138078120019152e-7
+        },
+        "right": {
+          "minimumY": 0.00007215758093074599,
+          "maximumY": 0.00007215758093074599
+        }
+      },
+      "authoredGoals": [
+        {
+          "bone": "barbell",
+          "axis": 1,
+          "minMeters": 0.33,
+          "maxMeters": 0.35,
+          "mode": "travel",
+          "maximum": 0.3400000333786011
+        }
+      ],
+      "failures": [],
+      "historicalTriangleContact": "unavailable-zero-fixed-domain-triangles",
+      "fixedSurfaceContactWitnesses": [
+        {
+          "time": 0,
+          "distance": 0.020442866140939934,
+          "witness": 12737,
+          "vertices": 11,
+          "triangles": 0
+        },
+        {
+          "time": 4,
+          "distance": 0.020442866140939934,
+          "witness": 12737,
+          "vertices": 11,
+          "triangles": 0
+        }
+      ],
+      "maximumDigitMatrixError": 2.452490690529885e-7,
+      "maximumLoadSourceError": 1.0507765424438986e-7,
+      "core": {
+        "id": "barbell-bench-press",
+        "sha256": "d9da10d93581c7384aa019e254d982fd59ca2dbe1539d1cc5f354695a549fc73",
+        "samples": 121,
+        "source": "assets/exercises/barbell-bench-press.glb",
+        "sourceSha256": "c4de31c40941b9c756ba49bbd6abcdf63170b3825dac44415d1266b1ffb6dd5f",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 6.321230769955759e-7,
+        "rotationError": 1.196082394239184e-7,
+        "morphError": 7.371975208059212e-8,
+        "loopErrorMeters": 1.0582115816909872e-8,
+        "movementMeters": 0.3400000145489146,
+        "angularMovementRadians": 1.1925827531358673,
+        "edgeRatio": 4.978070391145508,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 0,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.005177618027096188
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "32f7891a2fefdedffdb608bd652ea2b2a95dba0b074318870caefcf130fd84b3",
+        "beforeSha256": "38f8ee1a05cb2608c1571497c378b4b37e3a21b4375279c1cd5c6029fada118e",
+        "afterSha256": "d9da10d93581c7384aa019e254d982fd59ca2dbe1539d1cc5f354695a549fc73"
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

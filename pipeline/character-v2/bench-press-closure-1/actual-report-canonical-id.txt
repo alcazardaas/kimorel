@@ -1,0 +1,15 @@
+file:///Users/dyalca/Projects/kimorel/scripts/barbell-qa.mjs:37
+    throw new Error('Shared bar geometry mismatch');
+          ^
+
+Error: Shared bar geometry mismatch
+    at validateBarGeometry (file:///Users/dyalca/Projects/kimorel/scripts/barbell-qa.mjs:37:11)
+    at shaftSurfaceDistance (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.mjs:19:3)
+    at chestContact (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.mjs:59:15)
+    at v.sample (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.mjs:287:34)
+    at measureShared (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-shared-preflight.mjs:117:12)
+    at measure (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.mjs:291:24)
+    at validateActual (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press-qa.mjs:371:24)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press-actual-report.mjs:13:5
+
+Node.js v26.13.1

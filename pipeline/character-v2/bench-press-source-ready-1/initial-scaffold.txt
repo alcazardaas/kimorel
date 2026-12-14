@@ -1,0 +1,1 @@
+Initial scaffold mistakenly named a nonexistent coefficient import; no model computation ran. Corrected to frozen existing generic trigonometric coefficient helper before execution.

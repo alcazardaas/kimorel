@@ -1,0 +1,18 @@
+﹣ actual lossless body boundary rejects JSON and POSITION corruptions (0.310417ms) # SKIP
+﹣ real animated bar displacement reaches physical grip and back-contact rejection (0.048625ms) # SKIP
+﹣ real animated shoulder morph corruption rejects ORIGINAL pre-arm-IK envelope (0.040375ms) # SKIP
+﹣ actual displaced fixed bench reaches raised-support physical rejection (0.033209ms) # SKIP
+✔ original fixed chest vertices are genuine sufficient finite closed shaft witnesses (128.346458ms)
+✔ complete121 construction replays and torso-only head-pad failure remains explicit (27764.225125ms)
+✔ independent canonical Python preserves original morphs/segments/orientations and declared arcs (1407.965833ms)
+✔ constant source channels restore before every sample and on close (58.634917ms)
+✔ exact manifest consumer rejects source/selection/schema/correction corruption (154.366ms)
+﹣ actual native binding/raw/source/full121 delivery (0.047459ms) # SKIP
+ℹ tests 10
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 5
+ℹ todo 0
+ℹ duration_ms 29691.149958

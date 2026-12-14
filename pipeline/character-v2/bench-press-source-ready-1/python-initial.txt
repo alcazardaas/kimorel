@@ -1,0 +1,33 @@
+..E.E
+======================================================================
+ERROR: test_full_main_serializes_real_helper_manifest_and_preserves_input_identity (pipeline.tests.test_bench_press.BenchPressTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_bench_press.py", line 101, in test_full_main_serializes_real_helper_manifest_and_preserves_input_identity
+    out=Path(tmp)/'fresh';context['OUT']=out;context['main']()
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/build_bench_press.py", line 71, in main
+    markers = load('shared_load_action').action(a, s, mesh, rig, row['id'])
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_bench_press.py", line 86, in action
+    self.assertIs(helper,h);self.assertEqual(len(helper.frames(id)),121);return []
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/bench_press.py", line 54, in frames
+    for frame in result:corrected(frame,angles)
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/bench_press.py", line 44, in corrected
+    while n>=0 and bones[n][0]!='chest':n=bones[n][1]
+TypeError: '>=' not supported between instances of 'NoneType' and 'int'
+
+======================================================================
+ERROR: test_original_morphs_and_all_segment_lengths_are_preserved (pipeline.tests.test_bench_press.BenchPressTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_bench_press.py", line 49, in test_original_morphs_and_all_segment_lengths_are_preserved
+    old=h.CANONICAL_FRAMES(h.IDS[0]);new=h.frames(h.IDS[0]);bones=h.c.k.enhanced_bones(h.c.legacy.BONES)
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/bench_press.py", line 54, in frames
+    for frame in result:corrected(frame,angles)
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/bench_press.py", line 44, in corrected
+    while n>=0 and bones[n][0]!='chest':n=bones[n][1]
+TypeError: '>=' not supported between instances of 'NoneType' and 'int'
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.630s
+
+FAILED (errors=2)

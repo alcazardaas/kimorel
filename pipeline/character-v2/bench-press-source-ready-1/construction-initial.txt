@@ -1,0 +1,17 @@
+ORIGINAL {"id":"barbell-bench-press","status":"pending-not-exportable","rootY":0,"rootInterval":{"lower":-0.008000157427900946,"upper":0.007928200951893507,"feasible":true},"minimumSkinY":1.5742790094620818e-7,"edgeRatio":4.97809372951732,"worstEdge":{"vertices":[1112,1129],"time":0,"restMeters":0.0010400853383482917,"posedMeters":0.005177642300994531},"maximumGripDrift":8.349782278135692e-8,"maximumHandGap":0.00005372477092583164,"minimumShaftClearance":0.019862059356477616,"minimumPlateClearance":0.11588624426882599,"minimumPadClearance":null,"maximumContactGap":0.020112476960867563,"maximumSupportGap":0.049881975213459495,"maximumPropPenetration":0.006115782775643841,"minimumLoadGround":0.5916391230747103,"maximumFloorPhaseError":0,"maximumSolePlanarDrift":0,"supports":{"left":{"minimumY":1.5742790094620818e-7,"maximumY":1.5742790094620818e-7},"right":{"minimumY":0.00007179904810649361,"maximumY":0.00007179904810649361}},"authoredGoals":[{"bone":"barbell","axis":1,"minMeters":0.33,"maxMeters":0.35,"mode":"travel","maximum":0.3400000333786011}],"failures":["Raised anatomical support35mm gap"],"historicalTriangleContact":"unavailable-zero-fixed-domain-triangles","fixedSurfaceContactWitnesses":[{"time":0,"distance":0.020112476952983578,"witness":12737,"vertices":11,"triangles":0},{"time":4,"distance":0.020112476960867563,"witness":12737,"vertices":11,"triangles":0}]}
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Bounded chest-orientation-preserving support construction empty
+    at derive (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.mjs:69:65)
+    at async file:///Users/dyalca/Projects/kimorel/[eval1]:2:109 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

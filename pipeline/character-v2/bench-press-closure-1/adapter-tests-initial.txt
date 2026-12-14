@@ -1,0 +1,11 @@
+✔ all frozen actual checks execute unchanged except the explicit contact import boundary (28.343291ms)
+✔ actual normal-split finite closed shaft retains caps/side geometry and rejects corruption (37.685084ms)
+✔ canonical-ID driver reproduces the complete actual report without altering native bytes (6347.640333ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6574.652166

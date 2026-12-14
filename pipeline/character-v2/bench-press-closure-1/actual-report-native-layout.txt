@@ -1,0 +1,37 @@
+BENCH_PRESS_ACTUAL {
+  schema: 'kimorel.bench-press-actual/v1',
+  results: [
+    {
+      id: 'barbell-bench-press',
+      status: 'actual-engineering-pass',
+      rootY: 0,
+      rootInterval: [Object],
+      minimumSkinY: 5.138078120019152e-7,
+      edgeRatio: 4.978070391145508,
+      worstEdge: [Object],
+      maximumGripDrift: 5.298349935215671e-7,
+      maximumHandGap: 0.000054035615908014714,
+      minimumShaftClearance: 0.019967743005635512,
+      minimumPlateClearance: 0.11588617609265672,
+      minimumPadClearance: null,
+      maximumContactGap: 0.020442866140939934,
+      maximumSupportGap: 0.03483030755431943,
+      maximumPropPenetration: 0.014980197021391972,
+      minimumLoadGround: 0.5770356321334839,
+      maximumFloorPhaseError: 0,
+      maximumSolePlanarDrift: 0,
+      supports: [Object],
+      authoredGoals: [Array],
+      failures: [],
+      historicalTriangleContact: 'unavailable-zero-fixed-domain-triangles',
+      fixedSurfaceContactWitnesses: [Array],
+      maximumDigitMatrixError: 2.452490690529885e-7,
+      maximumLoadSourceError: 1.0507765424438986e-7,
+      core: [Object],
+      bodyByteProof: [Object]
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

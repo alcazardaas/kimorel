@@ -1,0 +1,21 @@
+✔ actual lossless body boundary rejects JSON and POSITION corruptions (208.218167ms)
+✔ real animated bar displacement reaches physical grip and back-contact rejection (4835.161584ms)
+✔ real animated shoulder morph corruption rejects ORIGINAL pre-arm-IK envelope (1051.741291ms)
+✔ actual displaced fixed bench reaches raised-support physical rejection (4942.442625ms)
+✔ original fixed chest vertices are genuine sufficient finite closed shaft witnesses (130.280583ms)
+✔ complete121 construction replays and torso-only head-pad failure remains explicit (27646.286083ms)
+✔ independent canonical Python preserves original morphs/segments/orientations and declared arcs (1404.642459ms)
+✔ constant source channels restore before every sample and on close (62.121041ms)
+✔ exact manifest consumer rejects source/selection/schema/correction corruption (142.220083ms)
+✔ actual native binding/raw/source/full121 delivery (6043.909666ms)
+✔ all frozen actual checks execute unchanged except the explicit contact import boundary (7.563292ms)
+✔ actual normal-split finite closed shaft retains caps/side geometry and rejects corruption (30.425166ms)
+✔ canonical-ID driver reproduces the complete actual report without altering native bytes (6077.269042ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 52861.470208

@@ -1,0 +1,3 @@
+AST_PASS pipeline/character-v2/bench_press.py
+AST_PASS pipeline/character-v2/build_bench_press.py
+AST_PASS pipeline/tests/test_bench_press.py

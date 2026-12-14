@@ -1,0 +1,50 @@
+✔ original fixed chest vertices are genuine sufficient finite closed shaft witnesses (135.616625ms)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "pipeline/character-v2/bench_press.py", line 54, in frames
+    for frame in result:corrected(frame,angles)
+  File "pipeline/character-v2/bench_press.py", line 44, in corrected
+    while n>=0 and bones[n][0]!='chest':n=bones[n][1]
+TypeError: '>=' not supported between instances of 'NoneType' and 'int'
+✔ complete121 construction replays and torso-only head-pad failure remains explicit (28979.955ms)
+✖ independent canonical Python preserves original morphs/segments/orientations and declared arcs (295.033542ms)
+﹣ actual native binding/raw/source/full121 delivery (0.046709ms) # SKIP
+ℹ tests 4
+ℹ suites 0
+ℹ pass 2
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 29507.665583
+
+✖ failing tests:
+
+test at scripts/character-v2-bench-press.test.mjs:75:1
+✖ independent canonical Python preserves original morphs/segments/orientations and declared arcs (295.033542ms)
+  Error: Command failed: python3 -c import importlib.util,json;s=importlib.util.spec_from_file_location('b','pipeline/character-v2/bench_press.py');b=importlib.util.module_from_spec(s);s.loader.exec_module(b);print(json.dumps({'old':b.CANONICAL_FRAMES('barbell-bench-press'),'new':b.frames('barbell-bench-press'),'equipment':b.equipment_frames('barbell-bench-press')}))
+  Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    File "pipeline/character-v2/bench_press.py", line 54, in frames
+      for frame in result:corrected(frame,angles)
+    File "pipeline/character-v2/bench_press.py", line 44, in corrected
+      while n>=0 and bones[n][0]!='chest':n=bones[n][1]
+  TypeError: '>=' not supported between instances of 'NoneType' and 'int'
+  
+      at genericNodeError (node:internal/errors:999:15)
+      at wrappedFn (node:internal/errors:544:14)
+      at checkExecSyncError (node:child_process:990:11)
+      at execFileSync (node:child_process:1026:15)
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.test.mjs:77:5)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12) {
+    status: 1,
+    signal: null,
+    output: [ null, '', `Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "pipeline/character-v2/bench_press.py", line 54, in frames\n    for frame in result:corrected(frame,angles)\n  File "pipeline/character-v2/bench_press.py", line 44, in corrected\n    while n>=0 and bones[n][0]!='chest':n=bones[n][1]\nTypeError: '>=' not supported between instances of 'NoneType' and 'int'\n` ],
+    pid: 92243,
+    stdout: '',
+    stderr: `Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "pipeline/character-v2/bench_press.py", line 54, in frames\n    for frame in result:corrected(frame,angles)\n  File "pipeline/character-v2/bench_press.py", line 44, in corrected\n    while n>=0 and bones[n][0]!='chest':n=bones[n][1]\nTypeError: '>=' not supported between instances of 'NoneType' and 'int'\n`
+  }

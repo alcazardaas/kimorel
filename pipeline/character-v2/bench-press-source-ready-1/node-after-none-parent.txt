@@ -1,0 +1,32 @@
+✔ original fixed chest vertices are genuine sufficient finite closed shaft witnesses (133.239666ms)
+✔ complete121 construction replays and torso-only head-pad failure remains explicit (27745.811667ms)
+✖ independent canonical Python preserves original morphs/segments/orientations and declared arcs (354.326292ms)
+✔ constant source channels restore before every sample and on close (59.904583ms)
+﹣ actual native binding/raw/source/full121 delivery (0.113792ms) # SKIP
+ℹ tests 5
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 28386.777625
+
+✖ failing tests:
+
+test at scripts/character-v2-bench-press.test.mjs:75:1
+✖ independent canonical Python preserves original morphs/segments/orientations and declared arcs (354.326292ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(
+  
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press.test.mjs:101:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,2 @@
+scripts/character-v2-bench-press-native-actual.test.mjs 37ms
+scripts/character-v2-bench-press-report-adapter.test.mjs 10ms

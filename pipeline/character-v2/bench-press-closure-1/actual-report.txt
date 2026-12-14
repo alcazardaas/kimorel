@@ -1,0 +1,16 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Unsupported bench-press actual
+    at validateActual (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press-qa.mjs:153:3)
+    at file:///Users/dyalca/Projects/kimorel/scripts/character-v2-bench-press-report.mjs:13:11 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.1
