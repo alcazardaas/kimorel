@@ -1,0 +1,51 @@
+[
+  {
+    "command": [
+      "node",
+      "--test",
+      "--test-concurrency=1",
+      "scripts/character-v2-hip-abduction-feasibility.test.mjs"
+    ],
+    "exitCode": 0,
+    "log": "pipeline/character-v2/hip-abduction-source-diagnostics-1/node-final-bound.txt"
+  },
+  {
+    "command": [
+      "node",
+      "scripts/character-v2-hip-abduction-feasibility.mjs",
+      "--check"
+    ],
+    "exitCode": 0,
+    "log": "pipeline/character-v2/hip-abduction-source-diagnostics-1/report-check-final.txt"
+  },
+  {
+    "command": ["python3", "pipeline/character-v2/hip_abduction_reach.py"],
+    "exitCode": 0,
+    "log": "pipeline/character-v2/hip-abduction-source-diagnostics-1/python-proof-final-bound.txt"
+  },
+  {
+    "command": [
+      "pnpm",
+      "exec",
+      "eslint",
+      "scripts/character-v2-hip-abduction-feasibility.mjs",
+      "scripts/character-v2-hip-abduction-feasibility.test.mjs"
+    ],
+    "exitCode": 0,
+    "log": "pipeline/character-v2/hip-abduction-source-diagnostics-1/eslint-final-bound.txt"
+  },
+  {
+    "command": [
+      "pnpm",
+      "exec",
+      "prettier",
+      "--check",
+      "scripts/character-v2-hip-abduction-feasibility.mjs",
+      "scripts/character-v2-hip-abduction-feasibility.test.mjs",
+      "docs/architecture/character-v2-hip-abduction-reach-diagnostic.md",
+      "pipeline/character-v2/hip-abduction-source-diagnostics-1/report.json"
+    ],
+    "exitCode": 0,
+    "log": "pipeline/character-v2/hip-abduction-source-diagnostics-1/format-final.txt"
+  }
+]

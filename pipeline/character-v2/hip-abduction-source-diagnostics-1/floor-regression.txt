@@ -1,0 +1,12 @@
+✔ nine actual floor exports preserve source motion and declared phase-aware surfaces (12891.943375ms)
+✔ removing the declared root from an actual export exposes its floating palms (1178.790334ms)
+✔ declared root offset cannot be omitted from independent source evidence (1450.357125ms)
+✔ another grounded quadruped cannot masquerade as bird-dog phase choreography (1522.69225ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17115.477709

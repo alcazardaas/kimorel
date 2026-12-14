@@ -1,0 +1,7 @@
+
+/Users/dyalca/Projects/kimorel/scripts/character-v2-hip-abduction-feasibility.test.mjs
+   92:23  error  'structuredClone' is not defined  no-undef
+  106:16  error  'structuredClone' is not defined  no-undef
+
+✖ 2 problems (2 errors, 0 warnings)
+

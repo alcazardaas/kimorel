@@ -1,0 +1,12 @@
+✔ complete original121/raw fixed patch reproduces the bounded rejection (966.548375ms)
+✔ reach sphere analytically includes exact endpoints and rejects an invented21mm drop (0.147666ms)
+✔ a contact/interval/row/identity forgery cannot become an accepted certificate (11.403458ms)
+✔ the bound is conservative under endpoint-preserving geometric extremal cases (0.8915ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1075.195334

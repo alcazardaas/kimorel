@@ -1,0 +1,21 @@
+{
+  "rows": 172,
+  "minimum": {
+    "vertex": 14296,
+    "lower": 0.013883509495710253
+  },
+  "canonicalRawMinimum": {
+    "vertex": 14296,
+    "lower": 0.013883537703619924
+  },
+  "maximumLowerBoundDifference": 3.2818062919992563e-08,
+  "maximumChainDifference": 7.001638646468638e-08,
+  "rootInterval": [
+    -0.00582984668950335,
+    0.0058299311396992695
+  ],
+  "canonicalRootInterval": [
+    -0.0058298890169134285,
+    0.0058298890169130955
+  ]
+}

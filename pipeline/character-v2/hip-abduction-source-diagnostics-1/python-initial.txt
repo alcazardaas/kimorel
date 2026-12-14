@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/hip_abduction_reach.py", line 219, in <module>
+    print(json.dumps(verify(json.loads(REPORT.read_text())), indent=2))
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/hip_abduction_reach.py", line 205, in verify
+    inputs = independent_inputs()
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/hip_abduction_reach.py", line 165, in independent_inputs
+    morphs = [a(t['POSITION']) for t in prim.get('targets', [])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/hip_abduction_reach.py", line 165, in <listcomp>
+    morphs = [a(t['POSITION']) for t in prim.get('targets', [])]
+  File "/Users/dyalca/Projects/kimorel/pipeline/character-v2/hip_abduction_reach.py", line 92, in accessor
+    raise ValueError('Dense unnormalized input required')
+ValueError: Dense unnormalized input required
