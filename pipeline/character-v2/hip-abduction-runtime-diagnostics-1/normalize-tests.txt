@@ -1,0 +1,4 @@
+scripts/hip-runtime-intervals.mjs 36ms (unchanged)
+scripts/hip-runtime-three-pins.mjs 2ms (unchanged)
+scripts/character-v2-hip-runtime-diagnostic.mjs 27ms
+scripts/character-v2-hip-runtime-diagnostic.test.mjs 9ms

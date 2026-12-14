@@ -1,0 +1,14 @@
+✔ fresh byte-bound formula and genuine Three inverse/decompose/recompose replay remain PARTIAL (125.405542ms)
+✔ exact dyadic sqrt bracket survives a deliberately wrong or non-finite Math.sqrt guess (0.817167ms)
+✔ closed coverage cannot contain a gap, overlap, duplicate or wrong domain (3.184416ms)
+✔ identity, path, source and imported runtime method mismatches reject without changing installed files (7.831708ms)
+✔ bounds and branch singularities cannot be hidden behind a rejection flag (1.414959ms)
+✔ sampled actual path, native or GPU proof cannot be promoted to uniform success (33.064375ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 235.096375

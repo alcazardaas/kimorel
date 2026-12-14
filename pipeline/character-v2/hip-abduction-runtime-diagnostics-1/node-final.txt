@@ -1,0 +1,18 @@
+✔ complete original121/raw fixed patch reproduces the bounded rejection (988.050375ms)
+✔ reach sphere analytically includes exact endpoints and rejects an invented21mm drop (0.154583ms)
+✔ a contact/interval/row/identity forgery cannot become an accepted certificate (10.8365ms)
+✔ the bound is conservative under endpoint-preserving geometric extremal cases (0.912208ms)
+✔ fresh byte-bound formula and genuine Three inverse/decompose/recompose replay remain PARTIAL (122.053708ms)
+✔ exact dyadic sqrt bracket survives a deliberately wrong or non-finite Math.sqrt guess (0.782ms)
+✔ closed coverage cannot contain a gap, overlap, duplicate or wrong domain (3.156625ms)
+✔ identity, path, source and imported runtime method mismatches reject without changing installed files (7.735125ms)
+✔ bounds and branch singularities cannot be hidden behind a rejection flag (1.734541ms)
+✔ sampled actual path, native or GPU proof cannot be promoted to uniform success (31.090375ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1280.087459

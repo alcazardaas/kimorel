@@ -1,0 +1,14 @@
+{
+  "schema": "kimorel.hip-runtime-independent-formula-proof/v1",
+  "status": "partial-formula-verified-runtime-unavailable",
+  "rows": 263,
+  "maximumDecimalFormulaUpperY": "-0.008408262372210490718350394433103476815120110516368384280073437021754712",
+  "rawWitness": {
+    "vertex": 19644,
+    "geometryMorphBindAndNamedWeightsVerified": true,
+    "neutralAndSourceQuaternions": "captured byte-bound Node prefix constants; not independently interval-rederived"
+  },
+  "uniformActualRuntimeProof": false,
+  "reportSha256": "36e88f48acce78d1c26ff0357bd6797f5ce7c9f8afb57d9c0ad4c4d2fc6598de",
+  "proofSourceSha256": "c262e21591e943fc5fe154b7bad332de09f509b668b2e590ade9bdce5c15936b"
+}

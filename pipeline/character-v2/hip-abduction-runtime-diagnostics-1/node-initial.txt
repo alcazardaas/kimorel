@@ -1,0 +1,114 @@
+✖ fresh byte-bound formula and genuine Three inverse/decompose/recompose replay remain PARTIAL (212.654959ms)
+✔ exact dyadic sqrt bracket survives a deliberately wrong or non-finite Math.sqrt guess (2.398167ms)
+✔ closed coverage cannot contain a gap, overlap, duplicate or wrong domain (13.971916ms)
+✔ identity, path, source and imported runtime method mismatches reject without changing installed files (19.186334ms)
+✔ bounds and branch singularities cannot be hidden behind a rejection flag (4.671791ms)
+✔ sampled actual path, native or GPU proof cannot be promoted to uniform success (45.151084ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.40175
+
+✖ failing tests:
+
+test at scripts/character-v2-hip-runtime-diagnostic.test.mjs:21:1
+✖ fresh byte-bound formula and genuine Three inverse/decompose/recompose replay remain PARTIAL (212.654959ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    {
+      acceptedEngineeringCount: 84,
+      actualPoints: [
+        {
+          actualInsideFormulaPointInterval: false,
+  ...
+              0,
+  +           -0,
+  -           0,
+              1.0000001017440328,
+              -3.253526884017255e-8,
+              0,
+              0,
+              4.585321308758772e-8,
+  ...
+              1,
+  +           -0,
+              0,
+  +           -0,
+  +           -0,
+  -           0,
+  -           0,
+  -           0,
+              -0.9993921518325806,
+              -0.03486250340938568,
+              0,
+              0,
+              0.03486250340938568,
+              -0.9993917942047119,
+  +           -0,
+  -           0,
+              -0.14500002562999725,
+              0.9394285678863525,
+              0.03277074918150902,
+              1
+            ],
+  ...
+              1,
+  +           -0,
+              0,
+  +           -0,
+  +           -0,
+  -           0,
+  -           0,
+  -           0,
+              -0.9988122582435608,
+              -0.0487225316464901,
+              0,
+              0,
+              0.0487225279211998,
+              -0.9988119602203369,
+  +           -0,
+  -           0,
+              -0.14499999582767487,
+              0.5086633563041687,
+              0.03983066603541374,
+              1
+            ],
+  ...
+              1,
+  +           -0,
+              0,
+  +           -0,
+  +           -0,
+  -           0,
+  -           0,
+  -           0,
+              0.9999998807907104,
+              -3.7252831930345565e-9,
+              0,
+              0,
+              -7.823094705372569e-8,
+              0.9999982118606567,
+  +           -0,
+  -           0,
+              -0.14499998092651367,
+              -0.09999985992908478,
+              -0.03499993681907654,
+              1
+            ],
+  
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-runtime-diagnostic.test.mjs:23:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { schema: 'kimorel.hip-runtime-diagnostic/v1', id: 'side-lying-hip-abduction', familyKey: 'fixed-y-original-orientation-z-original-pole-four-world-endpoints/v1', status: 'partial-formula-proof-runtime-bridge-unavailable', floorMinimum: -0.008, inputs: { id: 'side-lying-hip-abduction', familyKey: 'fixed-y-original-orientation-z-original-pole-four-world-endpoints/v1', fixedY: -0.027169941367347926, datum: [Array], witness: 19644, source0: [Object], source60: [Object], geometry: [Object], parts: [Array], hierarchy: [Array], patches: [Object] }, bindings: { sources: [Object], runtime: [Object] }, formula: { domain: [Array], calls: 525, rows: [Array], rejectedFormulaOnly: true }, actualPoints: [ [Object], [Object], [Object] ], bridge: { status: 'unavailable', uniformRuntimeRejectionProven: false, reasonCode: 'uniform-actual-transform-enclosure-not-established', missingObligations: [Array], excluded: [Array], actualPointSamplesAreNotAUniformBound: true }, acceptedEngineeringCount: 84, numericalScope: 'Outward binary64 operations for the explicit formula; exact dyadic sqrt bracket verification. Not an enclosure of unguarded imported Three execution.', nativeExecuted: false, exportedIds: [], humanApproval: false, anatomicalValidation: false, physicalDeviceApproval: false },
+    expected: { schema: 'kimorel.hip-runtime-diagnostic/v1', id: 'side-lying-hip-abduction', familyKey: 'fixed-y-original-orientation-z-original-pole-four-world-endpoints/v1', status: 'partial-formula-proof-runtime-bridge-unavailable', floorMinimum: -0.008, inputs: { id: 'side-lying-hip-abduction', familyKey: 'fixed-y-original-orientation-z-original-pole-four-world-endpoints/v1', fixedY: -0.027169941367347926, datum: [Array], witness: 19644, source0: [Object], source60: [Object], geometry: [Object], parts: [Array], hierarchy: [Array], patches: [Object] }, bindings: { sources: [Object], runtime: [Object] }, formula: { domain: [Array], calls: 525, rows: [Array], rejectedFormulaOnly: true }, actualPoints: [ [Object], [Object], [Object] ], bridge: { status: 'unavailable', uniformRuntimeRejectionProven: false, reasonCode: 'uniform-actual-transform-enclosure-not-established', missingObligations: [Array], excluded: [Array], actualPointSamplesAreNotAUniformBound: true }, acceptedEngineeringCount: 84, numericalScope: 'Outward binary64 operations for the explicit formula; exact dyadic sqrt bracket verification. Not an enclosure of unguarded imported Three execution.', nativeExecuted: false, exportedIds: [], humanApproval: false, anatomicalValidation: false, physicalDeviceApproval: false },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

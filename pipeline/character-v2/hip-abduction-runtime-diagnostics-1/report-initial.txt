@@ -1,0 +1,6 @@
+HIP_RUNTIME_PARTIAL {
+  formulaBoxes: 263,
+  calls: 525,
+  bridge: 'unavailable',
+  pointMismatches: 3
+}
