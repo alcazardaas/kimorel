@@ -1,0 +1,7 @@
+scripts/hip-uniform-affine.mjs 35ms
+scripts/hip-uniform-three-intervals.mjs 23ms
+scripts/hip-uniform-context.mjs 5ms
+scripts/hip-uniform-domain.mjs 4ms
+scripts/character-v2-hip-uniform-diagnostic.mjs 6ms
+scripts/character-v2-hip-uniform-diagnostic.test.mjs 4ms
+docs/architecture/character-v2-hip-uniform-runtime-attempt.md 26ms (unchanged)

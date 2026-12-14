@@ -1,0 +1,20 @@
+✔ fresh byte-bound formula and genuine Three inverse/decompose/recompose replay remain PARTIAL (1481.881667ms)
+✔ exact dyadic sqrt bracket survives a deliberately wrong or non-finite Math.sqrt guess (1.263875ms)
+✔ closed coverage cannot contain a gap, overlap, duplicate or wrong domain (4.632958ms)
+✔ identity, path, source and imported runtime method mismatches reject without changing installed files (14.06025ms)
+✔ bounds and branch singularities cannot be hidden behind a rejection flag (2.341584ms)
+✔ sampled actual path, native or GPU proof cannot be promoted to uniform success (300.428708ms)
+✔ partial report cannot be promoted to either runtime certificate (3.695833ms)
+✔ exact diagnostic flags and context identities fail closed (0.614208ms)
+✔ raw opcode transcript binds FSQRT and allocation preservation (2.226333ms)
+✔ coverage gap overlap wrong domain NaN and missing branches refuse (10.148042ms)
+✔ actual algorithm row replay rejects forged candidate bound (49.082166ms)
+✔ singular unresolved quaternion nonfinite and subnormal sqrt refuse (0.553584ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2022.967292

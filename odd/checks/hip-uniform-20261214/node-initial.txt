@@ -1,0 +1,30 @@
+✔ partial report cannot be promoted to either runtime certificate (3.783166ms)
+✔ exact diagnostic flags and context identities fail closed (0.877375ms)
+✖ raw opcode transcript binds FSQRT and allocation preservation (3.813625ms)
+✔ coverage gap overlap wrong domain NaN and missing branches refuse (11.24325ms)
+✔ actual algorithm row replay rejects forged candidate bound (45.545041ms)
+✔ singular unresolved quaternion nonfinite and subnormal sqrt refuse (0.439625ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 150.820333
+
+✖ failing tests:
+
+test at scripts/character-v2-hip-uniform-diagnostic.test.mjs:24:1
+✖ raw opcode transcript binds FSQRT and allocation preservation (3.813625ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-uniform-diagnostic.test.mjs:28:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

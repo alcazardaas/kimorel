@@ -1,0 +1,81 @@
+kind = BUILTIN
+name = MathSqrt
+compiler = turbofan
+address = 0x1b1f476a6571
+
+Instructions (size = 260)
+0x105298420     0  a9bf7bfd       stp fp, lr, [sp, #-16]!
+0x105298424     4  910003fd       mov fp, sp
+0x105298428     8  a9be03ff       stp xzr, x0, [sp, #-32]!
+0x10529842c     c  a9016fe1       stp x1, cp, [sp, #16]
+0x105298430    10  f8520342       ldur x2, [x26, #-224]
+0x105298434    14  eb2263ff       cmp sp, x2
+0x105298438    18  54000509       b.ls #+0xa0 (addr 0x1052984d8)
+0x10529843c    1c  f9401fe0       ldr x0, [sp, #56]
+0x105298440    20  37000580       tbnz w0, #0, #+0xb0 (addr 0x1052984f0)
+0x105298444    24  37000080       tbnz w0, #0, #+0x10 (addr 0x105298454)
+0x105298448    28  9360fc02       asr x2, x0, #32
+0x10529844c    2c  1e620040       scvtf d0, w2
+0x105298450    30  14000002       b #+0x8 (addr 0x105298458)
+0x105298454    34  fc407000       ldur d0, [x0, #7]
+0x105298458    38  1e61c000       fsqrt d0, d0
+0x10529845c    3c  1e780002       fcvtzs w2, d0
+0x105298460    40  1e620041       scvtf d1, w2
+0x105298464    44  1e612000       fcmp d0, d1
+0x105298468    48  54000081       b.ne #+0x10 (addr 0x105298478)
+0x10529846c    4c  35000322       cbnz w2, #+0x64 (addr 0x1052984d0)
+0x105298470    50  9e660003       fmov x3, d0
+0x105298474    54  b6f802e3       tbz x3, #63, #+0x5c (addr 0x1052984d0)
+0x105298478    58  f85d0342       ldur x2, [x26, #-48]
+0x10529847c    5c  f85d8343       ldur x3, [x26, #-40]
+0x105298480    60  91004044       add x4, x2, #0x10 (16)
+0x105298484    64  eb03009f       cmp x4, x3
+0x105298488    68  54000402       b.hs #+0x80 (addr 0x105298508)
+0x10529848c    6c  91000443       add x3, x2, #0x1 (1)
+0x105298490    70  91004042       add x2, x2, #0x10 (16)
+0x105298494    74  f81d0342       stur x2, [x26, #-48]
+0x105298498    78  f9412b42       ldr x2, [x26, #592]
+0x10529849c    7c  f81ff062       stur x2, [x3, #-1]
+0x1052984a0    80  fc007060       stur d0, [x3, #7]
+0x1052984a4    84  aa0303e0       mov x0, x3
+0x1052984a8    88  f85e83a3       ldur x3, [fp, #-24]
+0x1052984ac    8c  910003bf       mov sp, fp
+0x1052984b0    90  a8c17bfd       ldp fp, lr, [sp], #16
+0x1052984b4    94  f100087f       cmp x3, #0x2 (2)
+0x1052984b8    98  5400004a       b.ge #+0x8 (addr 0x1052984c0)
+0x1052984bc    9c  d2800043       movz x3, #0x2
+0x1052984c0    a0  91000470       add x16, x3, #0x1 (1)
+0x1052984c4    a4  927ffa10       and x16, x16, #0xfffffffffffffffe
+0x1052984c8    a8  8b306fff       add sp, sp, x16, lsl #3
+0x1052984cc    ac  d65f03c0       ret
+0x1052984d0    b0  d3607c40       lsl x0, x2, #32
+0x1052984d4    b4  17fffff5       b #-0x2c (addr 0x1052984a8)
+0x1052984d8    b8  f90003fb       str cp, [sp]
+0x1052984dc    bc  f963ef41       ldr x1, [x26, #18392]
+0x1052984e0    c0  d2800000       movz x0, #0x0
+0x1052984e4    c4  97fe61df       bl #-0x67884 (addr 0x105230c60)
+0x1052984e8    c8  f94003fb       ldr cp, [sp]
+0x1052984ec    cc  17ffffd4       b #-0xb0 (addr 0x10529843c)
+0x1052984f0    d0  f85ff002       ldur x2, [x0, #-1]
+0x1052984f4    d4  f9412b43       ldr x3, [x26, #592]
+0x1052984f8    d8  eb03005f       cmp x2, x3
+0x1052984fc    dc  54fffa40       b.eq #-0xb8 (addr 0x105298444)
+0x105298500    e0  97ff9f28       bl #-0x18360 (addr 0x1052801a0)
+0x105298504    e4  17ffffd0       b #-0xc0 (addr 0x105298444)
+0x105298508    e8  d2800201       movz x1, #0x10
+0x10529850c    ec  fd0003e0       str d0, [sp]
+0x105298510    f0  97fbdce4       bl #-0x108c70 (addr 0x10518f8a0)
+0x105298514    f4  d1000402       sub x2, x0, #0x1 (1)
+0x105298518    f8  fd4003e0       ldr d0, [sp]
+0x10529851c    fc  17ffffdc       b #-0x90 (addr 0x10529848c)
+0x105298520   100  d503201f       nop
+
+
+Safepoints (stack slots = 6, entries = 2, byte size = 16)
+0x1052984e8     c8  slots (sp->fp): 100000
+0x105298504     e4  slots (sp->fp): 000000
+
+RelocInfo (size = 0)
+
+
+1.4142135623730951

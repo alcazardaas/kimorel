@@ -1,0 +1,1 @@
+HIP_UNIFORM_PARTIAL { boxes: 171, calls: 341, unresolved: 0, certified: false }

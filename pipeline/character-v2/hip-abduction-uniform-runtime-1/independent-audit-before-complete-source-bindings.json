@@ -1,0 +1,14 @@
+{
+  "schema": "kimorel.hip-uniform-independent-audit/v1",
+  "status": "partial-domain-provenance-audited-runtime-bounds-not-replayed",
+  "reportSha256": "cd5e9f878d374685b79303f91826576242350fff8c0661483fea7e9b9e9ac87c",
+  "rowsAudited": 171,
+  "domain": [
+    -0.4030091357608968,
+    -0.021553208889215827
+  ],
+  "runtimeBoundsIndependentlyReplayed": false,
+  "restrictedContextCertified": false,
+  "requestedRuntimeProofCompleted": false,
+  "missing": "Independent affine operation-order actual-path replay and complete VM arithmetic/context transfer proof."
+}

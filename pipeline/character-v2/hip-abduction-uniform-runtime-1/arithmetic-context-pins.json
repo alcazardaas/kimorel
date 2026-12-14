@@ -1,0 +1,60 @@
+{
+  "schema": "kimorel.hip-uniform-arithmetic-context/v1",
+  "node": "v26.13.1",
+  "v8": "14.6.202.34-node.40",
+  "arch": "arm64",
+  "platform": "darwin",
+  "nodeBinarySha256": "266dec4dce3a6cdcf5cdc38722a00cf5ae6a12cc51068d2a227655bbb75751ec",
+  "requiredFlags": [
+    "--no-opt",
+    "--no-maglev",
+    "--no-sparkplug"
+  ],
+  "requiredNodeOptions": "--max-old-space-size=512",
+  "mathSqrtBuiltin": {
+    "instructionCount": 65,
+    "instructionSha256": "2383fd6ad06001b24e9db2065eb2c3b5671219c14ad2f274ae6ace4660006ee1",
+    "sqrtOffset": 56,
+    "sqrtOpcode": "1e61c000",
+    "slowAllocationSaveOffset": 236,
+    "slowAllocationSaveOpcode": "fd0003e0",
+    "slowAllocationRestoreOffset": 248,
+    "slowAllocationRestoreOpcode": "fd4003e0"
+  },
+  "scope": "Ignition diagnostic user-JS plus pinned embedded builtin, normal finite sqrt inputs/results; not default optimizing production runtime",
+  "architectureSources": [
+    {
+      "url": "https://support.arm.com/documentation/ddi0602/2022-12/SIMD-FP-Instructions/FSQRT--scalar---Floating-point-Square-Root--scalar--",
+      "role": "A64 scalar FSQRT routes to architecture FPSqrt with FPCR."
+    },
+    {
+      "url": "https://support.arm.com/documentation/ddi0487/mc/-Part-E-The-AArch32-Application-Level-Architecture/-Chapter-E1-The-AArch32-Application-Level-Programmers--Model/-E1-3-Advanced-SIMD-and-floating-point-instructions/-E1-3-11-Pseudocode-description-of-floating-point-operations?lang=en",
+      "role": "Arm floating-point unpacking, rounding, square-root and flushing model."
+    },
+    {
+      "url": "https://documentation-service.arm.com/static/5f8daeb7f86e16515cdb8c4e#page=86",
+      "role": "Primary Arm FPSqrt pseudocode: exact real root followed by format rounding; older Armv7 reference, contextual not standalone A64 proof."
+    },
+    {
+      "url": "https://support.arm.com/documentation/ddi0601/2023-12/AArch64-Registers/FPCR--Floating-point-Control-Register",
+      "role": "FPCR mode controls; no nearest-rounding or flush-mode inference from samples."
+    },
+    {
+      "url": "https://v8.dev/blog/sparkplug",
+      "role": "V8 execution-tier context; Sparkplug also disabled in the proof process."
+    }
+  ],
+  "assumptions": [
+    "Trusted pinned Node/V8 interpreter, builtin dispatch, ABI and host ISA conformance; no native hooks or Math.sqrt replacement.",
+    "Every covered sqrt input/output is normal finite; the enclosure includes every FPCR rounding direction, not a sampled accuracy bound.",
+    "Exceptions/traps produce no completed pose; no assertion that arbitrary FPCR state cannot trap.",
+    "All domain/input prefix data are exact captured binary64 numeric values under this pinned context, byte-bound and freshly reproduced."
+  ],
+  "exclusions": [
+    "default optimizing JIT or other Node/binary/architecture contexts",
+    "native Float32 export",
+    "GPU",
+    "other placement families",
+    "all121 actual surface proof"
+  ]
+}

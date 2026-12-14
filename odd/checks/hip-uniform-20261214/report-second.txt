@@ -1,0 +1,9 @@
+file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-uniform-diagnostic.mjs:49
+    const root = state.context.bones.get('root');
+                                     ^
+
+TypeError: state.context.bones.get is not a function
+    at buildReport (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-uniform-diagnostic.mjs:49:38)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-uniform-diagnostic.mjs:73:44
+
+Node.js v26.13.1

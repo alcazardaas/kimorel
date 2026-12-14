@@ -1,0 +1,49 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: MathSqrt builtin mismatch
++ actual - expected
+
+  {
+    instructionCount: 65,
++   instructionSha256: '442bd6ed7dcbab683699787af7c4755080ca775b6b8a312c69140e287377cfb5',
+-   instructionSha256: '2383fd6ad06001b24e9db2065eb2c3b5671219c14ad2f274ae6ace4660006ee1',
+    slowAllocationRestoreOffset: 248,
+    slowAllocationRestoreOpcode: 'fd4003e0',
+    slowAllocationSaveOffset: 236,
+    slowAllocationSaveOpcode: 'fd0003e0',
+    sqrtOffset: 56,
+
+    at validateContext (file:///Users/dyalca/Projects/kimorel/scripts/hip-uniform-context.mjs:14:10)
+    at inspectContext (file:///Users/dyalca/Projects/kimorel/scripts/hip-uniform-context.mjs:39:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async buildReport (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-uniform-diagnostic.mjs:47:19)
+    at async file:///Users/dyalca/Projects/kimorel/scripts/character-v2-hip-uniform-diagnostic.mjs:73:44 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    instructionCount: 65,
+    instructionSha256: '442bd6ed7dcbab683699787af7c4755080ca775b6b8a312c69140e287377cfb5',
+    sqrtOffset: 56,
+    sqrtOpcode: '1e61c000',
+    slowAllocationSaveOffset: 236,
+    slowAllocationSaveOpcode: 'fd0003e0',
+    slowAllocationRestoreOffset: 248,
+    slowAllocationRestoreOpcode: 'fd4003e0'
+  },
+  expected: {
+    instructionCount: 65,
+    instructionSha256: '2383fd6ad06001b24e9db2065eb2c3b5671219c14ad2f274ae6ace4660006ee1',
+    sqrtOffset: 56,
+    sqrtOpcode: '1e61c000',
+    slowAllocationSaveOffset: 236,
+    slowAllocationSaveOpcode: 'fd0003e0',
+    slowAllocationRestoreOffset: 248,
+    slowAllocationRestoreOpcode: 'fd4003e0'
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1
