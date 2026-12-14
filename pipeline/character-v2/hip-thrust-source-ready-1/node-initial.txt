@@ -1,0 +1,13 @@
+✔ closed contact unions and open penetration exclusions retain permitted boundaries (3.872291ms)
+✔ complete121 measured interval and original failing root reproduce exactly (29891.266583ms)
+✔ independent canonical Python preserves original morphs/rotations and exact uniform source delta (1315.759958ms)
+✔ consumer rejects wrong exact inventory/schema/source/props identity (2.220083ms)
+﹣ actual native binding and full121 raw/source/physical delivery (0.041042ms) # SKIP
+ℹ tests 5
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 31308.345042

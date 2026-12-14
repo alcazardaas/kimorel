@@ -1,0 +1,47 @@
+HIP_THRUST_PLAN -0.006303607546159915 {
+  id: 'hip-thrust',
+  status: 'virtual-preflight-pass-not-exported',
+  rootY: -0.006303607546159915,
+  rootInterval: {
+    lower: -0.008000053584025175,
+    upper: 0.00792817348760272,
+    feasible: true
+  },
+  minimumSkinY: -0.00630355396213474,
+  edgeRatio: 4.9781130540162835,
+  worstEdge: {
+    vertices: [ 1112, 1129 ],
+    time: 2,
+    restMeters: 0.0010400853383482917,
+    posedMeters: 0.005177662400122574
+  },
+  maximumGripDrift: 7.761264437635451e-8,
+  maximumHandGap: 0.00005364296194399626,
+  minimumShaftClearance: 0.03342435711935063,
+  minimumPlateClearance: 0.1792916637133128,
+  minimumPadClearance: 0.008433985361481329,
+  maximumContactGap: 0.02686373828123169,
+  maximumSupportGap: 0.03330355396213469,
+  maximumPropPenetration: 0.0028504603528371475,
+  minimumLoadGround: 0.36755534270369083,
+  maximumFloorPhaseError: 0,
+  maximumSolePlanarDrift: 7.756050979246254e-8,
+  supports: {
+    left: { minimumY: -0.00630355396213474, maximumY: -0.006303423635856925 },
+    right: {
+      minimumY: -0.00623191283674945,
+      maximumY: -0.0062317810337626355
+    }
+  },
+  authoredGoals: [
+    {
+      bone: 'pelvis',
+      axis: 1,
+      minMeters: 0.2,
+      maxMeters: 0.24,
+      mode: 'travel',
+      maximum: 0.20907485485076904
+    }
+  ],
+  failures: []
+}

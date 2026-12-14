@@ -1,0 +1,35 @@
+HIP_THRUST_ACTUAL {
+  schema: 'kimorel.hip-thrust-actual/v1',
+  results: [
+    {
+      id: 'hip-thrust',
+      status: 'actual-engineering-pass',
+      rootY: 0,
+      rootInterval: [Object],
+      minimumSkinY: -0.006303911532353509,
+      edgeRatio: 4.978096385925731,
+      worstEdge: [Object],
+      maximumGripDrift: 2.5449282667172654e-7,
+      maximumHandGap: 0.00005374395560746488,
+      minimumShaftClearance: 0.0334242550636322,
+      minimumPlateClearance: 0.17929164460412272,
+      minimumPadClearance: 0.008433976101779907,
+      maximumContactGap: 0.026863675872501963,
+      maximumSupportGap: 0.03330362091950062,
+      maximumPropPenetration: 0.0028503953161194695,
+      minimumLoadGround: 0.3675553464889526,
+      maximumFloorPhaseError: 0,
+      maximumSolePlanarDrift: 3.7796143415036454e-7,
+      supports: [Object],
+      authoredGoals: [Array],
+      failures: [],
+      maximumDigitMatrixError: 2.3841856178208332e-7,
+      maximumLoadSourceError: 5.587935447692871e-8,
+      core: [Object],
+      bodyByteProof: [Object]
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

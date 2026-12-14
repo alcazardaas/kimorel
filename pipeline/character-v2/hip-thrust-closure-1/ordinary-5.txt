@@ -1,0 +1,25 @@
+
+> kimorel@0.0.0 format:check /Users/dyalca/Projects/kimorel
+> prettier . --check
+
+Checking formatting...
+[warn] pipeline/character-v2/catalog-v2-hip-thrust-1/native-weight-proof.json
+[warn] pipeline/character-v2/catalog-v2-hip-thrust-1/qa-report.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/affine-cover-attempt.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/arithmetic-context-pins.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/checker-initial-bones.mjs
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/closure-evidence.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/context-initial-hash-encoding.mjs
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/context-initial-parser.mjs
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/first-cover-attempt.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/independent-audit-before-complete-source-bindings.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/independent-audit-before-normalization.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/independent-audit.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/report-before-complete-source-bindings.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/report-before-normalization.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/report.json
+[warn] pipeline/character-v2/hip-abduction-uniform-runtime-1/test-initial-opcode.mjs
+[warn] pipeline/character-v2/hip-thrust-plan.json
+[warn] pipeline/character-v2/hip-thrust-source-ready-1/source-ready-evidence.json
+[warn] Code style issues found in 18 files. Run Prettier with --write to fix.
+ ELIFECYCLE  Command failed with exit code 1.

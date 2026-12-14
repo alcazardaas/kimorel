@@ -1,0 +1,1 @@
+Initial normalization: JS files normalized successfully; Prettier refused hip_thrust.py because no Python parser. No Python content changed. Subsequent normalization targets JS/docs/JSON only; Python verified via AST.

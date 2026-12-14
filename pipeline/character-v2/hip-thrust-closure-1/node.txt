@@ -1,0 +1,17 @@
+✔ actual lossless body boundary rejects JSON and POSITION corruptions (208.240916ms)
+✔ real animated bar displacement reaches physical grip and back-contact rejection (6606.868ms)
+✔ real animated shoulder morph corruption rejects ORIGINAL pre-arm-IK envelope (975.923625ms)
+✔ actual displaced fixed bench reaches raised-support physical rejection (6592.075541ms)
+✔ closed contact unions and open penetration exclusions retain permitted boundaries (3.589958ms)
+✔ complete121 measured interval and original failing root reproduce exactly (29809.776958ms)
+✔ independent canonical Python preserves original morphs/rotations and exact uniform source delta (1314.500292ms)
+✔ consumer rejects wrong exact inventory/schema/source/props identity (147.393917ms)
+✔ actual native binding and full121 raw/source/physical delivery (7745.514417ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 53579.998291

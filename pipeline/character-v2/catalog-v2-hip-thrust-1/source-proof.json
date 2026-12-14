@@ -1,0 +1,17 @@
+{
+  "schema": "kimorel.hip-thrust-source-proof/v1",
+  "results": [
+    {
+      "id": "hip-thrust",
+      "samples": 121,
+      "sha256": "f6e47be20c50cefc519e31674be0cf86b42299e1ad42a604ec377d81b333c08f",
+      "maximumJointErrorMeters": 5.893826168866645e-7,
+      "maximumRotationDeficit": 1.1857181902996672e-13,
+      "maximumSegmentErrorMeters": 1.3345800731201507e-7,
+      "maximumOriginalMorphError": 1.4596163844249332e-7
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

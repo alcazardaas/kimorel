@@ -1,0 +1,12 @@
+✔ all ten source profiles preserve primary front rack span and plate endpoint phases (0.53825ms)
+✔ physical-object travel is measured without pretending bars are bones (0.336791ms)
+✔ three root corrections are unique midpoint solutions of retained all-frame bounds (1.30025ms)
+✔ actual neutral hand rest bases require corrected palm marker offsets (3.027833ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77.503459

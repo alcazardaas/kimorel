@@ -214,3 +214,23 @@ pipeline/character-v2/catalog-v2-hamstring-cuff-1/manifest.json
 pipeline/character-v2/catalog-v2-hamstring-cuff-1/native-weight-proof.json
 pipeline/character-v2/catalog-v2-hamstring-cuff-1/normal-value-certificate.json
 pipeline/character-v2/catalog-v2-hamstring-cuff-1/qa-report.json
+
+# Preserve exact captured hip-thrust and historical uniform-diagnostic evidence.
+pipeline/character-v2/catalog-v2-hip-thrust-1/native-weight-proof.json
+pipeline/character-v2/catalog-v2-hip-thrust-1/qa-report.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/affine-cover-attempt.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/arithmetic-context-pins.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/checker-initial-bones.mjs
+pipeline/character-v2/hip-abduction-uniform-runtime-1/closure-evidence.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/context-initial-hash-encoding.mjs
+pipeline/character-v2/hip-abduction-uniform-runtime-1/context-initial-parser.mjs
+pipeline/character-v2/hip-abduction-uniform-runtime-1/first-cover-attempt.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/independent-audit-before-complete-source-bindings.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/independent-audit-before-normalization.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/independent-audit.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/report-before-complete-source-bindings.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/report-before-normalization.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/report.json
+pipeline/character-v2/hip-abduction-uniform-runtime-1/test-initial-opcode.mjs
+pipeline/character-v2/hip-thrust-plan.json
+pipeline/character-v2/hip-thrust-source-ready-1/source-ready-evidence.json

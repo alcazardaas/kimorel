@@ -1,0 +1,1 @@
+docs/architecture/character-v2-hip-thrust-actual.md 27ms

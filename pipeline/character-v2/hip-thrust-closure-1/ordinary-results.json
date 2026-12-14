@@ -1,0 +1,82 @@
+[
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "pipeline/tests/test_hip_thrust.py"
+    ],
+    "exitCode": 0,
+    "seconds": 2.615,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-0.txt"
+  },
+  {
+    "command": [
+      "pnpm",
+      "exec",
+      "vitest",
+      "run",
+      "--maxWorkers=1",
+      "--no-file-parallelism"
+    ],
+    "exitCode": 0,
+    "seconds": 6.195,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-1.txt"
+  },
+  {
+    "command": ["pnpm", "typecheck"],
+    "exitCode": 0,
+    "seconds": 5.406,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-2.txt"
+  },
+  {
+    "command": ["pnpm", "build"],
+    "exitCode": 0,
+    "seconds": 3.203,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-3.txt"
+  },
+  {
+    "command": ["pnpm", "lint"],
+    "exitCode": 0,
+    "seconds": 2.299,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-4.txt"
+  },
+  {
+    "command": ["pnpm", "format:check"],
+    "exitCode": 1,
+    "seconds": 13.253,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-5.txt"
+  },
+  {
+    "command": ["pnpm", "validate:preview"],
+    "exitCode": 0,
+    "seconds": 26.402,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-6.txt"
+  },
+  {
+    "command": ["node", "scripts/character-baseline.mjs"],
+    "exitCode": 0,
+    "seconds": 0.179,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-7.txt"
+  },
+  {
+    "command": [
+      "node",
+      "scripts/character-v2-hip-thrust-report.mjs",
+      "--check"
+    ],
+    "exitCode": 0,
+    "seconds": 7.807,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-8.txt"
+  },
+  {
+    "command": [
+      "node",
+      "scripts/character-v2-hip-thrust-source-proof.mjs",
+      "--check"
+    ],
+    "exitCode": 0,
+    "seconds": 0.336,
+    "log": "pipeline/character-v2/hip-thrust-closure-1/ordinary-9.txt"
+  }
+]
