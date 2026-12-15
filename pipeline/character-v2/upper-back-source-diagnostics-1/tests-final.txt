@@ -1,0 +1,12 @@
+✔ all five original121 trajectories and all9 patch witness rejection certificates reproduce (4612.408125ms)
+✔ a different coefficient sampling basis independently reproduces necessary empty arcs (761.27875ms)
+✔ coupled correction restores source exactly and preserves original chest WORLD orientation (40.736209ms)
+✔ malformed or optimistic certificate cannot masquerade as migration success (2.495458ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5478.996542

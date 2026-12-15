@@ -1,0 +1,79 @@
+{
+  "schema": "kimorel.glute-bridge-construction-diagnostic/v1",
+  "status": "partial-rejected-constructive-attempts-not-export-ready",
+  "selection": ["glute-bridge"],
+  "acceptedCount": 87,
+  "pendingCount": 13,
+  "attempts": [
+    {
+      "variant": "chest-joint pivot; original head WORLD orientation; fixed measured neck slice",
+      "log": "pipeline/character-v2/glute-bridge-source-diagnostics-1/construction-initial.txt",
+      "logSha256": "bd74716acaae9d6413afd3fd2b2d6d70d37e646caab6e5db8fb90d269c694042",
+      "constructorRejection": {
+        "neckX": 0.3249950462961057,
+        "reference": 5916,
+        "critical": 17372,
+        "driftBound": 0.0013276747056940885,
+        "last": {
+          "frame": 0,
+          "vertex": 4817,
+          "coefficients": {
+            "a": 0.026934260919696126,
+            "b": -0.028738031649603528,
+            "c": -0.054554019280826635
+          }
+        }
+      }
+    },
+    {
+      "variant": "moving-spine pivot; same constant spine/chest WORLD offset; fixed measured neck slice",
+      "log": "pipeline/character-v2/glute-bridge-source-diagnostics-1/construction-upper-torso.txt",
+      "logSha256": "ae59a90bdb2181d6f872366217544d8fdc0202c188689fbadc679fd16ba6569e",
+      "constructorRejection": {
+        "neckX": 0.3249950462961057,
+        "reference": 5916,
+        "critical": 17372,
+        "driftBound": 0.20514225582574414,
+        "last": {
+          "frame": 0,
+          "vertex": 4817,
+          "coefficients": {
+            "a": -0.012626514505110237,
+            "b": -0.035653963581534054,
+            "c": -0.014993243856020272
+          }
+        }
+      }
+    },
+    {
+      "variant": "constant measured phase0 chest pivot; rigid WORLD body placement; fixed measured neck slice",
+      "log": "pipeline/character-v2/glute-bridge-source-diagnostics-1/construction-rigid-world.txt",
+      "logSha256": "c95536d5bfe0cf546832812eb4453a58389dbea88f9de95826b4d018bbc473e7",
+      "constructorRejection": {
+        "neckX": 0.3249950462961057,
+        "reference": 5916,
+        "critical": 17372,
+        "driftBound": 0.00503407377382262,
+        "last": {
+          "frame": 0,
+          "vertex": 4817,
+          "coefficients": {
+            "a": -0.01704368733266605,
+            "b": -0.026607360226246657,
+            "c": -0.010576071028464445
+          }
+        }
+      }
+    }
+  ],
+  "meaning": "All three analytic constructors returned empty conservative fixed-torso/root/contact intersections before a candidate full physical check. This is not a global pose impossibility proof, not a proof that every fixed-neck slice is impossible, and not a native export rejection. The neck offset is one measured constructive choice, not a complete joint-angle solver.",
+  "originalStrictDiagnosticPreserved": true,
+  "newSourceReadySnapshot": false,
+  "planExporterActionActualQAOrNativeCommandCreated": false,
+  "nativeExecuted": false,
+  "blocker": "A verified simultaneous retarget/contact construction has not been found within these bounded attempts. Original frozen gates/domains/profile/morphs/segments were not relaxed.",
+  "nextIndependentUnit": "ninety-ninety-hip-rotation: measured constant torso lean and physical floor-projected palm targets; floating original wrist Y is not a universal product invariant.",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

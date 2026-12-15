@@ -1,0 +1,11 @@
+✔ original endpoint IK preserves both lengths and rejects unreachable or degenerate chains (0.90725ms)
+✔ construction-only rigid affine offset preserves original torso temporal travel and head WORLD orientation (36.449417ms)
+✔ all three retained complete121 constructive failures remain explicit, not export readiness (1.384208ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 112.447375
