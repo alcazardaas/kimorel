@@ -1,0 +1,16 @@
+{
+  "path": ".prettierignore",
+  "reason": "Five exact ignore entries preserve immutable native/source-ready captured JSON; no wildcard or frozen rewrite. Configuration is not among125nativebindings126snapshots.",
+  "beforeSha256": "1dfab7e87149dcb07f096774f4f2dadbabea80890f0a0b3514b29706b46d5ac7",
+  "beforeByGroup": {
+    "priorBenchActualArtifacts": "1dfab7e87149dcb07f096774f4f2dadbabea80890f0a0b3514b29706b46d5ac7"
+  },
+  "afterSha256": "b7e49bd44628b8f4252eccb10008979412ab954919c7cdab38c885c08f8ec647",
+  "exactAddedEntries": [
+    "pipeline/character-v2/catalog-v2-floor-press-1/native-weight-proof.json",
+    "pipeline/character-v2/catalog-v2-floor-press-1/qa-report.json",
+    "pipeline/character-v2/floor-press-source-ready-1/plan-before-test-source-refresh.json",
+    "pipeline/character-v2/floor-press-source-ready-1/plan-initial-before-source-pin-fix.json",
+    "pipeline/character-v2/floor-press-source-ready-1/source-ready-evidence.json"
+  ]
+}

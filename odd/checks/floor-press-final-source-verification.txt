@@ -1,0 +1,8 @@
+PYTHON_AST_PASS pipeline/character-v2/floor_press.py
+PYTHON_AST_PASS pipeline/character-v2/floor_press_action.py
+PYTHON_AST_PASS pipeline/character-v2/build_floor_press.py
+PYTHON_AST_PASS pipeline/tests/test_floor_press.py
+HASH_AUDIT_PASS 1357 comparisons 776 uniquePaths 0mismatch
+PRESERVATION_PASS 86assets25reports bench109bindings110snapshots upperback26 priornative140+137 hip101bindings102snapshots
+NATIVE_PENDING fresh output absent;125bindings126snapshots; no native invocation by writer
+EVIDENCE_SHA256 0ae391c8f837b781f9814e594a5d660602c6818118d6c4106f3d6c97577f703a

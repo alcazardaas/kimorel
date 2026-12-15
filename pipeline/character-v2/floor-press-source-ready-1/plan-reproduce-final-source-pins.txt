@@ -1,0 +1,85 @@
+FLOOR_PRESS_PLAN {
+  id: 'dumbbell-floor-press',
+  status: 'virtual-preflight-pass-not-exported',
+  samples: 121,
+  edges: 78222,
+  minimumSkinY: -0.006470092067312219,
+  edgeRatio: 4.978127311954699,
+  worstEdge: {
+    vertices: [ 1112, 1129 ],
+    time: 2,
+    restMeters: 0.0010400853383482917,
+    posedMeters: 0.005177677229595275
+  },
+  maximumGripGap: 0.0000019009849620867103,
+  minimumHeadClearance: 0.3336128892486512,
+  maximumBodyPenetration: 0.01495504405274665,
+  worstBodyContact: {
+    side: 'right',
+    vertex: 18294,
+    local: [
+      0.023449557672339028,
+      -0.00047500493660646015,
+      0.00015821722848580189
+    ],
+    time: 2.6666666666666665
+  },
+  maximumPropPenetration: 0,
+  maximumSupportOverhang: 0,
+  maximumPairedBoneError: 0,
+  maximumPairedSurfaceGap: 0,
+  maximumPairedSurfaceDrift: 0,
+  supports: [
+    {
+      patch: 'sole:left_foot',
+      plane: 0,
+      tolerance: 0.008,
+      from: 0,
+      to: 1,
+      min: 0.00045858622178004613,
+      max: 0.00045858622178004613,
+      planarDrift: 0,
+      vertices: 573
+    },
+    {
+      patch: 'sole:right_foot',
+      plane: 0,
+      tolerance: 0.008,
+      from: 0,
+      to: 1,
+      min: 0.0005302275612417279,
+      max: 0.0005302275612417279,
+      planarDrift: 0,
+      vertices: 577
+    },
+    {
+      patch: 'sacrum',
+      plane: 0,
+      tolerance: 0.008,
+      from: 0,
+      to: 1,
+      min: -0.002671147160619683,
+      max: -0.002671147160619683,
+      planarDrift: 0,
+      vertices: 126
+    },
+    {
+      patch: 'back',
+      plane: 0,
+      tolerance: 0.008,
+      from: 0,
+      to: 1,
+      min: 0.007807824614396526,
+      max: 0.007979999999999439,
+      planarDrift: 0.0006840512239031023,
+      vertices: 15
+    }
+  ],
+  rootInterval: {
+    lower: -0.0015299079326877808,
+    upper: 0.000020000000000561236,
+    feasible: true
+  },
+  authoredGoals: [],
+  failures: []
+}

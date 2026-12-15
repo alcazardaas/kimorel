@@ -1,0 +1,136 @@
+{
+  "schema": "kimorel.floor-press-actual/v1",
+  "results": [
+    {
+      "id": "dumbbell-floor-press",
+      "status": "actual-engineering-pass",
+      "samples": 121,
+      "edges": 78222,
+      "minimumSkinY": -0.00647014477710849,
+      "edgeRatio": 4.97812061442145,
+      "worstEdge": {
+        "vertices": [
+          1112,
+          1129
+        ],
+        "time": 2,
+        "restMeters": 0.0010400853383482917,
+        "posedMeters": 0.00517767026358914
+      },
+      "maximumGripGap": 0.000002093500292791456,
+      "minimumHeadClearance": 0.3336129611947099,
+      "maximumBodyPenetration": 0.014955193156726037,
+      "worstBodyContact": {
+        "side": "right",
+        "vertex": 18294,
+        "local": [
+          0.023449720609549585,
+          -0.00047488782041577027,
+          0.0001580782185218732
+        ],
+        "time": 2.6666666666666665
+      },
+      "maximumPropPenetration": 0,
+      "maximumSupportOverhang": 0,
+      "maximumPairedBoneError": 0,
+      "maximumPairedSurfaceGap": 0,
+      "maximumPairedSurfaceDrift": 0,
+      "supports": [
+        {
+          "patch": "sole:left_foot",
+          "plane": 0,
+          "tolerance": 0.008,
+          "from": 0,
+          "to": 1,
+          "min": 0.0004586304157199253,
+          "max": 0.0004586304157199253,
+          "planarDrift": 0,
+          "vertices": 573
+        },
+        {
+          "patch": "sole:right_foot",
+          "plane": 0,
+          "tolerance": 0.008,
+          "from": 0,
+          "to": 1,
+          "min": 0.000530271572843315,
+          "max": 0.000530271572843315,
+          "planarDrift": 0,
+          "vertices": 577
+        },
+        {
+          "patch": "sacrum",
+          "plane": 0,
+          "tolerance": 0.008,
+          "from": 0,
+          "to": 1,
+          "min": -0.0026712036321059774,
+          "max": -0.0026712036321059774,
+          "planarDrift": 0,
+          "vertices": 126
+        },
+        {
+          "patch": "back",
+          "plane": 0,
+          "tolerance": 0.008,
+          "from": 0,
+          "to": 1,
+          "min": 0.007807635210929526,
+          "max": 0.007979810895935188,
+          "planarDrift": 0.000684051376733696,
+          "vertices": 15
+        }
+      ],
+      "rootInterval": {
+        "lower": -0.00152985522289151,
+        "upper": 0.00002018910406481264,
+        "feasible": true
+      },
+      "authoredGoals": [],
+      "failures": [],
+      "maximumDigitMatrixError": 2.8395305406991866e-7,
+      "maximumEquipmentSourceError": 1.0927177421812662e-7,
+      "core": {
+        "id": "dumbbell-floor-press",
+        "sha256": "b451ce730e0655c08e8bf298ad556bb5604061712553095695c540602445736f",
+        "samples": 121,
+        "source": "assets/exercises/dumbbell-floor-press.glb",
+        "sourceSha256": "8627e865ccc6df38ee5fc168511c2085a92d4d145d83c433ea770ab5a01eb742",
+        "bodySha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+        "jointErrorMeters": 6.829374516901421e-7,
+        "rotationError": 8.873381696083982e-9,
+        "morphError": 9.481330520699771e-8,
+        "loopErrorMeters": 1.6962907256998268e-8,
+        "movementMeters": 0.3310591295607067,
+        "angularMovementRadians": 1.1731879577061497,
+        "edgeRatio": 4.97812061442145,
+        "testedEdges": 78222,
+        "worstEdge": {
+          "vertices": [
+            1112,
+            1129
+          ],
+          "time": 2,
+          "restMeters": 0.0010400853383482917,
+          "posedMeters": 0.00517767026358914
+        },
+        "contacts": {},
+        "heelRiseMeters": 0,
+        "anatomicalValidation": false,
+        "humanApproval": false
+      },
+      "bodyByteProof": {
+        "positions": 26939,
+        "restoredVertices": 13308,
+        "allowedBytes": 266160,
+        "changedBytes": 146787,
+        "inactiveBytesSha256": "8051d5d5f6ee0bbbd57a234ebc24bf7a529d778d56f1ce5ceb97b06bf68b6f10",
+        "beforeSha256": "c2024acca8ec3f33de4d27bddf4a46ae367e033450588d250fa3022dfd1964d7",
+        "afterSha256": "b451ce730e0655c08e8bf298ad556bb5604061712553095695c540602445736f"
+      }
+    }
+  ],
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

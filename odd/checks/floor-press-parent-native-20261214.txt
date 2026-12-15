@@ -1,0 +1,36 @@
+00:24.042  blend            | Read blend: "/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-basic-repair-1/source.blend"
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+22:23:01 | INFO: Starting glTF 2.0 export
+22:23:01 | INFO: Extracting primitive: Sphere
+22:23:01 | INFO: Primitives created: 1
+22:23:01 | INFO: Extracting primitive: source-closed-twelve-sided-dumbbell
+22:23:01 | INFO: Primitives created: 1
+22:23:01 | INFO: Finished glTF 2.0 export in 0.6946747303009033 s
+
+22:23:02 | INFO: Data are loaded, start creating Blender stuff
+22:23:02 | INFO: Blender create Mesh node dumbbell
+22:23:02 | INFO: Blender create Mesh node neutral-human-skin
+22:23:02 | INFO: glTF import finished in 0.04s
+22:23:02 | INFO: Data are loaded, start creating Blender stuff
+22:23:02 | INFO: Blender create Mesh node Sphere
+22:23:02 | INFO: Blender create Mesh node source-closed-twelve-sided-dumbbell
+22:23:02 | INFO: glTF import finished in 0.13s
+22:23:02 | INFO: Data are loaded, start creating Blender stuff
+22:23:02 | INFO: Blender create Mesh node dumbbell
+22:23:02 | INFO: Blender create Mesh node neutral-human-skin
+22:23:02 | INFO: glTF import finished in 0.03s
+00:28.370  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-floor-press-1/dumbbell-floor-press-v1-front.png'
+00:29.646  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-floor-press-1/dumbbell-floor-press-v1-side.png'
+00:31.745  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-floor-press-1/dumbbell-floor-press-v1-quarter.png'
+22:23:07 | INFO: Data are loaded, start creating Blender stuff
+22:23:07 | INFO: Blender create Mesh node Sphere
+22:23:07 | INFO: Blender create Mesh node source-closed-twelve-sided-dumbbell
+22:23:07 | INFO: glTF import finished in 0.13s
+00:33.129  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-floor-press-1/dumbbell-floor-press-v2-front.png'
+00:34.375  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-floor-press-1/dumbbell-floor-press-v2-side.png'
+00:35.760  render           | Saved: '/Users/dyalca/Projects/kimorel/pipeline/character-v2/catalog-v2-floor-press-1/dumbbell-floor-press-v2-quarter.png'
+FLOOR_PRESS_EXPORTED 1 pending independent QA
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:20)
+
+Blender quit

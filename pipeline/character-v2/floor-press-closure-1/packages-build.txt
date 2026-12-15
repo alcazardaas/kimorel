@@ -1,0 +1,17 @@
+Scope: 4 of 6 workspace projects
+
+> @kimorel/schemas@0.0.0 build /Users/dyalca/Projects/kimorel/packages/schemas
+> tsc -p tsconfig.json
+
+
+> @kimorel/core@0.0.0 build /Users/dyalca/Projects/kimorel/packages/core
+> tsc -p tsconfig.json
+
+
+> @kimorel/data@0.0.0 build /Users/dyalca/Projects/kimorel/packages/data
+> tsc -p tsconfig.json
+
+
+> @kimorel/react@0.0.0 build /Users/dyalca/Projects/kimorel/packages/react
+> tsc -p tsconfig.json
+

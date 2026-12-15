@@ -1,0 +1,34 @@
+FLOOR_PRESS_ACTUAL {
+  schema: 'kimorel.floor-press-actual/v1',
+  results: [
+    {
+      id: 'dumbbell-floor-press',
+      status: 'actual-engineering-pass',
+      samples: 121,
+      edges: 78222,
+      minimumSkinY: -0.00647014477710849,
+      edgeRatio: 4.97812061442145,
+      worstEdge: [Object],
+      maximumGripGap: 0.000002093500292791456,
+      minimumHeadClearance: 0.3336129611947099,
+      maximumBodyPenetration: 0.014955193156726037,
+      worstBodyContact: [Object],
+      maximumPropPenetration: 0,
+      maximumSupportOverhang: 0,
+      maximumPairedBoneError: 0,
+      maximumPairedSurfaceGap: 0,
+      maximumPairedSurfaceDrift: 0,
+      supports: [Array],
+      rootInterval: [Object],
+      authoredGoals: [],
+      failures: [],
+      maximumDigitMatrixError: 2.8395305406991866e-7,
+      maximumEquipmentSourceError: 1.0927177421812662e-7,
+      core: [Object],
+      bodyByteProof: [Object]
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

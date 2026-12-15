@@ -1,0 +1,14 @@
+✔ closed pilot grip preflight matches actual unchanged repaired press skin (124.2505ms)
+✔ supported load contracts preserve floor versus physical bench/head-pad intent (1.458167ms)
+✔ upper paired foot is never ground and actual opposed foot skins are required (0.11075ms)
+✔ analytic uniform-root interval preserves floor/support bounds without fitted offsets (0.078708ms)
+✔ pilot grip bases are the unchanged full thirty-matrix declaration (20.068833ms)
+✔ all-five source-bound diagnostics retain four rejections and only the bench triceps readiness (18.8045ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 322.457791

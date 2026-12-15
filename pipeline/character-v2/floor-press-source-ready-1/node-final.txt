@@ -1,0 +1,19 @@
+﹣ actual raw boundary rejects non-target JSON/POSITION bytes (0.418541ms) # SKIP
+﹣ actual animated dumbbell displacement reaches original real hand-handle8mm gate (0.065916ms) # SKIP
+﹣ actual morph corruption rejects original canonical envelope (0.052125ms) # SKIP
+﹣ actual source-correction removal and wrong canonical ID are rejected (0.041833ms) # SKIP
+✔ closed halfspace angular construction rejects empty/full forbidden domains without angle grids (0.973041ms)
+✔ complete121 analytic construction and unchanged physical gates replay exactly (43463.282167ms)
+✔ independent canonical Python and JS preserve original morphs/segments/hand world orientation (1343.864792ms)
+✔ source constant channels restore before repeat sampling and close (47.547542ms)
+✔ actual NORMAL-split boundary keeps all original oriented shaft/plate/cap triangles (5.630959ms)
+✔ exact manifest rejects wrong canonical ID/source/schema/selection/correction/toolchain (170.536916ms)
+﹣ actual native binding/raw/source/full121 delivery (0.067708ms) # SKIP
+ℹ tests 11
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 5
+ℹ todo 0
+ℹ duration_ms 45198.598459

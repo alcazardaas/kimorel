@@ -1,0 +1,17 @@
+FLOOR_PRESS_SOURCE_PROOF {
+  schema: 'kimorel.floor-press-source-proof/v1',
+  results: [
+    {
+      id: 'dumbbell-floor-press',
+      samples: 121,
+      sha256: 'b451ce730e0655c08e8bf298ad556bb5604061712553095695c540602445736f',
+      maximumJointErrorMeters: 6.362672405641806e-7,
+      maximumRotationDeficit: 1.8096635301390052e-13,
+      maximumSegmentErrorMeters: 2.0884191553882658e-7,
+      maximumOriginalMorphError: 7.761723952448563e-8
+    }
+  ],
+  humanApproval: false,
+  anatomicalValidation: false,
+  physicalDeviceApproval: false
+}

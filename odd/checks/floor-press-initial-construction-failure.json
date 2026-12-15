@@ -1,0 +1,10 @@
+{
+  "kind": "retained-observed-failure-summary-not-full-stdout",
+  "cause": "Nearest neck selector chose -0.25 interval endpoint despite interval containing original zero; unchanged back gate rejected 11.784587628672826 mm",
+  "row": {"rootY": 0.0004584622421372327, "spineX": -0.07371885426235325, "neckX": -0.25, "armPlane": {"left": -0.3818897618595928, "right": 0.3427238605570534}},
+  "samples": 121,
+  "failure": "back fixed physical support",
+  "maximumBackY": 0.011784587628672826,
+  "unchangedSupportGate": 0.008,
+  "correction": "Retain original zero whenever the analytic neck interval contains zero. Subsequent full121 frozen physical check with neck0 passed. No tolerance/domain change."
+}

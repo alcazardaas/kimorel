@@ -1,0 +1,45 @@
+﹣ actual raw boundary rejects non-target JSON/POSITION bytes (0.437875ms) # SKIP
+﹣ actual animated dumbbell displacement reaches original real hand-handle8mm gate (0.133667ms) # SKIP
+﹣ actual morph corruption rejects original canonical envelope (0.095875ms) # SKIP
+﹣ actual source-correction removal and wrong canonical ID are rejected (0.055208ms) # SKIP
+✔ closed halfspace angular construction rejects empty/full forbidden domains without angle grids (1.208458ms)
+✔ complete121 analytic construction and unchanged physical gates replay exactly (42176.772917ms)
+✔ independent canonical Python and JS preserve original morphs/segments/hand world orientation (1329.382084ms)
+✔ source constant channels restore before repeat sampling and close (48.095333ms)
+✔ actual NORMAL-split boundary keeps all original oriented shaft/plate/cap triangles (3.769459ms)
+✖ exact manifest rejects wrong canonical ID/source/schema/selection/correction/toolchain (167.50875ms)
+﹣ actual native binding/raw/source/full121 delivery (0.122709ms) # SKIP
+ℹ tests 11
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 5
+ℹ todo 0
+ℹ duration_ms 43930.237875
+
+✖ failing tests:
+
+test at scripts/character-v2-floor-press.test.mjs:134:1
+✖ exact manifest rejects wrong canonical ID/source/schema/selection/correction/toolchain (167.50875ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841'
+  - undefined
+  
+      at assertManifestIdentity (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-floor-press-qa.mjs:46:12)
+      at TestContext.<anonymous> (file:///Users/dyalca/Projects/kimorel/scripts/character-v2-floor-press.test.mjs:164:3)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841',
+    expected: undefined,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

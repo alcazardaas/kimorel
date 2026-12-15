@@ -1,0 +1,260 @@
+{
+  "schema": "kimorel.floor-press/v1",
+  "status": "exported-needs-independent-qa",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false,
+  "sourceSha256": "5a242eb8d6d5fc022dd8e9820afd6f90f32490e71ceb7ddefeae5f5317ce6341",
+  "surfaceSha256": "853b1171bbf3ca16f15146cd7d01112e46088a815092b9a8889a7d4331c000e5",
+  "sources": {
+    "assets/equipment/barbell-pad.glb": "bfeaec04eb3b31372635e85bbbc764c8e8ffa4aa4442fe5c6dd10ce4301c516f",
+    "assets/equipment/barbell.glb": "e1c0ea8cdaba2dc4252f31560d367248f64b371ee942505b966896467c5a5263",
+    "assets/equipment/bench.glb": "7ab42ca98cec3383f5c52cfcec454ed14438932e366f5430f6573c74e50138a7",
+    "assets/equipment/dumbbell.glb": "0d9cc87183a1aa14dd4ad212e016c9247e6649e91ea6471930bb7e3e96b8028b",
+    "assets/equipment/flat-bench.glb": "fc259c6279632eddb70a3fbb440a1df717a900d2bd90105293aef1db06120ca7",
+    "assets/equipment/landmine-anchor.glb": "b8c19a67fd7a088411317fc78015c4040df25bbba1f7dc93603731d95788846f",
+    "assets/equipment/landmine-bar.glb": "9f75109626856a3d6139b8dec7866c927d42abd12aa9c3be9a77acfa48929ebf",
+    "assets/exercises/barbell-back-squat.glb": "accbdd668613c4263d8f75ac6e5dee78682e038267842483f2abf1932817fbb6",
+    "assets/exercises/barbell-bench-press.glb": "c4de31c40941b9c756ba49bbd6abcdf63170b3825dac44415d1266b1ffb6dd5f",
+    "assets/exercises/barbell-good-morning.glb": "1a9fa52ac280e85caafa85a5c3b8fd2d0fac97aeff70462080dc4039ecd22c0e",
+    "assets/exercises/bicycle-crunch.glb": "b7a7f0a33b976c9f3f893f901baa5512a2c9ac58dc51e1399d7115d26aa4c2b6",
+    "assets/exercises/curl-up.glb": "86ac35a00d83aed746bbdc7ee28064488adcbfb47735789ebc91720abc1d68f7",
+    "assets/exercises/dumbbell-floor-press.glb": "8627e865ccc6df38ee5fc168511c2085a92d4d145d83c433ea770ab5a01eb742",
+    "assets/exercises/hip-thrust.glb": "09519a52c49fc2b7c3278cf3165a6becdeb343da74e9cb7b77c15d5f0b8e8edb",
+    "assets/exercises/pike-push-up.glb": "97367e0b26eb40e711339d929aaab0931b14586a3f7965ecbde49d04e10853a1",
+    "assets/exercises/seated-knee-extension.glb": "1de7ae9154af03aefa9855ac6ab11c861f74275f94d3c1fc6c2dc29f5920503c",
+    "assets/exercises/step-up.glb": "9e9bc2ac8e1664fa6fb17b645892253bdcac30b1535faf12cee5441dc8e7d7fb",
+    "assets/exercises/straight-leg-raise.glb": "0c224fcf3e754f48e35800d2772ce891c1c6cbb89c015dffc1a597fe6b23715d",
+    "assets/exercises/superman.glb": "11b0b6b94e4f99a5bf19118eeab54ddb25759fcffb145fb23cf683f4311e951b",
+    "assets/exercises/supine-heel-slide.glb": "933f07e9af352873f4b89944b9608c5deafbfaf58758c551a8b58a69ad0a0360",
+    "pipeline/character-v2/basic_catalog.py": "f1b2011a6f085dbe637179fddd647abb8a11378104d9f92072a400da02799676",
+    "pipeline/character-v2/basic_repairs.py": "4f4228464a38d5f2a1f60aaaf2ab881d4d7e04597a6068f8c24d8e1b89478210",
+    "pipeline/character-v2/basic_surfaces.py": "beb1024fe5211b9e9f32b15e0192567604feec669ef712ce3b37a7ccf62ae751",
+    "pipeline/character-v2/bench_press.py": "1264f7825746c6f2969149a87b9bae198a24e66bfd60260bc04987bfe6abefad",
+    "pipeline/character-v2/build_catalog.py": "a2c70d72a3ae126a826bd62960e607d599e1822f2e28616111f7a28106b365be",
+    "pipeline/character-v2/build_deformation.py": "1196f939df601f28efe77004f07c120ed99365d4ad19a3b714fa9f52657a7aa1",
+    "pipeline/character-v2/build_exercise_pilot.py": "fce5fc9c8f00d41f103386c1bf159ce2c6f3056e15a814c7296af592ec840553",
+    "pipeline/character-v2/build_pike_contact.py": "f4018f022a11697028e271c61a6b4df361130a692a8f9ddf591f6030f6886e39",
+    "pipeline/character-v2/build_shared_loads.py": "c19621597d3076a0b39c3d2bc74d6519e9b90df07d1c106b25860643ccb874dc",
+    "pipeline/character-v2/build_support_mobility.py": "fcf83a18789347a04d45820b9a9789d9ae89ec85b2062b84b879b2c78dfc8bb3",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+    "pipeline/character-v2/catalog-v2-basic-repair-1/source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "pipeline/character-v2/catalog-v2-groin-1/native-weight-proof.json": "d56a83fe5879cad8c0995c9bbeb55c888dcd87f3ba826a104e699a96839d28b4",
+    "pipeline/character-v2/catalog_motion.py": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+    "pipeline/character-v2/exercise-pilot/dumbbell-shoulder-press.glb": "1013c7f16017c34e50df2288291b4458f9d91f171d62cd6649f4434dcc614c42",
+    "pipeline/character-v2/exercise-pilot/native-weight-proof.json": "eb625a1cd87b5ba652b2d9204d6b225f5db0f93a0556a53e5de8f0ff6940800a",
+    "pipeline/character-v2/floor_press_action.py": "37d24c557ea4d18078878646c623e96fc9325739e8f62f1923046eaea68162d5",
+    "pipeline/character-v2/groin_weights.py": "faa6a0fbcc1771e173a1596caac0721abdc11aa7c445e5024dca08830a8e0e96",
+    "pipeline/character-v2/loaded-grip.json": "00c282de0a9e4e7e3f40f594d3af22fe5eb44f03db6b0381b8e6ee863fed9073",
+    "pipeline/character-v2/pike_contact.py": "4fbfb79b7a1d359635fb8adeac238dbbc66889ee25e94874ee2f8f09f4c9d16d",
+    "pipeline/character-v2/pilot_motion.py": "3601bf07303f5b0290042475308946fafc2979d5b6a624e7c5fcb9ffe646b9f9",
+    "pipeline/character-v2/rigid_support_props.py": "b02443260a657c08c48cedc908a2dbcc5569d5da809e9542bf84fcf6342f0654",
+    "pipeline/character-v2/shared_load_action.py": "b7e32ac5cef78b1618e431ac77f559a8dae4b4bd37e2b408f19bccea0a67963c",
+    "pipeline/character-v2/shared_loads.py": "dbaefe356329f9f46b351ab7a5eb34e86131ff19cd505d1de4e187e34848dd58",
+    "pipeline/character-v2/shoulder_weights.py": "36d9d5d21ee0f7fe7529c3fe105b54980239b5b26934bc0e56d65f6138480bbf",
+    "pipeline/character-v2/standing_articulation.py": "ee5fea6c10bad7b512d03fcd3aa665834f4313077799d021f8f1c4eb1984739b",
+    "pipeline/character-v2/standing_load_action.py": "1ca0f4986c49d36ca88e0420e1cc8925e638b3b8292979ce148cd89b6700565c",
+    "pipeline/character-v2/support_mobility.py": "0a4a54487075d0b8ada3d5338dc137fa7f0a0eda845674cd58ce5ce99ade9610",
+    "pipeline/character-v2/support_roots.py": "b1f3e53fe25b4f2e90ebf6b26f0d8a0b2b5dc3869cd2a9f15ee253f5e6530da9",
+    "pipeline/character-v2/supported_loads.py": "f61696e814d3cc41682d2fdc45c534c272477ff5e47332e80772207de72ab7f5",
+    "pipeline/character/equipment-profiles.json": "fa1448f9580cb6ddc976c359ec8bb01eb489f06a8cdb95f709c2c0d16a5deeee",
+    "pipeline/character/motion-profiles.json": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+    "pipeline/character/motion_barbell.py": "c179e8f2889c6a3d162a4d3151766a295ba71fd95911bbc3a3a1f2cc8aa5de0a",
+    "pipeline/character/motion_floor.py": "e755eeb908a6c355f21f6e35ed3c4948c7e8c54880ce1eb2eb23a7656d4bf4bc",
+    "pipeline/character/motion_mobility.py": "f173e94a73b93bf39ad9374a967314c94c2e815ff461a6f12203ab0f488e73f2",
+    "pipeline/character/motion_strength.py": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+    "pipeline/character/motions.py": "a0cdb6b3adbb4a6266d46c9805ef80ee1a66f7825f907a384708e6291e7b823b",
+    "pipeline/tests/test_bench_press.py": "fd06099548275f3c51abeb588e44d1dca9fc1227f10cc41f801d83c1c5209bb5",
+    "pipeline/tests/test_floor_press.py": "59f64455dfebfb3da11199ca1f7b19be383896dbd6e7fe0680d00ca38ee70e71",
+    "pipeline/tests/test_hip_thrust.py": "1eba77ff31901d35410299f05c8076ade51b066449d0f63694010252f690ee8b",
+    "scripts/barbell-qa.mjs": "f4641982ab3df9f1b46c69a57f6e7cef91e7410f12211a29f4e45b3e3054d484",
+    "scripts/character-v2-basic-repair-qa.mjs": "1deec32fa5539a80aa5465ae113d95fcd609795c9e9d594d2d39a4b40f7b3e82",
+    "scripts/character-v2-basic-surfaces-qa.mjs": "7e073aab14baacac3587d057174f21c8251caf6b266462d854c8438fe98478c0",
+    "scripts/character-v2-bench-press-actual.test.mjs": "24cca4c69d27ee9aa603feaac07dc52b3c21bf4c7a8dc06264266d9aead4b4ca",
+    "scripts/character-v2-bench-press-plan.mjs": "f93aa2ee5f6c51ce919e2f70036107310fef8a7daaa0a66cefa71ade37552982",
+    "scripts/character-v2-bench-press-report.mjs": "a06e29767cda853d9a09921f47d790ae14d34dcb5da6d4e42205c684fafcc2ce",
+    "scripts/character-v2-bench-press-source-proof.mjs": "d56db634b926ed041496e7513226ffb5dadcaa199032ec0146ba790a0cac6b37",
+    "scripts/character-v2-bench-press.mjs": "06936f1cccb8195d264561d940752c157bb274457d18c78bf2c459d3928e8baa",
+    "scripts/character-v2-bench-press.test.mjs": "a5d212a354e75f2bfe44b6aea5a2b19cbab16fcbe3131299e0d3701fc55d0e57",
+    "scripts/character-v2-catalog-qa.mjs": "c42424924d9aba00f90ad1dc59c680ace97cc92a74d532ada3b8d2247d2117fc",
+    "scripts/character-v2-floor-contracts.mjs": "c13d98984d69e24176296c135f6599c32af14455339ec1bc2a93e81053c1c4b9",
+    "scripts/character-v2-floor-press-actual.test.mjs": "e42c98eb760a2e7f2c056eb6a4599844d2fe88f7d652780236d7e021f1f0c14d",
+    "scripts/character-v2-floor-press-plan.mjs": "9bac4e0399ef7d0cff4958f57b9b05c16160e60fd2d53ad56dad94e7151787f1",
+    "scripts/character-v2-floor-press-report.mjs": "a8ddac95102d25132bb57ee59f84c272ef4d1777c373d1c77e7feb8d13a28134",
+    "scripts/character-v2-floor-press-source-proof.mjs": "e5c1d8845c93aece4bcd81fc70b9771964bc9c8d38311a87a1903a3f3047ba43",
+    "scripts/character-v2-floor-press.mjs": "dd1062999a7577bdb7bfcd5cdd81706ab87424a80c83acf29077264307f7dfe9",
+    "scripts/character-v2-floor-press.test.mjs": "fef71bf136d13d6efa1b3c38d92baf146b7100c339c9f6ec324c591bcf629aea",
+    "scripts/character-v2-hip-thrust-actual.test.mjs": "2a9b66c57cec893acbcde965a26c6fb19d6b0300d146bd6c11115d20a2f189c2",
+    "scripts/character-v2-hip-thrust-plan.mjs": "a55f9915e7f527fa3a831274ff3ee6c05c3dc03f19731e12add0331685105f3d",
+    "scripts/character-v2-hip-thrust-report.mjs": "8ae98b1d0d47403ee2c434b0365b32cbc6a4fa51f5f7febd7a6e8c26a55be8ca",
+    "scripts/character-v2-hip-thrust-source-proof.mjs": "b0a6b05022fa85ed2b7185f131472faacb51723bf4e579ef5d93f280f20c8829",
+    "scripts/character-v2-hip-thrust.mjs": "f30db3ba1992e16f5925e1093ec6afc2b4bdf5b8f39d519d89768306b7392f4d",
+    "scripts/character-v2-hip-thrust.test.mjs": "46f47cf8df6b20f6bcadc67d6f5b874cc96b0cf88fd547ee440929b853be5cbb",
+    "scripts/character-v2-load-stance-core-qa.mjs": "faad6b67de145fd0e21d4d21a3581f458d926da0c42b2cdac247bad1a071d152",
+    "scripts/character-v2-loaded-contracts.mjs": "e8d75973c9a8a02ebae9719070d1586bdf09a88756501c622ba8e975eed18269",
+    "scripts/character-v2-loaded-virtual.mjs": "837e91f20219229dba397e9f132cc33f9a2820a2b39d2ace80d2c7cd04cfe8b5",
+    "scripts/character-v2-pike-byte-proof.mjs": "afe03c67ba685e481d3f8310b40f56bfec5b55d8de2e0ed51aed7dfcd04995f0",
+    "scripts/character-v2-pike-plan.mjs": "457c32f338eed48275272a5a87c23bb43e72aed1a5df9758d034b972d9a29d62",
+    "scripts/character-v2-pike-preflight.mjs": "8131af1af89f24432fd6f77d2e5598cbbd71891e9fe8b9dba96bb41fbb5246bd",
+    "scripts/character-v2-pike-qa.mjs": "801871dbfe4a78b08762c462d646c5effbfc448807085429926d29ce3387d16d",
+    "scripts/character-v2-pike-report.mjs": "0ec0cb23e02eeac14841c8f6a6491b5899ecaa2fec421dd746c9ce76305539f1",
+    "scripts/character-v2-pike-virtual.mjs": "c23386afa6a6b1f951f1d3362ad427e32696c12309d6f3253c642df75d0263d7",
+    "scripts/character-v2-profile-goals.mjs": "785e1a3bf7b33bce41d7eca287f2ee870d62d80d6c4b5460c58ffcc2d0a80160",
+    "scripts/character-v2-rear-bar-plan.mjs": "a53ee5f6f5d06d31c0de52fdd472e5c9a7c276ccaadbe57595e61c28048763ef",
+    "scripts/character-v2-rear-bar-source-proof.mjs": "d8116e18a791296414067901094b2dc66ff64035962a3f3ebf40fc3296559896",
+    "scripts/character-v2-rear-bar.mjs": "9c0c13c1ad8b9f4b76a9855564968a2312328d2450a685badb7671f2119fb3bc",
+    "scripts/character-v2-rigid-props-qa.mjs": "6a4f0c9a1d5c7bf3b03718901d6c24410f2727393983838681164e7e5bf42115",
+    "scripts/character-v2-shared-load-physics.mjs": "28eae33dca76a5325212cb00393455e4d3ca079dfb45f5a85017da868bd5d106",
+    "scripts/character-v2-shared-loads-qa.mjs": "25d1deb660f0c4907ef86c8e8516880efce0b2ef95e2be61a006585aa40d012a",
+    "scripts/character-v2-shared-loads-structure.mjs": "fbb995963afc7c4b356e692ddfba44ca333806efd27bb9798712734124921522",
+    "scripts/character-v2-shared-preflight.mjs": "c2cd8b400552cf8585a856447284780d541e791ca0d6edbc02650baa6bfa0619",
+    "scripts/character-v2-shoulder-candidate-floor.mjs": "31dd68216aab2044556b42c88ee75037d76b69a5ed2f7d565b36270ecea37275",
+    "scripts/character-v2-standing-loads-qa.mjs": "8c305e463386effd83ba8560d64ba23bd4c5db1f67cdf5bf4b9b68f7cf10c6f3",
+    "scripts/character-v2-stationary-back-plan.mjs": "d43965aa0ac998932ca40b73eaed09a28f42c188215124d0f460da2b4fec4f51",
+    "scripts/character-v2-stationary-back.mjs": "ec2bb103b5589e19229263ac27d2378502470cffb2d4a094b9ce4013cc76c828",
+    "scripts/character-v2-superman-plan.mjs": "161aa6f3bec99bc32fa218b5554cabae6bcd740320f97b16a640a07c940eb580",
+    "scripts/character-v2-superman.mjs": "fe4cb246ebb01d8bd2927470e709e975b2edf6aec13337559ee781ec5485143d",
+    "scripts/character-v2-supine-plan.mjs": "c48ae5004d373d7a4caa60f5d4462dadc492a40b02cbd572682e3f678adbc85a",
+    "scripts/character-v2-supine.mjs": "5e419d9f75c63fe1abd515852fa64c238f232843aca28dfd11a9b5df322f32c7",
+    "scripts/character-v2-support-contracts.mjs": "f6ddf620127d4c970c7b2d7e883ac5b2154355b6a376e036ee1e9490b35dca33",
+    "scripts/character-v2-support-mobility-qa.mjs": "0a1555982657e4204fcb498ba501246a33a994f025daf4cffc558d5922426f16",
+    "scripts/character-v2-support-preflight.mjs": "ca65b757adbaa6e5d8a7ec091a2e0d86134f6944fa463e6ffe52f8a38b116112",
+    "scripts/character-v2-support-root-intervals.mjs": "ffc900daed86f9c7f579d3db58e19cea85f55f364aa8ef36cf47a0d35511f0c2",
+    "scripts/character-v2-support-root-plan.mjs": "fb2e487c86aa3e69f1cbaedb0194dcefa59540ecb95ef4c3da8ef96224625fd7",
+    "scripts/character-v2-support-root-preflight.mjs": "1c8b56a96bd3fe3416bbcedf240b696ba1bac0f7503a134451a8f6bf656e66d1",
+    "scripts/character-v2-support-root-qa.mjs": "cd7c878e893132f615a6628f6f6d2561fa90c4a68812f8ddf4da27cdb9519c4c",
+    "scripts/character-v2-support-root-virtual.mjs": "1b3e343756add2f70a4f5fcc7215f775bc2ab508a0b4c6a6ddcea7191fe926e5",
+    "scripts/character-v2-supported-loads-contracts.mjs": "d52903c61aa617198a927b21e3b132d23a4fe9a8b0cd9a23b426fa0e8472310f",
+    "scripts/character-v2-supported-loads-preflight.mjs": "97407fd4d9af7b1d954915156a7a3ca08e2458abba5d6dd4aa612455c26f3d20",
+    "scripts/character-v2-virtual-retarget.mjs": "454e1cbc7e20762c1ab24cc4fd7294fac3d7e2c25b89a94978a1a6e1ee7f93be",
+    "scripts/landmine-qa.mjs": "637095f29882e98a72cafccbc65fd22be2b29e74af04e3d3272b9ca109c9fa65",
+    "pipeline/character-v2/build_floor_press.py": "5a242eb8d6d5fc022dd8e9820afd6f90f32490e71ceb7ddefeae5f5317ce6341",
+    "pipeline/character-v2/floor_press.py": "853b1171bbf3ca16f15146cd7d01112e46088a815092b9a8889a7d4331c000e5",
+    "pipeline/character-v2/floor-press-plan.json": "4f6185d752c9d5664f04ca83fa54087e46abbb7ea2a7541d4c92df94b7add028",
+    "scripts/character-v2-floor-press-qa.mjs": "67e717539557197d9005e04619e4e1beb178f5e413f7d77a1542a86aeee15fae"
+  },
+  "inputBody": {
+    "source.blend": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+    "character.glb": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+    "native-weight-proof.json": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0"
+  },
+  "contactCorrections": {
+    "dumbbell-floor-press": {
+      "rootY": 0.0004584622421372327,
+      "spineX": -0.07371885426235325,
+      "neckX": 0,
+      "armPlane": {
+        "left": -0.3818897618595928,
+        "right": 0.3427238605570534
+      },
+      "morphReference": "original-canonical-before-placement-arm-plane"
+    }
+  },
+  "planSha256": "4f6185d752c9d5664f04ca83fa54087e46abbb7ea2a7541d4c92df94b7add028",
+  "propsSha256": "37d24c557ea4d18078878646c623e96fc9325739e8f62f1923046eaea68162d5",
+  "qaSourceSha256": "67e717539557197d9005e04619e4e1beb178f5e413f7d77a1542a86aeee15fae",
+  "actionSourceSha256": "37d24c557ea4d18078878646c623e96fc9325739e8f62f1923046eaea68162d5",
+  "adapterSha256": "ed1f795579b1b5f617874307132aa70ad22954917cac0a2a61c4268fb3e22495",
+  "profilesSha256": "0a88a6f96d0a480e4c5ad54003f8fb5d6b60b63e5f477cfde6ec94f872d804a2",
+  "inventory": [
+    {
+      "id": "dumbbell-floor-press",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "cf2f313fb6b30c9c5de28b910a29757e950015fe61c503c0473928bdbb850076",
+      "v1File": "assets/exercises/dumbbell-floor-press.glb",
+      "v1Sha256": "8627e865ccc6df38ee5fc168511c2085a92d4d145d83c433ea770ab5a01eb742",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "selection": [
+    {
+      "id": "dumbbell-floor-press",
+      "batch": "CV2-09ALL-04",
+      "clip": "rep",
+      "kind": "repetition",
+      "source": "pipeline/character/motion_strength.py",
+      "sourceSha256": "c446b1f381e332e110e16fd5665e08dd6b04783dc73765ecb8ff0ca8c69f4841",
+      "profileSha256": "cf2f313fb6b30c9c5de28b910a29757e950015fe61c503c0473928bdbb850076",
+      "v1File": "assets/exercises/dumbbell-floor-press.glb",
+      "v1Sha256": "8627e865ccc6df38ee5fc168511c2085a92d4d145d83c433ea770ab5a01eb742",
+      "status": "pending",
+      "humanApproval": false,
+      "anatomicalValidation": false
+    }
+  ],
+  "exercises": {
+    "dumbbell-floor-press": {
+      "sha256": "b451ce730e0655c08e8bf298ad556bb5604061712553095695c540602445736f",
+      "bytes": 2145432
+    }
+  },
+  "exporterSources": {
+    "blender/exp/nodes.py": "4ee23688b86f3250057b305fe9397755e6be1dcb4dd99c7ecc39e879a3f9cbcb",
+    "blender/exp/primitive_extract.py": "ede08dd6f7931a1206e087117c9bac3422825e9aeb95fbe1097d91c772825550",
+    "io/com/constants.py": "199e6ef99c863b8bc0027c71a85a0e114cb798b2b006a8e1f0ade3edb24e7e13"
+  },
+  "toolchain": {
+    "blender": "5.2.4 LTS",
+    "buildHash": "cd5dc428cce1"
+  },
+  "files": {
+    "character.glb": {
+      "sha256": "07a91b6b90cd9ae756ac6056e536a67a326690562bc4b5fa3751ac3b89b57b86",
+      "bytes": 2086164
+    },
+    "dumbbell-floor-press-comparison.png": {
+      "sha256": "145c1cbb8916e34edd6593734fab97cf791ecd29a577a17cadbb199c67bd1c13",
+      "bytes": 1134427
+    },
+    "dumbbell-floor-press-native-weights.json": {
+      "sha256": "db8e8290e2fff9ea9ca2c8750f4bbce4aa9e09f7e6fcd65d6cdb3de6fc09da3a",
+      "bytes": 159
+    },
+    "dumbbell-floor-press-prepatch.glb": {
+      "sha256": "c2024acca8ec3f33de4d27bddf4a46ae367e033450588d250fa3022dfd1964d7",
+      "bytes": 2145432
+    },
+    "dumbbell-floor-press-v1-front.png": {
+      "sha256": "7b83c827b621af5a714a3855b7aac5f621ab6918a7a3f3b278a1d221e89cfc58",
+      "bytes": 215605
+    },
+    "dumbbell-floor-press-v1-quarter.png": {
+      "sha256": "115a6dded6c56d6017d0b1c23c739fa0da09ed5052ebf1482b71681922766d92",
+      "bytes": 249155
+    },
+    "dumbbell-floor-press-v1-side.png": {
+      "sha256": "20f23cbd868eb1314958794f164324a9d7d7d296ff7061e1886d3b0ed2486b77",
+      "bytes": 215428
+    },
+    "dumbbell-floor-press-v2-front.png": {
+      "sha256": "e85abc079de1d65e83a47c583d18fed82f9e188ae0034d1563dae13609edc0ec",
+      "bytes": 214970
+    },
+    "dumbbell-floor-press-v2-quarter.png": {
+      "sha256": "2d7a6661d228d6c314f27d06219f853c3c373936d9d1310a896104743ed3da87",
+      "bytes": 247688
+    },
+    "dumbbell-floor-press-v2-side.png": {
+      "sha256": "6a91ed6e9c2632492fde90b8ef7ca3a075018816f88009357efb88347cb6c5db",
+      "bytes": 214920
+    },
+    "dumbbell-floor-press.glb": {
+      "sha256": "b451ce730e0655c08e8bf298ad556bb5604061712553095695c540602445736f",
+      "bytes": 2145432
+    },
+    "native-weight-proof.json": {
+      "sha256": "7bbed0f3683ad0aa4f9809b66e27150a4f428821dbc7959876293145f888f5b0",
+      "bytes": 601207
+    },
+    "source.blend": {
+      "sha256": "23e8c14e891416336e53cddea62fc43ffb9cfdaec7deafd0f9ce25497df5f8cc",
+      "bytes": 2576901
+    }
+  }
+}

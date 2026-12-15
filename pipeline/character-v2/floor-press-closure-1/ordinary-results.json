@@ -1,0 +1,39 @@
+{
+  "schema": "kimorel.floor-press-ordinary-checks/v1",
+  "nodeFrozen": {
+    "pass": 11,
+    "skip": 0,
+    "seconds": 51.586066625
+  },
+  "nodeUnboundActualNegatives": {
+    "pass": 2,
+    "skip": 0,
+    "seconds": 3.155801
+  },
+  "python": {
+    "pass": 8,
+    "seconds": 2.833,
+    "nativeBoundaryDoubled": true
+  },
+  "vitest": {
+    "pass": 142,
+    "files": 16,
+    "seconds": 5.36
+  },
+  "packagesBuild": "PASS",
+  "typecheck": "PASS",
+  "build": "PASS",
+  "lint": "PASS",
+  "preview": "PASS",
+  "formatInitial": "FAIL-five-captured-JSON-preserved",
+  "formatAfterExactIgnores": "PASS",
+  "baseline": "100IDs420artifacts34inputsPASS",
+  "actualReportReplay": "PASS",
+  "canonicalSourceProofReplay": "PASS",
+  "scopedESLint": "PASS",
+  "oldShoulderGap": "OPEN-not-retried",
+  "broadNodeMatrix": "NOT-RUN",
+  "humanApproval": false,
+  "anatomicalValidation": false,
+  "physicalDeviceApproval": false
+}

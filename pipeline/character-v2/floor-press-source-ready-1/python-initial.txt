@@ -1,0 +1,14 @@
+.....E
+======================================================================
+ERROR: test_original_morphs_and_all_segment_lengths_are_preserved (pipeline.tests.test_floor_press.FloorPressTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/dyalca/Projects/kimorel/pipeline/tests/test_floor_press.py", line 57, in test_original_morphs_and_all_segment_lengths_are_preserved
+    self.assertAlmostEqual(math.dist(before['joints'][name]['position'],before['joints'][parent]['position']),math.dist(after['joints'][name]['position'],after['joints'][parent]['position']),places=12)
+KeyError: 'left_clavicle'
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.903s
+
+FAILED (errors=1)
+FLOOR_PRESS_EXPORTED 1 pending independent QA
